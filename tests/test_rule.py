@@ -362,6 +362,11 @@ class TestEfficacyOnly(unittest.TestCase):
         r = run([self.pos()], [judge()])
         self.assertIsNone(r["efficacy_only"])
 
+    def test_no_testable_outcome_keeps_data_reason(self):
+        median = make_outcome("MEDIAN", TWO, {"OG000": 5, "OG001": 4})
+        r = run13([median], [])
+        self.assertEqual(r["efficacy_only"]["reason"], "UNSUPPORTED_PARAM")
+
     def test_single_arm_copies_reason(self):
         r = rule.evaluate_trial(make_record([self.pos()], n_arms=1), {"schema_version": "1.3", "outcomes": []})
         self.assertEqual(r["efficacy_only"]["reason"], "SINGLE_ARM")

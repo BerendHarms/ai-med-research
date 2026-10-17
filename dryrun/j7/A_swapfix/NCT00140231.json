@@ -1,0 +1,11 @@
+{
+  "nct_id": "NCT00140231",
+  "agent": "A",
+  "model": "sonnet-subagent",
+  "outcomes": [
+    {"outcome_index": 0, "j7": {"outcome_type": "PHARMACOKINETIC", "evidence": {"path": "protocolSection.identificationModule.briefTitle", "quote": "Neuroendocrine and Immune Response to Fasting"}}},
+    {"outcome_index": 1, "j7": {"outcome_type": "PHARMACOKINETIC", "evidence": {"path": "resultsSection.outcomeMeasuresModule.outcomeMeasures[1].description", "quote": "Response of ACTH to leptin administration in fed and fasting state"}}},
+    {"outcome_index": 2, "j7": {"outcome_type": "PHARMACOKINETIC", "evidence": {"path": "resultsSection.outcomeMeasuresModule.outcomeMeasures[2].title", "quote": "Immune Function CD3 Count"}}}
+  ],
+  "notes": "Hormone and immune-cell responses to leptin in a fasting physiology study (no disease). Read as pharmacodynamic markers of drug action = PHARMACOKINETIC; OTHER is the alternative. Outcome 0 title is one word (Cortisol), so briefTitle used as evidence."
+}

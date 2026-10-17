@@ -1,0 +1,61 @@
+{
+ "files": 40,
+ "outcomes_compared": 66,
+ "agreement": 0.9545454545454546,
+ "kappa": 0.8975685463010865,
+ "by_type": {
+  "A": {
+   "EFFICACY": 46,
+   "PHARMACOKINETIC": 3,
+   "SAFETY": 12,
+   "FEASIBILITY": 5
+  },
+  "B": {
+   "EFFICACY": 49,
+   "SAFETY": 12,
+   "FEASIBILITY": 5
+  }
+ },
+ "confusion": {
+  "EFFICACY / EFFICACY": 46,
+  "PHARMACOKINETIC / EFFICACY": 3,
+  "SAFETY / SAFETY": 12,
+  "FEASIBILITY / FEASIBILITY": 5
+ },
+ "disagreements": [
+  {
+   "nct_id": "NCT00140231",
+   "outcome_index": 0,
+   "A": "PHARMACOKINETIC",
+   "B": "EFFICACY"
+  },
+  {
+   "nct_id": "NCT00140231",
+   "outcome_index": 1,
+   "A": "PHARMACOKINETIC",
+   "B": "EFFICACY"
+  },
+  {
+   "nct_id": "NCT00140231",
+   "outcome_index": 2,
+   "A": "PHARMACOKINETIC",
+   "B": "EFFICACY"
+  }
+ ],
+ "verification_errors": {},
+ "s8_preview_on_agreed_labels": {
+  "NOT_ASSESSABLE (NO_ASSESSABLE_EFFICACY_OUTCOME)": 4,
+  "NEGATIVE": 19,
+  "J7 DISAGREED": 1,
+  "POSITIVE": 9,
+  "NOT_ASSESSABLE (NO_EFFICACY_OUTCOME)": 5,
+  "NOT_ASSESSABLE (UNSUPPORTED_PARAM)": 2
+ },
+ "main_result_by_outcome_type": {
+  "main NEGATIVE on EFFICACY": 17,
+  "main POSITIVE on EFFICACY": 9,
+  "main NEGATIVE on SAFETY": 3,
+  "main HARMFUL on SAFETY": 1,
+  "main NEGATIVE on FEASIBILITY": 2
+ }
+}

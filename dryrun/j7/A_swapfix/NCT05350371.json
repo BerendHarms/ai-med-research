@@ -1,0 +1,18 @@
+{
+ "nct_id": "NCT05350371",
+ "agent": "A",
+ "model": "sonnet-subagent",
+ "outcomes": [
+  {
+   "outcome_index": 0,
+   "j7": {
+    "outcome_type": "SAFETY",
+    "evidence": {
+     "path": "resultsSection.outcomeMeasuresModule.outcomeMeasures[0].title",
+     "quote": "Anticipated or Un-anticipated Adverse Events"
+    }
+   }
+  }
+ ],
+ "notes": " [copy fixed 2026-10-18: agent saved this under NCT05608005.json]"
+}

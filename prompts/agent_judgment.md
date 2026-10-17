@@ -97,11 +97,17 @@ text as evidence. Otherwise `false` with evidence `null`. If the outcome has no 
 
 | `outcome_type` | Use when the outcome measures |
 |---|---|
-| `EFFICACY` | Whether the condition improves or is prevented: clinical events, survival, disease activity, symptoms, function, response or remission, and disease markers used as stand-ins for these (for example HbA1c, LDL cholesterol, viral load, tumor response, vaccine antibody response). |
-| `SAFETY` | Harm or tolerability: adverse events, serious adverse events, discontinuations because of adverse events, dose-limiting toxicity, laboratory safety values. |
-| `PHARMACOKINETIC` | Drug levels or exposure (concentration, AUC, Cmax, half-life, clearance), and markers that only show the drug acts on its target, not that the disease improves. |
+| `EFFICACY` | Whether the condition improves or is prevented: clinical events, survival, disease activity, symptoms, function, response or remission, and disease markers used as stand-ins for these (for example HbA1c, LDL cholesterol, viral load, tumor response, vaccine antibody response), but only when the trial targets that disease or its risk. |
+| `SAFETY` | Harm or tolerability: adverse events, serious adverse events, discontinuations because of adverse events, dose-limiting toxicity, laboratory safety values, and a disease marker that the drug changes as a side effect (for example LDL cholesterol in a trial of a liver disease). |
+| `PHARMACOKINETIC` | Drug levels or exposure (concentration, AUC, Cmax, half-life, clearance), markers that only show the drug acts on its target, not that the disease improves, and the body's response to the drug in participants who do not have the disease (for example hormone levels in healthy volunteers). |
 | `FEASIBILITY` | How the study ran: recruitment, retention, adherence, completion, acceptability, time to enroll. |
 | `OTHER` | Anything else, for example diagnostic accuracy or a questionnaire about the study itself. |
+
+Two rules decide the common borderline cases (added 2026-10-18, pre-registration amendment m):
+- **A disease marker measured as a side effect is `SAFETY`.** Ask which disease the trial targets
+  (conditions, title). A marker of a different disease, changed by the drug, is a side effect.
+- **A response in participants without the disease is `PHARMACOKINETIC`.** For example a hormone or
+  immune-cell change after a dose in healthy volunteers shows that the drug acts, not that a disease improves.
 
 If an outcome mixes types, choose the type of what the outcome title names first.
 

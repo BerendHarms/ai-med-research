@@ -69,8 +69,9 @@ extract file each agent read. The re-judged trial (NCT00942305) and the round-2 
    Recommendation: add judgment J7 (outcome type: efficacy / safety / pharmacokinetic / feasibility / other)
    and a pre-specified sensitivity analysis S8 restricted to efficacy outcomes. **Decided:** J7 and S8
    added (amendments i, j); the shortlist now uses the S8 result (amendment k). Agent schema 1.3.
-   The dry-run judgments above predate J7 (schema 1.2), so they carry no S8 result. J7 is first tested
-   in the pilot (go criterion: kappa >= 0.6).
+   The dry-run judgments above predate J7 (schema 1.2), so they carry no S8 result. A separate
+   J7-only dry run on the same 40 trials (2026-10-18, Sonnet vs Opus) gave κ = 0.898: see
+   [j7/REPORT.md](j7/REPORT.md).
 
 ## Cost data for the pilot budget
 

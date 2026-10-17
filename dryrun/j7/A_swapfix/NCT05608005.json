@@ -1,0 +1,38 @@
+{
+ "nct_id": "NCT05608005",
+ "agent": "A",
+ "model": "sonnet-subagent",
+ "outcomes": [
+  {
+   "outcome_index": 0,
+   "j7": {
+    "outcome_type": "EFFICACY",
+    "evidence": {
+     "path": "resultsSection.outcomeMeasuresModule.outcomeMeasures[0].title",
+     "quote": "Hemagglutination Inhibition (HAI) Antibody (Ab) Titer at Day 22"
+    }
+   }
+  },
+  {
+   "outcome_index": 1,
+   "j7": {
+    "outcome_type": "EFFICACY",
+    "evidence": {
+     "path": "resultsSection.outcomeMeasuresModule.outcomeMeasures[1].title",
+     "quote": "Hemagglutination Inhibition Antibody Titer at Day 43"
+    }
+   }
+  },
+  {
+   "outcome_index": 2,
+   "j7": {
+    "outcome_type": "EFFICACY",
+    "evidence": {
+     "path": "resultsSection.outcomeMeasuresModule.outcomeMeasures[2].title",
+     "quote": "Hemagglutination Inhibition Antibody Titer at Day 22"
+    }
+   }
+  }
+ ],
+ "notes": " [copy fixed 2026-10-18: agent saved this under NCT05350371.json]"
+}

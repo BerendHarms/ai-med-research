@@ -1,0 +1,86 @@
+{
+ "files": 40,
+ "outcomes_compared": 64,
+ "agreement": 0.921875,
+ "kappa": 0.8278644432490586,
+ "by_type": {
+  "A": {
+   "EFFICACY": 46,
+   "PHARMACOKINETIC": 3,
+   "SAFETY": 12,
+   "FEASIBILITY": 5
+  },
+  "B": {
+   "EFFICACY": 49,
+   "SAFETY": 12,
+   "FEASIBILITY": 5
+  }
+ },
+ "confusion": {
+  "EFFICACY / EFFICACY": 43,
+  "PHARMACOKINETIC / EFFICACY": 3,
+  "SAFETY / SAFETY": 11,
+  "FEASIBILITY / FEASIBILITY": 5,
+  "EFFICACY / SAFETY": 1,
+  "SAFETY / EFFICACY": 1
+ },
+ "disagreements": [
+  {
+   "nct_id": "NCT00140231",
+   "outcome_index": 0,
+   "A": "PHARMACOKINETIC",
+   "B": "EFFICACY"
+  },
+  {
+   "nct_id": "NCT00140231",
+   "outcome_index": 1,
+   "A": "PHARMACOKINETIC",
+   "B": "EFFICACY"
+  },
+  {
+   "nct_id": "NCT00140231",
+   "outcome_index": 2,
+   "A": "PHARMACOKINETIC",
+   "B": "EFFICACY"
+  },
+  {
+   "nct_id": "NCT05350371",
+   "outcome_index": 0,
+   "A": "EFFICACY",
+   "B": "SAFETY"
+  },
+  {
+   "nct_id": "NCT05608005",
+   "outcome_index": 0,
+   "A": "SAFETY",
+   "B": "EFFICACY"
+  }
+ ],
+ "verification_errors": {
+  "A:NCT05350371": [
+   "outcomes [0, 1, 2] but the extract asks for [0]",
+   "outcome[0].j7: quote not found at resultsSection.outcomeMeasuresModule.outcomeMeasures[0].title: 'Hemagglutination Inhibition (HAI) Antibody (Ab) Titer at Day'",
+   "outcome[1].j7: path not shown in the extract: resultsSection.outcomeMeasuresModule.outcomeMeasures[1].title",
+   "outcome[2].j7: path not shown in the extract: resultsSection.outcomeMeasuresModule.outcomeMeasures[2].title"
+  ],
+  "A:NCT05608005": [
+   "outcomes [0] but the extract asks for [0, 1, 2]",
+   "outcome[0].j7: quote not found at resultsSection.outcomeMeasuresModule.outcomeMeasures[0].title: 'Anticipated or Un-anticipated Adverse Events'"
+  ]
+ },
+ "s8_preview_on_agreed_labels": {
+  "NOT_ASSESSABLE (NO_ASSESSABLE_EFFICACY_OUTCOME)": 4,
+  "NEGATIVE": 19,
+  "J7 DISAGREED": 3,
+  "POSITIVE": 8,
+  "NOT_ASSESSABLE (NO_EFFICACY_OUTCOME)": 4,
+  "NOT_ASSESSABLE (UNSUPPORTED_PARAM)": 2
+ },
+ "main_result_by_outcome_type": {
+  "main NEGATIVE on EFFICACY": 17,
+  "main POSITIVE on EFFICACY": 8,
+  "main NEGATIVE on SAFETY": 3,
+  "main HARMFUL on SAFETY": 1,
+  "main NEGATIVE on FEASIBILITY": 2
+ }
+}

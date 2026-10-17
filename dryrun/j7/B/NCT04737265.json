@@ -1,0 +1,10 @@
+{
+  "nct_id": "NCT04737265",
+  "agent": "B",
+  "model": "opus-subagent",
+  "outcomes": [
+    {"outcome_index": 1, "j7": {"outcome_type": "FEASIBILITY", "evidence": {"path": "resultsSection.outcomeMeasuresModule.outcomeMeasures[1].title", "quote": "Retention Rate"}}},
+    {"outcome_index": 4, "j7": {"outcome_type": "SAFETY", "evidence": {"path": "resultsSection.outcomeMeasuresModule.outcomeMeasures[4].title", "quote": "Incidence of Adverse Events"}}}
+  ],
+  "notes": ""
+}

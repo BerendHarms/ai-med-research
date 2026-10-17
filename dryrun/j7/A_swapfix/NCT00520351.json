@@ -1,0 +1,11 @@
+{
+  "nct_id": "NCT00520351",
+  "agent": "A",
+  "model": "sonnet-subagent",
+  "outcomes": [
+    {"outcome_index": 0, "j7": {"outcome_type": "EFFICACY", "evidence": {"path": "resultsSection.outcomeMeasuresModule.outcomeMeasures[0].title", "quote": "High Contrast Visual Acuity"}}},
+    {"outcome_index": 1, "j7": {"outcome_type": "EFFICACY", "evidence": {"path": "resultsSection.outcomeMeasuresModule.outcomeMeasures[1].title", "quote": "Low Contrast Visual Acuity"}}},
+    {"outcome_index": 2, "j7": {"outcome_type": "EFFICACY", "evidence": {"path": "resultsSection.outcomeMeasuresModule.outcomeMeasures[2].description", "quote": "Pre-lens non-invasive tear breakup time"}}}
+  ],
+  "notes": "Outcome 2 (tear breakup time, lens wettability) is a lens performance and tear-film marker; chose EFFICACY, OTHER is the alternative."
+}

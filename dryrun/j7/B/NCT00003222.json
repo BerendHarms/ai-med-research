@@ -1,0 +1,10 @@
+{
+  "nct_id": "NCT00003222",
+  "agent": "B",
+  "model": "opus-subagent",
+  "outcomes": [
+    {"outcome_index": 1, "j7": {"outcome_type": "EFFICACY", "evidence": {"path": "resultsSection.outcomeMeasuresModule.outcomeMeasures[1].title", "quote": "Measure of Tumor-antigen-specific Immunity in Peripheral Blood Mononuclear Cells"}}},
+    {"outcome_index": 2, "j7": {"outcome_type": "EFFICACY", "evidence": {"path": "resultsSection.outcomeMeasuresModule.outcomeMeasures[2].title", "quote": "Measure of Tumor-antigen-specific Immunity in Sentinel Immunized Node"}}}
+  ],
+  "notes": "Vaccine-induced tumor-antigen T-cell immunity. Chose EFFICACY by analogy to 'vaccine antibody response'; PHARMACOKINETIC (marker that only shows the vaccine acts on its target) is the alternative for a therapeutic cancer vaccine."
+}

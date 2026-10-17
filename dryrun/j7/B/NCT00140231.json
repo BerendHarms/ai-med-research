@@ -1,0 +1,11 @@
+{
+  "nct_id": "NCT00140231",
+  "agent": "B",
+  "model": "opus-subagent",
+  "outcomes": [
+    {"outcome_index": 0, "j7": {"outcome_type": "EFFICACY", "evidence": {"path": "protocolSection.identificationModule.briefTitle", "quote": "the Neuroendocrine and Immune Response to Fasting"}}},
+    {"outcome_index": 1, "j7": {"outcome_type": "EFFICACY", "evidence": {"path": "resultsSection.outcomeMeasuresModule.outcomeMeasures[1].title", "quote": "ACTH Mean Level"}}},
+    {"outcome_index": 2, "j7": {"outcome_type": "EFFICACY", "evidence": {"path": "resultsSection.outcomeMeasuresModule.outcomeMeasures[2].title", "quote": "Immune Function CD3 Count"}}}
+  ],
+  "notes": "Mechanistic fasting study, no disease. Read hormone/CD3 changes as the condition (fasting response) to prevent, so EFFICACY; PHARMACOKINETIC (PD marker) is defensible. Outcome 0 title is one word, so its evidence uses briefTitle."
+}

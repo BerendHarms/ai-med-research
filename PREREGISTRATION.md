@@ -2,8 +2,9 @@
 
 - **Version:** 1.0, frozen 2026-10-17 by the git commit that adds this file. The commit hash and
   timestamp are the freeze record. Any later change goes in the changelog (section 13).
-  Current version: **1.2** (v1.1: implementation clarifications; v1.2: outcome type J7, sensitivity
-  analysis S8, shortlist on efficacy outcomes, agent models; all before the pilot, see section 13).
+  Current version: **1.3** (v1.1: implementation clarifications; v1.2: outcome type J7, sensitivity
+  analysis S8, shortlist on efficacy outcomes, agent models; v1.3: two J7 definition rules; all before
+  the pilot, see section 13).
 - **Authors:** Beer Harms, with Claude (Anthropic) as research assistant.
 - **Status at freeze:** no results section of any trial in the study population has been read.
 
@@ -257,9 +258,12 @@ analysis.
 | 2026-10-17 | v1.2 (j) New sensitivity analysis S8: efficacy outcomes only (section 8). Judgment rounds continue until both the main result and the S8 result are settled. | Shows how much the headline depends on non-efficacy outcomes. |
 | 2026-10-17 | v1.2 (k) The shortlist (section 9) uses the S8 result: only a `POSITIVE` on an efficacy outcome qualifies. | A shelved drug "with a signal" must have a signal of benefit, not of feasibility or drug exposure. |
 | 2026-10-17 | v1.2 (l) Agent models: A = Sonnet, B = Opus, adjudicator = Opus (section 12). | In the dry run both agents were Sonnet with the same prompt, so shared errors were likely (for example, both picked cohort 1's placebo in NCT00942305 before amendment h). |
+| 2026-10-18 | **v1.3, before the pilot.** (m) Two rules added to the J7 definition in `prompts/agent_judgment.md`: a disease marker that the drug changes as a side effect is `SAFETY` (EFFICACY only when the trial targets that disease or its risk); the body's response to the drug in participants without the disease (for example healthy volunteers) is `PHARMACOKINETIC`. | The J7-only dry run (`dryrun/j7/REPORT.md`, κ = 0.898) met both cases: LDL in a liver-disease trial (both agents chose SAFETY against the definition's LDL example), and hormone and immune-cell responses in healthy volunteers (the only real disagreement). The κ was measured with the earlier wording; the pilot measures J7 with this one. |
+| 2026-10-18 | v1.3 (n) S8 reason code: a trial with no testable primary outcome at all keeps the main data reason (for example `UNSUPPORTED_PARAM`) instead of `NO_EFFICACY_OUTCOME`. | Such outcomes never get a J7 judgment, so "no efficacy outcome" would claim something unknown. Category (`NOT_ASSESSABLE`) is unchanged. |
 
 None of these changes was informed by results of an in-population trial. All were made during or
-right after the phase 1a dry run on 40 COMPLETED trials outside the population, before the pilot.
+right after the phase 1a dry runs (including the J7-only run) on 40 COMPLETED trials outside the
+population, before the pilot.
 So per this section the pilot trials stay in the confirmatory analysis. Note on (l): the
 adjudicator uses the same model as agent B, which may lean adjudications toward B; the pilot
 reports how often the adjudicator sides with each agent.

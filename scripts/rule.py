@@ -405,7 +405,9 @@ def evaluate_trial(record, judgment):
     result = _evaluate_main(record, judgment)
     if (judgment or {}).get("schema_version") != "1.3":
         result["efficacy_only"] = None
-    elif result.get("reason") in ("SINGLE_ARM", "NO_RESULTS_DATA"):
+    elif result.get("reason") in ("SINGLE_ARM", "NO_RESULTS_DATA") or \
+            all(reason is not None for _, reason in screen_outcomes(record)):
+        # No primary outcome could be tested at all: S8 keeps the main reason (no J7 exists to judge).
         result["efficacy_only"] = {"category": "NOT_ASSESSABLE", "reason": result["reason"], "outcome_index": None}
     else:
         judged = {o["outcome_index"]: o for o in judgment.get("outcomes", [])}

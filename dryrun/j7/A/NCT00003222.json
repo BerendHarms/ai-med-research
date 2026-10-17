@@ -1,0 +1,10 @@
+{
+  "nct_id": "NCT00003222",
+  "agent": "A",
+  "model": "sonnet-subagent",
+  "outcomes": [
+    {"outcome_index": 1, "j7": {"outcome_type": "EFFICACY", "evidence": {"path": "resultsSection.outcomeMeasuresModule.outcomeMeasures[1].title", "quote": "Tumor-antigen-specific Immunity in Peripheral Blood Mononuclear Cells"}}},
+    {"outcome_index": 2, "j7": {"outcome_type": "EFFICACY", "evidence": {"path": "resultsSection.outcomeMeasuresModule.outcomeMeasures[2].title", "quote": "Tumor-antigen-specific Immunity in Sentinel Immunized Node"}}}
+  ],
+  "notes": "Cancer-vaccine Elispot immune response (responders). Treated like vaccine antibody response = EFFICACY; could also be read as a target-engagement marker (PHARMACOKINETIC)."
+}

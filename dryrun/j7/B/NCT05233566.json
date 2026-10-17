@@ -1,0 +1,11 @@
+{
+  "nct_id": "NCT05233566",
+  "agent": "B",
+  "model": "opus-subagent",
+  "outcomes": [
+    {"outcome_index": 0, "j7": {"outcome_type": "FEASIBILITY", "evidence": {"path": "resultsSection.outcomeMeasuresModule.outcomeMeasures[0].title", "quote": "Fraction of Approached Patients Who Enroll and Are Randomized"}}},
+    {"outcome_index": 1, "j7": {"outcome_type": "FEASIBILITY", "evidence": {"path": "resultsSection.outcomeMeasuresModule.outcomeMeasures[1].title", "quote": "Randomized Patients Who Complete the Study Infusion"}}},
+    {"outcome_index": 2, "j7": {"outcome_type": "FEASIBILITY", "evidence": {"path": "resultsSection.outcomeMeasuresModule.outcomeMeasures[2].title", "quote": "Patients With Depression Rating Scale Scores at All Specified Time Points"}}}
+  ],
+  "notes": ""
+}

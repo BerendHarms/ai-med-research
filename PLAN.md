@@ -20,8 +20,8 @@ arm is the control, which direction is better); scripts do all the statistics. T
 2. **A shortlist:** drugs with a real signal that nobody develops any more, each with a one-page
    brief for researchers and patient foundations. Hypotheses only — never treatment advice.
 
-The full rule set is in [PREREGISTRATION.md](PREREGISTRATION.md) (now v1.2: adds outcome type J7 and the
-efficacy-only analysis S8). The pilot is in [pilot/PILOT.md](pilot/PILOT.md). Agents: A = Sonnet, B = Opus.
+The full rule set is in [PREREGISTRATION.md](PREREGISTRATION.md) (now v1.3: adds outcome type J7, the
+efficacy-only analysis S8, and two J7 definition rules from the J7 dry run, κ = 0.898). The pilot is in [pilot/PILOT.md](pilot/PILOT.md). Agents: A = Sonnet, B = Opus.
 
 ## Verified facts (2026-10-17)
 
@@ -60,7 +60,7 @@ pre-registered budget fallback takes an equal seeded subsample from each group.
 
 ```
 PLAN.md                  this file
-PREREGISTRATION.md       frozen rules (v1.0, 2026-10-17; amended to v1.2 before the pilot)
+PREREGISTRATION.md       frozen rules (v1.0, 2026-10-17; amended to v1.3 before the pilot)
 pilot/PILOT.md           pilot design + agent output schema
 pilot/pilot_sample.csv   the 30 pilot trials (seed 20261017)
 pilot/classifier_sample.csv  200 stop-reason strings (seed 20261018)
