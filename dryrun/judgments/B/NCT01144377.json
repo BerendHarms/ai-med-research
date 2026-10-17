@@ -1,0 +1,23 @@
+{
+  "nct_id": "NCT01144377",
+  "agent": "B",
+  "model": "sonnet-subagent",
+  "j1": {"category": "UNCLEAR", "subtype": null, "evidence": null},
+  "outcomes": [
+    {
+      "outcome_index": 0,
+      "j2": {"experimental_group_ids": ["OG000", "OG001", "OG002", "OG003"], "control_group_id": "OG004",
+             "evidence": [
+               {"path": "resultsSection.outcomeMeasuresModule.outcomeMeasures[0].groups[0].title", "quote": "180 mg [INTERVENTION_1] Q4W + Placebo"},
+               {"path": "resultsSection.outcomeMeasuresModule.outcomeMeasures[0].groups[1].title", "quote": "180 mg [INTERVENTION_1] Q2W"},
+               {"path": "resultsSection.outcomeMeasuresModule.outcomeMeasures[0].groups[2].title", "quote": "270 mg [INTERVENTION_1] Q2W"},
+               {"path": "resultsSection.outcomeMeasuresModule.outcomeMeasures[0].groups[3].title", "quote": "270 mg [INTERVENTION_1] Q12W + Placebo"},
+               {"path": "resultsSection.outcomeMeasuresModule.outcomeMeasures[0].groups[4].title", "quote": "Placebo Q2W"}]},
+      "j3": {"comparison_type": "SUPERIORITY", "evidence": {"path": "resultsSection.outcomeMeasuresModule.outcomeMeasures[0].groups[4].description", "quote": "Placebo: administered subcutaneously every 2 weeks (Q2W)"}},
+      "j4": {"better": "HIGHER", "favorable_category_index": null, "evidence": {"path": "resultsSection.outcomeMeasuresModule.outcomeMeasures[0].title", "quote": "Lumbar Spine Bone Mineral Density (BMD)"}},
+      "j5": {"class_index": null, "evidence": null},
+      "j6": []
+    }
+  ],
+  "notes": ""
+}

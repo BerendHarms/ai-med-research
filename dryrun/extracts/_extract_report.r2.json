@@ -1,0 +1,20 @@
+{
+ "NCT00520351": {
+  "lines": 32,
+  "chars": 3137,
+  "mask_terms": 4,
+  "judge_outcomes": [
+   3
+  ],
+  "possible_leaks": []
+ },
+ "NCT03631407": {
+  "lines": 34,
+  "chars": 4685,
+  "mask_terms": 5,
+  "judge_outcomes": [
+   3
+  ],
+  "possible_leaks": []
+ }
+}

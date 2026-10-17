@@ -1,0 +1,20 @@
+#judge_outcomes	[]
+protocolSection.identificationModule.briefTitle	"[INTERVENTION_2] for Muscle Cramps in Charcot Marie Tooth Disease"
+protocolSection.statusModule.overallStatus	"COMPLETED"
+protocolSection.conditionsModule.conditions	["Charcot Marie Tooth Disease"]
+protocolSection.designModule.phases	["PHASE2"]
+protocolSection.designModule.designInfo.allocation	"RANDOMIZED"
+protocolSection.designModule.designInfo.primaryPurpose	"TREATMENT"
+protocolSection.designModule.designInfo.maskingInfo.masking	"QUADRUPLE"
+protocolSection.armsInterventionsModule.armGroups[0].label	"[INTERVENTION_2] first/placebo second"
+protocolSection.armsInterventionsModule.armGroups[0].type	"EXPERIMENTAL"
+protocolSection.armsInterventionsModule.armGroups[0].description	"Participants will receive 150 mg of [INTERVENTION_2] by mouth 3 times daily for 5-7 days followed by 7 day washout period and 5-7 days of placebo (240 mg of [INTERVENTION_1]) taken by mouth 3 times daily"
+protocolSection.armsInterventionsModule.armGroups[0].interventionNames	["Other: Placebo", "Drug: [INTERVENTION_2]"]
+protocolSection.armsInterventionsModule.armGroups[1].label	"placebo first/[INTERVENTION_2] second"
+protocolSection.armsInterventionsModule.armGroups[1].type	"EXPERIMENTAL"
+protocolSection.armsInterventionsModule.armGroups[1].description	"Participants will receive placebo (240 mg of [INTERVENTION_1]) taken by mouth 3 times daily for 5-7 days followed by 7 day washout period and 5-7 days of 150 mg of [INTERVENTION_2] by mouth 3 times daily"
+protocolSection.armsInterventionsModule.armGroups[1].interventionNames	["Other: Placebo", "Drug: [INTERVENTION_2]"]
+protocolSection.armsInterventionsModule.interventions[0].type	"OTHER"
+protocolSection.armsInterventionsModule.interventions[0].name	"Placebo"
+protocolSection.armsInterventionsModule.interventions[1].type	"DRUG"
+protocolSection.armsInterventionsModule.interventions[1].name	"[INTERVENTION_2]"

@@ -1,0 +1,124 @@
+{
+ "nct_id": "NCT05233566",
+ "agent": "A",
+ "model": "sonnet-subagent",
+ "j1": {
+  "category": "UNCLEAR",
+  "subtype": null,
+  "evidence": null
+ },
+ "outcomes": [
+  {
+   "outcome_index": 0,
+   "j2": {
+    "experimental_group_ids": [],
+    "control_group_id": null,
+    "evidence": [
+     {
+      "path": "resultsSection.outcomeMeasuresModule.outcomeMeasures[0].populationDescription",
+      "quote": "not possible to report results for this outcome separately"
+     }
+    ]
+   },
+   "j3": {
+    "comparison_type": "NO_CONTROL",
+    "evidence": {
+     "path": "resultsSection.outcomeMeasuresModule.outcomeMeasures[0].populationDescription",
+     "quote": "these patients were never randomized"
+    }
+   },
+   "j4": {
+    "better": "HIGHER",
+    "favorable_category_index": null,
+    "evidence": {
+     "path": "resultsSection.outcomeMeasuresModule.outcomeMeasures[0].title",
+     "quote": "Fraction of Approached Patients Who Enroll and Are Randomized"
+    }
+   },
+   "j5": {
+    "class_index": null,
+    "evidence": null
+   },
+   "j6": []
+  },
+  {
+   "outcome_index": 1,
+   "j2": {
+    "experimental_group_ids": [
+     "OG000"
+    ],
+    "control_group_id": "OG001",
+    "evidence": [
+     {
+      "path": "resultsSection.outcomeMeasuresModule.outcomeMeasures[1].groups[0].description",
+      "quote": "Following surgery and extubation, patients will receive [INTERVENTION_1] 0.5 mg/kg over 10 minutes"
+     },
+     {
+      "path": "resultsSection.outcomeMeasuresModule.outcomeMeasures[1].groups[1].description",
+      "quote": "patients will receive [INTERVENTION_2] saline at an equal rate"
+     }
+    ]
+   },
+   "j3": {
+    "comparison_type": "SUPERIORITY",
+    "evidence": {
+     "path": "resultsSection.outcomeMeasuresModule.outcomeMeasures[1].groups[1].description",
+     "quote": "patients will receive [INTERVENTION_2] saline at an equal rate"
+    }
+   },
+   "j4": {
+    "better": "HIGHER",
+    "favorable_category_index": null,
+    "evidence": {
+     "path": "resultsSection.outcomeMeasuresModule.outcomeMeasures[1].description",
+     "quote": "all participants who received the entire study medication infusion as planned"
+    }
+   },
+   "j5": {
+    "class_index": null,
+    "evidence": null
+   },
+   "j6": []
+  },
+  {
+   "outcome_index": 2,
+   "j2": {
+    "experimental_group_ids": [
+     "OG000"
+    ],
+    "control_group_id": "OG001",
+    "evidence": [
+     {
+      "path": "resultsSection.outcomeMeasuresModule.outcomeMeasures[2].groups[0].description",
+      "quote": "Following surgery and extubation, patients will receive [INTERVENTION_1] 0.5 mg/kg over 10 minutes"
+     },
+     {
+      "path": "resultsSection.outcomeMeasuresModule.outcomeMeasures[2].groups[1].description",
+      "quote": "patients will receive [INTERVENTION_2] saline at an equal rate"
+     }
+    ]
+   },
+   "j3": {
+    "comparison_type": "SUPERIORITY",
+    "evidence": {
+     "path": "resultsSection.outcomeMeasuresModule.outcomeMeasures[2].groups[1].description",
+     "quote": "patients will receive [INTERVENTION_2] saline at an equal rate"
+    }
+   },
+   "j4": {
+    "better": "HIGHER",
+    "favorable_category_index": null,
+    "evidence": {
+     "path": "resultsSection.outcomeMeasuresModule.outcomeMeasures[2].description",
+     "quote": "all patients with MADRS scores documented at all 6 time points"
+    }
+   },
+   "j5": {
+    "class_index": null,
+    "evidence": null
+   },
+   "j6": []
+  }
+ ],
+ "notes": "Outcome 0 groups are protocol versions of approached patients (not randomized): no experimental or control group, so empty list and NO_CONTROL. Outcomes 1-2 are feasibility measures; HIGHER chosen by convention."
+}

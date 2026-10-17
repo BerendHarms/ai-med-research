@@ -1,0 +1,39 @@
+#judge_outcomes	[0]
+protocolSection.identificationModule.briefTitle	"A Study to Evaluate the Efficacy and Safety of Oral [INTERVENTION_1] in Patients With Acute Vaginal Candidiasis (Yeast Infection)"
+protocolSection.statusModule.overallStatus	"COMPLETED"
+protocolSection.conditionsModule.conditions	["Candidiasis, Vulvovaginal"]
+protocolSection.designModule.phases	["PHASE2"]
+protocolSection.designModule.designInfo.allocation	"RANDOMIZED"
+protocolSection.designModule.designInfo.primaryPurpose	"TREATMENT"
+protocolSection.designModule.designInfo.maskingInfo.masking	"TRIPLE"
+protocolSection.armsInterventionsModule.armGroups[0].label	"[INTERVENTION_1] 300mg QD"
+protocolSection.armsInterventionsModule.armGroups[0].type	"EXPERIMENTAL"
+protocolSection.armsInterventionsModule.armGroups[0].interventionNames	["Drug: [INTERVENTION_1]"]
+protocolSection.armsInterventionsModule.armGroups[1].label	"[INTERVENTION_1] 600mg QD"
+protocolSection.armsInterventionsModule.armGroups[1].type	"EXPERIMENTAL"
+protocolSection.armsInterventionsModule.armGroups[1].interventionNames	["Drug: [INTERVENTION_1]"]
+protocolSection.armsInterventionsModule.armGroups[2].label	"[INTERVENTION_1] 600mg BID"
+protocolSection.armsInterventionsModule.armGroups[2].type	"EXPERIMENTAL"
+protocolSection.armsInterventionsModule.armGroups[2].interventionNames	["Drug: [INTERVENTION_1]"]
+protocolSection.armsInterventionsModule.armGroups[3].label	"[INTERVENTION_2] 150mg"
+protocolSection.armsInterventionsModule.armGroups[3].type	"ACTIVE_COMPARATOR"
+protocolSection.armsInterventionsModule.armGroups[3].interventionNames	["Drug: [INTERVENTION_2]"]
+protocolSection.armsInterventionsModule.interventions[0].type	"DRUG"
+protocolSection.armsInterventionsModule.interventions[0].name	"[INTERVENTION_1]"
+protocolSection.armsInterventionsModule.interventions[1].type	"DRUG"
+protocolSection.armsInterventionsModule.interventions[1].name	"[INTERVENTION_2]"
+resultsSection.outcomeMeasuresModule.outcomeMeasures[0].type	"PRIMARY"
+resultsSection.outcomeMeasuresModule.outcomeMeasures[0].title	"Percentage of Subjects With Therapeutic Cure at 28 Days for All-Analysis Population"
+resultsSection.outcomeMeasuresModule.outcomeMeasures[0].description	"For this trial, therapeutic cure was defined as mycological AND clinical cure. Mycological cure was defined as a negative fungal culture for Candida species. Clinical cure was defined as all of the following:\n\n1. complete resolution of signs and symptoms pertaining to vulvovaginal candidiasis;\n2. any new sign or symptom observed at 28 days determined by investigator to not be related to vulvovaginal candidiasis;\n3. no use of any other antifungal drug therapy for treatment of vulvovaginal irritation and/or pruritus by subject."
+resultsSection.outcomeMeasuresModule.outcomeMeasures[0].reportingStatus	"POSTED"
+resultsSection.outcomeMeasuresModule.outcomeMeasures[0].paramType	"COUNT_OF_PARTICIPANTS"
+resultsSection.outcomeMeasuresModule.outcomeMeasures[0].unitOfMeasure	"Participants"
+resultsSection.outcomeMeasuresModule.outcomeMeasures[0].timeFrame	"4 weeks"
+resultsSection.outcomeMeasuresModule.outcomeMeasures[0].groups[0].id	"OG000"
+resultsSection.outcomeMeasuresModule.outcomeMeasures[0].groups[0].title	"[INTERVENTION_1] 300mg QD"
+resultsSection.outcomeMeasuresModule.outcomeMeasures[0].groups[1].id	"OG001"
+resultsSection.outcomeMeasuresModule.outcomeMeasures[0].groups[1].title	"[INTERVENTION_1] 600mg QD"
+resultsSection.outcomeMeasuresModule.outcomeMeasures[0].groups[2].id	"OG002"
+resultsSection.outcomeMeasuresModule.outcomeMeasures[0].groups[2].title	"[INTERVENTION_1] 600mg BID"
+resultsSection.outcomeMeasuresModule.outcomeMeasures[0].groups[3].id	"OG003"
+resultsSection.outcomeMeasuresModule.outcomeMeasures[0].groups[3].title	"[INTERVENTION_2] 150mg"

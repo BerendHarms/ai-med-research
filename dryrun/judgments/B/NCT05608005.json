@@ -1,0 +1,48 @@
+{
+  "nct_id": "NCT05608005",
+  "agent": "B",
+  "model": "sonnet-subagent",
+  "j1": {"category": "UNCLEAR", "subtype": null, "evidence": null},
+  "outcomes": [
+    {
+      "outcome_index": 0,
+      "j2": {"experimental_group_ids": ["OG000", "OG001"], "control_group_id": "OG002",
+             "evidence": [
+               {"path": "resultsSection.outcomeMeasuresModule.outcomeMeasures[0].groups[0].title", "quote": "Group 1: [INTERVENTION_1] H7 (7.5 mcg)"},
+               {"path": "resultsSection.outcomeMeasuresModule.outcomeMeasures[0].groups[1].title", "quote": "Group 2: [INTERVENTION_1] H7 (15 mcg)"},
+               {"path": "protocolSection.armsInterventionsModule.armGroups[2].type", "quote": "ACTIVE_COMPARATOR"}
+             ]},
+      "j3": {"comparison_type": "SUPERIORITY", "evidence": null},
+      "j4": {"better": "HIGHER", "favorable_category_index": null, "evidence": {"path": "resultsSection.outcomeMeasuresModule.outcomeMeasures[0].title", "quote": "Geometric Mean of Hemagglutination Inhibition (HAI) Antibody (Ab) Titer"}},
+      "j5": {"class_index": null, "evidence": null},
+      "j6": []
+    },
+    {
+      "outcome_index": 1,
+      "j2": {"experimental_group_ids": ["OG000", "OG001"], "control_group_id": "OG002",
+             "evidence": [
+               {"path": "resultsSection.outcomeMeasuresModule.outcomeMeasures[1].groups[0].title", "quote": "Group 1: [INTERVENTION_1] H7 (7.5 mcg)"},
+               {"path": "resultsSection.outcomeMeasuresModule.outcomeMeasures[1].groups[1].title", "quote": "Group 2: [INTERVENTION_1] H7 (15 mcg)"},
+               {"path": "protocolSection.armsInterventionsModule.armGroups[2].type", "quote": "ACTIVE_COMPARATOR"}
+             ]},
+      "j3": {"comparison_type": "SUPERIORITY", "evidence": null},
+      "j4": {"better": "HIGHER", "favorable_category_index": null, "evidence": {"path": "resultsSection.outcomeMeasuresModule.outcomeMeasures[1].title", "quote": "Geometric Mean of Hemagglutination Inhibition Antibody Titer"}},
+      "j5": {"class_index": null, "evidence": null},
+      "j6": []
+    },
+    {
+      "outcome_index": 2,
+      "j2": {"experimental_group_ids": ["OG000", "OG001"], "control_group_id": "OG002",
+             "evidence": [
+               {"path": "resultsSection.outcomeMeasuresModule.outcomeMeasures[2].groups[0].title", "quote": "Group 1: [INTERVENTION_1] H7 (7.5 mcg)"},
+               {"path": "resultsSection.outcomeMeasuresModule.outcomeMeasures[2].groups[1].title", "quote": "Group 2: [INTERVENTION_1] H7 (15 mcg)"},
+               {"path": "protocolSection.armsInterventionsModule.armGroups[2].type", "quote": "ACTIVE_COMPARATOR"}
+             ]},
+      "j3": {"comparison_type": "SUPERIORITY", "evidence": null},
+      "j4": {"better": "HIGHER", "favorable_category_index": null, "evidence": {"path": "resultsSection.outcomeMeasuresModule.outcomeMeasures[2].title", "quote": "Geometric Mean Ratio of Hemagglutination Inhibition Antibody Titer"}},
+      "j5": {"class_index": null, "evidence": null},
+      "j6": []
+    }
+  ],
+  "notes": "No whyStopped (COMPLETED): J1 UNCLEAR. Group 3 (45 mcg unadjuvanted) is the active comparator, so it is the control. Outcomes are separate time points (Day 22, Day 43) with no classes; the design may be non-inferiority but no analysis text says so."
+}

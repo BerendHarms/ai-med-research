@@ -1,0 +1,47 @@
+#judge_outcomes	[0]
+protocolSection.identificationModule.briefTitle	"[INTERVENTION_2] and [INTERVENTION_1] With MRI Assessment in Pediatric Bipolar"
+protocolSection.statusModule.overallStatus	"COMPLETED"
+protocolSection.conditionsModule.conditions	["Bipolar Disorder"]
+protocolSection.designModule.phases	["PHASE3"]
+protocolSection.designModule.designInfo.allocation	"RANDOMIZED"
+protocolSection.designModule.designInfo.primaryPurpose	"TREATMENT"
+protocolSection.designModule.designInfo.maskingInfo.masking	"TRIPLE"
+protocolSection.armsInterventionsModule.armGroups[0].label	"[INTERVENTION_2]"
+protocolSection.armsInterventionsModule.armGroups[0].type	"ACTIVE_COMPARATOR"
+protocolSection.armsInterventionsModule.armGroups[0].description	"[INTERVENTION_2] is an antimanic medication and is a second generation [INTERVENTION_2]"
+protocolSection.armsInterventionsModule.armGroups[0].interventionNames	["Drug: [INTERVENTION_2]"]
+protocolSection.armsInterventionsModule.armGroups[1].label	"[INTERVENTION_1]"
+protocolSection.armsInterventionsModule.armGroups[1].type	"ACTIVE_COMPARATOR"
+protocolSection.armsInterventionsModule.armGroups[1].description	"[INTERVENTION_1] is an [INTERVENTION_1] medication and is a mood stabilizer"
+protocolSection.armsInterventionsModule.armGroups[1].interventionNames	["Drug: [INTERVENTION_1]"]
+protocolSection.armsInterventionsModule.interventions[0].type	"DRUG"
+protocolSection.armsInterventionsModule.interventions[0].name	"[INTERVENTION_1]"
+protocolSection.armsInterventionsModule.interventions[1].type	"DRUG"
+protocolSection.armsInterventionsModule.interventions[1].name	"[INTERVENTION_2]"
+resultsSection.outcomeMeasuresModule.outcomeMeasures[0].type	"PRIMARY"
+resultsSection.outcomeMeasuresModule.outcomeMeasures[0].title	"Young Mania Rating Scale (YMRS)"
+resultsSection.outcomeMeasuresModule.outcomeMeasures[0].description	"This measure has 11 items. The purpose of each item is to rate the severity of that abnormality in the patient. A severity rating is assigned to each of the eleven items, based on the patient's subjective report of his or her condition over the previous forty-eight hours and the clinician's behavioral observations during the interview, with the emphasis on the latter. There are four items that are graded on a 0 to 8 scale (irritability, speech, thought content, and disruptive/aggressive behavior), while the remaining seven items are graded on a 0 to 4 scale. Total score of zero to 60 is possible, zero being normal and 60 being severe, 12 serving as a cut off point for illness if equal or above. There are several ways to show change in outcome. We show the mean and standard deviation at week 0 and 6."
+resultsSection.outcomeMeasuresModule.outcomeMeasures[0].populationDescription	"Inclusion criteria were a DSM-IV diagnosis of bipolar disorder Type I (mixed or manic episode); 8 to 18 years old; and medication free or currently clinically unstable on medication, justifying termination of the ineffective regimen."
+resultsSection.outcomeMeasuresModule.outcomeMeasures[0].reportingStatus	"POSTED"
+resultsSection.outcomeMeasuresModule.outcomeMeasures[0].paramType	"MEAN"
+resultsSection.outcomeMeasuresModule.outcomeMeasures[0].dispersionType	"Standard Deviation"
+resultsSection.outcomeMeasuresModule.outcomeMeasures[0].unitOfMeasure	"units on a scale"
+resultsSection.outcomeMeasuresModule.outcomeMeasures[0].timeFrame	"Six week study with assessment at baseline and end of the study (at the end of 6 weeks or earlier if they ended the study before 6 week end point)."
+resultsSection.outcomeMeasuresModule.outcomeMeasures[0].groups[0].id	"OG000"
+resultsSection.outcomeMeasuresModule.outcomeMeasures[0].groups[0].title	"[INTERVENTION_1]"
+resultsSection.outcomeMeasuresModule.outcomeMeasures[0].groups[0].description	"[INTERVENTION_1] was titrated up to 15 mg/kg/day over 3 days and serum level was measured at the end of 5 days. [INTERVENTION_1] dose was immediately adjusted on obtaining the serum level to aim for 80-120 μg/ml- trough, while ensuring that the dose was tolerated when increased. Serum valproate level was repeated at the end of the study."
+resultsSection.outcomeMeasuresModule.outcomeMeasures[0].groups[1].id	"OG001"
+resultsSection.outcomeMeasuresModule.outcomeMeasures[0].groups[1].title	"[INTERVENTION_2]"
+resultsSection.outcomeMeasuresModule.outcomeMeasures[0].groups[1].description	"[INTERVENTION_2] was initiated at 0.25 mg to 0.50 mg per day. The dose was titrated to a maximum of 2 mg per day by increments of 0.25-0.5 mg every 2 days to achieve a maximum tolerable level by day 7."
+resultsSection.outcomeMeasuresModule.outcomeMeasures[0].classes[0].title	"Baseline"
+resultsSection.outcomeMeasuresModule.outcomeMeasures[0].classes[1].title	"Last observation carried forward (LOCF)"
+resultsSection.outcomeMeasuresModule.outcomeMeasures[0].analyses[0].groupIds	["OG000"]
+resultsSection.outcomeMeasuresModule.outcomeMeasures[0].analyses[0].nonInferiorityType	"SUPERIORITY_OR_OTHER"
+resultsSection.outcomeMeasuresModule.outcomeMeasures[0].analyses[0].testedNonInferiority	false
+resultsSection.outcomeMeasuresModule.outcomeMeasures[0].analyses[0].statisticalMethod	"Chi-squared"
+resultsSection.outcomeMeasuresModule.outcomeMeasures[0].analyses[0].ciNumSides	"TWO_SIDED"
+resultsSection.outcomeMeasuresModule.outcomeMeasures[0].analyses[1].groupIds	["OG001"]
+resultsSection.outcomeMeasuresModule.outcomeMeasures[0].analyses[1].nonInferiorityType	"SUPERIORITY_OR_OTHER"
+resultsSection.outcomeMeasuresModule.outcomeMeasures[0].analyses[1].testedNonInferiority	false
+resultsSection.outcomeMeasuresModule.outcomeMeasures[0].analyses[1].statisticalMethod	"Chi-squared"
+resultsSection.outcomeMeasuresModule.outcomeMeasures[0].analyses[1].ciNumSides	"TWO_SIDED"

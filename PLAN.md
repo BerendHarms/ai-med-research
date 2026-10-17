@@ -3,7 +3,8 @@
 Started 2026-10-17. Budget: $250 Claude Code cloud credits, expiring early November 2026
 (third-party reports say 4 Nov; not confirmed on an Anthropic page).
 
-**Chosen project: the shelved-drug finder.** Phase 0 (local, $0) is done. No credits spent yet.
+**Chosen project: the shelved-drug finder.** Phase 0 and phase 1a (local, $0) are done. No credits spent yet.
+Phase 1a result: [dryrun/REPORT.md](dryrun/REPORT.md).
 
 ---
 
@@ -19,7 +20,8 @@ arm is the control, which direction is better); scripts do all the statistics. T
 2. **A shortlist:** drugs with a real signal that nobody develops any more, each with a one-page
    brief for researchers and patient foundations. Hypotheses only — never treatment advice.
 
-The full rule set is in [PREREGISTRATION.md](PREREGISTRATION.md). The pilot is in [pilot/PILOT.md](pilot/PILOT.md).
+The full rule set is in [PREREGISTRATION.md](PREREGISTRATION.md) (now v1.2: adds outcome type J7 and the
+efficacy-only analysis S8). The pilot is in [pilot/PILOT.md](pilot/PILOT.md). Agents: A = Sonnet, B = Opus.
 
 ## Verified facts (2026-10-17)
 
@@ -34,7 +36,7 @@ The full rule set is in [PREREGISTRATION.md](PREREGISTRATION.md). The pilot is i
 | Phase | Where | Cost (est.) | Done when |
 |---|---|---|---|
 | 0. Snapshot, pre-registration, pilot design | Local | $0 | **Done 2026-10-17** (git commit = freeze) |
-| 1a. Build scripts; dry run on 40 completed trials | Local | $0 | Unit tests pass; dry run gives sane categories |
+| 1a. Build scripts; dry run on 40 completed trials | Local | $0 | **Done 2026-10-17**: 77 tests pass; pipeline runs end to end; 1 validity fix (pooled controls) |
 | 1b. Pilot: 30 trials + 200 stop-reason strings | 1 cloud session | ~$10 | Go / no-go criteria in PILOT.md met; real cost per trial known |
 | 2. Classify all 6,616 stop reasons; main run on both groups | Parallel cloud sessions | ~$150 | All trials categorized and verified |
 | 3. Shortlist checks, briefs, analysis, write-up | Cloud | ~$50 | H1/H2 + sensitivity analyses done; briefs written |
@@ -58,7 +60,7 @@ pre-registered budget fallback takes an equal seeded subsample from each group.
 
 ```
 PLAN.md                  this file
-PREREGISTRATION.md       frozen rules (v1.0, 2026-10-17)
+PREREGISTRATION.md       frozen rules (v1.0, 2026-10-17; amended to v1.2 before the pilot)
 pilot/PILOT.md           pilot design + agent output schema
 pilot/pilot_sample.csv   the 30 pilot trials (seed 20261017)
 pilot/classifier_sample.csv  200 stop-reason strings (seed 20261018)
@@ -66,6 +68,17 @@ scripts/snapshot.py      blinded population snapshot (metadata only)
 scripts/strata.py        keyword strata (sampling only)
 scripts/sample_pilot.py  seeded pilot sampler
 scripts/power.py         power and precision tables
+scripts/fetch_results.py full records into data/raw/ (refuses in-population IDs without a flag)
+scripts/extract.py       masked, outcome-blind extracts for the agents
+scripts/verify.py        checks agent judgments (schema, paths, quotes)
+scripts/agreement.py     agent A vs B agreement (Cohen's kappa)
+scripts/finalize.py      final judgments (A, or the adjudicator on disagreements; merges rounds)
+scripts/rule.py          positive-signal rule (all statistics)
+scripts/stats.py         Fisher exact, Welch t, z, p-value parsing (stdlib only)
+scripts/dryrun_report.py summary + Level A vs Level B cross-check
+prompts/                 agent and adjudicator prompts
+tests/                   unit tests (python3 -m unittest discover -s tests)
+dryrun/                  phase 1a dry run on 40 completed trials + REPORT.md
 data/snapshot/           frozen snapshot + manifest (SHA-256)
 data/raw/                full trial records (not committed)
 ```

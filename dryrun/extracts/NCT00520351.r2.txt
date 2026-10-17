@@ -1,0 +1,32 @@
+#judge_outcomes	[3]
+protocolSection.identificationModule.briefTitle	"Comparison of Lens Care Regimens With a Silicone Hydrogel Lens (Emerald)"
+protocolSection.statusModule.overallStatus	"COMPLETED"
+protocolSection.conditionsModule.conditions	["Myopia"]
+protocolSection.designModule.phases	["PHASE3"]
+protocolSection.designModule.designInfo.allocation	"RANDOMIZED"
+protocolSection.designModule.designInfo.primaryPurpose	"TREATMENT"
+protocolSection.designModule.designInfo.maskingInfo.masking	"DOUBLE"
+protocolSection.armsInterventionsModule.armGroups[0].label	"1"
+protocolSection.armsInterventionsModule.armGroups[0].type	"ACTIVE_COMPARATOR"
+protocolSection.armsInterventionsModule.armGroups[0].interventionNames	["Drug: [INTERVENTION_1]"]
+protocolSection.armsInterventionsModule.armGroups[1].label	"2"
+protocolSection.armsInterventionsModule.armGroups[1].type	"ACTIVE_COMPARATOR"
+protocolSection.armsInterventionsModule.armGroups[1].interventionNames	["Drug: [INTERVENTION_2]"]
+protocolSection.armsInterventionsModule.interventions[0].type	"DRUG"
+protocolSection.armsInterventionsModule.interventions[0].name	"[INTERVENTION_1]"
+protocolSection.armsInterventionsModule.interventions[1].type	"DRUG"
+protocolSection.armsInterventionsModule.interventions[1].name	"[INTERVENTION_2]"
+resultsSection.outcomeMeasuresModule.outcomeMeasures[3].type	"PRIMARY"
+resultsSection.outcomeMeasuresModule.outcomeMeasures[3].title	"Subjective Comfort Rating"
+resultsSection.outcomeMeasuresModule.outcomeMeasures[3].description	"Numeric rating scale was administered. Comfort ratings (0 - 100), 0 = Very poor comfort and 100 = Excellent comfort."
+resultsSection.outcomeMeasuresModule.outcomeMeasures[3].reportingStatus	"POSTED"
+resultsSection.outcomeMeasuresModule.outcomeMeasures[3].paramType	"MEAN"
+resultsSection.outcomeMeasuresModule.outcomeMeasures[3].dispersionType	"95% Confidence Interval"
+resultsSection.outcomeMeasuresModule.outcomeMeasures[3].unitOfMeasure	"Units on a scale"
+resultsSection.outcomeMeasuresModule.outcomeMeasures[3].timeFrame	"2 weeks"
+resultsSection.outcomeMeasuresModule.outcomeMeasures[3].groups[0].id	"OG000"
+resultsSection.outcomeMeasuresModule.outcomeMeasures[3].groups[0].title	"[INTERVENTION_1] First, Then [INTERVENTION_2]"
+resultsSection.outcomeMeasuresModule.outcomeMeasures[3].groups[0].description	"In Period 1, participants used [INTERVENTION_1] contact lens solution. There was a washout period of 2-3 days. Participants were then assigned to use [INTERVENTION_2] solution. In the first intervention participants were randomly assigned to use [INTERVENTION_1] first."
+resultsSection.outcomeMeasuresModule.outcomeMeasures[3].groups[1].id	"OG001"
+resultsSection.outcomeMeasuresModule.outcomeMeasures[3].groups[1].title	"[INTERVENTION_2] First, Then [INTERVENTION_1]"
+resultsSection.outcomeMeasuresModule.outcomeMeasures[3].groups[1].description	"In Period 1, participants used [INTERVENTION_2] contact lens solution. There was a washout period of 2-3 days. Participants were then assigned to use [INTERVENTION_1] solution. In the first intervention, participants were randomly assigned to use [INTERVENTION_2] first."

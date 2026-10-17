@@ -1,0 +1,21 @@
+{
+  "nct_id": "NCT00456300",
+  "agent": "B",
+  "model": "sonnet-subagent",
+  "j1": {"category": "UNCLEAR", "subtype": null, "evidence": null},
+  "outcomes": [
+    {
+      "outcome_index": 0,
+      "j2": {"experimental_group_ids": ["OG000", "OG001"], "control_group_id": "OG002",
+             "evidence": [
+               {"path": "resultsSection.outcomeMeasuresModule.outcomeMeasures[0].groups[0].title", "quote": "[INTERVENTION_1] 1.25 mcg + [INTERVENTION_2]"},
+               {"path": "resultsSection.outcomeMeasuresModule.outcomeMeasures[0].groups[1].title", "quote": "[INTERVENTION_1] 2.5 mcg + [INTERVENTION_2]"},
+               {"path": "resultsSection.outcomeMeasuresModule.outcomeMeasures[0].groups[2].title", "quote": "[INTERVENTION_2] Monotherapy"}]},
+      "j3": {"comparison_type": "SUPERIORITY", "evidence": {"path": "resultsSection.outcomeMeasuresModule.outcomeMeasures[0].title", "quote": "Compared to [INTERVENTION_2] Alone"}},
+      "j4": {"better": "LOWER", "favorable_category_index": null, "evidence": {"path": "resultsSection.outcomeMeasuresModule.outcomeMeasures[0].title", "quote": "Mean Plasma Glucose Area Under the Curve (AUC)"}},
+      "j5": {"class_index": null, "evidence": null},
+      "j6": []
+    }
+  ],
+  "notes": ""
+}

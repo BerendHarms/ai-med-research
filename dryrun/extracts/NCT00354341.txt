@@ -1,0 +1,39 @@
+#judge_outcomes	[0]
+protocolSection.identificationModule.briefTitle	"(ACORD Study) - A Study of [INTERVENTION_1] ([INTERVENTION_1]) in Patients With Early Diabetic Nephropathy"
+protocolSection.statusModule.overallStatus	"COMPLETED"
+protocolSection.conditionsModule.conditions	["Anemia"]
+protocolSection.designModule.phases	["PHASE3"]
+protocolSection.designModule.designInfo.allocation	"RANDOMIZED"
+protocolSection.designModule.designInfo.primaryPurpose	"TREATMENT"
+protocolSection.designModule.designInfo.maskingInfo.masking	"NONE"
+protocolSection.armsInterventionsModule.armGroups[0].label	"Group 1 (Early [INTERVENTION_1])"
+protocolSection.armsInterventionsModule.armGroups[0].type	"EXPERIMENTAL"
+protocolSection.armsInterventionsModule.armGroups[0].description	"Along with their standard treatment participants will receive [INTERVENTION_1] at a starting dose of 2000 International Units (IU) subcutaneously (SC) once weekly to reach and maintain target hemoglobin (Hb) between 13 and 15 grams per deciliter (g/dL), for 15 months. [INTERVENTION_1] doses will be adjusted according to individual participant's Hb level. Standard treatment will be as per investigator discretion."
+protocolSection.armsInterventionsModule.armGroups[0].interventionNames	["Drug: [INTERVENTION_1]"]
+protocolSection.armsInterventionsModule.armGroups[1].label	"Group 2 (No/Late [INTERVENTION_1])"
+protocolSection.armsInterventionsModule.armGroups[1].type	"ACTIVE_COMPARATOR"
+protocolSection.armsInterventionsModule.armGroups[1].description	"Participants will receive their standard treatment for 15 months but no treatment for anemia correction unless Hb level will be less than (\\<) 10.5 g/dL on 2 consecutive visits of 2 weeks interval or the Hb level will be \\<10 g/dL on a single determination. In such cases participants could receive [INTERVENTION_1] at a starting dose of 2000 IU SC once weekly to reach and maintain a target Hb level of 10.5 to 11.5 g/dL. Standard treatment will be as per investigator discretion."
+protocolSection.armsInterventionsModule.armGroups[1].interventionNames	["Drug: [INTERVENTION_1]"]
+protocolSection.armsInterventionsModule.interventions[0].type	"DRUG"
+protocolSection.armsInterventionsModule.interventions[0].name	"[INTERVENTION_1]"
+resultsSection.outcomeMeasuresModule.outcomeMeasures[0].type	"PRIMARY"
+resultsSection.outcomeMeasuresModule.outcomeMeasures[0].title	"Change From Baseline in Left Ventricle Mass Index (LVMI) at Month 15"
+resultsSection.outcomeMeasuresModule.outcomeMeasures[0].description	"LVMI (in g/m\\^2) = (0.8 \\[1.04 {(LVEDD + IVS + PWT)\\^3 - (LVEDD)\\^3}\\] + 0.6) divided by BSA. Here, LVEDD = left ventricular end diastolic diameter (in centimeters \\[cm\\]); PWT = left ventricular posterior wall thickness in diastole (in cm); IVS = interventricular septal wall thickness in diastole (in cm). Echocardiogram was performed at baseline and Month 15 to interpret LVMI which was expressed in grams per meter square (g/m\\^2)."
+resultsSection.outcomeMeasuresModule.outcomeMeasures[0].populationDescription	"ITT population. Here, number of participants analyzed = participants who were evaluable for this outcome measure."
+resultsSection.outcomeMeasuresModule.outcomeMeasures[0].reportingStatus	"POSTED"
+resultsSection.outcomeMeasuresModule.outcomeMeasures[0].paramType	"MEAN"
+resultsSection.outcomeMeasuresModule.outcomeMeasures[0].dispersionType	"Standard Deviation"
+resultsSection.outcomeMeasuresModule.outcomeMeasures[0].unitOfMeasure	"g/m^2"
+resultsSection.outcomeMeasuresModule.outcomeMeasures[0].timeFrame	"Baseline, Month 15"
+resultsSection.outcomeMeasuresModule.outcomeMeasures[0].groups[0].id	"OG000"
+resultsSection.outcomeMeasuresModule.outcomeMeasures[0].groups[0].title	"Group 1 (Early [INTERVENTION_1])"
+resultsSection.outcomeMeasuresModule.outcomeMeasures[0].groups[0].description	"Along with their standard treatment participants received [INTERVENTION_1] at a starting dose of 2000 IU SC once weekly to reach and maintain target Hb between 13 and 15 g/dL, for 15 months. [INTERVENTION_1] doses were adjusted according to individual participant's Hb level. Standard treatment was as per investigator discretion."
+resultsSection.outcomeMeasuresModule.outcomeMeasures[0].groups[1].id	"OG001"
+resultsSection.outcomeMeasuresModule.outcomeMeasures[0].groups[1].title	"Group 2 (No/Late [INTERVENTION_1])"
+resultsSection.outcomeMeasuresModule.outcomeMeasures[0].groups[1].description	"Participants received their standard treatment for 15 months but no treatment for anemia correction unless Hb level was \\<10.5 g/dL on 2 consecutive visits of 2 weeks interval or the Hb level was \\<10 g/dL on a single determination. In such cases participants could receive [INTERVENTION_1] at a starting dose of 2000 IU SC once weekly to reach and maintain a target Hb level of 10.5 to 11.5 g/dL. Standard treatment was as per investigator discretion."
+resultsSection.outcomeMeasuresModule.outcomeMeasures[0].analyses[0].groupIds	["OG000", "OG001"]
+resultsSection.outcomeMeasuresModule.outcomeMeasures[0].analyses[0].nonInferiorityType	"SUPERIORITY_OR_OTHER"
+resultsSection.outcomeMeasuresModule.outcomeMeasures[0].analyses[0].testedNonInferiority	false
+resultsSection.outcomeMeasuresModule.outcomeMeasures[0].analyses[0].statisticalMethod	"ANCOVA with LOCF"
+resultsSection.outcomeMeasuresModule.outcomeMeasures[0].analyses[0].pValueComment	"P-value was calculated by ANCOVA with last observation carry forward (LOCF) method."
+resultsSection.outcomeMeasuresModule.outcomeMeasures[0].analyses[0].ciNumSides	"TWO_SIDED"

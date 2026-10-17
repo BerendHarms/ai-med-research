@@ -1,0 +1,24 @@
+{
+  "nct_id": "NCT00176202",
+  "agent": "A",
+  "model": "sonnet-subagent",
+  "j1": {"category": "UNCLEAR", "subtype": null, "evidence": null},
+  "outcomes": [
+    {
+      "outcome_index": 0,
+      "j2": {"experimental_group_ids": ["OG000", "OG001"], "control_group_id": null,
+             "evidence": [
+               {"path": "protocolSection.armsInterventionsModule.armGroups[0].description", "quote": "is an antimanic medication and is a second generation"},
+               {"path": "protocolSection.armsInterventionsModule.armGroups[1].description", "quote": "medication and is a mood stabilizer"}
+             ]},
+      "j3": {"comparison_type": "NO_CONTROL", "evidence": {"path": "protocolSection.armsInterventionsModule.armGroups[0].description", "quote": "is an antimanic medication and is a second generation"}},
+      "j4": {"better": "LOWER", "favorable_category_index": null, "evidence": {"path": "resultsSection.outcomeMeasuresModule.outcomeMeasures[0].description", "quote": "zero being normal and 60 being severe"}},
+      "j5": {"class_index": 1, "evidence": {"path": "resultsSection.outcomeMeasuresModule.outcomeMeasures[0].classes[1].title", "quote": "Last observation carried forward (LOCF)"}},
+      "j6": [
+        {"analysis_index": 0, "one_sided": false, "evidence": null},
+        {"analysis_index": 1, "one_sided": false, "evidence": null}
+      ]
+    }
+  ],
+  "notes": "Two active drugs head to head, both arms ACTIVE_COMPARATOR, no placebo. Both analyses are within one group each, not between groups. I could not pick a control, so NO_CONTROL."
+}

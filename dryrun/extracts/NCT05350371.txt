@@ -1,0 +1,32 @@
+#judge_outcomes	[0]
+protocolSection.identificationModule.briefTitle	"Safety and Tolerability of [INTERVENTION_1] in Acute Pancreatitis"
+protocolSection.statusModule.overallStatus	"COMPLETED"
+protocolSection.conditionsModule.conditions	["Pancreatitis, Acute"]
+protocolSection.designModule.phases	["PHASE1", "PHASE2"]
+protocolSection.designModule.designInfo.allocation	"RANDOMIZED"
+protocolSection.designModule.designInfo.primaryPurpose	"TREATMENT"
+protocolSection.designModule.designInfo.maskingInfo.masking	"QUADRUPLE"
+protocolSection.armsInterventionsModule.armGroups[0].label	"Placebo"
+protocolSection.armsInterventionsModule.armGroups[0].type	"EXPERIMENTAL"
+protocolSection.armsInterventionsModule.armGroups[0].interventionNames	["Drug: Placebo"]
+protocolSection.armsInterventionsModule.armGroups[1].label	"[INTERVENTION_1] Treatment"
+protocolSection.armsInterventionsModule.armGroups[1].type	"EXPERIMENTAL"
+protocolSection.armsInterventionsModule.armGroups[1].interventionNames	["Drug: [INTERVENTION_1]"]
+protocolSection.armsInterventionsModule.interventions[0].type	"DRUG"
+protocolSection.armsInterventionsModule.interventions[0].name	"[INTERVENTION_1]"
+protocolSection.armsInterventionsModule.interventions[1].type	"DRUG"
+protocolSection.armsInterventionsModule.interventions[1].name	"Placebo"
+resultsSection.outcomeMeasuresModule.outcomeMeasures[0].type	"PRIMARY"
+resultsSection.outcomeMeasuresModule.outcomeMeasures[0].title	"Development of Anticipated or Un-anticipated Adverse Events (Class 3 or 4)"
+resultsSection.outcomeMeasuresModule.outcomeMeasures[0].description	"Development of anticipated or un-anticipated adverse events (class 3 or 4)"
+resultsSection.outcomeMeasuresModule.outcomeMeasures[0].populationDescription	"There were no serious adverse events"
+resultsSection.outcomeMeasuresModule.outcomeMeasures[0].reportingStatus	"POSTED"
+resultsSection.outcomeMeasuresModule.outcomeMeasures[0].paramType	"COUNT_OF_PARTICIPANTS"
+resultsSection.outcomeMeasuresModule.outcomeMeasures[0].unitOfMeasure	"Participants"
+resultsSection.outcomeMeasuresModule.outcomeMeasures[0].timeFrame	"6 months"
+resultsSection.outcomeMeasuresModule.outcomeMeasures[0].groups[0].id	"OG000"
+resultsSection.outcomeMeasuresModule.outcomeMeasures[0].groups[0].title	"Placebo"
+resultsSection.outcomeMeasuresModule.outcomeMeasures[0].groups[0].description	"The placebo tablets will be an exact replica of the [INTERVENTION_1] table"
+resultsSection.outcomeMeasuresModule.outcomeMeasures[0].groups[1].id	"OG001"
+resultsSection.outcomeMeasuresModule.outcomeMeasures[0].groups[1].title	"[INTERVENTION_1] Treatment"
+resultsSection.outcomeMeasuresModule.outcomeMeasures[0].groups[1].description	"Patients in the [INTERVENTION_1] treatment arm will be given [INTERVENTION_1] 267mg tablet, tid for 1 day followed by dose escalation to two 267 mg tablet tid for 6 days. Thus, the treatment will be for total of 7 days or till patients develop an adverse event that requires their participation in the study to be stopped."

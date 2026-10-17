@@ -1,0 +1,54 @@
+{
+  "nct_id": "NCT03631407",
+  "agent": "A",
+  "model": "sonnet-subagent",
+  "j1": {"category": "UNCLEAR", "subtype": null, "evidence": null},
+  "outcomes": [
+    {
+      "outcome_index": 0,
+      "j2": {
+        "experimental_group_ids": ["OG000", "OG001"],
+        "control_group_id": null,
+        "evidence": [
+          {"path": "resultsSection.outcomeMeasuresModule.outcomeMeasures[0].groups[0].title", "quote": "QD at Dose Level 1 (150 mg)"},
+          {"path": "resultsSection.outcomeMeasuresModule.outcomeMeasures[0].groups[1].title", "quote": "QD at Dose Level 2 (250 mg)"}
+        ]
+      },
+      "j3": {"comparison_type": "NO_CONTROL", "evidence": {"path": "resultsSection.outcomeMeasuresModule.outcomeMeasures[0].groups[1].title", "quote": "QD at Dose Level 2 (250 mg)"}},
+      "j4": {"better": "HIGHER", "favorable_category_index": null, "evidence": {"path": "resultsSection.outcomeMeasuresModule.outcomeMeasures[0].description", "quote": "percentage of participants who experienced a complete response"}},
+      "j5": {"class_index": null, "evidence": null},
+      "j6": []
+    },
+    {
+      "outcome_index": 1,
+      "j2": {
+        "experimental_group_ids": ["OG000", "OG001"],
+        "control_group_id": null,
+        "evidence": [
+          {"path": "resultsSection.outcomeMeasuresModule.outcomeMeasures[1].groups[0].title", "quote": "QD at Dose Level 1 (150 mg)"},
+          {"path": "resultsSection.outcomeMeasuresModule.outcomeMeasures[1].groups[1].title", "quote": "QD at Dose Level 2 (250 mg)"}
+        ]
+      },
+      "j3": {"comparison_type": "NO_CONTROL", "evidence": {"path": "resultsSection.outcomeMeasuresModule.outcomeMeasures[1].groups[1].title", "quote": "QD at Dose Level 2 (250 mg)"}},
+      "j4": {"better": "LOWER", "favorable_category_index": null, "evidence": {"path": "resultsSection.outcomeMeasuresModule.outcomeMeasures[1].title", "quote": "Number of Participants Who Experienced Dose-Limiting Toxicities"}},
+      "j5": {"class_index": null, "evidence": null},
+      "j6": []
+    },
+    {
+      "outcome_index": 2,
+      "j2": {
+        "experimental_group_ids": ["OG000", "OG001"],
+        "control_group_id": null,
+        "evidence": [
+          {"path": "resultsSection.outcomeMeasuresModule.outcomeMeasures[2].groups[0].title", "quote": "QD at Dose Level 1 (150 mg)"},
+          {"path": "resultsSection.outcomeMeasuresModule.outcomeMeasures[2].groups[1].title", "quote": "QD at Dose Level 2 (250 mg)"}
+        ]
+      },
+      "j3": {"comparison_type": "NO_CONTROL", "evidence": {"path": "resultsSection.outcomeMeasuresModule.outcomeMeasures[2].groups[1].title", "quote": "QD at Dose Level 2 (250 mg)"}},
+      "j4": {"better": "LOWER", "favorable_category_index": null, "evidence": {"path": "resultsSection.outcomeMeasuresModule.outcomeMeasures[2].title", "quote": "Number of Participants Who Experienced an Adverse Event"}},
+      "j5": {"class_index": null, "evidence": null},
+      "j6": []
+    }
+  ],
+  "notes": ""
+}

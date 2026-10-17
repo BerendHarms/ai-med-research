@@ -1,0 +1,65 @@
+{
+ "nct_id": "NCT02633956",
+ "per_outcome": [
+  {
+   "outcome_index": 0,
+   "category": "HARMFUL",
+   "reason": null,
+   "m": 3,
+   "threshold": 0.016666666666666666,
+   "class_index": 0,
+   "comparisons": [
+    {
+     "level": "B",
+     "groups": [
+      "OG000"
+     ],
+     "controls": [
+      "OG003"
+     ],
+     "significant": true,
+     "p": 0.001408840491063934,
+     "direction": -1,
+     "test": "z",
+     "z": 3.19283371639743
+    },
+    {
+     "level": "B",
+     "groups": [
+      "OG001"
+     ],
+     "controls": [
+      "OG003"
+     ],
+     "significant": false,
+     "p": 0.11065503255630138,
+     "direction": -1,
+     "test": "z",
+     "z": 1.595255856885195
+    },
+    {
+     "level": "B",
+     "groups": [
+      "OG002"
+     ],
+     "controls": [
+      "OG003"
+     ],
+     "significant": false,
+     "p": 0.017064742041177805,
+     "direction": -1,
+     "test": "z",
+     "z": 2.385309842422226
+    }
+   ]
+  }
+ ],
+ "strict_first": {
+  "category": "HARMFUL",
+  "reason": null
+ },
+ "category": "HARMFUL",
+ "reason": null,
+ "outcome_index": 0,
+ "efficacy_only": null
+}

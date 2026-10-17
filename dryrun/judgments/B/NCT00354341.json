@@ -1,0 +1,20 @@
+{
+  "nct_id": "NCT00354341",
+  "agent": "B",
+  "model": "sonnet-subagent",
+  "j1": {"category": "UNCLEAR", "subtype": null, "evidence": null},
+  "outcomes": [
+    {
+      "outcome_index": 0,
+      "j2": {"experimental_group_ids": ["OG000"], "control_group_id": "OG001",
+             "evidence": [
+               {"path": "resultsSection.outcomeMeasuresModule.outcomeMeasures[0].groups[0].title", "quote": "Group 1 (Early [INTERVENTION_1])"},
+               {"path": "resultsSection.outcomeMeasuresModule.outcomeMeasures[0].groups[1].title", "quote": "Group 2 (No/Late [INTERVENTION_1])"}]},
+      "j3": {"comparison_type": "SUPERIORITY", "evidence": {"path": "resultsSection.outcomeMeasuresModule.outcomeMeasures[0].groups[1].description", "quote": "Participants received their standard treatment for 15 months"}},
+      "j4": {"better": "LOWER", "favorable_category_index": null, "evidence": {"path": "resultsSection.outcomeMeasuresModule.outcomeMeasures[0].title", "quote": "Left Ventricle Mass Index (LVMI)"}},
+      "j5": {"class_index": null, "evidence": null},
+      "j6": [{"analysis_index": 0, "one_sided": false, "evidence": null}]
+    }
+  ],
+  "notes": ""
+}

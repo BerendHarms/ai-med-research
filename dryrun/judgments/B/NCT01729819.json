@@ -1,0 +1,20 @@
+{
+  "nct_id": "NCT01729819",
+  "agent": "B",
+  "model": "sonnet-subagent",
+  "j1": {"category": "UNCLEAR", "subtype": null, "evidence": null},
+  "outcomes": [
+    {
+      "outcome_index": 0,
+      "j2": {"experimental_group_ids": ["OG000"], "control_group_id": "OG001",
+             "evidence": [
+               {"path": "resultsSection.outcomeMeasuresModule.outcomeMeasures[0].analyses[0].groupDescription", "quote": "effect in combination group minus effect in [INTERVENTION_#] group"},
+               {"path": "resultsSection.outcomeMeasuresModule.outcomeMeasures[0].groups[1].description", "quote": "(4 mg) + Placebo [INTERVENTION_2] [INTERVENTION_2] tablets"}]},
+      "j3": {"comparison_type": "SUPERIORITY", "evidence": {"path": "resultsSection.outcomeMeasuresModule.outcomeMeasures[0].analyses[0].groupDescription", "quote": "compared to [INTERVENTION_#] monotherapy on the primary endpoint"}},
+      "j4": {"better": "LOWER", "favorable_category_index": null, "evidence": {"path": "resultsSection.outcomeMeasuresModule.outcomeMeasures[0].title", "quote": "Change in Mean Number of Nocturnal Voids From Baseline"}},
+      "j5": {"class_index": null, "evidence": null},
+      "j6": [{"analysis_index": 0, "one_sided": false, "evidence": null}]
+    }
+  ],
+  "notes": ""
+}

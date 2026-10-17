@@ -1,0 +1,19 @@
+{
+  "nct_id": "NCT01908205",
+  "agent": "B",
+  "model": "sonnet-subagent",
+  "j1": {"category": "UNCLEAR", "subtype": null, "evidence": null},
+  "outcomes": [
+    {
+      "outcome_index": 0,
+      "j2": {"experimental_group_ids": ["OG000"], "control_group_id": "OG001",
+             "evidence": [
+               {"path": "resultsSection.outcomeMeasuresModule.outcomeMeasures[0].title", "quote": "Efficacy of [INTERVENTION_1] vs. Placebo"}]},
+      "j3": {"comparison_type": "SUPERIORITY", "evidence": {"path": "resultsSection.outcomeMeasuresModule.outcomeMeasures[0].title", "quote": "Efficacy of [INTERVENTION_1] vs. Placebo"}},
+      "j4": {"better": "LOWER", "favorable_category_index": null, "evidence": {"path": "resultsSection.outcomeMeasuresModule.outcomeMeasures[0].description", "quote": "where lower scores indicate improvement"}},
+      "j5": {"class_index": 1, "evidence": {"path": "resultsSection.outcomeMeasuresModule.outcomeMeasures[0].classes[1].title", "quote": "Baseline- Week 24"}},
+      "j6": []
+    }
+  ],
+  "notes": "Group descriptions say week 12 (OG000) and week 24 (OG001), which looks like a data-entry mix-up. I used the group titles (drug vs placebo) and read the classes as time points."
+}

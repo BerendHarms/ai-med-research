@@ -1,0 +1,55 @@
+{
+ "trials": 42,
+ "fields": {
+  "J1.category": {
+   "n": 42,
+   "agreement": 1.0,
+   "kappa": null
+  },
+  "J1.subtype": {
+   "n": 42,
+   "agreement": 1.0,
+   "kappa": null
+  },
+  "J2": {
+   "n": 66,
+   "agreement": 1.0,
+   "kappa": 1.0
+  },
+  "J3": {
+   "n": 66,
+   "agreement": 1.0,
+   "kappa": 1.0
+  },
+  "J4": {
+   "n": 66,
+   "agreement": 0.9848484848484849,
+   "kappa": 0.9711664482306684
+  },
+  "J5": {
+   "n": 66,
+   "agreement": 1.0,
+   "kappa": 1.0
+  },
+  "J6": {
+   "n": 66,
+   "agreement": 1.0,
+   "kappa": 1.0
+  }
+ },
+ "disagreements": {
+  "NCT02633956": [
+   {
+    "field": "J4@1",
+    "A": [
+     null,
+     null
+    ],
+    "B": [
+     "HIGHER",
+     null
+    ]
+   }
+  ]
+ }
+}

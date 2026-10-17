@@ -1,0 +1,62 @@
+{
+  "nct_id": "NCT02647866",
+  "agent": "A",
+  "model": "sonnet-subagent",
+  "j1": {"category": "UNCLEAR", "subtype": null, "evidence": null},
+  "outcomes": [
+    {
+      "outcome_index": 0,
+      "j2": {
+        "experimental_group_ids": ["OG000", "OG001", "OG002", "OG003"],
+        "control_group_id": "OG005",
+        "evidence": [
+          {"path": "resultsSection.outcomeMeasuresModule.outcomeMeasures[0].groups[0].title", "quote": "[INTERVENTION_1] Cohort 1"},
+          {"path": "resultsSection.outcomeMeasuresModule.outcomeMeasures[0].groups[1].title", "quote": "[INTERVENTION_1] Cohort 2"},
+          {"path": "resultsSection.outcomeMeasuresModule.outcomeMeasures[0].groups[2].title", "quote": "[INTERVENTION_1] Cohort 3"},
+          {"path": "resultsSection.outcomeMeasuresModule.outcomeMeasures[0].groups[3].title", "quote": "[INTERVENTION_1] Cohort 4"},
+          {"path": "resultsSection.outcomeMeasuresModule.outcomeMeasures[0].groups[5].description", "quote": "Subjects received placebo IV infusion treatments from Baseline to Week 12"}
+        ]
+      },
+      "j3": {"comparison_type": "SUPERIORITY", "evidence": {"path": "resultsSection.outcomeMeasuresModule.outcomeMeasures[0].groups[5].description", "quote": "Subjects received placebo IV infusion treatments"}},
+      "j4": {"better": "LOWER", "favorable_category_index": null, "evidence": {"path": "resultsSection.outcomeMeasuresModule.outcomeMeasures[0].title", "quote": "Treatment-related Adverse Events"}},
+      "j5": {"class_index": null, "evidence": null},
+      "j6": []
+    },
+    {
+      "outcome_index": 1,
+      "j2": {
+        "experimental_group_ids": ["OG000", "OG001", "OG002", "OG003"],
+        "control_group_id": "OG005",
+        "evidence": [
+          {"path": "resultsSection.outcomeMeasuresModule.outcomeMeasures[1].groups[0].title", "quote": "[INTERVENTION_1] Cohort 1"},
+          {"path": "resultsSection.outcomeMeasuresModule.outcomeMeasures[1].groups[1].title", "quote": "[INTERVENTION_1] Cohort 2"},
+          {"path": "resultsSection.outcomeMeasuresModule.outcomeMeasures[1].groups[2].title", "quote": "[INTERVENTION_1] Cohort 3"},
+          {"path": "resultsSection.outcomeMeasuresModule.outcomeMeasures[1].groups[3].title", "quote": "[INTERVENTION_1] Cohort 4"},
+          {"path": "resultsSection.outcomeMeasuresModule.outcomeMeasures[1].groups[5].description", "quote": "Subjects received one IV infusion treatment of Placebo every two weeks"}
+        ]
+      },
+      "j3": {"comparison_type": "SUPERIORITY", "evidence": {"path": "resultsSection.outcomeMeasuresModule.outcomeMeasures[1].groups[5].description", "quote": "Subjects received one IV infusion treatment of Placebo"}},
+      "j4": {"better": "LOWER", "favorable_category_index": null, "evidence": {"path": "resultsSection.outcomeMeasuresModule.outcomeMeasures[1].title", "quote": "Treatment-related Serious Adverse Events"}},
+      "j5": {"class_index": null, "evidence": null},
+      "j6": []
+    },
+    {
+      "outcome_index": 2,
+      "j2": {
+        "experimental_group_ids": ["OG000", "OG001", "OG002"],
+        "control_group_id": "OG004",
+        "evidence": [
+          {"path": "resultsSection.outcomeMeasuresModule.outcomeMeasures[2].groups[0].title", "quote": "[INTERVENTION_1] Cohort 1"},
+          {"path": "resultsSection.outcomeMeasuresModule.outcomeMeasures[2].groups[1].title", "quote": "[INTERVENTION_1] Cohort 2"},
+          {"path": "resultsSection.outcomeMeasuresModule.outcomeMeasures[2].groups[2].title", "quote": "[INTERVENTION_1] Cohorts 3 + 4 Combined"},
+          {"path": "resultsSection.outcomeMeasuresModule.outcomeMeasures[2].groups[4].description", "quote": "Subjects received one IV infusion treatment of Placebo every two weeks"}
+        ]
+      },
+      "j3": {"comparison_type": "SUPERIORITY", "evidence": {"path": "resultsSection.outcomeMeasuresModule.outcomeMeasures[2].groups[4].description", "quote": "Subjects received one IV infusion treatment of Placebo"}},
+      "j4": {"better": "HIGHER", "favorable_category_index": null, "evidence": {"path": "resultsSection.outcomeMeasuresModule.outcomeMeasures[2].title", "quote": "Show Improvement in the Mucosa"}},
+      "j5": {"class_index": null, "evidence": null},
+      "j6": []
+    }
+  ],
+  "notes": "Pooled 'Combined' groups left out of experimental ids to avoid double counting. Classes are event types or scoring scales, not time points or responder categories, so class_index and favorable index are null."
+}

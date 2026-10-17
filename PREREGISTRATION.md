@@ -2,6 +2,8 @@
 
 - **Version:** 1.0, frozen 2026-10-17 by the git commit that adds this file. The commit hash and
   timestamp are the freeze record. Any later change goes in the changelog (section 13).
+  Current version: **1.2** (v1.1: implementation clarifications; v1.2: outcome type J7, sensitivity
+  analysis S8, shortlist on efficacy outcomes, agent models; all before the pilot, see section 13).
 - **Authors:** Beer Harms, with Claude (Anthropic) as research assistant.
 - **Status at freeze:** no results section of any trial in the study population has been read.
 
@@ -86,6 +88,7 @@ masking reduces the chance that an agent uses what it already knows about a drug
 | J4 | Favorable direction: is a higher or a lower value better? For count outcomes: which category is the favorable one? |
 | J5 | Time point, when an outcome lists several: the latest time point listed |
 | J6 | One-sided flag: does the posted analysis say the p-value is one-sided? |
+| J7 | *(added in v1.2, amendment i)* Outcome type: efficacy, safety, pharmacokinetic, feasibility or other |
 
 Each judgment cites a JSON field path and a short quote. A script checks that the path exists and
 that the quote is an exact substring of that field. Two agents work independently. An adjudicator
@@ -176,10 +179,15 @@ non-inferiority test as posted.
   - S5: `MIXED` trials added to the primary group.
   - S6: randomized trials only.
   - S7: with and without the pilot trials.
+  - S8 *(added in v1.2, amendment j)*: efficacy outcomes only. Per trial, the first PRIMARY outcome,
+    in posted order, that J7 calls `EFFICACY` and that gives an assessable comparison. H1 and H2 are
+    recomputed on this result. Trials without one are `NOT_ASSESSABLE` (`NO_EFFICACY_OUTCOME`, or
+    `NO_ASSESSABLE_EFFICACY_OUTCOME` when efficacy outcomes exist but none can be tested).
 
 ## 9. Shortlist rule ("shelved with a signal")
 
-A primary-group `POSITIVE` trial enters the shortlist when both conditions are true at the snapshot date:
+A primary-group trial that is `POSITIVE` under S8 (an efficacy outcome; amendment k in v1.2) enters
+the shortlist when both conditions are true at the snapshot date:
 
 1. The experimental drug is not approved for that condition (checked against Drugs@FDA / openFDA
    labels and EMA records; the agent cites the source).
@@ -225,6 +233,8 @@ or more arm groups, and 483 with a comparator-type arm. The pilot measures the r
 ## 12. Models and prompts
 
 The run log records the model names, prompts and token use. Prompts are frozen after the pilot.
+*(v1.2, amendment l)* Agent A: Sonnet (`claude-sonnet-5-5`). Agent B: Opus (`claude-opus-5-5`).
+Adjudicator: Opus. Using two different models makes their errors less likely to be shared.
 
 ## 13. Amendments
 
@@ -235,3 +245,21 @@ analysis.
 | Date | Change | Reason |
 |---|---|---|
 | 2026-10-17 | Version 1.0 frozen | — |
+| 2026-10-17 | **v1.1, before the pilot.** (a) Direction (7.1) comes from the group-level values and J4, not from the posted effect estimate. No usable group values: `DIRECTION_UNCLEAR`. | The registry has no structured field for the sign of an estimate (experimental minus control, or the reverse). |
+| 2026-10-17 | v1.1 (b) A posted analysis with neither a parseable p-value nor an interval at the needed level is not used. That comparison goes to Level B. | Section 7.1 did not cover this case. |
+| 2026-10-17 | v1.1 (c) A confidence interval without `ciNumSides` = `TWO_SIDED` is not used. | Makes "the interval is two-sided" testable. |
+| 2026-10-17 | v1.1 (d) The extract is outcome-blind: measurement values, spreads, limits, denominators, p-values, estimates and interval limits are hidden; digits in analysis comments become `#`. Quotes are checked against the value as the agent saw it. | Stops agent judgments (J2–J6) from depending on which arm did better. |
+| 2026-10-17 | v1.1 (e) Agents judge per primary outcome: the first 3 primary outcomes, in posted order, whose data could support a test; a further round if none ends up assessable. The data check uses only which fields are present, never their values. | Needed to apply section 6 without judging every outcome (one trial lists 33). |
+| 2026-10-17 | v1.1 (f) When J5 gives no class, the rule uses the first class in posted order. | Several outcomes list sub-measures, not time points; "first" matches section 6. |
+| 2026-10-17 | v1.1 (g) New reason code `DATA_INCONSISTENT`: counts above their denominator, non-positive geometric means or limits, or a zero standard error. | Section 7.3 had no code for broken data. |
+| 2026-10-17 | v1.1 (h) J2 may name several control groups of the same kind (for example one placebo group per dose cohort). The rule pools them: counts and denominators are summed; means use the combined mean and SD; least-squares and geometric means use inverse-variance pooling. A posted analysis counts if it includes at least one of the control groups. | The dry run found a 5-cohort trial with one placebo group per cohort (NCT00942305). With one control only, every cohort was compared with cohort 1's placebo, which is not how the design works. |
+| 2026-10-17 | **v1.2, before the pilot.** (i) New judgment J7, per outcome: outcome type `EFFICACY`, `SAFETY`, `PHARMACOKINETIC`, `FEASIBILITY` or `OTHER` (definitions in `prompts/agent_judgment.md`). Dual agents, verified evidence, kappa >= 0.6 in the pilot like J1–J6. Agent output schema 1.3. | The dry run showed primary outcomes that are feasibility measures (retention, enrollment fractions). The agents gave them a direction "by convention". A significant result there would count as `POSITIVE` but is not evidence that a drug works. |
+| 2026-10-17 | v1.2 (j) New sensitivity analysis S8: efficacy outcomes only (section 8). Judgment rounds continue until both the main result and the S8 result are settled. | Shows how much the headline depends on non-efficacy outcomes. |
+| 2026-10-17 | v1.2 (k) The shortlist (section 9) uses the S8 result: only a `POSITIVE` on an efficacy outcome qualifies. | A shelved drug "with a signal" must have a signal of benefit, not of feasibility or drug exposure. |
+| 2026-10-17 | v1.2 (l) Agent models: A = Sonnet, B = Opus, adjudicator = Opus (section 12). | In the dry run both agents were Sonnet with the same prompt, so shared errors were likely (for example, both picked cohort 1's placebo in NCT00942305 before amendment h). |
+
+None of these changes was informed by results of an in-population trial. All were made during or
+right after the phase 1a dry run on 40 COMPLETED trials outside the population, before the pilot.
+So per this section the pilot trials stay in the confirmatory analysis. Note on (l): the
+adjudicator uses the same model as agent B, which may lean adjudications toward B; the pilot
+reports how often the adjudicator sides with each agent.

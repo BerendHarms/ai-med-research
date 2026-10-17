@@ -1,0 +1,21 @@
+{
+  "nct_id": "NCT02318134",
+  "agent": "B",
+  "model": "sonnet-subagent",
+  "j1": {"category": "UNCLEAR", "subtype": null, "evidence": null},
+  "outcomes": [
+    {
+      "outcome_index": 0,
+      "j2": {"experimental_group_ids": ["OG000"], "control_group_id": "OG001",
+             "evidence": [
+               {"path": "resultsSection.outcomeMeasuresModule.outcomeMeasures[0].groups[0].description", "quote": "participants received 200 mL fresh donor feces for twice"},
+               {"path": "protocolSection.armsInterventionsModule.armGroups[1].type", "quote": "PLACEBO_COMPARATOR"}
+             ]},
+      "j3": {"comparison_type": "SUPERIORITY", "evidence": null},
+      "j4": {"better": "HIGHER", "favorable_category_index": null, "evidence": {"path": "resultsSection.outcomeMeasuresModule.outcomeMeasures[0].description", "quote": "higher scores mean a worse outcome"}},
+      "j5": {"class_index": null, "evidence": null},
+      "j6": []
+    }
+  ],
+  "notes": "No whyStopped field (status COMPLETED), so J1 UNCLEAR. Outcome counts participants with score 0 (best), so more is better."
+}

@@ -1,0 +1,474 @@
+{
+ "categories": {
+  "NOT_ASSESSABLE": 7,
+  "NEGATIVE": 23,
+  "POSITIVE": 9,
+  "HARMFUL": 1
+ },
+ "reasons": {
+  "UNSUPPORTED_PARAM": 3,
+  "NO_CONTROL": 3,
+  "NO_DENOMINATOR": 1
+ },
+ "levels_used": {
+  "-": 7,
+  "A": 11,
+  "B": 22
+ },
+ "strict_first": {
+  "NOT_ASSESSABLE": 10,
+  "NEGATIVE": 21,
+  "POSITIVE": 8,
+  "HARMFUL": 1
+ },
+ "efficacy_only": {
+  "not computed (schema 1.2)": 40
+ },
+ "cross_check": {
+  "n": 10,
+  "same_call": 10,
+  "items": [
+   {
+    "nct_id": "NCT00004054",
+    "outcome_index": 0,
+    "posted": "0.81",
+    "level_a_significant": false,
+    "level_b_p": 0.5657146060356872,
+    "level_b_test": "fisher",
+    "level_b_significant": false
+   },
+   {
+    "nct_id": "NCT00354341",
+    "outcome_index": 0,
+    "posted": "0.8811",
+    "level_a_significant": false,
+    "level_b_p": 0.8818292715133081,
+    "level_b_test": "welch_t",
+    "level_b_significant": false
+   },
+   {
+    "nct_id": "NCT01577537",
+    "outcome_index": 0,
+    "posted": "<0.001",
+    "level_a_significant": true,
+    "level_b_p": 3.315793720748594e-08,
+    "level_b_test": "fisher",
+    "level_b_significant": true
+   },
+   {
+    "nct_id": "NCT01729819",
+    "outcome_index": 0,
+    "posted": "0.112",
+    "level_a_significant": false,
+    "level_b_p": 0.11353024801938982,
+    "level_b_test": "z",
+    "level_b_significant": false
+   },
+   {
+    "nct_id": "NCT02293837",
+    "outcome_index": 0,
+    "posted": "0.277",
+    "level_a_significant": false,
+    "level_b_p": 0.27562176543127515,
+    "level_b_test": "z",
+    "level_b_significant": false
+   },
+   {
+    "nct_id": "NCT02646566",
+    "outcome_index": 0,
+    "posted": "0.109",
+    "level_a_significant": false,
+    "level_b_p": 0.23380214680384728,
+    "level_b_test": "fisher",
+    "level_b_significant": false
+   },
+   {
+    "nct_id": "NCT02646566",
+    "outcome_index": 0,
+    "posted": "0.003",
+    "level_a_significant": true,
+    "level_b_p": 0.003494261211015577,
+    "level_b_test": "fisher",
+    "level_b_significant": true
+   },
+   {
+    "nct_id": "NCT02691494",
+    "outcome_index": 0,
+    "posted": "< 0.001",
+    "level_a_significant": true,
+    "level_b_p": 2.1510829306941142e-21,
+    "level_b_test": "fisher",
+    "level_b_significant": true
+   },
+   {
+    "nct_id": "NCT02691494",
+    "outcome_index": 0,
+    "posted": "< 0.001",
+    "level_a_significant": true,
+    "level_b_p": 1.1193819504742949e-27,
+    "level_b_test": "fisher",
+    "level_b_significant": true
+   },
+   {
+    "nct_id": "NCT03625466",
+    "outcome_index": 0,
+    "posted": [
+     -5.5,
+     2.6
+    ],
+    "level_a_significant": false,
+    "level_b_p": 0.48067121558022263,
+    "level_b_test": "welch_t",
+    "level_b_significant": false
+   }
+  ]
+ },
+ "trials": [
+  {
+   "nct_id": "NCT00003222",
+   "category": "NOT_ASSESSABLE",
+   "reason": "UNSUPPORTED_PARAM",
+   "outcome_index": null,
+   "levels": []
+  },
+  {
+   "nct_id": "NCT00004054",
+   "category": "NEGATIVE",
+   "reason": null,
+   "outcome_index": 0,
+   "levels": [
+    "A"
+   ]
+  },
+  {
+   "nct_id": "NCT00140231",
+   "category": "NEGATIVE",
+   "reason": null,
+   "outcome_index": 0,
+   "levels": [
+    "B"
+   ]
+  },
+  {
+   "nct_id": "NCT00176202",
+   "category": "NOT_ASSESSABLE",
+   "reason": "NO_CONTROL",
+   "outcome_index": null,
+   "levels": []
+  },
+  {
+   "nct_id": "NCT00321919",
+   "category": "NEGATIVE",
+   "reason": null,
+   "outcome_index": 0,
+   "levels": [
+    "A"
+   ]
+  },
+  {
+   "nct_id": "NCT00354341",
+   "category": "NEGATIVE",
+   "reason": null,
+   "outcome_index": 0,
+   "levels": [
+    "A"
+   ]
+  },
+  {
+   "nct_id": "NCT00456300",
+   "category": "NEGATIVE",
+   "reason": null,
+   "outcome_index": 0,
+   "levels": [
+    "B"
+   ]
+  },
+  {
+   "nct_id": "NCT00520351",
+   "category": "NOT_ASSESSABLE",
+   "reason": "NO_CONTROL",
+   "outcome_index": null,
+   "levels": []
+  },
+  {
+   "nct_id": "NCT00935883",
+   "category": "NEGATIVE",
+   "reason": null,
+   "outcome_index": 0,
+   "levels": [
+    "B"
+   ]
+  },
+  {
+   "nct_id": "NCT00942305",
+   "category": "POSITIVE",
+   "reason": null,
+   "outcome_index": 0,
+   "levels": [
+    "B"
+   ]
+  },
+  {
+   "nct_id": "NCT01068600",
+   "category": "POSITIVE",
+   "reason": null,
+   "outcome_index": 0,
+   "levels": [
+    "B"
+   ]
+  },
+  {
+   "nct_id": "NCT01144377",
+   "category": "POSITIVE",
+   "reason": null,
+   "outcome_index": 0,
+   "levels": [
+    "B"
+   ]
+  },
+  {
+   "nct_id": "NCT01211483",
+   "category": "POSITIVE",
+   "reason": null,
+   "outcome_index": 1,
+   "levels": [
+    "A"
+   ]
+  },
+  {
+   "nct_id": "NCT01568528",
+   "category": "NEGATIVE",
+   "reason": null,
+   "outcome_index": 0,
+   "levels": [
+    "B"
+   ]
+  },
+  {
+   "nct_id": "NCT01577537",
+   "category": "POSITIVE",
+   "reason": null,
+   "outcome_index": 0,
+   "levels": [
+    "A"
+   ]
+  },
+  {
+   "nct_id": "NCT01729819",
+   "category": "NEGATIVE",
+   "reason": null,
+   "outcome_index": 0,
+   "levels": [
+    "A"
+   ]
+  },
+  {
+   "nct_id": "NCT01793051",
+   "category": "NEGATIVE",
+   "reason": null,
+   "outcome_index": 0,
+   "levels": [
+    "B"
+   ]
+  },
+  {
+   "nct_id": "NCT01867294",
+   "category": "NEGATIVE",
+   "reason": null,
+   "outcome_index": 0,
+   "levels": [
+    "B"
+   ]
+  },
+  {
+   "nct_id": "NCT01891331",
+   "category": "NEGATIVE",
+   "reason": null,
+   "outcome_index": 0,
+   "levels": [
+    "B"
+   ]
+  },
+  {
+   "nct_id": "NCT01908205",
+   "category": "NEGATIVE",
+   "reason": null,
+   "outcome_index": 0,
+   "levels": [
+    "B"
+   ]
+  },
+  {
+   "nct_id": "NCT02082912",
+   "category": "NEGATIVE",
+   "reason": null,
+   "outcome_index": 0,
+   "levels": [
+    "B"
+   ]
+  },
+  {
+   "nct_id": "NCT02165202",
+   "category": "NEGATIVE",
+   "reason": null,
+   "outcome_index": 0,
+   "levels": [
+    "B"
+   ]
+  },
+  {
+   "nct_id": "NCT02293837",
+   "category": "NEGATIVE",
+   "reason": null,
+   "outcome_index": 0,
+   "levels": [
+    "A"
+   ]
+  },
+  {
+   "nct_id": "NCT02318134",
+   "category": "NEGATIVE",
+   "reason": null,
+   "outcome_index": 0,
+   "levels": [
+    "B"
+   ]
+  },
+  {
+   "nct_id": "NCT02468700",
+   "category": "NEGATIVE",
+   "reason": null,
+   "outcome_index": 0,
+   "levels": [
+    "B"
+   ]
+  },
+  {
+   "nct_id": "NCT02561702",
+   "category": "NOT_ASSESSABLE",
+   "reason": "UNSUPPORTED_PARAM",
+   "outcome_index": null,
+   "levels": []
+  },
+  {
+   "nct_id": "NCT02633956",
+   "category": "HARMFUL",
+   "reason": null,
+   "outcome_index": 0,
+   "levels": [
+    "B"
+   ]
+  },
+  {
+   "nct_id": "NCT02646566",
+   "category": "POSITIVE",
+   "reason": null,
+   "outcome_index": 0,
+   "levels": [
+    "A"
+   ]
+  },
+  {
+   "nct_id": "NCT02647866",
+   "category": "NEGATIVE",
+   "reason": null,
+   "outcome_index": 0,
+   "levels": [
+    "B"
+   ]
+  },
+  {
+   "nct_id": "NCT02691494",
+   "category": "POSITIVE",
+   "reason": null,
+   "outcome_index": 0,
+   "levels": [
+    "A"
+   ]
+  },
+  {
+   "nct_id": "NCT03434275",
+   "category": "POSITIVE",
+   "reason": null,
+   "outcome_index": 0,
+   "levels": [
+    "B"
+   ]
+  },
+  {
+   "nct_id": "NCT03470441",
+   "category": "NOT_ASSESSABLE",
+   "reason": "UNSUPPORTED_PARAM",
+   "outcome_index": null,
+   "levels": []
+  },
+  {
+   "nct_id": "NCT03625466",
+   "category": "NEGATIVE",
+   "reason": null,
+   "outcome_index": 0,
+   "levels": [
+    "A"
+   ]
+  },
+  {
+   "nct_id": "NCT03631407",
+   "category": "NOT_ASSESSABLE",
+   "reason": "NO_CONTROL",
+   "outcome_index": null,
+   "levels": []
+  },
+  {
+   "nct_id": "NCT03834519",
+   "category": "NEGATIVE",
+   "reason": null,
+   "outcome_index": 0,
+   "levels": [
+    "A"
+   ]
+  },
+  {
+   "nct_id": "NCT04313244",
+   "category": "NEGATIVE",
+   "reason": null,
+   "outcome_index": 0,
+   "levels": [
+    "B"
+   ]
+  },
+  {
+   "nct_id": "NCT04737265",
+   "category": "NEGATIVE",
+   "reason": null,
+   "outcome_index": 1,
+   "levels": [
+    "B"
+   ]
+  },
+  {
+   "nct_id": "NCT05233566",
+   "category": "NEGATIVE",
+   "reason": null,
+   "outcome_index": 1,
+   "levels": [
+    "B"
+   ]
+  },
+  {
+   "nct_id": "NCT05350371",
+   "category": "NOT_ASSESSABLE",
+   "reason": "NO_DENOMINATOR",
+   "outcome_index": null,
+   "levels": []
+  },
+  {
+   "nct_id": "NCT05608005",
+   "category": "POSITIVE",
+   "reason": null,
+   "outcome_index": 0,
+   "levels": [
+    "B"
+   ]
+  }
+ ]
+}

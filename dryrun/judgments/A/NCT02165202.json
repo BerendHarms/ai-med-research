@@ -1,0 +1,24 @@
+{
+  "nct_id": "NCT02165202",
+  "agent": "A",
+  "model": "sonnet-subagent",
+  "j1": {"category": "UNCLEAR", "subtype": null, "evidence": null},
+  "outcomes": [
+    {
+      "outcome_index": 0,
+      "j2": {
+        "experimental_group_ids": ["OG000"],
+        "control_group_id": "OG001",
+        "evidence": [
+          {"path": "resultsSection.outcomeMeasuresModule.outcomeMeasures[0].groups[0].description", "quote": "Arm 1: Participants randomized to the active arm will receive"},
+          {"path": "resultsSection.outcomeMeasuresModule.outcomeMeasures[0].groups[1].description", "quote": "Arm 2: Participants randomized to the placebo arm will receive placebo capsules"}
+        ]
+      },
+      "j3": {"comparison_type": "SUPERIORITY", "evidence": {"path": "protocolSection.armsInterventionsModule.armGroups[1].description", "quote": "Participants randomized to the placebo arm will receive placebo capsules"}},
+      "j4": {"better": "LOWER", "favorable_category_index": null, "evidence": {"path": "resultsSection.outcomeMeasuresModule.outcomeMeasures[0].title", "quote": "Experiencing Any Grade 2 or Higher AEs"}},
+      "j5": {"class_index": null, "evidence": null},
+      "j6": []
+    }
+  ],
+  "notes": ""
+}

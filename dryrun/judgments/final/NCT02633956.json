@@ -1,0 +1,199 @@
+{
+ "nct_id": "NCT02633956",
+ "agent": "ADJUDICATOR",
+ "model": "opus-subagent",
+ "j1": {
+  "category": "UNCLEAR",
+  "subtype": null,
+  "evidence": null
+ },
+ "outcomes": [
+  {
+   "outcome_index": 0,
+   "j2": {
+    "experimental_group_ids": [
+     "OG000",
+     "OG001",
+     "OG002"
+    ],
+    "control_group_id": "OG003",
+    "evidence": [
+     {
+      "path": "resultsSection.outcomeMeasuresModule.outcomeMeasures[0].groups[0].description",
+      "quote": "5 mg [INTERVENTION_1] daily for the double-blind treatment period"
+     },
+     {
+      "path": "resultsSection.outcomeMeasuresModule.outcomeMeasures[0].groups[1].description",
+      "quote": "10 mg [INTERVENTION_1] daily for the double-blind treatment period"
+     },
+     {
+      "path": "resultsSection.outcomeMeasuresModule.outcomeMeasures[0].groups[2].description",
+      "quote": "25 mg [INTERVENTION_1] daily for the double-blind treatment period"
+     },
+     {
+      "path": "resultsSection.outcomeMeasuresModule.outcomeMeasures[0].groups[3].description",
+      "quote": "One tablet daily for the double-blind treatment period"
+     }
+    ]
+   },
+   "j3": {
+    "comparison_type": "SUPERIORITY",
+    "evidence": null
+   },
+   "j4": {
+    "better": "LOWER",
+    "favorable_category_index": null,
+    "evidence": {
+     "path": "resultsSection.outcomeMeasuresModule.outcomeMeasures[0].title",
+     "quote": "Low-density Lipoprotein (LDL) Concentration"
+    }
+   },
+   "j5": {
+    "class_index": null,
+    "evidence": null
+   },
+   "j6": [
+    {
+     "analysis_index": 0,
+     "one_sided": false,
+     "evidence": null
+    },
+    {
+     "analysis_index": 1,
+     "one_sided": false,
+     "evidence": null
+    },
+    {
+     "analysis_index": 2,
+     "one_sided": false,
+     "evidence": null
+    }
+   ]
+  },
+  {
+   "outcome_index": 1,
+   "j2": {
+    "experimental_group_ids": [
+     "OG000",
+     "OG001",
+     "OG002"
+    ],
+    "control_group_id": "OG003",
+    "evidence": [
+     {
+      "path": "resultsSection.outcomeMeasuresModule.outcomeMeasures[1].groups[0].description",
+      "quote": "5 mg [INTERVENTION_1] daily for the double-blind treatment period"
+     },
+     {
+      "path": "resultsSection.outcomeMeasuresModule.outcomeMeasures[1].groups[1].description",
+      "quote": "10 mg [INTERVENTION_1] daily for the double-blind treatment period"
+     },
+     {
+      "path": "resultsSection.outcomeMeasuresModule.outcomeMeasures[1].groups[2].description",
+      "quote": "25 mg [INTERVENTION_1] daily for the double-blind treatment period"
+     },
+     {
+      "path": "resultsSection.outcomeMeasuresModule.outcomeMeasures[1].groups[3].description",
+      "quote": "One tablet daily for the double-blind treatment period"
+     }
+    ]
+   },
+   "j3": {
+    "comparison_type": "SUPERIORITY",
+    "evidence": null
+   },
+   "j4": {
+    "better": "HIGHER",
+    "favorable_category_index": null,
+    "evidence": {
+     "path": "resultsSection.outcomeMeasuresModule.outcomeMeasures[1].description",
+     "quote": "LDL particle diameter size (nm) that is reported"
+    }
+   },
+   "j5": {
+    "class_index": null,
+    "evidence": null
+   },
+   "j6": [
+    {
+     "analysis_index": 0,
+     "one_sided": false,
+     "evidence": null
+    },
+    {
+     "analysis_index": 1,
+     "one_sided": false,
+     "evidence": null
+    },
+    {
+     "analysis_index": 2,
+     "one_sided": false,
+     "evidence": null
+    }
+   ]
+  },
+  {
+   "outcome_index": 2,
+   "j2": {
+    "experimental_group_ids": [
+     "OG000",
+     "OG001",
+     "OG002"
+    ],
+    "control_group_id": "OG003",
+    "evidence": [
+     {
+      "path": "resultsSection.outcomeMeasuresModule.outcomeMeasures[2].groups[0].description",
+      "quote": "5 mg [INTERVENTION_1] daily for the double-blind treatment period"
+     },
+     {
+      "path": "resultsSection.outcomeMeasuresModule.outcomeMeasures[2].groups[1].description",
+      "quote": "10 mg [INTERVENTION_1] daily for the double-blind treatment period"
+     },
+     {
+      "path": "resultsSection.outcomeMeasuresModule.outcomeMeasures[2].groups[2].description",
+      "quote": "25 mg [INTERVENTION_1] daily for the double-blind treatment period"
+     },
+     {
+      "path": "resultsSection.outcomeMeasuresModule.outcomeMeasures[2].groups[3].description",
+      "quote": "One tablet daily for the double-blind treatment period"
+     }
+    ]
+   },
+   "j3": {
+    "comparison_type": "SUPERIORITY",
+    "evidence": null
+   },
+   "j4": {
+    "better": "LOWER",
+    "favorable_category_index": null,
+    "evidence": {
+     "path": "resultsSection.outcomeMeasuresModule.outcomeMeasures[2].title",
+     "quote": "LDL Particle Concentration (Total)"
+    }
+   },
+   "j5": {
+    "class_index": null,
+    "evidence": null
+   },
+   "j6": [
+    {
+     "analysis_index": 0,
+     "one_sided": false,
+     "evidence": null
+    },
+    {
+     "analysis_index": 1,
+     "one_sided": false,
+     "evidence": null
+    },
+    {
+     "analysis_index": 2,
+     "one_sided": false,
+     "evidence": null
+    }
+   ]
+  }
+ ],
+ "notes": "Outcome 1 J4 = HIGHER. The rule uses null only for values with no better direction (PK, drug level). LDL size is a risk marker: larger LDL is the accepted less atherogenic side. Text is silent, as it is for LDL-C, where both agents used LOWER by convention. Agreed fields copied from B."
+}

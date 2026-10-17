@@ -1,0 +1,39 @@
+{
+  "nct_id": "NCT04737265",
+  "agent": "A",
+  "model": "sonnet-subagent",
+  "j1": {"category": "UNCLEAR", "subtype": null, "evidence": null},
+  "outcomes": [
+    {
+      "outcome_index": 1,
+      "j2": {
+        "experimental_group_ids": ["OG000"],
+        "control_group_id": "OG001",
+        "evidence": [
+          {"path": "resultsSection.outcomeMeasuresModule.outcomeMeasures[1].groups[0].description", "quote": "NTproBNP will be monitored serially prior to start of anthracycline based chemotherapy"},
+          {"path": "resultsSection.outcomeMeasuresModule.outcomeMeasures[1].groups[1].description", "quote": "NTproBNP will not be monitored while patients are on study unless clinically indicated"}
+        ]
+      },
+      "j3": {"comparison_type": "SUPERIORITY", "evidence": {"path": "resultsSection.outcomeMeasuresModule.outcomeMeasures[1].groups[1].title", "quote": "Usual Care"}},
+      "j4": {"better": "HIGHER", "favorable_category_index": null, "evidence": {"path": "resultsSection.outcomeMeasuresModule.outcomeMeasures[1].description", "quote": "randomized patients who complete the study per protocol"}},
+      "j5": {"class_index": null, "evidence": null},
+      "j6": []
+    },
+    {
+      "outcome_index": 4,
+      "j2": {
+        "experimental_group_ids": ["OG000"],
+        "control_group_id": "OG001",
+        "evidence": [
+          {"path": "resultsSection.outcomeMeasuresModule.outcomeMeasures[4].groups[0].description", "quote": "NTproBNP will be monitored serially prior to start of anthracycline based chemotherapy"},
+          {"path": "resultsSection.outcomeMeasuresModule.outcomeMeasures[4].groups[1].description", "quote": "NTproBNP will not be monitored while patients are on study unless clinically indicated"}
+        ]
+      },
+      "j3": {"comparison_type": "SUPERIORITY", "evidence": {"path": "resultsSection.outcomeMeasuresModule.outcomeMeasures[4].groups[1].title", "quote": "Usual Care"}},
+      "j4": {"better": "LOWER", "favorable_category_index": null, "evidence": {"path": "resultsSection.outcomeMeasuresModule.outcomeMeasures[4].description", "quote": "Number of patients that had at least one targeted AE of grade 3 or higher"}},
+      "j5": {"class_index": null, "evidence": null},
+      "j6": []
+    }
+  ],
+  "notes": "Outcome 1 (retention) is a feasibility measure; HIGHER chosen by convention. The tested intervention is a monitoring strategy, not a drug. Outcome 4 classes are AE types, not time points."
+}

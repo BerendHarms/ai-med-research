@@ -1,0 +1,158 @@
+{
+ "nct_id": "NCT00942305",
+ "per_outcome": [
+  {
+   "outcome_index": 0,
+   "category": "POSITIVE",
+   "reason": null,
+   "m": 5,
+   "threshold": 0.01,
+   "class_index": 0,
+   "comparisons": [
+    {
+     "level": "B",
+     "groups": [
+      "OG000"
+     ],
+     "controls": [
+      "OG001",
+      "OG003",
+      "OG005",
+      "OG007",
+      "OG009"
+     ],
+     "significant": false,
+     "p": 0.23445436294087518,
+     "direction": -1,
+     "test": "fisher",
+     "table": [
+      [
+       13,
+       12
+      ],
+      [
+       22,
+       37
+      ]
+     ]
+    },
+    {
+     "level": "B",
+     "groups": [
+      "OG002"
+     ],
+     "controls": [
+      "OG001",
+      "OG003",
+      "OG005",
+      "OG007",
+      "OG009"
+     ],
+     "significant": false,
+     "p": 0.2178063525342093,
+     "direction": 1,
+     "test": "fisher",
+     "table": [
+      [
+       6,
+       21
+      ],
+      [
+       22,
+       37
+      ]
+     ]
+    },
+    {
+     "level": "B",
+     "groups": [
+      "OG004"
+     ],
+     "controls": [
+      "OG001",
+      "OG003",
+      "OG005",
+      "OG007",
+      "OG009"
+     ],
+     "significant": false,
+     "p": 0.525369477405461,
+     "direction": 1,
+     "test": "fisher",
+     "table": [
+      [
+       12,
+       27
+      ],
+      [
+       22,
+       37
+      ]
+     ]
+    },
+    {
+     "level": "B",
+     "groups": [
+      "OG006"
+     ],
+     "controls": [
+      "OG001",
+      "OG003",
+      "OG005",
+      "OG007",
+      "OG009"
+     ],
+     "significant": false,
+     "p": 0.23470708724238143,
+     "direction": 1,
+     "test": "fisher",
+     "table": [
+      [
+       7,
+       23
+      ],
+      [
+       22,
+       37
+      ]
+     ]
+    },
+    {
+     "level": "B",
+     "groups": [
+      "OG008"
+     ],
+     "controls": [
+      "OG001",
+      "OG003",
+      "OG005",
+      "OG007",
+      "OG009"
+     ],
+     "significant": true,
+     "p": 0.0015195568866671499,
+     "direction": 1,
+     "test": "fisher",
+     "table": [
+      [
+       5,
+       45
+      ],
+      [
+       22,
+       37
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "strict_first": {
+  "category": "POSITIVE",
+  "reason": null
+ },
+ "category": "POSITIVE",
+ "reason": null,
+ "outcome_index": 0,
+ "efficacy_only": null
+}

@@ -1,0 +1,33 @@
+{
+  "nct_id": "NCT03834519",
+  "agent": "B",
+  "model": "sonnet-subagent",
+  "j1": {"category": "UNCLEAR", "subtype": null, "evidence": null},
+  "outcomes": [
+    {
+      "outcome_index": 0,
+      "j2": {"experimental_group_ids": ["OG000"], "control_group_id": "OG001",
+             "evidence": [
+               {"path": "resultsSection.outcomeMeasuresModule.outcomeMeasures[0].groups[0].title", "quote": "[INTERVENTION_1] + [INTERVENTION_2]"},
+               {"path": "resultsSection.outcomeMeasuresModule.outcomeMeasures[0].groups[1].title", "quote": "Next-generation Hormonal Agent Monotherapy (NHA)"}
+             ]},
+      "j3": {"comparison_type": "SUPERIORITY", "evidence": {"path": "resultsSection.outcomeMeasuresModule.outcomeMeasures[0].analyses[0].nonInferiorityType", "quote": "SUPERIORITY"}},
+      "j4": {"better": "HIGHER", "favorable_category_index": null, "evidence": {"path": "resultsSection.outcomeMeasuresModule.outcomeMeasures[0].description", "quote": "time from randomization to death due to any cause"}},
+      "j5": {"class_index": null, "evidence": null},
+      "j6": [{"analysis_index": 0, "one_sided": true, "evidence": {"path": "resultsSection.outcomeMeasuresModule.outcomeMeasures[0].analyses[0].statisticalComment", "quote": "One-sided p-value based on log-rank test"}}]
+    },
+    {
+      "outcome_index": 1,
+      "j2": {"experimental_group_ids": ["OG000"], "control_group_id": "OG001",
+             "evidence": [
+               {"path": "resultsSection.outcomeMeasuresModule.outcomeMeasures[1].groups[0].title", "quote": "[INTERVENTION_1] + [INTERVENTION_2]"},
+               {"path": "resultsSection.outcomeMeasuresModule.outcomeMeasures[1].groups[1].title", "quote": "Next-generation Hormonal Agent Monotherapy (NHA)"}
+             ]},
+      "j3": {"comparison_type": "SUPERIORITY", "evidence": {"path": "resultsSection.outcomeMeasuresModule.outcomeMeasures[1].analyses[0].nonInferiorityType", "quote": "SUPERIORITY"}},
+      "j4": {"better": "HIGHER", "favorable_category_index": null, "evidence": {"path": "resultsSection.outcomeMeasuresModule.outcomeMeasures[1].description", "quote": "time from randomization to the first documented progressive disease"}},
+      "j5": {"class_index": null, "evidence": null},
+      "j6": [{"analysis_index": 0, "one_sided": true, "evidence": {"path": "resultsSection.outcomeMeasuresModule.outcomeMeasures[1].analyses[0].statisticalComment", "quote": "One-sided p-value based on log-rank test"}}]
+    }
+  ],
+  "notes": "No whyStopped field (status COMPLETED), so J1 UNCLEAR."
+}

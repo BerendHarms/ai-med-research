@@ -1,0 +1,58 @@
+{
+ "nct_id": "NCT01577537",
+ "agent": "A",
+ "model": "sonnet-subagent",
+ "j1": {
+  "category": "UNCLEAR",
+  "subtype": null,
+  "evidence": null
+ },
+ "outcomes": [
+  {
+   "outcome_index": 0,
+   "j2": {
+    "experimental_group_ids": [
+     "OG000"
+    ],
+    "control_group_id": "OG001",
+    "evidence": [
+     {
+      "path": "resultsSection.outcomeMeasuresModule.outcomeMeasures[0].groups[0].description",
+      "quote": "[INTERVENTION_1]: Vaginal gel, daily for 7 days"
+     },
+     {
+      "path": "resultsSection.outcomeMeasuresModule.outcomeMeasures[0].groups[1].description",
+      "quote": "Placebo: Vaginal gel, daily for 7 days"
+     }
+    ]
+   },
+   "j3": {
+    "comparison_type": "SUPERIORITY",
+    "evidence": {
+     "path": "resultsSection.outcomeMeasuresModule.outcomeMeasures[0].groups[1].title",
+     "quote": "HEC Placebo"
+    }
+   },
+   "j4": {
+    "better": "HIGHER",
+    "favorable_category_index": null,
+    "evidence": {
+     "path": "resultsSection.outcomeMeasuresModule.outcomeMeasures[0].title",
+     "quote": "Number of Women With Clinical Cure"
+    }
+   },
+   "j5": {
+    "class_index": null,
+    "evidence": null
+   },
+   "j6": [
+    {
+     "analysis_index": 0,
+     "one_sided": false,
+     "evidence": null
+    }
+   ]
+  }
+ ],
+ "notes": ""
+}

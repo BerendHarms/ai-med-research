@@ -1,0 +1,25 @@
+{
+  "nct_id": "NCT00942305",
+  "agent": "A",
+  "model": "sonnet-subagent",
+  "j1": {"category": "UNCLEAR", "subtype": null, "evidence": null},
+  "outcomes": [
+    {
+      "outcome_index": 0,
+      "j2": {"experimental_group_ids": ["OG000", "OG002", "OG004", "OG006", "OG008"], "control_group_id": "OG001",
+             "evidence": [
+               {"path": "resultsSection.outcomeMeasuresModule.outcomeMeasures[0].groups[0].title", "quote": "Cohort 1 [INTERVENTION_1]"},
+               {"path": "resultsSection.outcomeMeasuresModule.outcomeMeasures[0].groups[2].title", "quote": "Cohort 2 [INTERVENTION_1]"},
+               {"path": "resultsSection.outcomeMeasuresModule.outcomeMeasures[0].groups[4].title", "quote": "Cohort 3 [INTERVENTION_1]"},
+               {"path": "resultsSection.outcomeMeasuresModule.outcomeMeasures[0].groups[6].title", "quote": "Cohort 4 [INTERVENTION_1]"},
+               {"path": "resultsSection.outcomeMeasuresModule.outcomeMeasures[0].groups[8].title", "quote": "Cohort 4a [INTERVENTION_1]"},
+               {"path": "resultsSection.outcomeMeasuresModule.outcomeMeasures[0].groups[1].title", "quote": "Cohort 1 Placebo"}
+             ]},
+      "j3": {"comparison_type": "SUPERIORITY", "evidence": {"path": "resultsSection.outcomeMeasuresModule.outcomeMeasures[0].groups[1].description", "quote": "Placebo administered once weekly (QW)"}},
+      "j4": {"better": "LOWER", "favorable_category_index": null, "evidence": {"path": "resultsSection.outcomeMeasuresModule.outcomeMeasures[0].description", "quote": "failure to prevent cytomegalovirus (CMV) infection"}},
+      "j5": {"class_index": null, "evidence": null},
+      "j6": []
+    }
+  ],
+  "notes": "Five placebo groups exist, one per cohort (OG001, OG003, OG005, OG007, OG009). The protocol allows one control, so I picked the Cohort 1 placebo (OG001). All five drug cohorts are experimental."
+}

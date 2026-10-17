@@ -1,0 +1,42 @@
+{
+  "nct_id": "NCT00520351",
+  "agent": "A",
+  "model": "sonnet-subagent",
+  "j1": {"category": "UNCLEAR", "subtype": null, "evidence": null},
+  "outcomes": [
+    {
+      "outcome_index": 0,
+      "j2": {"experimental_group_ids": ["OG000", "OG001"], "control_group_id": null,
+             "evidence": [
+               {"path": "resultsSection.outcomeMeasuresModule.outcomeMeasures[0].groups[0].description", "quote": "There was a washout period of 2-3 days"}
+             ]},
+      "j3": {"comparison_type": "NO_CONTROL", "evidence": {"path": "resultsSection.outcomeMeasuresModule.outcomeMeasures[0].groups[0].description", "quote": "There was a washout period of 2-3 days"}},
+      "j4": {"better": "LOWER", "favorable_category_index": null, "evidence": {"path": "resultsSection.outcomeMeasuresModule.outcomeMeasures[0].description", "quote": "standardized and computer generated logMAR chart"}},
+      "j5": {"class_index": null, "evidence": null},
+      "j6": []
+    },
+    {
+      "outcome_index": 1,
+      "j2": {"experimental_group_ids": ["OG000", "OG001"], "control_group_id": null,
+             "evidence": [
+               {"path": "resultsSection.outcomeMeasuresModule.outcomeMeasures[1].groups[0].description", "quote": "There was a washout period of 2-3 days"}
+             ]},
+      "j3": {"comparison_type": "NO_CONTROL", "evidence": {"path": "resultsSection.outcomeMeasuresModule.outcomeMeasures[1].groups[0].description", "quote": "There was a washout period of 2-3 days"}},
+      "j4": {"better": "LOWER", "favorable_category_index": null, "evidence": {"path": "resultsSection.outcomeMeasuresModule.outcomeMeasures[1].description", "quote": "standardized and computer generated logMAR chart"}},
+      "j5": {"class_index": null, "evidence": null},
+      "j6": []
+    },
+    {
+      "outcome_index": 2,
+      "j2": {"experimental_group_ids": ["OG000", "OG001"], "control_group_id": null,
+             "evidence": [
+               {"path": "resultsSection.outcomeMeasuresModule.outcomeMeasures[2].groups[0].description", "quote": "There was a washout period of 2-3 days"}
+             ]},
+      "j3": {"comparison_type": "NO_CONTROL", "evidence": {"path": "resultsSection.outcomeMeasuresModule.outcomeMeasures[2].groups[0].description", "quote": "There was a washout period of 2-3 days"}},
+      "j4": {"better": "HIGHER", "favorable_category_index": null, "evidence": {"path": "resultsSection.outcomeMeasuresModule.outcomeMeasures[2].description", "quote": "Pre-lens non-invasive tear breakup time"}},
+      "j5": {"class_index": null, "evidence": null},
+      "j6": []
+    }
+  ],
+  "notes": "Crossover of two lens solutions: both groups are sequences that get both products, with a washout. No group can be a control, so NO_CONTROL. Both arms are ACTIVE_COMPARATOR."
+}

@@ -1,0 +1,42 @@
+{
+  "nct_id": "NCT01568528",
+  "agent": "B",
+  "model": "sonnet-subagent",
+  "j1": {"category": "UNCLEAR", "subtype": null, "evidence": null},
+  "outcomes": [
+    {
+      "outcome_index": 0,
+      "j2": {"experimental_group_ids": ["OG001"], "control_group_id": "OG002",
+             "evidence": [
+               {"path": "resultsSection.outcomeMeasuresModule.outcomeMeasures[0].groups[1].description", "quote": "received a dose of three 4 IU puffs per nostril"},
+               {"path": "resultsSection.outcomeMeasuresModule.outcomeMeasures[0].groups[2].description", "quote": "Participants receiving the intranasal placebo intervention"}]},
+      "j3": {"comparison_type": "SUPERIORITY", "evidence": {"path": "resultsSection.outcomeMeasuresModule.outcomeMeasures[0].groups[2].description", "quote": "Participants receiving the intranasal placebo intervention"}},
+      "j4": {"better": "HIGHER", "favorable_category_index": null, "evidence": {"path": "resultsSection.outcomeMeasuresModule.outcomeMeasures[0].title", "quote": "Eye Tracking: Fixation Count"}},
+      "j5": {"class_index": null, "evidence": null},
+      "j6": []
+    },
+    {
+      "outcome_index": 1,
+      "j2": {"experimental_group_ids": ["OG001"], "control_group_id": "OG002",
+             "evidence": [
+               {"path": "resultsSection.outcomeMeasuresModule.outcomeMeasures[1].groups[1].description", "quote": "received a dose of three 4 IU puffs per nostril"},
+               {"path": "resultsSection.outcomeMeasuresModule.outcomeMeasures[1].groups[2].description", "quote": "Participants receiving the intranasal placebo intervention"}]},
+      "j3": {"comparison_type": "SUPERIORITY", "evidence": {"path": "resultsSection.outcomeMeasuresModule.outcomeMeasures[1].groups[2].description", "quote": "Participants receiving the intranasal placebo intervention"}},
+      "j4": {"better": "HIGHER", "favorable_category_index": null, "evidence": {"path": "resultsSection.outcomeMeasuresModule.outcomeMeasures[1].title", "quote": "Eye Tracking: Dwell Duration Time"}},
+      "j5": {"class_index": null, "evidence": null},
+      "j6": []
+    },
+    {
+      "outcome_index": 2,
+      "j2": {"experimental_group_ids": ["OG001"], "control_group_id": "OG002",
+             "evidence": [
+               {"path": "resultsSection.outcomeMeasuresModule.outcomeMeasures[2].groups[1].description", "quote": "received a dose of three 4 IU puffs per nostril"},
+               {"path": "resultsSection.outcomeMeasuresModule.outcomeMeasures[2].groups[2].description", "quote": "Participants receiving the intranasal placebo intervention"}]},
+      "j3": {"comparison_type": "SUPERIORITY", "evidence": {"path": "resultsSection.outcomeMeasuresModule.outcomeMeasures[2].groups[2].description", "quote": "Participants receiving the intranasal placebo intervention"}},
+      "j4": {"better": "HIGHER", "favorable_category_index": null, "evidence": {"path": "resultsSection.outcomeMeasuresModule.outcomeMeasures[2].description", "quote": "to assess socially reinforced learning"}},
+      "j5": {"class_index": null, "evidence": null},
+      "j6": []
+    }
+  ],
+  "notes": "OG000 Healthy Controls left out (different population, no drug or placebo). Outcomes 0 and 1 (face fixation count, dwell time): text gives no direction; I assumed more face attention = better. Classes are tasks, not time points."
+}

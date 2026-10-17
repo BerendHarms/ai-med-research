@@ -1,0 +1,33 @@
+#judge_outcomes	[0]
+protocolSection.identificationModule.briefTitle	"[INTERVENTION_1] for Pancreatitis"
+protocolSection.statusModule.overallStatus	"COMPLETED"
+protocolSection.conditionsModule.conditions	["Acute Pancreatitis", "Intestinal Bacteria Flora Disturbance", "Intestinal Dysfunction", "[INTERVENTION_1]"]
+protocolSection.designModule.phases	["PHASE2"]
+protocolSection.designModule.designInfo.allocation	"RANDOMIZED"
+protocolSection.designModule.designInfo.primaryPurpose	"TREATMENT"
+protocolSection.designModule.designInfo.maskingInfo.masking	"SINGLE"
+protocolSection.armsInterventionsModule.armGroups[0].label	"FMT group"
+protocolSection.armsInterventionsModule.armGroups[0].type	"EXPERIMENTAL"
+protocolSection.armsInterventionsModule.armGroups[0].description	"In the FMT group, participants received 200 mL fresh donor feces for twice (once every two days) via a nasoduodenal tube."
+protocolSection.armsInterventionsModule.armGroups[0].interventionNames	["Procedure: [INTERVENTION_1]"]
+protocolSection.armsInterventionsModule.armGroups[1].label	"Control group"
+protocolSection.armsInterventionsModule.armGroups[1].type	"PLACEBO_COMPARATOR"
+protocolSection.armsInterventionsModule.armGroups[1].description	"In the control group, participants received 200 mL [INTERVENTION_2] saline for twice (once every two days) via a nasoduodenal tube."
+protocolSection.armsInterventionsModule.armGroups[1].interventionNames	["Drug: [INTERVENTION_2] saline"]
+protocolSection.armsInterventionsModule.interventions[0].type	"PROCEDURE"
+protocolSection.armsInterventionsModule.interventions[0].name	"[INTERVENTION_1]"
+protocolSection.armsInterventionsModule.interventions[1].type	"DRUG"
+protocolSection.armsInterventionsModule.interventions[1].name	"[INTERVENTION_2] saline"
+resultsSection.outcomeMeasuresModule.outcomeMeasures[0].type	"PRIMARY"
+resultsSection.outcomeMeasuresModule.outcomeMeasures[0].title	"Number of Participants With Gastrointestinal Failure Score Equal 0"
+resultsSection.outcomeMeasuresModule.outcomeMeasures[0].description	"The recovery of gastrointestinal dysfunction was assessed by gastrointectinal failure score. Gastrointestinal failure score is a comprehensive score for assessing gastrointestinal function. Gastrointestinal dysfunction score gets o point meaning enteral nutrition\\> 50% of the required amount and no intra-abdominal hypertension. GIF score range from 0 to 4, and higher scores mean a worse outcome."
+resultsSection.outcomeMeasuresModule.outcomeMeasures[0].reportingStatus	"POSTED"
+resultsSection.outcomeMeasuresModule.outcomeMeasures[0].paramType	"COUNT_OF_PARTICIPANTS"
+resultsSection.outcomeMeasuresModule.outcomeMeasures[0].unitOfMeasure	"Participants"
+resultsSection.outcomeMeasuresModule.outcomeMeasures[0].timeFrame	"one week after intervention"
+resultsSection.outcomeMeasuresModule.outcomeMeasures[0].groups[0].id	"OG000"
+resultsSection.outcomeMeasuresModule.outcomeMeasures[0].groups[0].title	"FMT Group"
+resultsSection.outcomeMeasuresModule.outcomeMeasures[0].groups[0].description	"In the FMT group, participants received 200 mL fresh donor feces for twice (once every two days) via a nasoduodenal tube."
+resultsSection.outcomeMeasuresModule.outcomeMeasures[0].groups[1].id	"OG001"
+resultsSection.outcomeMeasuresModule.outcomeMeasures[0].groups[1].title	"Control Group"
+resultsSection.outcomeMeasuresModule.outcomeMeasures[0].groups[1].description	"In the control group, participants received 200 mL [INTERVENTION_2] saline for twice (once every two days) via a nasoduodenal tube."

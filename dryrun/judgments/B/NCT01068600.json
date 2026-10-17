@@ -1,0 +1,20 @@
+{
+  "nct_id": "NCT01068600",
+  "agent": "B",
+  "model": "sonnet-subagent",
+  "j1": {"category": "UNCLEAR", "subtype": null, "evidence": null},
+  "outcomes": [
+    {
+      "outcome_index": 0,
+      "j2": {"experimental_group_ids": ["OG000"], "control_group_id": "OG001",
+             "evidence": [
+               {"path": "resultsSection.outcomeMeasuresModule.outcomeMeasures[0].groups[0].description", "quote": "inhaled once daily in the morning via Concept1"},
+               {"path": "resultsSection.outcomeMeasuresModule.outcomeMeasures[0].groups[1].description", "quote": "Placebo to [INTERVENTION_1] inhaled once daily"}]},
+      "j3": {"comparison_type": "SUPERIORITY", "evidence": {"path": "protocolSection.identificationModule.briefTitle", "quote": "Versus Placebo Over 12 Weeks"}},
+      "j4": {"better": "HIGHER", "favorable_category_index": null, "evidence": {"path": "resultsSection.outcomeMeasuresModule.outcomeMeasures[0].title", "quote": "Trough Forced Expiratory Volume in 1 Second"}},
+      "j5": {"class_index": null, "evidence": null},
+      "j6": []
+    }
+  ],
+  "notes": ""
+}

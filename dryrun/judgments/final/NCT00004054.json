@@ -1,0 +1,58 @@
+{
+ "nct_id": "NCT00004054",
+ "agent": "A",
+ "model": "sonnet-subagent",
+ "j1": {
+  "category": "UNCLEAR",
+  "subtype": null,
+  "evidence": null
+ },
+ "outcomes": [
+  {
+   "outcome_index": 0,
+   "j2": {
+    "experimental_group_ids": [
+     "OG001"
+    ],
+    "control_group_id": "OG000",
+    "evidence": [
+     {
+      "path": "resultsSection.outcomeMeasuresModule.outcomeMeasures[0].groups[1].title",
+      "quote": "Hormones and RT Plus Chemotherapy"
+     },
+     {
+      "path": "resultsSection.outcomeMeasuresModule.outcomeMeasures[0].groups[0].title",
+      "quote": "Hormones and RT"
+     }
+    ]
+   },
+   "j3": {
+    "comparison_type": "SUPERIORITY",
+    "evidence": {
+     "path": "resultsSection.outcomeMeasuresModule.outcomeMeasures[0].analyses[0].groupDescription",
+     "quote": "test the hypothesis of overall survival (OS) efficacy"
+    }
+   },
+   "j4": {
+    "better": "HIGHER",
+    "favorable_category_index": null,
+    "evidence": {
+     "path": "resultsSection.outcomeMeasuresModule.outcomeMeasures[0].title",
+     "quote": "Overall Survival (5-year Rate Reported)"
+    }
+   },
+   "j5": {
+    "class_index": null,
+    "evidence": null
+   },
+   "j6": [
+    {
+     "analysis_index": 0,
+     "one_sided": false,
+     "evidence": null
+    }
+   ]
+  }
+ ],
+ "notes": "Add-on design: chemotherapy added to hormones plus RT. The groupDescription has a masked '#-sided significance level'; ciNumSides is TWO_SIDED, so judged not one-sided."
+}

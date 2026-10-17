@@ -1,0 +1,55 @@
+{
+ "nct_id": "NCT02082912",
+ "agent": "A",
+ "model": "sonnet-subagent",
+ "j1": {
+  "category": "UNCLEAR",
+  "subtype": null,
+  "evidence": null
+ },
+ "outcomes": [
+  {
+   "outcome_index": 0,
+   "j2": {
+    "experimental_group_ids": [
+     "OG000"
+    ],
+    "control_group_id": "OG001",
+    "evidence": [
+     {
+      "path": "resultsSection.outcomeMeasuresModule.outcomeMeasures[0].groups[0].description",
+      "quote": "Participants taking [INTERVENTION_1] and using the"
+     },
+     {
+      "path": "resultsSection.outcomeMeasuresModule.outcomeMeasures[0].groups[1].description",
+      "quote": "Participants taking a placebo pill and using the"
+     }
+    ]
+   },
+   "j3": {
+    "comparison_type": "SUPERIORITY",
+    "evidence": {
+     "path": "resultsSection.outcomeMeasuresModule.outcomeMeasures[0].groups[1].description",
+     "quote": "Participants taking a placebo pill"
+    }
+   },
+   "j4": {
+    "better": "HIGHER",
+    "favorable_category_index": null,
+    "evidence": {
+     "path": "resultsSection.outcomeMeasuresModule.outcomeMeasures[0].description",
+     "quote": "An increase in values means that grip strength is improving"
+    }
+   },
+   "j5": {
+    "class_index": 1,
+    "evidence": {
+     "path": "resultsSection.outcomeMeasuresModule.outcomeMeasures[0].classes[1].title",
+     "quote": "Day 30"
+    }
+   },
+   "j6": []
+  }
+ ],
+ "notes": ""
+}

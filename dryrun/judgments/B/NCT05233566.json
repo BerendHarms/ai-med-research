@@ -1,0 +1,45 @@
+{
+  "nct_id": "NCT05233566",
+  "agent": "B",
+  "model": "sonnet-subagent",
+  "j1": {"category": "UNCLEAR", "subtype": null, "evidence": null},
+  "outcomes": [
+    {
+      "outcome_index": 0,
+      "j2": {"experimental_group_ids": [], "control_group_id": null,
+             "evidence": [
+               {"path": "resultsSection.outcomeMeasuresModule.outcomeMeasures[0].groups[0].title", "quote": "Protocol Version 1"},
+               {"path": "resultsSection.outcomeMeasuresModule.outcomeMeasures[0].populationDescription", "quote": "it is not possible to report results for this outcome separately"}
+             ]},
+      "j3": {"comparison_type": "NO_CONTROL", "evidence": {"path": "resultsSection.outcomeMeasuresModule.outcomeMeasures[0].populationDescription", "quote": "it is not possible to report results for this outcome separately"}},
+      "j4": {"better": "HIGHER", "favorable_category_index": null, "evidence": {"path": "resultsSection.outcomeMeasuresModule.outcomeMeasures[0].title", "quote": "Fraction of Approached Patients Who Enroll and Are Randomized"}},
+      "j5": {"class_index": null, "evidence": null},
+      "j6": []
+    },
+    {
+      "outcome_index": 1,
+      "j2": {"experimental_group_ids": ["OG000"], "control_group_id": "OG001",
+             "evidence": [
+               {"path": "resultsSection.outcomeMeasuresModule.outcomeMeasures[1].groups[0].title", "quote": "[INTERVENTION_1] Arm"},
+               {"path": "resultsSection.outcomeMeasuresModule.outcomeMeasures[1].groups[1].description", "quote": "IV fluid acting as a placebo"}
+             ]},
+      "j3": {"comparison_type": "SUPERIORITY", "evidence": null},
+      "j4": {"better": "HIGHER", "favorable_category_index": null, "evidence": {"path": "resultsSection.outcomeMeasuresModule.outcomeMeasures[1].title", "quote": "Fraction of Randomized Patients Who Complete the Study Infusion"}},
+      "j5": {"class_index": null, "evidence": null},
+      "j6": []
+    },
+    {
+      "outcome_index": 2,
+      "j2": {"experimental_group_ids": ["OG000"], "control_group_id": "OG001",
+             "evidence": [
+               {"path": "resultsSection.outcomeMeasuresModule.outcomeMeasures[2].groups[0].title", "quote": "[INTERVENTION_1] Arm"},
+               {"path": "resultsSection.outcomeMeasuresModule.outcomeMeasures[2].groups[1].description", "quote": "IV fluid acting as a placebo"}
+             ]},
+      "j3": {"comparison_type": "SUPERIORITY", "evidence": null},
+      "j4": {"better": "HIGHER", "favorable_category_index": null, "evidence": {"path": "resultsSection.outcomeMeasuresModule.outcomeMeasures[2].title", "quote": "Fraction of Randomized Patients With Depression Rating Scale Scores"}},
+      "j5": {"class_index": null, "evidence": null},
+      "j6": []
+    }
+  ],
+  "notes": "No whyStopped (COMPLETED): J1 UNCLEAR. All three outcomes are feasibility fractions; HIGHER is by convention (real doubt). Outcome 0 groups are protocol versions, not arms, so no experimental or control group."
+}

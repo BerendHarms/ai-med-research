@@ -1,0 +1,63 @@
+{
+ "nct_id": "NCT00942305",
+ "agent": "A",
+ "model": "sonnet-subagent",
+ "j1": {
+  "category": "UNCLEAR",
+  "subtype": null,
+  "evidence": null
+ },
+ "outcomes": [
+  {
+   "outcome_index": 0,
+   "j2": {
+    "experimental_group_ids": [
+     "OG000",
+     "OG002",
+     "OG004",
+     "OG006",
+     "OG008"
+    ],
+    "control_group_id": "OG001",
+    "pooled_control_group_ids": [
+     "OG003",
+     "OG005",
+     "OG007",
+     "OG009"
+    ],
+    "evidence": [
+     {
+      "path": "resultsSection.outcomeMeasuresModule.outcomeMeasures[0].groups[0].title",
+      "quote": "Cohort 1 [INTERVENTION_1]"
+     },
+     {
+      "path": "resultsSection.outcomeMeasuresModule.outcomeMeasures[0].groups[1].description",
+      "quote": "Placebo administered once weekly (QW)"
+     },
+     {
+      "path": "resultsSection.outcomeMeasuresModule.outcomeMeasures[0].groups[7].description",
+      "quote": "Placebo administered twice weekly (BIW)"
+     }
+    ]
+   },
+   "j3": {
+    "comparison_type": "SUPERIORITY",
+    "evidence": null
+   },
+   "j4": {
+    "better": "LOWER",
+    "favorable_category_index": null,
+    "evidence": {
+     "path": "resultsSection.outcomeMeasuresModule.outcomeMeasures[0].description",
+     "quote": "failure to prevent cytomegalovirus (CMV) infection"
+    }
+   },
+   "j5": {
+    "class_index": null,
+    "evidence": null
+   },
+   "j6": []
+  }
+ ],
+ "notes": ""
+}
