@@ -1,0 +1,31 @@
+nct_id,keyword_stratum,frame_size,phases,allocation,sponsor_class,n_registry_arms,why_stopped
+NCT02927366,BUSINESS_FUNDING,725,PHASE2,RANDOMIZED,INDUSTRY,2,Study was terminated early for strategic reasons. Only Part I of the study was completed.
+NCT00545298,BUSINESS_FUNDING,725,PHASE2,RANDOMIZED,INDUSTRY,3,Strategic direction of the sponsor changed
+NCT03978637,BUSINESS_FUNDING,725,PHASE1|PHASE2,RANDOMIZED,INDUSTRY,4,Business Decision
+NCT02110069,BUSINESS_FUNDING,725,PHASE2,RANDOMIZED,OTHER,2,"This study was challenged by the incidence of KHE with KMP as this continued to be extremely rare, and very sporadic. In July of 2019 grant renewal funding ended."
+NCT05537766,BUSINESS_FUNDING,725,PHASE2,NON_RANDOMIZED,INDUSTRY,4,Sponsor decision to terminate study.
+NCT01532908,BUSINESS_FUNDING,725,PHASE2,NON_RANDOMIZED,OTHER,2,The study was terminated due to funding constraints
+NCT04269993,BUSINESS_FUNDING,725,PHASE2,RANDOMIZED,OTHER,2,Termination of study funding
+NCT04564339,BUSINESS_FUNDING,725,PHASE2,RANDOMIZED,INDUSTRY,4,Sponsor Decision.
+NCT04594694,BUSINESS_FUNDING,725,PHASE2,RANDOMIZED,INDUSTRY,5,Intercept made a business decision to terminate the study based on FDA's request for voluntary withdrawal of Ocaliva and the issuance of clinical hold on studies under US IND involving OCA.
+NCT04553406,BUSINESS_FUNDING,725,PHASE2,RANDOMIZED,INDUSTRY,4,Business decision pending resolution of clinical hold with FDA
+NCT04778410,BUSINESS_FUNDING,725,PHASE2,NON_RANDOMIZED,INDUSTRY,3,Sponsor decision to terminate the study.
+NCT04767698,BUSINESS_FUNDING,725,PHASE2,RANDOMIZED,OTHER,2,The funding source decided to stop funding the study.
+NCT03311334,BUSINESS_FUNDING,725,PHASE1|PHASE2,NON_RANDOMIZED,INDUSTRY,2,Sponsor's decision to terminate development of the program.
+NCT04945733,BUSINESS_FUNDING,725,PHASE2,NON_RANDOMIZED,INDUSTRY,2,Due to reconsideration of development strategy
+NCT02023905,BUSINESS_FUNDING,725,PHASE2,NON_RANDOMIZED,OTHER,3,Sponsor decision
+NCT04212221,BUSINESS_FUNDING,725,PHASE1|PHASE2,NON_RANDOMIZED,INDUSTRY,2,Due to the rapid shifting of liver cancer disease landscape and the company's adjustment of development strategy.
+NCT04484428,BUSINESS_FUNDING,725,PHASE2,RANDOMIZED,INDUSTRY,2,Internal business decision
+NCT03705962,BUSINESS_FUNDING,725,PHASE3,RANDOMIZED,OTHER,2,Unable to continue study due to funding and personnel restraints
+NCT04748783,BUSINESS_FUNDING,725,PHASE2,RANDOMIZED,OTHER,5,Funding withdrawn
+NCT04815083,BUSINESS_FUNDING,725,PHASE3,RANDOMIZED,INDUSTRY,2,Study terminated due to closure of Sponsor business
+NCT00634010,ENROLLMENT,1102,PHASE3,RANDOMIZED,OTHER,2,Slow Accrual
+NCT01310855,ENROLLMENT,1102,PHASE2,RANDOMIZED,OTHER,2,closed to recruitment early due to AstraZeneca not developing cediranib further
+NCT01368211,ENROLLMENT,1102,PHASE2|PHASE3,RANDOMIZED,INDUSTRY,2,"Part 1 completed, part 2 not done due to slow enrollment"
+NCT01200602,ENROLLMENT,1102,PHASE2,RANDOMIZED,OTHER,2,The study closed due to slow accrual.
+NCT01946880,ENROLLMENT,1102,PHASE2,RANDOMIZED,NIH,2,Slow enrollment.
+NCT02605863,ENROLLMENT,1102,PHASE2,NON_RANDOMIZED,OTHER,2,"Low enrollment, sponsor withdrew support for study"
+NCT04150562,ENROLLMENT,1102,PHASE2,NON_RANDOMIZED,NIH,2,This study was terminated early due to manufacturer withdrawal of support (study medication) due to lack of enrollment.
+NCT00977379,ENROLLMENT,1102,PHASE2,RANDOMIZED,INDUSTRY,2,Due to an insufficient number of participants enrolled.
+NCT00072280,ENROLLMENT,1102,PHASE2,NON_RANDOMIZED,NETWORK,2,Due to poor accrual
+NCT02730793,ENROLLMENT,1102,PHASE2,RANDOMIZED,OTHER,2,terminated due to an inability to recruit study subjects

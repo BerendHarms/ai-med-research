@@ -1,0 +1,32 @@
+{
+  "snapshot_date": "2026-10-17",
+  "api": "https://clinicaltrials.gov/api/v2/studies",
+  "query_term": "AREA[HasResults]true AND AREA[Phase](PHASE2 OR PHASE3)",
+  "overall_status": "TERMINATED",
+  "fields": [
+    "NCTId",
+    "BriefTitle",
+    "OverallStatus",
+    "WhyStopped",
+    "Phase",
+    "StudyType",
+    "LeadSponsorName",
+    "LeadSponsorClass",
+    "Condition",
+    "InterventionType",
+    "InterventionName",
+    "DesignAllocation",
+    "DesignPrimaryPurpose",
+    "ArmGroupType",
+    "EnrollmentCount",
+    "EnrollmentType",
+    "StartDate",
+    "PrimaryCompletionDate",
+    "CompletionDate",
+    "ResultsFirstPostDate",
+    "LastUpdatePostDate"
+  ],
+  "count": 7109,
+  "file": "population-2026-10-17.jsonl",
+  "sha256": "1779dc1d080b54ce22d95e981679b223735ead6856ce19d85703f4a02becb502"
+}
