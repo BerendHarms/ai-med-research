@@ -269,6 +269,8 @@ analysis.
 
 | 2026-11-03 | v1.4 (s) Sampled trials whose extract lists no outcome to judge (`#judge_outcomes` = [], because no primary outcome has data a test could use) are not sent to the agents: the script screen already fixes their result (NOT_ASSESSABLE with its data reason), and their J1 comes from the string classifier. They are evaluated by `rule.py` with an empty judgment. Logged after the extract step and before any trial judgment. | Agents would judge only J1 for these trials, which is not used; the result cannot change. Saves about 40% of the trial-judgment cost. |
 
+| 2026-11-03 | v1.4 (t) **Sample extended to all eligible trials.** The main-run cost per trial is far below the pilot estimate ($0.173) used in (q): 40% of trials need no agent (s), and batches are larger (spend after 49 of 54 trial batches: $75, J1 included). Section 11 uses all eligible trials when the budget allows, so the sample is extended to the whole primary group (857 trials with final J1 = BUSINESS_FUNDING) and the whole comparator sample of 857 (seed 20261019, as in q). **Main analysis:** the full sample, if all its judgments are complete before the credits expire; otherwise the n = 444 subsample from (q). **New sensitivity analysis S9:** the n = 444 per group subsample (seed 20261020), reported either way. Budget B = $190 is unchanged. | Decided and committed before any trial result was computed: no rule output exists yet for any main-run trial. Larger samples raise power for H2 and the number of shortlist candidates. |
+
 None of these changes was informed by results of an in-population trial. All were made during or
 right after the phase 1a dry runs (including the J7-only run) on 40 COMPLETED trials outside the
 population, before the pilot.
