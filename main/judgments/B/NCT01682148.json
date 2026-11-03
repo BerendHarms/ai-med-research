@@ -1,0 +1,32 @@
+{
+  "nct_id": "NCT01682148",
+  "schema_version": "1.3",
+  "agent": "B",
+  "model": "claude-opus-5-5",
+  "j1": {"category": "ENROLLMENT", "subtype": null, "evidence": {"path": "protocolSection.statusModule.whyStopped", "quote": "terminated early due to slow recruitment"}},
+  "outcomes": [
+    {
+      "outcome_index": 0,
+      "j2": {"experimental_group_ids": ["OG000"], "control_group_id": "OG001", "pooled_control_group_ids": [],
+             "evidence": [
+               {"path": "resultsSection.outcomeMeasuresModule.outcomeMeasures[0].groups[0].title", "quote": "NMJ Targeted (ITT Population)"},
+               {"path": "resultsSection.outcomeMeasuresModule.outcomeMeasures[0].groups[1].title", "quote": "Current Clinical Practice (ITT Population)"}
+             ]},
+      "j3": {"comparison_type": "NON_INFERIORITY", "evidence": {"path": "resultsSection.outcomeMeasuresModule.outcomeMeasures[0].analyses[0].nonInferiorityComment", "quote": "a clinically relevant delta (Δ) of ##%"}},
+      "j4": {"better": "HIGHER", "favorable_category_index": null, "evidence": {"path": "resultsSection.outcomeMeasuresModule.outcomeMeasures[0].description", "quote": "Subjects meeting the defined decrease at Week 4 were considered as responders"}},
+      "j5": {"class_index": null, "evidence": null},
+      "j6": [
+        {"analysis_index": 0, "one_sided": true, "evidence": {"path": "resultsSection.outcomeMeasuresModule.outcomeMeasures[0].analyses[0].nonInferiorityComment", "quote": "α=#.#% (one sided) and power=##%"}},
+        {"analysis_index": 1, "one_sided": true, "evidence": {"path": "resultsSection.outcomeMeasuresModule.outcomeMeasures[0].analyses[1].nonInferiorityComment", "quote": "α=#.#% (one sided) and power=##%"}},
+        {"analysis_index": 2, "one_sided": true, "evidence": {"path": "resultsSection.outcomeMeasuresModule.outcomeMeasures[0].analyses[2].nonInferiorityComment", "quote": "α=#.#% (one sided) and power=##%"}},
+        {"analysis_index": 3, "one_sided": true, "evidence": {"path": "resultsSection.outcomeMeasuresModule.outcomeMeasures[0].analyses[3].nonInferiorityComment", "quote": "α=#.#% (one sided) and power=##%"}},
+        {"analysis_index": 4, "one_sided": true, "evidence": {"path": "resultsSection.outcomeMeasuresModule.outcomeMeasures[0].analyses[4].nonInferiorityComment", "quote": "α=#.#% (one sided) and power=##%"}},
+        {"analysis_index": 5, "one_sided": true, "evidence": {"path": "resultsSection.outcomeMeasuresModule.outcomeMeasures[0].analyses[5].nonInferiorityComment", "quote": "α=#.#% (one sided) and power=##%"}},
+        {"analysis_index": 6, "one_sided": true, "evidence": {"path": "resultsSection.outcomeMeasuresModule.outcomeMeasures[0].analyses[6].nonInferiorityComment", "quote": "α=#.#% (one sided) and power=##%"}},
+        {"analysis_index": 7, "one_sided": true, "evidence": {"path": "resultsSection.outcomeMeasuresModule.outcomeMeasures[0].analyses[7].nonInferiorityComment", "quote": "α=#.#% (one sided) and power=##%"}}
+      ],
+      "j7": {"outcome_type": "EFFICACY", "evidence": {"path": "resultsSection.outcomeMeasuresModule.outcomeMeasures[0].title", "quote": "Elbow Flexors Muscle Tone as Measured by the Modified Ashworth Scale"}}
+    }
+  ],
+  "notes": "Both arms get the drug; 'Current Clinical Practice' is the control. PP groups OG002/OG003 left out as a different population. J6 true because the NI test alpha is stated one-sided, though the CIs are two-sided."
+}

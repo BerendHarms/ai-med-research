@@ -1,0 +1,16 @@
+#judge_outcomes	[]
+protocolSection.identificationModule.briefTitle	"[INTERVENTION_1] as a Prophylaxis Against Brain Recurrence in Participants With Metastatic Breast Cancer (P05225 AM2)"
+protocolSection.statusModule.overallStatus	"TERMINATED"
+protocolSection.statusModule.whyStopped	"Terminated due to poor accrual"
+protocolSection.conditionsModule.conditions	["Breast Neoplasm", "Brain Neoplasm", "Second Neoplasm"]
+protocolSection.designModule.phases	["PHASE2"]
+protocolSection.designModule.designInfo.allocation	"RANDOMIZED"
+protocolSection.designModule.designInfo.primaryPurpose	"PREVENTION"
+protocolSection.designModule.designInfo.maskingInfo.masking	"NONE"
+protocolSection.armsInterventionsModule.armGroups[0].label	"[INTERVENTION_1]"
+protocolSection.armsInterventionsModule.armGroups[0].type	"EXPERIMENTAL"
+protocolSection.armsInterventionsModule.armGroups[0].interventionNames	["Drug: [INTERVENTION_1]"]
+protocolSection.armsInterventionsModule.armGroups[1].label	"Observational"
+protocolSection.armsInterventionsModule.armGroups[1].type	"NO_INTERVENTION"
+protocolSection.armsInterventionsModule.interventions[0].type	"DRUG"
+protocolSection.armsInterventionsModule.interventions[0].name	"[INTERVENTION_1]"

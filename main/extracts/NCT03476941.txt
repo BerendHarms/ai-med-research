@@ -1,0 +1,23 @@
+#judge_outcomes	[]
+protocolSection.identificationModule.briefTitle	"Antibiotic Irrigations for Intra-Abdominal Drains"
+protocolSection.statusModule.overallStatus	"TERMINATED"
+protocolSection.statusModule.whyStopped	"Low enrollment rate"
+protocolSection.conditionsModule.conditions	["Abdominal Abscess"]
+protocolSection.designModule.phases	["PHASE2"]
+protocolSection.designModule.designInfo.allocation	"RANDOMIZED"
+protocolSection.designModule.designInfo.primaryPurpose	"TREATMENT"
+protocolSection.designModule.designInfo.maskingInfo.masking	"SINGLE"
+protocolSection.armsInterventionsModule.armGroups[0].label	"Antibiotic Irrigation"
+protocolSection.armsInterventionsModule.armGroups[0].type	"EXPERIMENTAL"
+protocolSection.armsInterventionsModule.armGroups[0].description	"The drain will be irrigated twice/day with the above antibiotic solution for 7 days maximum"
+protocolSection.armsInterventionsModule.armGroups[0].interventionNames	["Drug: [INTERVENTION_1]", "Drug: [INTERVENTION_2]"]
+protocolSection.armsInterventionsModule.armGroups[1].label	"Normal Saline Irrigation"
+protocolSection.armsInterventionsModule.armGroups[1].type	"PLACEBO_COMPARATOR"
+protocolSection.armsInterventionsModule.armGroups[1].description	"The drain will be irrigated twice/day with normal saline"
+protocolSection.armsInterventionsModule.armGroups[1].interventionNames	["Other: Placebo"]
+protocolSection.armsInterventionsModule.interventions[0].type	"DRUG"
+protocolSection.armsInterventionsModule.interventions[0].name	"[INTERVENTION_1]"
+protocolSection.armsInterventionsModule.interventions[1].type	"DRUG"
+protocolSection.armsInterventionsModule.interventions[1].name	"[INTERVENTION_2]"
+protocolSection.armsInterventionsModule.interventions[2].type	"OTHER"
+protocolSection.armsInterventionsModule.interventions[2].name	"Placebo"

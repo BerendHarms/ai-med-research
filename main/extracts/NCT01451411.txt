@@ -1,0 +1,32 @@
+#judge_outcomes	[0]
+protocolSection.identificationModule.briefTitle	"A Study to Assess the Efficacy, Safety and Pharmacokinetics of Intravenous [INTERVENTION_1] ([INTERVENTION_1]) in Pediatric Subjects With Euvolemic or Hypervolemic Hyponatremia"
+protocolSection.statusModule.overallStatus	"TERMINATED"
+protocolSection.statusModule.whyStopped	"Enrollment goals were not met."
+protocolSection.conditionsModule.conditions	["Hyponatremia"]
+protocolSection.designModule.phases	["PHASE3"]
+protocolSection.designModule.designInfo.allocation	"RANDOMIZED"
+protocolSection.designModule.designInfo.primaryPurpose	"TREATMENT"
+protocolSection.designModule.designInfo.maskingInfo.masking	"QUADRUPLE"
+protocolSection.armsInterventionsModule.armGroups[0].label	"[INTERVENTION_1]"
+protocolSection.armsInterventionsModule.armGroups[0].type	"EXPERIMENTAL"
+protocolSection.armsInterventionsModule.armGroups[0].interventionNames	["Drug: [INTERVENTION_1]"]
+protocolSection.armsInterventionsModule.armGroups[1].label	"Placebo"
+protocolSection.armsInterventionsModule.armGroups[1].type	"PLACEBO_COMPARATOR"
+protocolSection.armsInterventionsModule.armGroups[1].interventionNames	["Drug: Placebo"]
+protocolSection.armsInterventionsModule.interventions[0].type	"DRUG"
+protocolSection.armsInterventionsModule.interventions[0].name	"[INTERVENTION_1]"
+protocolSection.armsInterventionsModule.interventions[1].type	"DRUG"
+protocolSection.armsInterventionsModule.interventions[1].name	"Placebo"
+resultsSection.outcomeMeasuresModule.outcomeMeasures[0].type	"PRIMARY"
+resultsSection.outcomeMeasuresModule.outcomeMeasures[0].title	"Mean Change From Baseline to the End of the 48-hour Treatment Period in Serum Sodium"
+resultsSection.outcomeMeasuresModule.outcomeMeasures[0].reportingStatus	"POSTED"
+resultsSection.outcomeMeasuresModule.outcomeMeasures[0].paramType	"MEAN"
+resultsSection.outcomeMeasuresModule.outcomeMeasures[0].dispersionType	"Standard Deviation"
+resultsSection.outcomeMeasuresModule.outcomeMeasures[0].unitOfMeasure	"mEq/L"
+resultsSection.outcomeMeasuresModule.outcomeMeasures[0].timeFrame	"baseline and 48 hours"
+resultsSection.outcomeMeasuresModule.outcomeMeasures[0].groups[0].id	"OG000"
+resultsSection.outcomeMeasuresModule.outcomeMeasures[0].groups[0].title	"[INTERVENTION_1]"
+resultsSection.outcomeMeasuresModule.outcomeMeasures[0].groups[0].description	"[INTERVENTION_1]: Intravenous"
+resultsSection.outcomeMeasuresModule.outcomeMeasures[0].groups[1].id	"OG001"
+resultsSection.outcomeMeasuresModule.outcomeMeasures[0].groups[1].title	"Placebo"
+resultsSection.outcomeMeasuresModule.outcomeMeasures[0].groups[1].description	"Placebo: Intravenous"

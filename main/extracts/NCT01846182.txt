@@ -1,0 +1,27 @@
+#judge_outcomes	[]
+protocolSection.identificationModule.briefTitle	"Research Examining Gulf War Illness in Our Nations Service Members"
+protocolSection.statusModule.overallStatus	"TERMINATED"
+protocolSection.statusModule.whyStopped	"Terminated by Funder"
+protocolSection.conditionsModule.conditions	["Gulf War Illness"]
+protocolSection.designModule.phases	["PHASE2"]
+protocolSection.designModule.designInfo.allocation	"RANDOMIZED"
+protocolSection.designModule.designInfo.primaryPurpose	"TREATMENT"
+protocolSection.designModule.designInfo.maskingInfo.masking	"QUADRUPLE"
+protocolSection.armsInterventionsModule.armGroups[0].label	"Group 1"
+protocolSection.armsInterventionsModule.armGroups[0].type	"ACTIVE_COMPARATOR"
+protocolSection.armsInterventionsModule.armGroups[0].description	"60 mg of [INTERVENTION_1] in the AM for 20 weeks and placebo in PM"
+protocolSection.armsInterventionsModule.armGroups[0].interventionNames	["Drug: [INTERVENTION_1]", "Drug: Placebo"]
+protocolSection.armsInterventionsModule.armGroups[1].label	"Group 2"
+protocolSection.armsInterventionsModule.armGroups[1].type	"ACTIVE_COMPARATOR"
+protocolSection.armsInterventionsModule.armGroups[1].description	"300 mg of [INTERVENTION_2] in the PM for 20 weeks and placebo in AM"
+protocolSection.armsInterventionsModule.armGroups[1].interventionNames	["Drug: [INTERVENTION_2]", "Drug: Placebo"]
+protocolSection.armsInterventionsModule.armGroups[2].label	"Group 3"
+protocolSection.armsInterventionsModule.armGroups[2].type	"PLACEBO_COMPARATOR"
+protocolSection.armsInterventionsModule.armGroups[2].description	"placebo in the AM \\& PM for 20 weeks"
+protocolSection.armsInterventionsModule.armGroups[2].interventionNames	["Drug: Placebo"]
+protocolSection.armsInterventionsModule.interventions[0].type	"DRUG"
+protocolSection.armsInterventionsModule.interventions[0].name	"[INTERVENTION_1]"
+protocolSection.armsInterventionsModule.interventions[1].type	"DRUG"
+protocolSection.armsInterventionsModule.interventions[1].name	"[INTERVENTION_2]"
+protocolSection.armsInterventionsModule.interventions[2].type	"DRUG"
+protocolSection.armsInterventionsModule.interventions[2].name	"Placebo"

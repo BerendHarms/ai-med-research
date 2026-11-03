@@ -1,0 +1,31 @@
+#judge_outcomes	[]
+protocolSection.identificationModule.briefTitle	"Effect of [INTERVENTION_1] ([INTERVENTION_1]) With [INTERVENTION_4] in Patients With Active Rheumatoid Arthritis Who Failed TNF-α Blockers"
+protocolSection.statusModule.overallStatus	"TERMINATED"
+protocolSection.statusModule.whyStopped	"Due to delay in the study and the impact on the development timelines, not due to any identified safety concerns"
+protocolSection.conditionsModule.conditions	["Rheumatoid Arthritis"]
+protocolSection.designModule.phases	["PHASE2"]
+protocolSection.designModule.designInfo.allocation	"RANDOMIZED"
+protocolSection.designModule.designInfo.primaryPurpose	"TREATMENT"
+protocolSection.designModule.designInfo.maskingInfo.masking	"TRIPLE"
+protocolSection.armsInterventionsModule.armGroups[0].label	"Placebo"
+protocolSection.armsInterventionsModule.armGroups[0].type	"PLACEBO_COMPARATOR"
+protocolSection.armsInterventionsModule.armGroups[0].description	"Placebo 2 mL to match [INTERVENTION_1] once a week (qw) and 0.5 mL to match [INTERVENTION_3] every 4 weeks (q4w) on top of MTX (15-25 mg) qw for 12 weeks."
+protocolSection.armsInterventionsModule.armGroups[0].interventionNames	["Drug: Placebo", "Drug: [INTERVENTION_4]", "Drug: [INTERVENTION_5]"]
+protocolSection.armsInterventionsModule.armGroups[1].label	"[INTERVENTION_3] 50 mg"
+protocolSection.armsInterventionsModule.armGroups[1].type	"ACTIVE_COMPARATOR"
+protocolSection.armsInterventionsModule.armGroups[1].description	"[INTERVENTION_3] 50 mg q4w and placebo (matched to [INTERVENTION_1]) qw on top of MTX (15-25 mg) qw for 12 weeks."
+protocolSection.armsInterventionsModule.armGroups[1].interventionNames	["Drug: Placebo", "Drug: [INTERVENTION_3]", "Drug: [INTERVENTION_4]", "Drug: [INTERVENTION_5]"]
+protocolSection.armsInterventionsModule.armGroups[2].label	"[INTERVENTION_1] 150 mg"
+protocolSection.armsInterventionsModule.armGroups[2].type	"EXPERIMENTAL"
+protocolSection.armsInterventionsModule.armGroups[2].description	"[INTERVENTION_1] 150 mg qw and placebo (matched to [INTERVENTION_3]) q4w on top of MTX (15-25 mg) qw for 12 weeks."
+protocolSection.armsInterventionsModule.armGroups[2].interventionNames	["Drug: [INTERVENTION_1]", "Drug: Placebo", "Drug: [INTERVENTION_4]", "Drug: [INTERVENTION_5]"]
+protocolSection.armsInterventionsModule.interventions[0].type	"DRUG"
+protocolSection.armsInterventionsModule.interventions[0].name	"[INTERVENTION_1]"
+protocolSection.armsInterventionsModule.interventions[1].type	"DRUG"
+protocolSection.armsInterventionsModule.interventions[1].name	"Placebo"
+protocolSection.armsInterventionsModule.interventions[2].type	"DRUG"
+protocolSection.armsInterventionsModule.interventions[2].name	"[INTERVENTION_3]"
+protocolSection.armsInterventionsModule.interventions[3].type	"DRUG"
+protocolSection.armsInterventionsModule.interventions[3].name	"[INTERVENTION_4]"
+protocolSection.armsInterventionsModule.interventions[4].type	"DRUG"
+protocolSection.armsInterventionsModule.interventions[4].name	"[INTERVENTION_5]"

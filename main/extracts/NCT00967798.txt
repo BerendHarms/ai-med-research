@@ -1,0 +1,32 @@
+#judge_outcomes	[0]
+protocolSection.identificationModule.briefTitle	"Prevention of Cystic Fibrosis Diabetes"
+protocolSection.statusModule.overallStatus	"TERMINATED"
+protocolSection.statusModule.whyStopped	"Could not achieve target enrollment"
+protocolSection.conditionsModule.conditions	["Cystic Fibrosis", "Prediabetes"]
+protocolSection.designModule.phases	["PHASE3"]
+protocolSection.designModule.designInfo.allocation	"RANDOMIZED"
+protocolSection.designModule.designInfo.primaryPurpose	"PREVENTION"
+protocolSection.designModule.designInfo.maskingInfo.masking	"TRIPLE"
+protocolSection.armsInterventionsModule.armGroups[0].label	"[INTERVENTION_1]"
+protocolSection.armsInterventionsModule.armGroups[0].type	"EXPERIMENTAL"
+protocolSection.armsInterventionsModule.armGroups[0].description	"CF patients receiving [INTERVENTION_1].\n\nIntervention: Dose is 100 mg taken orally once a day in the morning with breakfast. Duration is one year or until converted to CF diabetes, whichever comes sooner."
+protocolSection.armsInterventionsModule.armGroups[0].interventionNames	["Drug: [INTERVENTION_1]"]
+protocolSection.armsInterventionsModule.armGroups[1].label	"Sugar pill"
+protocolSection.armsInterventionsModule.armGroups[1].type	"PLACEBO_COMPARATOR"
+protocolSection.armsInterventionsModule.armGroups[1].description	"CF patients receiving placebo.\n\nIntervention: Placebo is taken orally once a day in the morning with breakfast. Duration is one year or until converted to CF diabetes, whichever comes sooner."
+protocolSection.armsInterventionsModule.armGroups[1].interventionNames	["Drug: [INTERVENTION_1]"]
+protocolSection.armsInterventionsModule.interventions[0].type	"DRUG"
+protocolSection.armsInterventionsModule.interventions[0].name	"[INTERVENTION_1]"
+resultsSection.outcomeMeasuresModule.outcomeMeasures[0].type	"PRIMARY"
+resultsSection.outcomeMeasuresModule.outcomeMeasures[0].title	"Number of Participants With Conversion to Cystic Fibrosis Related Diabetes"
+resultsSection.outcomeMeasuresModule.outcomeMeasures[0].description	"The number of participants with conversion to cystic fibrosis related diabetes was determined."
+resultsSection.outcomeMeasuresModule.outcomeMeasures[0].reportingStatus	"POSTED"
+resultsSection.outcomeMeasuresModule.outcomeMeasures[0].paramType	"COUNT_OF_PARTICIPANTS"
+resultsSection.outcomeMeasuresModule.outcomeMeasures[0].unitOfMeasure	"Participants"
+resultsSection.outcomeMeasuresModule.outcomeMeasures[0].timeFrame	"Month 15"
+resultsSection.outcomeMeasuresModule.outcomeMeasures[0].groups[0].id	"OG000"
+resultsSection.outcomeMeasuresModule.outcomeMeasures[0].groups[0].title	"[INTERVENTION_1]"
+resultsSection.outcomeMeasuresModule.outcomeMeasures[0].groups[0].description	"Participants randomized to receive [INTERVENTION_1]"
+resultsSection.outcomeMeasuresModule.outcomeMeasures[0].groups[1].id	"OG001"
+resultsSection.outcomeMeasuresModule.outcomeMeasures[0].groups[1].title	"Placebo"
+resultsSection.outcomeMeasuresModule.outcomeMeasures[0].groups[1].description	"Participants randomized to receive a placebo"

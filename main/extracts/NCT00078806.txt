@@ -1,0 +1,43 @@
+#judge_outcomes	[0]
+protocolSection.identificationModule.briefTitle	"Safety and Efficacy Study of [INTERVENTION_1] ([INTERVENTION_1]®) In Children With Systemic Onset Juvenile Rheumatoid Arthritis"
+protocolSection.statusModule.overallStatus	"TERMINATED"
+protocolSection.statusModule.whyStopped	"the study was terminated because of slow enrollment"
+protocolSection.conditionsModule.conditions	["Juvenile Rheumatoid Arthritis"]
+protocolSection.designModule.phases	["PHASE3"]
+protocolSection.designModule.designInfo.allocation	"RANDOMIZED"
+protocolSection.designModule.designInfo.primaryPurpose	"TREATMENT"
+protocolSection.designModule.designInfo.maskingInfo.masking	"DOUBLE"
+protocolSection.armsInterventionsModule.armGroups[0].label	"Part 1: [INTERVENTION_1]"
+protocolSection.armsInterventionsModule.armGroups[0].type	"EXPERIMENTAL"
+protocolSection.armsInterventionsModule.armGroups[0].description	"Participants received 0.4 mg/kg [INTERVENTION_1] administered subcutaneously twice a week for up to 6 months in Part 1A.\n\nParticipants who had a partial response entered Part 1B and received 0.8 mg/kg [INTERVENTION_1] twice weekly for up to 4 months."
+protocolSection.armsInterventionsModule.armGroups[0].interventionNames	["Drug: [INTERVENTION_1]"]
+protocolSection.armsInterventionsModule.armGroups[1].label	"Part 2: Placebo"
+protocolSection.armsInterventionsModule.armGroups[1].type	"PLACEBO_COMPARATOR"
+protocolSection.armsInterventionsModule.armGroups[1].description	"Participants who met response criteria in Part 1 were randomized to receive placebo twice a week for up to 3 months."
+protocolSection.armsInterventionsModule.armGroups[1].interventionNames	["Drug: Placebo"]
+protocolSection.armsInterventionsModule.armGroups[2].label	"Part 2: [INTERVENTION_1]"
+protocolSection.armsInterventionsModule.armGroups[2].type	"EXPERIMENTAL"
+protocolSection.armsInterventionsModule.armGroups[2].description	"Participants who met response criteria in Part 1 were randomized to continue receiving [INTERVENTION_1] twice a week at the same dose as in Part 1 (0.4 or 0.8 mg/kg) for up to 3 months."
+protocolSection.armsInterventionsModule.armGroups[2].interventionNames	["Drug: [INTERVENTION_1]"]
+protocolSection.armsInterventionsModule.armGroups[3].label	"Part 3:"
+protocolSection.armsInterventionsModule.armGroups[3].type	"EXPERIMENTAL"
+protocolSection.armsInterventionsModule.armGroups[3].description	"Participants who experienced a flare or completed 3 months of treatment in Part 2 entered Part 3 and received open-label treatment with [INTERVENTION_1] at the same dose as in Part 1 (0.4 or 0.8 mg/kg) for up to a maximum of 12 months, including treatment in Part 2."
+protocolSection.armsInterventionsModule.armGroups[3].interventionNames	["Drug: [INTERVENTION_1]"]
+protocolSection.armsInterventionsModule.interventions[0].type	"DRUG"
+protocolSection.armsInterventionsModule.interventions[0].name	"[INTERVENTION_1]"
+protocolSection.armsInterventionsModule.interventions[1].type	"DRUG"
+protocolSection.armsInterventionsModule.interventions[1].name	"Placebo"
+resultsSection.outcomeMeasuresModule.outcomeMeasures[0].type	"PRIMARY"
+resultsSection.outcomeMeasuresModule.outcomeMeasures[0].title	"Number of Participants in Part 2 With Disease Flare"
+resultsSection.outcomeMeasuresModule.outcomeMeasures[0].description	"Disease flare was defined as the presence of:\n\n* 1 major flare criterion plus 1 minor flare criterion or 1 lab criterion, OR\n* 2 minor flare criteria plus 2 lab criteria\n\nMajor Criteria:\n\n* Fever of SOJRA, defined as a spike in axillary temperature ≥ 100°F (38°C) for ≥ 2 days per week in the prior 2 weeks or 8 days during the prior month\n* Symptomatic serositis documented by x-ray or other imaging modality Minor Flare Criteria\n* Rash of SOJRA, documented in the daily diary\n* Splenomegaly defined as spleen palpable \\> 2 cm below the left costal margin\n* Lymphadenopathy defined as ≥ 1 cm in \\> 1 node area\n* Arthritis defined as ≥ 2 active joints with swelling not due to deformity, or if swelling is absent, then 2 joints with loss of motion with pain on passive motion and/or warmth.\n\nLaboratory Criteria:\n\nAll labs should be outside the normal range and with 30% worsening:\n\n* Albumin\n* Platelet count\n* Hemoglobin\n* C-reactive protein (CRP) or erythrocyte sedimentation rate (ESR)"
+resultsSection.outcomeMeasuresModule.outcomeMeasures[0].populationDescription	"Participants randomized into Part 2 who received at least 1 dose of study drug in Part 2 (placebo or [INTERVENTION_1])."
+resultsSection.outcomeMeasuresModule.outcomeMeasures[0].reportingStatus	"POSTED"
+resultsSection.outcomeMeasuresModule.outcomeMeasures[0].paramType	"COUNT_OF_PARTICIPANTS"
+resultsSection.outcomeMeasuresModule.outcomeMeasures[0].unitOfMeasure	"Participants"
+resultsSection.outcomeMeasuresModule.outcomeMeasures[0].timeFrame	"3 months during Part 2 (depending on the timing of response, entry into Part 2 was between study months 3 and 10)"
+resultsSection.outcomeMeasuresModule.outcomeMeasures[0].groups[0].id	"OG000"
+resultsSection.outcomeMeasuresModule.outcomeMeasures[0].groups[0].title	"Part 2: Placebo"
+resultsSection.outcomeMeasuresModule.outcomeMeasures[0].groups[0].description	"Participants who met response criteria in Part 1 were randomized to receive placebo twice a week for up to 3 months."
+resultsSection.outcomeMeasuresModule.outcomeMeasures[0].groups[1].id	"OG001"
+resultsSection.outcomeMeasuresModule.outcomeMeasures[0].groups[1].title	"Part 2: [INTERVENTION_1]"
+resultsSection.outcomeMeasuresModule.outcomeMeasures[0].groups[1].description	"Participants who met response criteria in Part 1 were randomized to continue receiving [INTERVENTION_1] twice a week at the same dose as in Part 1 (0.4 or 0.8 mg/kg) for up to 3 months."

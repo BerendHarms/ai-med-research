@@ -1,0 +1,23 @@
+{
+  "nct_id": "NCT04879823",
+  "schema_version": "1.3",
+  "agent": "B",
+  "model": "claude-opus-5-5",
+  "j1": {"category": "ENROLLMENT", "subtype": null, "evidence": {"path": "protocolSection.statusModule.whyStopped", "quote": "slow recruitment"}},
+  "outcomes": [
+    {
+      "outcome_index": 0,
+      "j2": {"experimental_group_ids": ["OG000"], "control_group_id": "OG001", "pooled_control_group_ids": [],
+             "evidence": [
+               {"path": "resultsSection.outcomeMeasuresModule.outcomeMeasures[0].groups[0].description", "quote": "IV [INTERVENTION_1] Sodium Phosphate will be prescribed orally"},
+               {"path": "resultsSection.outcomeMeasuresModule.outcomeMeasures[0].groups[1].description", "quote": "An equal volume of water will be prescribed"}
+             ]},
+      "j3": {"comparison_type": "SUPERIORITY", "evidence": {"path": "resultsSection.outcomeMeasuresModule.outcomeMeasures[0].analyses[0].groupDescription", "quote": "Average pain scores before medication will not be lower"}},
+      "j4": {"better": "LOWER", "favorable_category_index": null, "evidence": {"path": "resultsSection.outcomeMeasuresModule.outcomeMeasures[0].description", "quote": "with 10 being worse outcome"}},
+      "j5": {"class_index": null, "evidence": null},
+      "j6": [{"analysis_index": 0, "one_sided": true, "evidence": {"path": "resultsSection.outcomeMeasuresModule.outcomeMeasures[0].analyses[0].statisticalMethod", "quote": "t-test, 1 sided"}}],
+      "j7": {"outcome_type": "EFFICACY", "evidence": {"path": "resultsSection.outcomeMeasuresModule.outcomeMeasures[0].title", "quote": "Average Pain Over 2-8 Post-operative Days Before Medications"}}
+    }
+  ],
+  "notes": ""
+}

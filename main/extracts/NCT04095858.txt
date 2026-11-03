@@ -1,0 +1,25 @@
+#judge_outcomes	[]
+protocolSection.identificationModule.briefTitle	"[INTERVENTION_1] (CD24Fc, [INTERVENTION_1]) for the Prevention of Acute Graft Versus Host Disease (GVHD) Following Myeloablative Hematopoietic Stem Cell Transplantation (HSCT) ([INTERVENTION_1]-005)"
+protocolSection.statusModule.overallStatus	"TERMINATED"
+protocolSection.statusModule.whyStopped	"Business Reasons"
+protocolSection.conditionsModule.conditions	["Hematopoietic Stem Cell Transplantation", "Acute Graft Versus Host Disease", "Acute Myeloid Leukemia", "Acute Lymphoblastic Leukemia", "Myelodysplastic Syndromes"]
+protocolSection.designModule.phases	["PHASE3"]
+protocolSection.designModule.designInfo.allocation	"RANDOMIZED"
+protocolSection.designModule.designInfo.primaryPurpose	"TREATMENT"
+protocolSection.designModule.designInfo.maskingInfo.masking	"QUADRUPLE"
+protocolSection.armsInterventionsModule.armGroups[0].label	"[INTERVENTION_1] Treatment"
+protocolSection.armsInterventionsModule.armGroups[0].type	"EXPERIMENTAL"
+protocolSection.armsInterventionsModule.armGroups[0].description	"[INTERVENTION_1]: IV infusion, 480 mg (day -1), 240 mg (day +14) and 240 mg (day +28); [INTERVENTION_4]: begin on day -3. IV \\[0.03 mg/kg/day\\] or by mouth (PO) \\[0.045 mg/kg/dose\\] dosing is permitted; [INTERVENTION_3]: given IV at a dose of 15 mg/m\\^2/dose once daily on Day 1 after hematopoietic cell transplantation (HCT), and at a dose of 10 mg/m\\^2/dose on days 3, 6, and 11 after HCT."
+protocolSection.armsInterventionsModule.armGroups[0].interventionNames	["Drug: [INTERVENTION_1]", "Drug: [INTERVENTION_3]", "Drug: [INTERVENTION_4]"]
+protocolSection.armsInterventionsModule.armGroups[1].label	"Placebo"
+protocolSection.armsInterventionsModule.armGroups[1].type	"PLACEBO_COMPARATOR"
+protocolSection.armsInterventionsModule.armGroups[1].description	"Placebo (Saline solution): 100 ml IV infusion, Day -1, Day 14, Day 28. [INTERVENTION_4]: begin on day -3. IV \\[0.03mg/kg/day\\] or PO \\[0.045 mg/kg/dose\\] dosing is permitted; [INTERVENTION_3]: given IV at a dose of 15 mg/m\\^2/dose once daily on Day 1 after HCT, and at a dose of 10 mg/m\\^2/dose on days 3, 6, and 11 after HCT."
+protocolSection.armsInterventionsModule.armGroups[1].interventionNames	["Drug: Placebo", "Drug: [INTERVENTION_3]", "Drug: [INTERVENTION_4]"]
+protocolSection.armsInterventionsModule.interventions[0].type	"DRUG"
+protocolSection.armsInterventionsModule.interventions[0].name	"[INTERVENTION_1]"
+protocolSection.armsInterventionsModule.interventions[1].type	"DRUG"
+protocolSection.armsInterventionsModule.interventions[1].name	"Placebo"
+protocolSection.armsInterventionsModule.interventions[2].type	"DRUG"
+protocolSection.armsInterventionsModule.interventions[2].name	"[INTERVENTION_3]"
+protocolSection.armsInterventionsModule.interventions[3].type	"DRUG"
+protocolSection.armsInterventionsModule.interventions[3].name	"[INTERVENTION_4]"

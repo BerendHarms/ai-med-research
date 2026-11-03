@@ -1,0 +1,29 @@
+#judge_outcomes	[]
+protocolSection.identificationModule.briefTitle	"External Beam [INTERVENTION_1] (EBRT) With or Without Hormonal Therapy in Prostate Cancer"
+protocolSection.statusModule.overallStatus	"TERMINATED"
+protocolSection.statusModule.whyStopped	"Slow accrual."
+protocolSection.conditionsModule.conditions	["Prostate Cancer"]
+protocolSection.designModule.phases	["PHASE3"]
+protocolSection.designModule.designInfo.allocation	"RANDOMIZED"
+protocolSection.designModule.designInfo.primaryPurpose	"TREATMENT"
+protocolSection.designModule.designInfo.maskingInfo.masking	"NONE"
+protocolSection.armsInterventionsModule.armGroups[0].label	"[INTERVENTION_1] Group 1"
+protocolSection.armsInterventionsModule.armGroups[0].type	"ACTIVE_COMPARATOR"
+protocolSection.armsInterventionsModule.armGroups[0].description	"[INTERVENTION_1] ([INTERVENTION_1]) over 8 1/2 weeks: 42 treatments, 5 days per week with 2 days rest in between."
+protocolSection.armsInterventionsModule.armGroups[0].interventionNames	["Procedure: [INTERVENTION_1]", "Behavioral: [INTERVENTION_6]"]
+protocolSection.armsInterventionsModule.armGroups[1].label	"[INTERVENTION_1] Group 2 + Hormone Therapy"
+protocolSection.armsInterventionsModule.armGroups[1].type	"ACTIVE_COMPARATOR"
+protocolSection.armsInterventionsModule.armGroups[1].description	"[INTERVENTION_1] over 8 1/2 weeks; + Hormone Therapy ([INTERVENTION_2] 50 mg orally/day or [INTERVENTION_5] 250 mg orally 3 times daily on first 21-30 Days) + [INTERVENTION_3] (22.5 mg Intramuscularly (IM)/every 3 months or 7.5 mg IM monthly) or [INTERVENTION_4] (10.8 mg subcutaneously every 3 months or 3.6 mg subcutaneously monthly)"
+protocolSection.armsInterventionsModule.armGroups[1].interventionNames	["Procedure: [INTERVENTION_1]", "Drug: [INTERVENTION_2]", "Drug: [INTERVENTION_3]", "Drug: [INTERVENTION_4]", "Drug: [INTERVENTION_5]", "Behavioral: [INTERVENTION_6]"]
+protocolSection.armsInterventionsModule.interventions[0].type	"PROCEDURE"
+protocolSection.armsInterventionsModule.interventions[0].name	"[INTERVENTION_1]"
+protocolSection.armsInterventionsModule.interventions[1].type	"DRUG"
+protocolSection.armsInterventionsModule.interventions[1].name	"[INTERVENTION_2]"
+protocolSection.armsInterventionsModule.interventions[2].type	"DRUG"
+protocolSection.armsInterventionsModule.interventions[2].name	"[INTERVENTION_3]"
+protocolSection.armsInterventionsModule.interventions[3].type	"DRUG"
+protocolSection.armsInterventionsModule.interventions[3].name	"[INTERVENTION_4]"
+protocolSection.armsInterventionsModule.interventions[4].type	"DRUG"
+protocolSection.armsInterventionsModule.interventions[4].name	"[INTERVENTION_5]"
+protocolSection.armsInterventionsModule.interventions[5].type	"BEHAVIORAL"
+protocolSection.armsInterventionsModule.interventions[5].name	"[INTERVENTION_6]"

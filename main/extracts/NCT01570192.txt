@@ -1,0 +1,27 @@
+#judge_outcomes	[]
+protocolSection.identificationModule.briefTitle	"Clinical Trials to Reduce the Risk of Antimicrobial Resistance"
+protocolSection.statusModule.overallStatus	"TERMINATED"
+protocolSection.statusModule.whyStopped	"NIAID terminated the study due to low subject enrollment"
+protocolSection.conditionsModule.conditions	["Bacterial Pneumonia"]
+protocolSection.designModule.phases	["PHASE2"]
+protocolSection.designModule.designInfo.allocation	"RANDOMIZED"
+protocolSection.designModule.designInfo.primaryPurpose	"TREATMENT"
+protocolSection.designModule.designInfo.maskingInfo.masking	"DOUBLE"
+protocolSection.armsInterventionsModule.armGroups[0].label	"[INTERVENTION_1]; [INTERVENTION_3] [INTERVENTION_3]"
+protocolSection.armsInterventionsModule.armGroups[0].type	"EXPERIMENTAL"
+protocolSection.armsInterventionsModule.armGroups[0].description	"Subjects assigned to this group [INTERVENTION_4] receive:\n\n* [INTERVENTION_1] (2 g infused over 3 hrs q 8 hr);\n* a [INTERVENTION_3] [INTERVENTION_3] ([INTERVENTION_3] or [INTERVENTION_3]-5mg/kg IV [INTERVENTION_3] or [INTERVENTION_3] 20 mg/kg IV [INTERVENTION_3])\n* [INTERVENTION_5]\n\n[INTERVENTION_4] or [INTERVENTION_4] (per [INTERVENTION_4] [INTERVENTION_4]) [INTERVENTION_4] be [INTERVENTION_4] for [INTERVENTION_4] [INTERVENTION_4] to treat potential Gram-positive pathogens."
+protocolSection.armsInterventionsModule.armGroups[0].interventionNames	["Drug: [INTERVENTION_1]", "Drug: [INTERVENTION_3]", "Drug: [INTERVENTION_4]", "Device: [INTERVENTION_5]"]
+protocolSection.armsInterventionsModule.armGroups[1].label	"[INTERVENTION_2]"
+protocolSection.armsInterventionsModule.armGroups[1].type	"ACTIVE_COMPARATOR"
+protocolSection.armsInterventionsModule.armGroups[1].description	"Subjects assigned to this group [INTERVENTION_4] receive [INTERVENTION_1] (2 g infused over 3 hrs q 8 hr).\n\n[INTERVENTION_4] or [INTERVENTION_4] (per [INTERVENTION_4] [INTERVENTION_4]) [INTERVENTION_4] be [INTERVENTION_4] for [INTERVENTION_4] [INTERVENTION_4] to treat Gram-positive pathogens.\n\n\\*\\*NOTE: Empiric [INTERVENTION_4] [INTERVENTION_4] is allowed in both arms. This therapy is advised for any subjects with known or suspected [INTERVENTION_4] entering the study. Once microbiologic results are [INTERVENTION_4], this [INTERVENTION_4] may be discontinued at the investigator's discretion."
+protocolSection.armsInterventionsModule.armGroups[1].interventionNames	["Drug: [INTERVENTION_2]", "Drug: [INTERVENTION_4]"]
+protocolSection.armsInterventionsModule.interventions[0].type	"DRUG"
+protocolSection.armsInterventionsModule.interventions[0].name	"[INTERVENTION_1]"
+protocolSection.armsInterventionsModule.interventions[1].type	"DRUG"
+protocolSection.armsInterventionsModule.interventions[1].name	"[INTERVENTION_2]"
+protocolSection.armsInterventionsModule.interventions[2].type	"DRUG"
+protocolSection.armsInterventionsModule.interventions[2].name	"[INTERVENTION_3]"
+protocolSection.armsInterventionsModule.interventions[3].type	"DRUG"
+protocolSection.armsInterventionsModule.interventions[3].name	"[INTERVENTION_4]"
+protocolSection.armsInterventionsModule.interventions[4].type	"DEVICE"
+protocolSection.armsInterventionsModule.interventions[4].name	"[INTERVENTION_5]"

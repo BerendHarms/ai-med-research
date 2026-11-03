@@ -1,0 +1,23 @@
+{
+  "nct_id": "NCT02901067",
+  "schema_version": "1.3",
+  "agent": "ADJUDICATOR",
+  "model": "claude-opus-5-5",
+  "j1": {"category": "ENROLLMENT", "subtype": null, "evidence": {"path": "protocolSection.statusModule.whyStopped", "quote": "high proportion of patients meeting exclusion criteria"}},
+  "outcomes": [
+    {
+      "outcome_index": 0,
+      "j2": {"experimental_group_ids": ["OG000"], "control_group_id": "OG001", "pooled_control_group_ids": [],
+             "evidence": [
+               {"path": "resultsSection.outcomeMeasuresModule.outcomeMeasures[0].groups[0].description", "quote": "Administration of 325mg [INTERVENTION_1] and 20mg of [INTERVENTION_1] mixture"},
+               {"path": "resultsSection.outcomeMeasuresModule.outcomeMeasures[0].groups[1].description", "quote": "Administration of the placebo, which is identical-looking"}
+             ]},
+      "j3": {"comparison_type": "SUPERIORITY", "evidence": null},
+      "j4": {"better": "LOWER", "favorable_category_index": null, "evidence": {"path": "resultsSection.outcomeMeasuresModule.outcomeMeasures[0].title", "quote": "Incidence of VTE"}},
+      "j5": {"class_index": null, "evidence": null},
+      "j6": [],
+      "j7": {"outcome_type": "EFFICACY", "evidence": {"path": "resultsSection.outcomeMeasuresModule.outcomeMeasures[0].title", "quote": "Incidence of VTE"}}
+    }
+  ],
+  "notes": "J1: COVID-19 (OTHER) and an eligibility-driven enrollment shortfall are both cited; OTHER is the residual category, so the specific ENROLLMENT reason was chosen. Borderline."
+}

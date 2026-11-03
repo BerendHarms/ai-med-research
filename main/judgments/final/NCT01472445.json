@@ -1,0 +1,61 @@
+{
+ "nct_id": "NCT01472445",
+ "schema_version": "1.3",
+ "agent": "A",
+ "model": "claude-sonnet-5-5",
+ "j1": {
+  "category": "ENROLLMENT",
+  "subtype": null,
+  "evidence": {
+   "path": "protocolSection.statusModule.whyStopped",
+   "quote": "Slow accrual"
+  }
+ },
+ "outcomes": [
+  {
+   "outcome_index": 0,
+   "j2": {
+    "experimental_group_ids": [
+     "OG000",
+     "OG001"
+    ],
+    "control_group_id": null,
+    "pooled_control_group_ids": [],
+    "evidence": [
+     {
+      "path": "resultsSection.outcomeMeasuresModule.outcomeMeasures[0].groups[1].description",
+      "quote": "Obese participants receive [INTERVENTION_1] at 400 or 10,000 IU/day"
+     }
+    ]
+   },
+   "j3": {
+    "comparison_type": "NO_CONTROL",
+    "evidence": {
+     "path": "resultsSection.outcomeMeasuresModule.outcomeMeasures[0].groups[0].description",
+     "quote": "Non-obese participants receive [INTERVENTION_1] at 400 or 10,000 IU/day"
+    }
+   },
+   "j4": {
+    "better": null,
+    "favorable_category_index": null,
+    "evidence": {
+     "path": "resultsSection.outcomeMeasuresModule.outcomeMeasures[0].description",
+     "quote": "A positive slope indicates increased expression"
+    }
+   },
+   "j5": {
+    "class_index": null,
+    "evidence": null
+   },
+   "j6": [],
+   "j7": {
+    "outcome_type": "PHARMACOKINETIC",
+    "evidence": {
+     "path": "resultsSection.outcomeMeasuresModule.outcomeMeasures[0].title",
+     "quote": "Expression Level of Insulin-like Growth Factor-binding Protein 3"
+    }
+   }
+  }
+ ],
+ "notes": "J7: gene expression biomarker; PHARMACOKINETIC vs OTHER uncertain. Groups are obese vs non-obese, dose levels are classes, so no control group."
+}

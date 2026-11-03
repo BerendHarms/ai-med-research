@@ -1,0 +1,29 @@
+#judge_outcomes	[]
+protocolSection.identificationModule.briefTitle	"[INTERVENTION_1] in Preventing Nausea and Vomiting Caused by Radiation Therapy in Patients With Primary Abdominal Cancer"
+protocolSection.statusModule.overallStatus	"TERMINATED"
+protocolSection.statusModule.whyStopped	"Slow accrual"
+protocolSection.conditionsModule.conditions	["Anal Cancer", "Carcinoma of the Appendix", "Colorectal Cancer", "Extrahepatic Bile Duct Cancer", "Gallbladder Cancer", "Gastric Cancer", "Gastrointestinal Carcinoid Tumor", "Liver Cancer", "Nausea and Vomiting", "Pancreatic Cancer", "Primary Peritoneal Cavity Cancer", "Small Intestine Cancer"]
+protocolSection.designModule.phases	["PHASE2"]
+protocolSection.designModule.designInfo.allocation	"RANDOMIZED"
+protocolSection.designModule.designInfo.primaryPurpose	"SUPPORTIVE_CARE"
+protocolSection.designModule.designInfo.maskingInfo.masking	"DOUBLE"
+protocolSection.armsInterventionsModule.armGroups[0].label	"Arm I"
+protocolSection.armsInterventionsModule.armGroups[0].type	"EXPERIMENTAL"
+protocolSection.armsInterventionsModule.armGroups[0].description	"Patients receive [INTERVENTION_1] IV on day 1."
+protocolSection.armsInterventionsModule.armGroups[0].interventionNames	["Drug: [INTERVENTION_1]"]
+protocolSection.armsInterventionsModule.armGroups[1].label	"Arm II"
+protocolSection.armsInterventionsModule.armGroups[1].type	"EXPERIMENTAL"
+protocolSection.armsInterventionsModule.armGroups[1].description	"Patients receive [INTERVENTION_1] IV on days 1 and 4."
+protocolSection.armsInterventionsModule.armGroups[1].interventionNames	["Drug: [INTERVENTION_1]"]
+protocolSection.armsInterventionsModule.armGroups[2].label	"Arm III"
+protocolSection.armsInterventionsModule.armGroups[2].type	"PLACEBO_COMPARATOR"
+protocolSection.armsInterventionsModule.armGroups[2].description	"Patients receive placebo IV on day 1."
+protocolSection.armsInterventionsModule.armGroups[2].interventionNames	["Other: placebo"]
+protocolSection.armsInterventionsModule.armGroups[3].label	"Arm IV"
+protocolSection.armsInterventionsModule.armGroups[3].type	"PLACEBO_COMPARATOR"
+protocolSection.armsInterventionsModule.armGroups[3].description	"Patients receive placebo IV on days 1 and 4."
+protocolSection.armsInterventionsModule.armGroups[3].interventionNames	["Other: placebo"]
+protocolSection.armsInterventionsModule.interventions[0].type	"DRUG"
+protocolSection.armsInterventionsModule.interventions[0].name	"[INTERVENTION_1]"
+protocolSection.armsInterventionsModule.interventions[1].type	"OTHER"
+protocolSection.armsInterventionsModule.interventions[1].name	"placebo"

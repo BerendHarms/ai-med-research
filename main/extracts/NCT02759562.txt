@@ -1,0 +1,51 @@
+#judge_outcomes	[0]
+protocolSection.identificationModule.briefTitle	"Effect of [INTERVENTION_1] on FEV1 in Adults With Cystic Fibrosis"
+protocolSection.statusModule.overallStatus	"TERMINATED"
+protocolSection.statusModule.whyStopped	"Discontinuation of development for this indication"
+protocolSection.conditionsModule.conditions	["Cystic Fibrosis"]
+protocolSection.designModule.phases	["PHASE2"]
+protocolSection.designModule.designInfo.allocation	"RANDOMIZED"
+protocolSection.designModule.designInfo.primaryPurpose	"TREATMENT"
+protocolSection.designModule.designInfo.maskingInfo.masking	"DOUBLE"
+protocolSection.armsInterventionsModule.armGroups[0].label	"[INTERVENTION_1] 600 mg (Part 1)"
+protocolSection.armsInterventionsModule.armGroups[0].type	"EXPERIMENTAL"
+protocolSection.armsInterventionsModule.armGroups[0].description	"[INTERVENTION_1] 600 mg weekly for 8 weeks"
+protocolSection.armsInterventionsModule.armGroups[0].interventionNames	["Drug: [INTERVENTION_1]"]
+protocolSection.armsInterventionsModule.armGroups[1].label	"Placebo (Part 1)"
+protocolSection.armsInterventionsModule.armGroups[1].type	"PLACEBO_COMPARATOR"
+protocolSection.armsInterventionsModule.armGroups[1].description	"Placebo weekly for 8 weeks"
+protocolSection.armsInterventionsModule.armGroups[1].interventionNames	["Drug: Placebo"]
+protocolSection.armsInterventionsModule.armGroups[2].label	"[INTERVENTION_1] 300 mg (Part 2)"
+protocolSection.armsInterventionsModule.armGroups[2].type	"EXPERIMENTAL"
+protocolSection.armsInterventionsModule.armGroups[2].description	"[INTERVENTION_1] 300 mg weekly for 8 weeks"
+protocolSection.armsInterventionsModule.armGroups[2].interventionNames	["Drug: [INTERVENTION_1]"]
+protocolSection.armsInterventionsModule.armGroups[3].label	"[INTERVENTION_1] 150 mg (Part 2)"
+protocolSection.armsInterventionsModule.armGroups[3].type	"EXPERIMENTAL"
+protocolSection.armsInterventionsModule.armGroups[3].description	"[INTERVENTION_1] 150 mg + placebo weekly for 8 weeks"
+protocolSection.armsInterventionsModule.armGroups[3].interventionNames	["Drug: [INTERVENTION_1]", "Drug: Placebo"]
+protocolSection.armsInterventionsModule.armGroups[4].label	"Placebo (Part 2)"
+protocolSection.armsInterventionsModule.armGroups[4].type	"PLACEBO_COMPARATOR"
+protocolSection.armsInterventionsModule.armGroups[4].description	"Placebo weekly for 8 weeks"
+protocolSection.armsInterventionsModule.armGroups[4].interventionNames	["Drug: Placebo"]
+protocolSection.armsInterventionsModule.armGroups[5].label	"Open-Label Extension"
+protocolSection.armsInterventionsModule.armGroups[5].type	"EXPERIMENTAL"
+protocolSection.armsInterventionsModule.armGroups[5].description	"(Part 1) [INTERVENTION_1] 600 mg weekly for 16 weeks; (Part 2) [INTERVENTION_1] 300 mg weekly for 16 weeks"
+protocolSection.armsInterventionsModule.armGroups[5].interventionNames	["Drug: [INTERVENTION_1]"]
+protocolSection.armsInterventionsModule.interventions[0].type	"DRUG"
+protocolSection.armsInterventionsModule.interventions[0].name	"[INTERVENTION_1]"
+protocolSection.armsInterventionsModule.interventions[1].type	"DRUG"
+protocolSection.armsInterventionsModule.interventions[1].name	"Placebo"
+resultsSection.outcomeMeasuresModule.outcomeMeasures[0].type	"PRIMARY"
+resultsSection.outcomeMeasuresModule.outcomeMeasures[0].title	"Absolute Change in Pre-bronchodilator FEV1 Percent Predicted From Baseline to Week 8"
+resultsSection.outcomeMeasuresModule.outcomeMeasures[0].populationDescription	"Full Analysis Set: all randomized participants who took at least 1 dose of study drug."
+resultsSection.outcomeMeasuresModule.outcomeMeasures[0].reportingStatus	"POSTED"
+resultsSection.outcomeMeasuresModule.outcomeMeasures[0].paramType	"MEAN"
+resultsSection.outcomeMeasuresModule.outcomeMeasures[0].dispersionType	"Standard Deviation"
+resultsSection.outcomeMeasuresModule.outcomeMeasures[0].unitOfMeasure	"percent"
+resultsSection.outcomeMeasuresModule.outcomeMeasures[0].timeFrame	"Baseline; Week 8"
+resultsSection.outcomeMeasuresModule.outcomeMeasures[0].groups[0].id	"OG000"
+resultsSection.outcomeMeasuresModule.outcomeMeasures[0].groups[0].title	"[INTERVENTION_1]"
+resultsSection.outcomeMeasuresModule.outcomeMeasures[0].groups[0].description	"Double-Blind Period: [INTERVENTION_1] 600 mg administered via subcutaneous injection weekly for 8 weeks\n\nOpen-Label Period: [INTERVENTION_1] 600 mg administered via subcutaneous injection weekly for up to 16 weeks"
+resultsSection.outcomeMeasuresModule.outcomeMeasures[0].groups[1].id	"OG001"
+resultsSection.outcomeMeasuresModule.outcomeMeasures[0].groups[1].title	"Placebo"
+resultsSection.outcomeMeasuresModule.outcomeMeasures[0].groups[1].description	"Double-Blind Period: Placebo administered via subcutaneous injection weekly for 8 doses\n\nOpen-Label Period: [INTERVENTION_1] 600 mg administered via subcutaneous injection weekly for up to 16 weeks"

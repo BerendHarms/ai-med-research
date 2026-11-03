@@ -1,0 +1,25 @@
+#judge_outcomes	[]
+protocolSection.identificationModule.briefTitle	"[INTERVENTION_1] and [INTERVENTION_2] in Treating Patients With Steroid-Refractory Pneumonitis"
+protocolSection.statusModule.overallStatus	"TERMINATED"
+protocolSection.statusModule.whyStopped	"Slow accrual"
+protocolSection.conditionsModule.conditions	["Hematopoietic and Lymphoid Cell Neoplasm", "Malignant Solid Neoplasm", "Steroid-Refractory Pneumonitis"]
+protocolSection.designModule.phases	["PHASE2"]
+protocolSection.designModule.designInfo.allocation	"RANDOMIZED"
+protocolSection.designModule.designInfo.primaryPurpose	"TREATMENT"
+protocolSection.designModule.designInfo.maskingInfo.masking	"NONE"
+protocolSection.armsInterventionsModule.armGroups[0].label	"Arm A ([INTERVENTION_1])"
+protocolSection.armsInterventionsModule.armGroups[0].type	"EXPERIMENTAL"
+protocolSection.armsInterventionsModule.armGroups[0].description	"Patients receive [INTERVENTION_1] IV on day 1 followed by [INTERVENTION_3] taper IV or PO for 4-6 weeks in the absence of disease progression or unacceptable toxicity. Patients may receive an additional dose of [INTERVENTION_1] IV on day 14 at the discretion of the treating physician."
+protocolSection.armsInterventionsModule.armGroups[0].interventionNames	["Biological: [INTERVENTION_1]", "Drug: [INTERVENTION_3]", "Drug: [INTERVENTION_4]"]
+protocolSection.armsInterventionsModule.armGroups[1].label	"Arm B ([INTERVENTION_2])"
+protocolSection.armsInterventionsModule.armGroups[1].type	"EXPERIMENTAL"
+protocolSection.armsInterventionsModule.armGroups[1].description	"Patients receive [INTERVENTION_2] IV over 2-5 days per institutional guidelines followed by [INTERVENTION_3] taper IV or PO for 4-6 weeks in the absence of disease progression or unacceptable toxicity."
+protocolSection.armsInterventionsModule.armGroups[1].interventionNames	["Biological: [INTERVENTION_2]", "Drug: [INTERVENTION_3]", "Drug: [INTERVENTION_4]"]
+protocolSection.armsInterventionsModule.interventions[0].type	"BIOLOGICAL"
+protocolSection.armsInterventionsModule.interventions[0].name	"[INTERVENTION_1]"
+protocolSection.armsInterventionsModule.interventions[1].type	"BIOLOGICAL"
+protocolSection.armsInterventionsModule.interventions[1].name	"[INTERVENTION_2]"
+protocolSection.armsInterventionsModule.interventions[2].type	"DRUG"
+protocolSection.armsInterventionsModule.interventions[2].name	"[INTERVENTION_3]"
+protocolSection.armsInterventionsModule.interventions[3].type	"DRUG"
+protocolSection.armsInterventionsModule.interventions[3].name	"[INTERVENTION_4]"

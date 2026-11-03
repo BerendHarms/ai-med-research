@@ -1,0 +1,21 @@
+#judge_outcomes	[]
+protocolSection.identificationModule.briefTitle	"A Phase 2 Study of the Safety and Efficacy of [INTERVENTION_1] [INTERVENTION_1] 4 for Treating Corneal Wounds"
+protocolSection.statusModule.overallStatus	"TERMINATED"
+protocolSection.statusModule.whyStopped	"slow recruitment"
+protocolSection.conditionsModule.conditions	["Diabetes"]
+protocolSection.designModule.phases	["PHASE2"]
+protocolSection.designModule.designInfo.allocation	"RANDOMIZED"
+protocolSection.designModule.designInfo.primaryPurpose	"TREATMENT"
+protocolSection.designModule.designInfo.maskingInfo.masking	"QUADRUPLE"
+protocolSection.armsInterventionsModule.armGroups[0].label	"2"
+protocolSection.armsInterventionsModule.armGroups[0].type	"PLACEBO_COMPARATOR"
+protocolSection.armsInterventionsModule.armGroups[0].description	"There are 2 groups: active drug and placebo. The patients in the placebo arm receive an administration of eyedrops to the affected eye, identical to the active drug but with no [INTERVENTION_1] [INTERVENTION_1] 4 (0.00% [INTERVENTION_1] [INTERVENTION_1] 4, w/w), 2 [INTERVENTION_1] 4 times a day (breakfast, lunch, dinner, and bedtime) for 14 days. The first of 4 daily doses will be administered following surgery (vitrectomy)."
+protocolSection.armsInterventionsModule.armGroups[0].interventionNames	["Other: Placebo"]
+protocolSection.armsInterventionsModule.armGroups[1].label	"1"
+protocolSection.armsInterventionsModule.armGroups[1].type	"ACTIVE_COMPARATOR"
+protocolSection.armsInterventionsModule.armGroups[1].description	"There are 2 groups: active drug and placebo. The patients in the active comparator arm receive an administration of 0.01% Tβ4 (w/w) eyedrops to the affected eye, 2 [INTERVENTION_1] 4 times a day (breakfast, lunch, dinner, and bedtime) for 14 days. The first of 4 daily doses will be administered following surgery (vitrectomy)."
+protocolSection.armsInterventionsModule.armGroups[1].interventionNames	["Drug: [INTERVENTION_1]"]
+protocolSection.armsInterventionsModule.interventions[0].type	"DRUG"
+protocolSection.armsInterventionsModule.interventions[0].name	"[INTERVENTION_1]"
+protocolSection.armsInterventionsModule.interventions[1].type	"OTHER"
+protocolSection.armsInterventionsModule.interventions[1].name	"Placebo"

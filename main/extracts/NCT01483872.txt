@@ -1,0 +1,21 @@
+#judge_outcomes	[]
+protocolSection.identificationModule.briefTitle	"Use of a Novel Catheter [INTERVENTION_1] Solution For Treatment of Hemodialysis Catheter Infections"
+protocolSection.statusModule.overallStatus	"TERMINATED"
+protocolSection.statusModule.whyStopped	"The study was stopped due to poor enrollment."
+protocolSection.conditionsModule.conditions	["Infection; Dialysis Catheter"]
+protocolSection.designModule.phases	["PHASE3"]
+protocolSection.designModule.designInfo.allocation	"RANDOMIZED"
+protocolSection.designModule.designInfo.primaryPurpose	"TREATMENT"
+protocolSection.designModule.designInfo.maskingInfo.masking	"TRIPLE"
+protocolSection.armsInterventionsModule.armGroups[0].label	"[INTERVENTION_1]"
+protocolSection.armsInterventionsModule.armGroups[0].type	"EXPERIMENTAL"
+protocolSection.armsInterventionsModule.armGroups[0].description	"A combination of the above three drugs will form the catheter [INTERVENTION_1] solution that will be instilled into the catheter"
+protocolSection.armsInterventionsModule.armGroups[0].interventionNames	["Drug: [INTERVENTION_1]"]
+protocolSection.armsInterventionsModule.armGroups[1].label	"Standard [INTERVENTION_2] ([INTERVENTION_1] or [INTERVENTION_2])"
+protocolSection.armsInterventionsModule.armGroups[1].type	"PLACEBO_COMPARATOR"
+protocolSection.armsInterventionsModule.armGroups[1].description	"Standard [INTERVENTION_2] ([INTERVENTION_1] or [INTERVENTION_2])"
+protocolSection.armsInterventionsModule.armGroups[1].interventionNames	["Drug: Standard [INTERVENTION_2] ([INTERVENTION_1] or [INTERVENTION_2])"]
+protocolSection.armsInterventionsModule.interventions[0].type	"DRUG"
+protocolSection.armsInterventionsModule.interventions[0].name	"[INTERVENTION_1]"
+protocolSection.armsInterventionsModule.interventions[1].type	"DRUG"
+protocolSection.armsInterventionsModule.interventions[1].name	"Standard [INTERVENTION_2] ([INTERVENTION_1] or [INTERVENTION_2])"

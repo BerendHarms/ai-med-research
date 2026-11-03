@@ -1,0 +1,24 @@
+#judge_outcomes	[]
+protocolSection.identificationModule.briefTitle	"A Study of [INTERVENTION_1] With [INTERVENTION_2] With or Without [INTERVENTION_3] in Participants With Kirsten Rat Sarcoma Virus Glycine 12 to Cysteine (KRAS G12C)-Mutant Solid Tumors"
+protocolSection.statusModule.overallStatus	"TERMINATED"
+protocolSection.statusModule.whyStopped	"Business objectives have changed"
+protocolSection.conditionsModule.conditions	["Advanced Solid Tumors"]
+protocolSection.designModule.phases	["PHASE1", "PHASE2"]
+protocolSection.designModule.designInfo.allocation	"RANDOMIZED"
+protocolSection.designModule.designInfo.primaryPurpose	"TREATMENT"
+protocolSection.designModule.designInfo.maskingInfo.masking	"NONE"
+protocolSection.armsInterventionsModule.armGroups[0].label	"Part 1: DDI Cohort"
+protocolSection.armsInterventionsModule.armGroups[0].type	"EXPERIMENTAL"
+protocolSection.armsInterventionsModule.armGroups[0].interventionNames	["Drug: [INTERVENTION_1]", "Drug: [INTERVENTION_2]"]
+protocolSection.armsInterventionsModule.armGroups[1].label	"Part 1: Dose Escalation"
+protocolSection.armsInterventionsModule.armGroups[1].type	"EXPERIMENTAL"
+protocolSection.armsInterventionsModule.armGroups[1].interventionNames	["Drug: [INTERVENTION_1]", "Drug: [INTERVENTION_2]", "Drug: [INTERVENTION_3]"]
+protocolSection.armsInterventionsModule.armGroups[2].label	"Part 2: Dose Expansion"
+protocolSection.armsInterventionsModule.armGroups[2].type	"EXPERIMENTAL"
+protocolSection.armsInterventionsModule.armGroups[2].interventionNames	["Drug: [INTERVENTION_1]", "Drug: [INTERVENTION_2]", "Drug: [INTERVENTION_3]"]
+protocolSection.armsInterventionsModule.interventions[0].type	"DRUG"
+protocolSection.armsInterventionsModule.interventions[0].name	"[INTERVENTION_1]"
+protocolSection.armsInterventionsModule.interventions[1].type	"DRUG"
+protocolSection.armsInterventionsModule.interventions[1].name	"[INTERVENTION_2]"
+protocolSection.armsInterventionsModule.interventions[2].type	"DRUG"
+protocolSection.armsInterventionsModule.interventions[2].name	"[INTERVENTION_3]"

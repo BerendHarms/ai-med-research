@@ -1,0 +1,21 @@
+#judge_outcomes	[]
+protocolSection.identificationModule.briefTitle	"[INTERVENTION_1] Use Following Cardiac Surgery in Infants"
+protocolSection.statusModule.overallStatus	"TERMINATED"
+protocolSection.statusModule.whyStopped	"Slow patient enrollment."
+protocolSection.conditionsModule.conditions	["Heart Defects, Congenital", "Cardiopulmonary Bypass"]
+protocolSection.designModule.phases	["PHASE1", "PHASE2"]
+protocolSection.designModule.designInfo.allocation	"RANDOMIZED"
+protocolSection.designModule.designInfo.primaryPurpose	"TREATMENT"
+protocolSection.designModule.designInfo.maskingInfo.masking	"QUADRUPLE"
+protocolSection.armsInterventionsModule.armGroups[0].label	"Placebo"
+protocolSection.armsInterventionsModule.armGroups[0].type	"PLACEBO_COMPARATOR"
+protocolSection.armsInterventionsModule.armGroups[0].description	"In this crossover pilot study, patients are randomly assigned to receive either [INTERVENTION_1] or placebo infusion for 10 hours, followed by a two hour washout period, and then the other study drug for 10 hours."
+protocolSection.armsInterventionsModule.armGroups[0].interventionNames	["Drug: Placebo"]
+protocolSection.armsInterventionsModule.armGroups[1].label	"[INTERVENTION_1]"
+protocolSection.armsInterventionsModule.armGroups[1].type	"EXPERIMENTAL"
+protocolSection.armsInterventionsModule.armGroups[1].description	"In this crossover pilot study, patients are randomly assigned to receive either [INTERVENTION_1] or placebo infusion for 10 hours, followed by a two hour washout period, and then the other study drug for 10 hours."
+protocolSection.armsInterventionsModule.armGroups[1].interventionNames	["Drug: [INTERVENTION_1]"]
+protocolSection.armsInterventionsModule.interventions[0].type	"DRUG"
+protocolSection.armsInterventionsModule.interventions[0].name	"[INTERVENTION_1]"
+protocolSection.armsInterventionsModule.interventions[1].type	"DRUG"
+protocolSection.armsInterventionsModule.interventions[1].name	"Placebo"

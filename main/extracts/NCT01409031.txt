@@ -1,0 +1,20 @@
+#judge_outcomes	[]
+protocolSection.identificationModule.briefTitle	"Study of [INTERVENTION_1] to Treat Newborns With Persistent Pulmonary Hypertension"
+protocolSection.statusModule.overallStatus	"TERMINATED"
+protocolSection.statusModule.whyStopped	"This trial was terminated early due to lack of recruitment."
+protocolSection.conditionsModule.conditions	["Persistent Pulmonary Hypertension", "Respiratory Failure"]
+protocolSection.designModule.phases	["PHASE2"]
+protocolSection.designModule.designInfo.allocation	"RANDOMIZED"
+protocolSection.designModule.designInfo.primaryPurpose	"TREATMENT"
+protocolSection.designModule.designInfo.maskingInfo.masking	"TRIPLE"
+protocolSection.armsInterventionsModule.armGroups[0].label	"[INTERVENTION_1]"
+protocolSection.armsInterventionsModule.armGroups[0].type	"EXPERIMENTAL"
+protocolSection.armsInterventionsModule.armGroups[0].interventionNames	["Drug: [INTERVENTION_1]"]
+protocolSection.armsInterventionsModule.armGroups[1].label	"Placebo"
+protocolSection.armsInterventionsModule.armGroups[1].type	"PLACEBO_COMPARATOR"
+protocolSection.armsInterventionsModule.armGroups[1].description	"0.4 mg/kg bolus, followed by a continuous infusion of 1.6 mg/kg/day or an equivalent volume of placebo (D5W); infusion will be initiated as a bolus over 3 hours, followed by a controlled continuous infusion for up to 7 days."
+protocolSection.armsInterventionsModule.armGroups[1].interventionNames	["Other: Placebo"]
+protocolSection.armsInterventionsModule.interventions[0].type	"DRUG"
+protocolSection.armsInterventionsModule.interventions[0].name	"[INTERVENTION_1]"
+protocolSection.armsInterventionsModule.interventions[1].type	"OTHER"
+protocolSection.armsInterventionsModule.interventions[1].name	"Placebo"

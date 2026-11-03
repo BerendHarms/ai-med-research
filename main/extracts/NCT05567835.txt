@@ -1,0 +1,27 @@
+#judge_outcomes	[]
+protocolSection.identificationModule.briefTitle	"A Study of Total Neoadjuvant Chemotherapy With FLOT VS Standard Perioperative FLOT in Patients With Gastric or GEJ Cancer"
+protocolSection.statusModule.overallStatus	"TERMINATED"
+protocolSection.statusModule.whyStopped	"Since activation, 3 subjects were enrolled but were ineligible for randomization to a treatment arm because of a positive diagnostic laparoscopy result. Given the repeat inability to enroll and randomize an eligible subject; accrual was halted."
+protocolSection.conditionsModule.conditions	["Gastric Adenocarcinoma", "Gastroesophageal Junction Adenocarcinoma"]
+protocolSection.designModule.phases	["PHASE2"]
+protocolSection.designModule.designInfo.allocation	"RANDOMIZED"
+protocolSection.designModule.designInfo.primaryPurpose	"TREATMENT"
+protocolSection.designModule.designInfo.maskingInfo.masking	"NONE"
+protocolSection.armsInterventionsModule.armGroups[0].label	"Arm A: FLOT-TNT ( Investigational Arm)"
+protocolSection.armsInterventionsModule.armGroups[0].type	"EXPERIMENTAL"
+protocolSection.armsInterventionsModule.armGroups[0].description	"Arm A is the investigational arm with all 4 cycles of FLOT given as total neoadjuvant chemotherapy prior to surgery. Each cycle is 28 days and consists of 2 chemotherapy sessions given every 14 days. The total number of chemotherapy sessions in Arm A is 8. Every effort will be made to have surgery in week 20 ( -1 to +2 weeks), 4 weeks post C4 on arm A."
+protocolSection.armsInterventionsModule.armGroups[0].interventionNames	["Drug: [INTERVENTION_1]", "Drug: [INTERVENTION_2]", "Drug: [INTERVENTION_3]", "Drug: [INTERVENTION_4]", "Biological: [INTERVENTION_5]"]
+protocolSection.armsInterventionsModule.armGroups[1].label	"Arm B: FLOT-POP ( Standard Arm)"
+protocolSection.armsInterventionsModule.armGroups[1].type	"EXPERIMENTAL"
+protocolSection.armsInterventionsModule.armGroups[1].description	"Arm B us the standard perioperative arm with 2 cycles of pre-operative FLOT ( 4 treatment sessions) and 2 cycles ( 4 treatment sessions) of post-operative FLOT. Post-surgery FLOT will start 4-6 weeks post surgery. Each cycle of chemotherapy consists of 28 days and consists of 2 chemotherapy sessions given every 14 days. The total number of chemotherapy sessions in arm B is 8. Every effort should be done to have surgery done in week 12 ( -1 to +2 weeks) post completion of cycle 2 on ARM B."
+protocolSection.armsInterventionsModule.armGroups[1].interventionNames	["Drug: [INTERVENTION_1]", "Drug: [INTERVENTION_2]", "Drug: [INTERVENTION_3]", "Drug: [INTERVENTION_4]", "Biological: [INTERVENTION_5]"]
+protocolSection.armsInterventionsModule.interventions[0].type	"DRUG"
+protocolSection.armsInterventionsModule.interventions[0].name	"[INTERVENTION_1]"
+protocolSection.armsInterventionsModule.interventions[1].type	"DRUG"
+protocolSection.armsInterventionsModule.interventions[1].name	"[INTERVENTION_2]"
+protocolSection.armsInterventionsModule.interventions[2].type	"DRUG"
+protocolSection.armsInterventionsModule.interventions[2].name	"[INTERVENTION_3]"
+protocolSection.armsInterventionsModule.interventions[3].type	"DRUG"
+protocolSection.armsInterventionsModule.interventions[3].name	"[INTERVENTION_4]"
+protocolSection.armsInterventionsModule.interventions[4].type	"BIOLOGICAL"
+protocolSection.armsInterventionsModule.interventions[4].name	"[INTERVENTION_5]"

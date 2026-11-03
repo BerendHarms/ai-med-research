@@ -1,0 +1,21 @@
+#judge_outcomes	[]
+protocolSection.identificationModule.briefTitle	"Open-Label Study of Intravitreal [INTERVENTION_1] in Patients With Choroidal Neovascularization Secondary to Age-related Macular Degeneration (AMD)"
+protocolSection.statusModule.overallStatus	"TERMINATED"
+protocolSection.statusModule.whyStopped	"Business Reasons"
+protocolSection.conditionsModule.conditions	["Choroidal Neovascularization", "Wet Macular Degeneration"]
+protocolSection.designModule.phases	["PHASE2"]
+protocolSection.designModule.designInfo.allocation	"RANDOMIZED"
+protocolSection.designModule.designInfo.primaryPurpose	"TREATMENT"
+protocolSection.designModule.designInfo.maskingInfo.masking	"NONE"
+protocolSection.armsInterventionsModule.armGroups[0].label	"[INTERVENTION_1] maintenance therapy"
+protocolSection.armsInterventionsModule.armGroups[0].type	"EXPERIMENTAL"
+protocolSection.armsInterventionsModule.armGroups[0].description	"[INTERVENTION_1] maintenance therapy after initial [INTERVENTION_2] treatment"
+protocolSection.armsInterventionsModule.armGroups[0].interventionNames	["Biological: [INTERVENTION_1]", "Biological: [INTERVENTION_2]"]
+protocolSection.armsInterventionsModule.armGroups[1].label	"[INTERVENTION_1] combination therapy"
+protocolSection.armsInterventionsModule.armGroups[1].type	"EXPERIMENTAL"
+protocolSection.armsInterventionsModule.armGroups[1].description	"[INTERVENTION_1] combination therapy with [INTERVENTION_2] treatment"
+protocolSection.armsInterventionsModule.armGroups[1].interventionNames	["Biological: [INTERVENTION_1]", "Biological: [INTERVENTION_2]"]
+protocolSection.armsInterventionsModule.interventions[0].type	"BIOLOGICAL"
+protocolSection.armsInterventionsModule.interventions[0].name	"[INTERVENTION_1]"
+protocolSection.armsInterventionsModule.interventions[1].type	"BIOLOGICAL"
+protocolSection.armsInterventionsModule.interventions[1].name	"[INTERVENTION_2]"

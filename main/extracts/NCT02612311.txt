@@ -1,0 +1,33 @@
+#judge_outcomes	[]
+protocolSection.identificationModule.briefTitle	"[INTERVENTION_2] + [INTERVENTION_3] Compared to [INTERVENTION_1] + [INTERVENTION_4] in Participants With Untreated and Previously Treated Chronic Lymphocytic Leukemia"
+protocolSection.statusModule.overallStatus	"TERMINATED"
+protocolSection.statusModule.whyStopped	"Strategic/Business decision"
+protocolSection.conditionsModule.conditions	["Chronic Lymphocytic Leukemia"]
+protocolSection.designModule.phases	["PHASE3"]
+protocolSection.designModule.designInfo.allocation	"RANDOMIZED"
+protocolSection.designModule.designInfo.primaryPurpose	"TREATMENT"
+protocolSection.designModule.designInfo.maskingInfo.masking	"NONE"
+protocolSection.armsInterventionsModule.armGroups[0].label	"Arm A: [INTERVENTION_2] + Umbralisib"
+protocolSection.armsInterventionsModule.armGroups[0].type	"EXPERIMENTAL"
+protocolSection.armsInterventionsModule.armGroups[0].description	"Participants received [INTERVENTION_2], 150 milligrams (mg), intravenously (IV), on Day 1, 750 mg on Day 2, followed by 900 mg on Days 8 and 15 of Cycle 1 (cycle length=28 days), Day 1 of Cycles 2-6, and once every 3 cycles thereafter, along with umbralisib, 800 mg, orally, once daily during each cycle until disease progression, lack of tolerability, or until the treatment is commercially available or up to 87 months."
+protocolSection.armsInterventionsModule.armGroups[0].interventionNames	["Biological: [INTERVENTION_2]", "Drug: [INTERVENTION_3]"]
+protocolSection.armsInterventionsModule.armGroups[1].label	"Arm B: [INTERVENTION_1] + [INTERVENTION_4]"
+protocolSection.armsInterventionsModule.armGroups[1].type	"ACTIVE_COMPARATOR"
+protocolSection.armsInterventionsModule.armGroups[1].description	"Participants received [INTERVENTION_1] 100 mg, IV on Day 1, 900 mg on Day 2, followed by 1000 mg on Days 8 and 15 of cycle 1 (cycle length = 28 days), Day 1 of Cycle 2-6 along with [INTERVENTION_4] 0.5 milligram per kilogram (mg/kg) tablet orally on Days 1 and 15 once daily during each cycle until disease progression, lack of tolerability, or until the treatment is commercially available or up to 87 months."
+protocolSection.armsInterventionsModule.armGroups[1].interventionNames	["Biological: [INTERVENTION_1]", "Drug: [INTERVENTION_4]"]
+protocolSection.armsInterventionsModule.armGroups[2].label	"Arm C: [INTERVENTION_2]"
+protocolSection.armsInterventionsModule.armGroups[2].type	"EXPERIMENTAL"
+protocolSection.armsInterventionsModule.armGroups[2].description	"Participants received [INTERVENTION_2], 150 mg, IV, on Day 1, 750 mg on Day 2, followed by 900 mg on Days 8 and 15 of Cycle 1 (cycle length=28 days), Day 1 of Cycles 2-6, and once every 3 cycles thereafter, until disease progression, lack of tolerability, or until the treatment is commercially available or up to 87 months."
+protocolSection.armsInterventionsModule.armGroups[2].interventionNames	["Biological: [INTERVENTION_2]"]
+protocolSection.armsInterventionsModule.armGroups[3].label	"Arm D: Umbralisib"
+protocolSection.armsInterventionsModule.armGroups[3].type	"EXPERIMENTAL"
+protocolSection.armsInterventionsModule.armGroups[3].description	"Participants received umbralisib, 800 mg tablets, orally, once daily during each cycle (cycle length= 28 days) until removal from study or up to 87 months."
+protocolSection.armsInterventionsModule.armGroups[3].interventionNames	["Drug: [INTERVENTION_3]"]
+protocolSection.armsInterventionsModule.interventions[0].type	"BIOLOGICAL"
+protocolSection.armsInterventionsModule.interventions[0].name	"[INTERVENTION_1]"
+protocolSection.armsInterventionsModule.interventions[1].type	"BIOLOGICAL"
+protocolSection.armsInterventionsModule.interventions[1].name	"[INTERVENTION_2]"
+protocolSection.armsInterventionsModule.interventions[2].type	"DRUG"
+protocolSection.armsInterventionsModule.interventions[2].name	"[INTERVENTION_3]"
+protocolSection.armsInterventionsModule.interventions[3].type	"DRUG"
+protocolSection.armsInterventionsModule.interventions[3].name	"[INTERVENTION_4]"

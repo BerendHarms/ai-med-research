@@ -1,0 +1,25 @@
+#judge_outcomes	[]
+protocolSection.identificationModule.briefTitle	"Efficacy Evaluation of Intravenous [INTERVENTION_1] and [INTERVENTION_3] in Subjects With Nonconvulsive Electrographic Seizures"
+protocolSection.statusModule.overallStatus	"TERMINATED"
+protocolSection.statusModule.whyStopped	"Termination of study due to low enrollment. There were no safety issues."
+protocolSection.conditionsModule.conditions	["Nonconvulsive Electrographic Seizures"]
+protocolSection.designModule.phases	["PHASE2"]
+protocolSection.designModule.designInfo.allocation	"RANDOMIZED"
+protocolSection.designModule.designInfo.primaryPurpose	"TREATMENT"
+protocolSection.designModule.designInfo.maskingInfo.masking	"NONE"
+protocolSection.armsInterventionsModule.armGroups[0].label	"[INTERVENTION_1]"
+protocolSection.armsInterventionsModule.armGroups[0].type	"EXPERIMENTAL"
+protocolSection.armsInterventionsModule.armGroups[0].description	"Subjects will receive an acute intravenous (iv) dose of [INTERVENTION_1] (BRV) 200 mg as a bolus on Day 1. If seizures recur, a second iv bolus of BRV 100 mg can be given no sooner than 15 minutes after the first bolus. If the second acute bolus is not needed within12 hours after first iv bolus, BRV will be continued as 100 mg iv dose every 12 hours (bid). The total dose for the first 24 hours of treatment should not exceed a maximum dose of 400 mg. The rate of bolus administration is 50 mg (5 mL) undiluted BRV/min. On study Day 5 (or earlier), subjects will transition from iv to oral formulation, at comparable dosing for a maximum of 6 months.\n\nSubjects should transition to oral medication as soon as they are able to swallow tablets."
+protocolSection.armsInterventionsModule.armGroups[0].interventionNames	["Drug: [INTERVENTION_1]", "Drug: [INTERVENTION_2]"]
+protocolSection.armsInterventionsModule.armGroups[1].label	"[INTERVENTION_3]"
+protocolSection.armsInterventionsModule.armGroups[1].type	"ACTIVE_COMPARATOR"
+protocolSection.armsInterventionsModule.armGroups[1].description	"Subjects will receive an acute intravenous (iv) dose of [INTERVENTION_3] (PHT) 20 mg/kg at a rate of 50 mg/min on Day 1. If seizures recur, a second acute dose of PHT iv will be given no sooner than 15 minutes after the first dose. Treatment with PHT iv will be continued with at least 2 daily divided doses according to site practice. Daily PHT dose can be adapted according to investigator's clinical judgment. On study Day 5 (or earlier), subjects will transition from iv to oral formulation at comparable dosing for a maximum of 6 months.\n\nSubjects should transition to oral medication as soon as they are able to swallow tablets."
+protocolSection.armsInterventionsModule.armGroups[1].interventionNames	["Drug: [INTERVENTION_3]", "Drug: [INTERVENTION_4]"]
+protocolSection.armsInterventionsModule.interventions[0].type	"DRUG"
+protocolSection.armsInterventionsModule.interventions[0].name	"[INTERVENTION_1]"
+protocolSection.armsInterventionsModule.interventions[1].type	"DRUG"
+protocolSection.armsInterventionsModule.interventions[1].name	"[INTERVENTION_2]"
+protocolSection.armsInterventionsModule.interventions[2].type	"DRUG"
+protocolSection.armsInterventionsModule.interventions[2].name	"[INTERVENTION_3]"
+protocolSection.armsInterventionsModule.interventions[3].type	"DRUG"
+protocolSection.armsInterventionsModule.interventions[3].name	"[INTERVENTION_4]"

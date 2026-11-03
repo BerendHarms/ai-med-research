@@ -1,0 +1,29 @@
+#judge_outcomes	[]
+protocolSection.identificationModule.briefTitle	"Study to Evaluate the Efficacy and Safety of [INTERVENTION_1] Co-administered With [INTERVENTION_4] in the Treatment of Adults Hospitalized With Influenza"
+protocolSection.statusModule.overallStatus	"TERMINATED"
+protocolSection.statusModule.whyStopped	"The study was stopped early due to lack of enrollment."
+protocolSection.conditionsModule.conditions	["Virus Diseases"]
+protocolSection.designModule.phases	["PHASE2"]
+protocolSection.designModule.designInfo.allocation	"RANDOMIZED"
+protocolSection.designModule.designInfo.primaryPurpose	"TREATMENT"
+protocolSection.designModule.designInfo.maskingInfo.masking	"QUADRUPLE"
+protocolSection.armsInterventionsModule.armGroups[0].label	"[INTERVENTION_1] IV plus 75 mg [INTERVENTION_4]"
+protocolSection.armsInterventionsModule.armGroups[0].type	"EXPERIMENTAL"
+protocolSection.armsInterventionsModule.armGroups[0].description	"Subjects will receive double blind 15 mg FBE IV [INTERVENTION_1] twice daily with open label 75 mg oral [INTERVENTION_4] twice daily for 5 days. If a subject is discharged from the hospital in less than 5 days, treatment with IV DNX will be discontinued."
+protocolSection.armsInterventionsModule.armGroups[0].interventionNames	["Drug: [INTERVENTION_1]", "Drug: [INTERVENTION_4]"]
+protocolSection.armsInterventionsModule.armGroups[1].label	"[INTERVENTION_2] IV plus 75 mg [INTERVENTION_4]"
+protocolSection.armsInterventionsModule.armGroups[1].type	"EXPERIMENTAL"
+protocolSection.armsInterventionsModule.armGroups[1].description	"Subjects will receive double blind 50 mg FBE IV [INTERVENTION_1] twice daily with 75 mg oral [INTERVENTION_4] twice daily for 5 days. If a subject is discharged from the hospital in less than 5 days, treatment with IV DNX will be discontinued."
+protocolSection.armsInterventionsModule.armGroups[1].interventionNames	["Drug: [INTERVENTION_2]", "Drug: [INTERVENTION_4]"]
+protocolSection.armsInterventionsModule.armGroups[2].label	"Placebo of [INTERVENTION_1] IV plus 75 mg [INTERVENTION_4]"
+protocolSection.armsInterventionsModule.armGroups[2].type	"PLACEBO_COMPARATOR"
+protocolSection.armsInterventionsModule.armGroups[2].description	"Subjects will receive double blind IV placebo of DNX twice daily with 75 mg oral [INTERVENTION_4] twice daily for 5 days. If a subject is discharged from the hospital in less than 5 days, treatment with IV DNX will be discontinued."
+protocolSection.armsInterventionsModule.armGroups[2].interventionNames	["Drug: Placebo", "Drug: [INTERVENTION_4]"]
+protocolSection.armsInterventionsModule.interventions[0].type	"DRUG"
+protocolSection.armsInterventionsModule.interventions[0].name	"[INTERVENTION_1]"
+protocolSection.armsInterventionsModule.interventions[1].type	"DRUG"
+protocolSection.armsInterventionsModule.interventions[1].name	"[INTERVENTION_2]"
+protocolSection.armsInterventionsModule.interventions[2].type	"DRUG"
+protocolSection.armsInterventionsModule.interventions[2].name	"Placebo"
+protocolSection.armsInterventionsModule.interventions[3].type	"DRUG"
+protocolSection.armsInterventionsModule.interventions[3].name	"[INTERVENTION_4]"

@@ -1,0 +1,39 @@
+#judge_outcomes	[]
+protocolSection.identificationModule.briefTitle	"Phase II Study of Intraperitoneal [INTERVENTION_1] in Patients With Ovarian Cancer"
+protocolSection.statusModule.overallStatus	"TERMINATED"
+protocolSection.statusModule.whyStopped	"Business reasons"
+protocolSection.conditionsModule.conditions	["Ovarian Carcinoma"]
+protocolSection.designModule.phases	["PHASE2"]
+protocolSection.designModule.designInfo.allocation	"RANDOMIZED"
+protocolSection.designModule.designInfo.primaryPurpose	"TREATMENT"
+protocolSection.designModule.designInfo.maskingInfo.masking	"NONE"
+protocolSection.armsInterventionsModule.armGroups[0].label	"[INTERVENTION_1]"
+protocolSection.armsInterventionsModule.armGroups[0].type	"EXPERIMENTAL"
+protocolSection.armsInterventionsModule.armGroups[0].description	"Intraperitoneal [INTERVENTION_1] applied immediately post-cytoreductive surgery, followed by standard of care intravenous [INTERVENTION_5]."
+protocolSection.armsInterventionsModule.armGroups[0].interventionNames	["Drug: [INTERVENTION_1]", "Drug: Standard of Care Intravenous [INTERVENTION_5]"]
+protocolSection.armsInterventionsModule.armGroups[1].label	"[INTERVENTION_2]"
+protocolSection.armsInterventionsModule.armGroups[1].type	"EXPERIMENTAL"
+protocolSection.armsInterventionsModule.armGroups[1].description	"Intraperitoneal [INTERVENTION_2] applied immediately post-cytoreductive surgery, followed by standard of care intravenous [INTERVENTION_5]."
+protocolSection.armsInterventionsModule.armGroups[1].interventionNames	["Drug: [INTERVENTION_2]", "Drug: Standard of Care Intravenous [INTERVENTION_5]"]
+protocolSection.armsInterventionsModule.armGroups[2].label	"[INTERVENTION_3]"
+protocolSection.armsInterventionsModule.armGroups[2].type	"EXPERIMENTAL"
+protocolSection.armsInterventionsModule.armGroups[2].description	"Intraperitoneal [INTERVENTION_3] applied immediately post-cytoreductive surgery, followed by standard of care intravenous [INTERVENTION_5]."
+protocolSection.armsInterventionsModule.armGroups[2].interventionNames	["Drug: [INTERVENTION_3]", "Drug: Standard of Care Intravenous [INTERVENTION_5]"]
+protocolSection.armsInterventionsModule.armGroups[3].label	"[INTERVENTION_4]"
+protocolSection.armsInterventionsModule.armGroups[3].type	"EXPERIMENTAL"
+protocolSection.armsInterventionsModule.armGroups[3].description	"Intraperitoneal [INTERVENTION_4] applied immediately post-cytoreductive surgery, followed by standard of care intravenous [INTERVENTION_5]."
+protocolSection.armsInterventionsModule.armGroups[3].interventionNames	["Drug: [INTERVENTION_4]", "Drug: Standard of Care Intravenous [INTERVENTION_5]"]
+protocolSection.armsInterventionsModule.armGroups[4].label	"Standard of Care Intravenous [INTERVENTION_5]"
+protocolSection.armsInterventionsModule.armGroups[4].type	"ACTIVE_COMPARATOR"
+protocolSection.armsInterventionsModule.armGroups[4].description	"Standard of care intravenous [INTERVENTION_5] (with platinum and taxane agents) administered per institutional standards."
+protocolSection.armsInterventionsModule.armGroups[4].interventionNames	["Drug: Standard of Care Intravenous [INTERVENTION_5]"]
+protocolSection.armsInterventionsModule.interventions[0].type	"DRUG"
+protocolSection.armsInterventionsModule.interventions[0].name	"[INTERVENTION_1]"
+protocolSection.armsInterventionsModule.interventions[1].type	"DRUG"
+protocolSection.armsInterventionsModule.interventions[1].name	"[INTERVENTION_2]"
+protocolSection.armsInterventionsModule.interventions[2].type	"DRUG"
+protocolSection.armsInterventionsModule.interventions[2].name	"[INTERVENTION_3]"
+protocolSection.armsInterventionsModule.interventions[3].type	"DRUG"
+protocolSection.armsInterventionsModule.interventions[3].name	"[INTERVENTION_4]"
+protocolSection.armsInterventionsModule.interventions[4].type	"DRUG"
+protocolSection.armsInterventionsModule.interventions[4].name	"Standard of Care Intravenous [INTERVENTION_5]"

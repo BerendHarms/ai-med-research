@@ -1,0 +1,21 @@
+#judge_outcomes	[]
+protocolSection.identificationModule.briefTitle	"The Effects of [INTERVENTION_1] in Acute Myocardial Infarction"
+protocolSection.statusModule.overallStatus	"TERMINATED"
+protocolSection.statusModule.whyStopped	"Only 5 individuals were able to be recruited."
+protocolSection.conditionsModule.conditions	["Myocardial Infarction"]
+protocolSection.designModule.phases	["PHASE1", "PHASE2"]
+protocolSection.designModule.designInfo.allocation	"RANDOMIZED"
+protocolSection.designModule.designInfo.primaryPurpose	"TREATMENT"
+protocolSection.designModule.designInfo.maskingInfo.masking	"QUADRUPLE"
+protocolSection.armsInterventionsModule.armGroups[0].label	"[INTERVENTION_1]"
+protocolSection.armsInterventionsModule.armGroups[0].type	"EXPERIMENTAL"
+protocolSection.armsInterventionsModule.armGroups[0].description	"[INTERVENTION_1] is a prescription grade EPA+DHA [INTERVENTION_1] supplement. Four capsules ([INTERVENTION_2] containing 1 [INTERVENTION_2] of [INTERVENTION_1]) were taken within hours after the PCI, daily for the duration of hospitalization, and daily for 1 week until a post-discharge follow-up appointment."
+protocolSection.armsInterventionsModule.armGroups[0].interventionNames	["Drug: [INTERVENTION_1]"]
+protocolSection.armsInterventionsModule.armGroups[1].label	"[INTERVENTION_2]"
+protocolSection.armsInterventionsModule.armGroups[1].type	"PLACEBO_COMPARATOR"
+protocolSection.armsInterventionsModule.armGroups[1].description	"The placebo [INTERVENTION_2] 1 [INTERVENTION_2] of [INTERVENTION_2] in [INTERVENTION_2] capsule. Four capsules were taken within hours after the PCI, daily for the duration of hospitalization, and daily for 1 week until a post-discharge follow-up appointment."
+protocolSection.armsInterventionsModule.armGroups[1].interventionNames	["Drug: The placebo [INTERVENTION_2] 1 [INTERVENTION_2] of [INTERVENTION_2] in [INTERVENTION_2] capsule."]
+protocolSection.armsInterventionsModule.interventions[0].type	"DRUG"
+protocolSection.armsInterventionsModule.interventions[0].name	"[INTERVENTION_1]"
+protocolSection.armsInterventionsModule.interventions[1].type	"DRUG"
+protocolSection.armsInterventionsModule.interventions[1].name	"The placebo [INTERVENTION_2] 1 [INTERVENTION_2] of [INTERVENTION_2] in [INTERVENTION_2] capsule."

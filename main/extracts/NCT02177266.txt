@@ -1,0 +1,21 @@
+#judge_outcomes	[]
+protocolSection.identificationModule.briefTitle	"[INTERVENTION_1] to Prevent Post-Pericardiotomy Syndrome and Atrial Fibrillation"
+protocolSection.statusModule.overallStatus	"TERMINATED"
+protocolSection.statusModule.whyStopped	"Difficulty in recruiting patients"
+protocolSection.conditionsModule.conditions	["Atrial Fibrillation", "Post-pericardiotomy Syndrome", "Constriction"]
+protocolSection.designModule.phases	["PHASE3"]
+protocolSection.designModule.designInfo.allocation	"RANDOMIZED"
+protocolSection.designModule.designInfo.primaryPurpose	"TREATMENT"
+protocolSection.designModule.designInfo.maskingInfo.masking	"QUADRUPLE"
+protocolSection.armsInterventionsModule.armGroups[0].label	"Placebo"
+protocolSection.armsInterventionsModule.armGroups[0].type	"PLACEBO_COMPARATOR"
+protocolSection.armsInterventionsModule.armGroups[0].description	"A placebo pill (identical to the study drug [INTERVENTION_1]) will be given in a double-blinded fashion to study participants randomized to placebo."
+protocolSection.armsInterventionsModule.armGroups[0].interventionNames	["Drug: Placebo"]
+protocolSection.armsInterventionsModule.armGroups[1].label	"[INTERVENTION_1]"
+protocolSection.armsInterventionsModule.armGroups[1].type	"EXPERIMENTAL"
+protocolSection.armsInterventionsModule.armGroups[1].description	"[INTERVENTION_1] 0.6mg bid will be given to study participants randomized to the study drug arm beginning at 48-72 hours prior to the planned cardiac surgery and then continued for a total of 30 days."
+protocolSection.armsInterventionsModule.armGroups[1].interventionNames	["Drug: [INTERVENTION_1]"]
+protocolSection.armsInterventionsModule.interventions[0].type	"DRUG"
+protocolSection.armsInterventionsModule.interventions[0].name	"[INTERVENTION_1]"
+protocolSection.armsInterventionsModule.interventions[1].type	"DRUG"
+protocolSection.armsInterventionsModule.interventions[1].name	"Placebo"

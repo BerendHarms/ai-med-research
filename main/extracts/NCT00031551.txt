@@ -1,0 +1,24 @@
+#judge_outcomes	[]
+protocolSection.identificationModule.briefTitle	"Evaluation of Efficacy and Mechanisms of an Antiinflammatory Intervention for Chemotherapy Related Mucosal Injury"
+protocolSection.statusModule.overallStatus	"TERMINATED"
+protocolSection.statusModule.whyStopped	"It was not feasible to recruit required sample size from two clinical sites."
+protocolSection.conditionsModule.conditions	["Stomatitis"]
+protocolSection.designModule.phases	["PHASE2"]
+protocolSection.designModule.designInfo.allocation	"RANDOMIZED"
+protocolSection.designModule.designInfo.primaryPurpose	"TREATMENT"
+protocolSection.designModule.designInfo.maskingInfo.masking	"TRIPLE"
+protocolSection.armsInterventionsModule.armGroups[0].label	"Main Study: [INTERVENTION_1] Mouthwash"
+protocolSection.armsInterventionsModule.armGroups[0].type	"EXPERIMENTAL"
+protocolSection.armsInterventionsModule.armGroups[0].description	"[INTERVENTION_1] 2.5 mg in 20cc mouthwash is swished and spit by the participant every 6 hours. The experimental mouthwash starts one day before conditioning chemotherapy is administered to the participant and continues until oral pain intensity and stomatitis severity scores are both 0, or by bone marrow transplant (BMT) Day +14, whichever occurs first."
+protocolSection.armsInterventionsModule.armGroups[0].interventionNames	["Drug: [INTERVENTION_1]"]
+protocolSection.armsInterventionsModule.armGroups[1].label	"Main Study: Placebo Mouthwash"
+protocolSection.armsInterventionsModule.armGroups[1].type	"PLACEBO_COMPARATOR"
+protocolSection.armsInterventionsModule.armGroups[1].description	"Placebo 20cc mouthwash is swished and spit by the participant every 6 hours. The placebo mouthwash starts one day before conditioning chemotherapy is administered to the participant and continues until oral pain intensity and stomatitis severity scores are both 0, or by bone marrow transplant day (BMT) Day +14, whichever occurs first."
+protocolSection.armsInterventionsModule.armGroups[1].interventionNames	["Drug: Placebo"]
+protocolSection.armsInterventionsModule.armGroups[2].label	"Pilot Study"
+protocolSection.armsInterventionsModule.armGroups[2].type	"NO_INTERVENTION"
+protocolSection.armsInterventionsModule.armGroups[2].description	"Participants were enrolled in the pilot study to collect descriptive data about pain perception and laboratory techniques."
+protocolSection.armsInterventionsModule.interventions[0].type	"DRUG"
+protocolSection.armsInterventionsModule.interventions[0].name	"[INTERVENTION_1]"
+protocolSection.armsInterventionsModule.interventions[1].type	"DRUG"
+protocolSection.armsInterventionsModule.interventions[1].name	"Placebo"

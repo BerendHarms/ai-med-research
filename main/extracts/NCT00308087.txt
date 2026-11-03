@@ -1,0 +1,39 @@
+#judge_outcomes	[0]
+protocolSection.identificationModule.briefTitle	"Comparison Study of [INTERVENTION_2] Plus [INTERVENTION_1] to [INTERVENTION_2] Alone for Relapsed Follicular B-cell Lymphoma, a Form of Non-Hodgkin's Lymphoma"
+protocolSection.statusModule.overallStatus	"TERMINATED"
+protocolSection.statusModule.whyStopped	"Terminated by sponsor due to low enrollment; see details below"
+protocolSection.conditionsModule.conditions	["Lymphoma, Follicular"]
+protocolSection.designModule.phases	["PHASE2"]
+protocolSection.designModule.designInfo.allocation	"RANDOMIZED"
+protocolSection.designModule.designInfo.primaryPurpose	"TREATMENT"
+protocolSection.designModule.designInfo.maskingInfo.masking	"NONE"
+protocolSection.armsInterventionsModule.armGroups[0].label	"[INTERVENTION_2]"
+protocolSection.armsInterventionsModule.armGroups[0].type	"ACTIVE_COMPARATOR"
+protocolSection.armsInterventionsModule.armGroups[0].interventionNames	["Drug: [INTERVENTION_2]"]
+protocolSection.armsInterventionsModule.armGroups[1].label	"[INTERVENTION_2] + [INTERVENTION_1]"
+protocolSection.armsInterventionsModule.armGroups[1].type	"EXPERIMENTAL"
+protocolSection.armsInterventionsModule.armGroups[1].interventionNames	["Drug: [INTERVENTION_1]", "Drug: [INTERVENTION_2]"]
+protocolSection.armsInterventionsModule.interventions[0].type	"DRUG"
+protocolSection.armsInterventionsModule.interventions[0].name	"[INTERVENTION_1]"
+protocolSection.armsInterventionsModule.interventions[1].type	"DRUG"
+protocolSection.armsInterventionsModule.interventions[1].name	"[INTERVENTION_2]"
+resultsSection.outcomeMeasuresModule.outcomeMeasures[0].type	"PRIMARY"
+resultsSection.outcomeMeasuresModule.outcomeMeasures[0].title	"Number of Participants With a Complete Response or Unconfirmed Complete Response at Week 8 With Confirmation at Week 12"
+resultsSection.outcomeMeasuresModule.outcomeMeasures[0].description	"Count of number of participants who responded with a Complete Response (complete disappearance of all detectable clinical and radiological evidence of disease) at week 8 and again clinically and radiologically confirmed at week 12."
+resultsSection.outcomeMeasuresModule.outcomeMeasures[0].populationDescription	"Intent to treat population"
+resultsSection.outcomeMeasuresModule.outcomeMeasures[0].reportingStatus	"POSTED"
+resultsSection.outcomeMeasuresModule.outcomeMeasures[0].paramType	"NUMBER"
+resultsSection.outcomeMeasuresModule.outcomeMeasures[0].unitOfMeasure	"participants"
+resultsSection.outcomeMeasuresModule.outcomeMeasures[0].timeFrame	"Week 8 (confirmed at Week 12)"
+resultsSection.outcomeMeasuresModule.outcomeMeasures[0].groups[0].id	"OG000"
+resultsSection.outcomeMeasuresModule.outcomeMeasures[0].groups[0].title	"[INTERVENTION_2]"
+resultsSection.outcomeMeasuresModule.outcomeMeasures[0].groups[0].description	"Four doses of [INTERVENTION_2] 375 mg/m2, administered intravenously (IV) once weekly for 4 weeks"
+resultsSection.outcomeMeasuresModule.outcomeMeasures[0].groups[1].id	"OG001"
+resultsSection.outcomeMeasuresModule.outcomeMeasures[0].groups[1].title	"[INTERVENTION_2] + [INTERVENTION_1]"
+resultsSection.outcomeMeasuresModule.outcomeMeasures[0].groups[1].description	"[INTERVENTION_1] 250 μg, administered subcutaneously (SC) 3 times weekly for 8 weeks, beginning at least 1 hour before the first dose of [INTERVENTION_2]. Plus four doses of [INTERVENTION_2] 375 mg/m2, administered intravenously (IV) once weekly for 4 weeks."
+resultsSection.outcomeMeasuresModule.outcomeMeasures[0].analyses[0].groupIds	["OG000", "OG001"]
+resultsSection.outcomeMeasuresModule.outcomeMeasures[0].analyses[0].nonInferiorityType	"SUPERIORITY_OR_OTHER"
+resultsSection.outcomeMeasuresModule.outcomeMeasures[0].analyses[0].testedNonInferiority	false
+resultsSection.outcomeMeasuresModule.outcomeMeasures[0].analyses[0].statisticalMethod	"2-sided Exact Conditional Test"
+resultsSection.outcomeMeasuresModule.outcomeMeasures[0].analyses[0].pValueComment	"Exact Conditional Test is stratified on the number\n\n\\> of prior therapies (# or #, # or more prior therapies)."
+resultsSection.outcomeMeasuresModule.outcomeMeasures[0].analyses[0].ciPctValue	"95"

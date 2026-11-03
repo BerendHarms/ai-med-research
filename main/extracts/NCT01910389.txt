@@ -1,0 +1,21 @@
+#judge_outcomes	[]
+protocolSection.identificationModule.briefTitle	"Phosphodiesterase Type 5 Inhibition With [INTERVENTION_1] Changes Outcomes in Heart Failure"
+protocolSection.statusModule.overallStatus	"TERMINATED"
+protocolSection.statusModule.whyStopped	"terminated by funding agency"
+protocolSection.conditionsModule.conditions	["Heart Failure", "Pulmonary Hypertension"]
+protocolSection.designModule.phases	["PHASE3"]
+protocolSection.designModule.designInfo.allocation	"RANDOMIZED"
+protocolSection.designModule.designInfo.primaryPurpose	"TREATMENT"
+protocolSection.designModule.designInfo.maskingInfo.masking	"QUADRUPLE"
+protocolSection.armsInterventionsModule.armGroups[0].label	"[INTERVENTION_1]"
+protocolSection.armsInterventionsModule.armGroups[0].type	"ACTIVE_COMPARATOR"
+protocolSection.armsInterventionsModule.armGroups[0].description	"[INTERVENTION_1] is supplied in 20 mg tablets. Subjects will take 20 mg (one tablet) once per day and will be titrated to 40 mg (two tablets once per day) after one week. Subjects are on study drug for the duration of the trial."
+protocolSection.armsInterventionsModule.armGroups[0].interventionNames	["Drug: [INTERVENTION_1]"]
+protocolSection.armsInterventionsModule.armGroups[1].label	"Placebo"
+protocolSection.armsInterventionsModule.armGroups[1].type	"PLACEBO_COMPARATOR"
+protocolSection.armsInterventionsModule.armGroups[1].description	"Placebo of [INTERVENTION_1]. Subjects will take one tablet once per day and will be titrated to two tablets once per day after one week. Subjects are on study drug for the duration of the trial."
+protocolSection.armsInterventionsModule.armGroups[1].interventionNames	["Drug: Placebo for [INTERVENTION_1]"]
+protocolSection.armsInterventionsModule.interventions[0].type	"DRUG"
+protocolSection.armsInterventionsModule.interventions[0].name	"[INTERVENTION_1]"
+protocolSection.armsInterventionsModule.interventions[1].type	"DRUG"
+protocolSection.armsInterventionsModule.interventions[1].name	"Placebo for [INTERVENTION_1]"

@@ -1,0 +1,21 @@
+#judge_outcomes	[]
+protocolSection.identificationModule.briefTitle	"[INTERVENTION_1] Treatment for Sickle Cell Pain Crisis"
+protocolSection.statusModule.overallStatus	"TERMINATED"
+protocolSection.statusModule.whyStopped	"poor enrollment, availability of more effective medications"
+protocolSection.conditionsModule.conditions	["Sickle Cell Disease", "Vaso-occlusive Crisis"]
+protocolSection.designModule.phases	["PHASE3"]
+protocolSection.designModule.designInfo.allocation	"RANDOMIZED"
+protocolSection.designModule.designInfo.primaryPurpose	"TREATMENT"
+protocolSection.designModule.designInfo.maskingInfo.masking	"QUADRUPLE"
+protocolSection.armsInterventionsModule.armGroups[0].label	"[INTERVENTION_1]"
+protocolSection.armsInterventionsModule.armGroups[0].type	"EXPERIMENTAL"
+protocolSection.armsInterventionsModule.armGroups[0].description	"[INTERVENTION_1] of methyprednisolone pulse dose: 15mg/kg to a maximum of 1 gram; following this, the patients also received a [INTERVENTION_1] taper with oral prednisone:Day 2: Prednisone 2mg/kg PO BID Day 3: Prednisone 2mg/kg PO daily Day 4: Prednisone 1mg/kg PO daily Day 5: Prednisone 1mg/kg PO daily"
+protocolSection.armsInterventionsModule.armGroups[0].interventionNames	["Drug: [INTERVENTION_1]"]
+protocolSection.armsInterventionsModule.armGroups[1].label	"Comparison Group"
+protocolSection.armsInterventionsModule.armGroups[1].type	"PLACEBO_COMPARATOR"
+protocolSection.armsInterventionsModule.armGroups[1].description	"Patients receiving usual care, with [INTERVENTION_1] of placebo (saline in lieu of intravenous methylprednisolone infusion or a number of placebo pills equivalent in number to what would have been received for the prednisone."
+protocolSection.armsInterventionsModule.armGroups[1].interventionNames	["Other: Placebo"]
+protocolSection.armsInterventionsModule.interventions[0].type	"DRUG"
+protocolSection.armsInterventionsModule.interventions[0].name	"[INTERVENTION_1]"
+protocolSection.armsInterventionsModule.interventions[1].type	"OTHER"
+protocolSection.armsInterventionsModule.interventions[1].name	"Placebo"

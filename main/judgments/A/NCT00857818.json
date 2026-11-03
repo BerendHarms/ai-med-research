@@ -1,0 +1,30 @@
+{
+  "nct_id": "NCT00857818",
+  "schema_version": "1.3",
+  "agent": "A",
+  "model": "claude-sonnet-5-5",
+  "j1": {"category": "ENROLLMENT", "subtype": null, "evidence": {"path": "protocolSection.statusModule.whyStopped", "quote": "Slow Accrual"}},
+  "outcomes": [
+    {
+      "outcome_index": 0,
+      "j2": {"experimental_group_ids": ["OG000"], "control_group_id": "OG001", "pooled_control_group_ids": [],
+             "evidence": [{"path": "resultsSection.outcomeMeasuresModule.outcomeMeasures[0].groups[1].title", "quote": "Control Group (Olanzapine"}]},
+      "j3": {"comparison_type": "SUPERIORITY", "evidence": null},
+      "j4": {"better": "LOWER", "favorable_category_index": null, "evidence": {"path": "resultsSection.outcomeMeasuresModule.outcomeMeasures[0].title", "quote": "Fasting Non-high Density Lipoprotein (Non-HDL) Cholesterol Levels"}},
+      "j5": {"class_index": 2, "evidence": {"path": "resultsSection.outcomeMeasuresModule.outcomeMeasures[0].classes[2].title", "quote": "Week 16"}},
+      "j6": [],
+      "j7": {"outcome_type": "EFFICACY", "evidence": {"path": "protocolSection.identificationModule.briefTitle", "quote": "Effects of [INTERVENTION_1] With Those of Standard of Care on Non-HDL Cholesterol"}}
+    },
+    {
+      "outcome_index": 11,
+      "j2": {"experimental_group_ids": ["OG000"], "control_group_id": "OG001", "pooled_control_group_ids": [],
+             "evidence": [{"path": "resultsSection.outcomeMeasuresModule.outcomeMeasures[11].groups[1].description", "quote": "continue to receive the same dose of their current antipsychotic treatment"}]},
+      "j3": {"comparison_type": "SUPERIORITY", "evidence": null},
+      "j4": {"better": "LOWER", "favorable_category_index": null, "evidence": {"path": "resultsSection.outcomeMeasuresModule.outcomeMeasures[11].title", "quote": "Mean Baseline Fasting Non-HDL Levels"}},
+      "j5": {"class_index": null, "evidence": null},
+      "j6": [],
+      "j7": {"outcome_type": "EFFICACY", "evidence": {"path": "resultsSection.outcomeMeasuresModule.outcomeMeasures[11].title", "quote": "Mean Baseline Fasting Non-HDL Levels"}}
+    }
+  ],
+  "notes": "Outcome 11 is a baseline value; J7 EFFICACY (non-HDL marker in metabolic syndrome) is a doubt, OTHER possible."
+}

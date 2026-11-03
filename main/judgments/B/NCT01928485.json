@@ -1,0 +1,49 @@
+{
+  "nct_id": "NCT01928485",
+  "schema_version": "1.3",
+  "agent": "B",
+  "model": "claude-opus-5-5",
+  "j1": {"category": "ENROLLMENT", "subtype": null, "evidence": {"path": "protocolSection.statusModule.whyStopped", "quote": "Slow Accrual"}},
+  "outcomes": [
+    {
+      "outcome_index": 0,
+      "j2": {"experimental_group_ids": ["OG001"], "control_group_id": "OG000", "pooled_control_group_ids": [],
+             "evidence": [
+               {"path": "resultsSection.outcomeMeasuresModule.outcomeMeasures[0].groups[1].description", "quote": "Patients receive [INTERVENTION_2] PO QD for 52 weeks"},
+               {"path": "resultsSection.outcomeMeasuresModule.outcomeMeasures[0].groups[0].description", "quote": "Patients undergo [INTERVENTION_1] for 52 weeks."}
+             ]},
+      "j3": {"comparison_type": "SUPERIORITY", "evidence": null},
+      "j4": {"better": "LOWER", "favorable_category_index": null, "evidence": {"path": "resultsSection.outcomeMeasuresModule.outcomeMeasures[0].title", "quote": "Total-PSA (tPSA) Levels"}},
+      "j5": {"class_index": null, "evidence": null},
+      "j6": [],
+      "j7": {"outcome_type": "EFFICACY", "evidence": {"path": "resultsSection.outcomeMeasuresModule.outcomeMeasures[0].title", "quote": "Total-PSA (tPSA) Levels"}}
+    },
+    {
+      "outcome_index": 1,
+      "j2": {"experimental_group_ids": ["OG001"], "control_group_id": "OG000", "pooled_control_group_ids": [],
+             "evidence": [
+               {"path": "resultsSection.outcomeMeasuresModule.outcomeMeasures[1].groups[1].description", "quote": "Patients receive [INTERVENTION_2] PO QD for 52 weeks"},
+               {"path": "resultsSection.outcomeMeasuresModule.outcomeMeasures[1].groups[0].description", "quote": "Patients undergo [INTERVENTION_1] for 52 weeks."}
+             ]},
+      "j3": {"comparison_type": "SUPERIORITY", "evidence": null},
+      "j4": {"better": "HIGHER", "favorable_category_index": null, "evidence": {"path": "resultsSection.outcomeMeasuresModule.outcomeMeasures[1].title", "quote": "Changes in the f/tPSA Ratio"}},
+      "j5": {"class_index": null, "evidence": null},
+      "j6": [],
+      "j7": {"outcome_type": "EFFICACY", "evidence": {"path": "resultsSection.outcomeMeasuresModule.outcomeMeasures[1].title", "quote": "Changes in the f/tPSA Ratio"}}
+    },
+    {
+      "outcome_index": 2,
+      "j2": {"experimental_group_ids": ["OG001"], "control_group_id": "OG000", "pooled_control_group_ids": [],
+             "evidence": [
+               {"path": "resultsSection.outcomeMeasuresModule.outcomeMeasures[2].groups[1].description", "quote": "Patients receive [INTERVENTION_2] PO QD for 52 weeks"},
+               {"path": "resultsSection.outcomeMeasuresModule.outcomeMeasures[2].groups[0].description", "quote": "Patients undergo [INTERVENTION_1] for 52 weeks."}
+             ]},
+      "j3": {"comparison_type": "SUPERIORITY", "evidence": null},
+      "j4": {"better": null, "favorable_category_index": null, "evidence": {"path": "resultsSection.outcomeMeasuresModule.outcomeMeasures[2].description", "quote": "The difference of serum biomarkers between two treatment arms"}},
+      "j5": {"class_index": null, "evidence": null},
+      "j6": [],
+      "j7": {"outcome_type": "PHARMACOKINETIC", "evidence": {"path": "resultsSection.outcomeMeasuresModule.outcomeMeasures[2].title", "quote": "Changes in IGF-I Levels"}}
+    }
+  ],
+  "notes": "Arm A ([INTERVENTION_1], 'Other') taken as no-drug control. f/tPSA: higher ratio taken as more favorable. IGF-I read as a pathway/target marker, not a prostate disease marker (PHARMACOKINETIC, no direction); uncertain."
+}

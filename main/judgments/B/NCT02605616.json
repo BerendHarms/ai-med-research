@@ -1,0 +1,32 @@
+{
+  "nct_id": "NCT02605616",
+  "schema_version": "1.3",
+  "agent": "B",
+  "model": "claude-opus-5-5",
+  "j1": {"category": "BUSINESS_FUNDING", "subtype": "EXPLICIT_BUSINESS", "evidence": {"path": "protocolSection.statusModule.whyStopped", "quote": "will not manufacture new drug due to business reasons"}},
+  "outcomes": [
+    {
+      "outcome_index": 0,
+      "j2": {"experimental_group_ids": ["OG000"], "control_group_id": "OG001", "pooled_control_group_ids": [],
+             "evidence": [{"path": "resultsSection.outcomeMeasuresModule.outcomeMeasures[0].groups[0].title", "quote": "Active Drug [INTERVENTION_1]"},
+                          {"path": "resultsSection.outcomeMeasuresModule.outcomeMeasures[0].groups[1].description", "quote": "Placebo 800 mg/day for 12 weeks"}]},
+      "j3": {"comparison_type": "SUPERIORITY", "evidence": null},
+      "j4": {"better": "LOWER", "favorable_category_index": null, "evidence": {"path": "resultsSection.outcomeMeasuresModule.outcomeMeasures[0].description", "quote": "is used to distinguish between normal and fatty liver"}},
+      "j5": {"class_index": null, "evidence": null},
+      "j6": [],
+      "j7": {"outcome_type": "EFFICACY", "evidence": {"path": "resultsSection.outcomeMeasuresModule.outcomeMeasures[0].title", "quote": "Percentage Change in Hepatic Fat"}}
+    },
+    {
+      "outcome_index": 1,
+      "j2": {"experimental_group_ids": ["OG000"], "control_group_id": "OG001", "pooled_control_group_ids": [],
+             "evidence": [{"path": "resultsSection.outcomeMeasuresModule.outcomeMeasures[1].groups[0].title", "quote": "Active Drug [INTERVENTION_1]"},
+                          {"path": "resultsSection.outcomeMeasuresModule.outcomeMeasures[1].groups[1].description", "quote": "Placebo 800 mg/day for 12 weeks"}]},
+      "j3": {"comparison_type": "SUPERIORITY", "evidence": null},
+      "j4": {"better": null, "favorable_category_index": null, "evidence": {"path": "resultsSection.outcomeMeasuresModule.outcomeMeasures[1].title", "quote": "Number of Participants With no Conversion of [13C] Cortisone"}},
+      "j5": {"class_index": null, "evidence": null},
+      "j6": [],
+      "j7": {"outcome_type": "PHARMACOKINETIC", "evidence": {"path": "resultsSection.outcomeMeasuresModule.outcomeMeasures[1].title", "quote": "Conversion of [13C] Cortisone to [13C] Cortisol"}}
+    }
+  ],
+  "notes": "Outcome 1: hepatic cortisone-to-cortisol conversion read as a target-engagement marker (PHARMACOKINETIC, no patient-benefit direction); could be read as HIGHER if seen as drug effect."
+}

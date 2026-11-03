@@ -1,0 +1,71 @@
+#judge_outcomes	[0]
+protocolSection.identificationModule.briefTitle	"Study Evaluating Desvenlafaxine Succinate Sustained-release ([INTERVENTION_1]) in Adult Outpatients With Pain Associated With Diabetic Peripheral Neuropathy"
+protocolSection.statusModule.overallStatus	"TERMINATED"
+protocolSection.statusModule.whyStopped	"business reasons"
+protocolSection.conditionsModule.conditions	["Diabetic Neuropathies", "Pain"]
+protocolSection.designModule.phases	["PHASE3"]
+protocolSection.designModule.designInfo.allocation	"RANDOMIZED"
+protocolSection.designModule.designInfo.primaryPurpose	"TREATMENT"
+protocolSection.designModule.designInfo.maskingInfo.masking	"TRIPLE"
+protocolSection.armsInterventionsModule.armGroups[0].label	"desvenlafaxine succinate sustained-release ([INTERVENTION_1]) 50mg"
+protocolSection.armsInterventionsModule.armGroups[0].type	"EXPERIMENTAL"
+protocolSection.armsInterventionsModule.armGroups[0].interventionNames	["Drug: [INTERVENTION_1]"]
+protocolSection.armsInterventionsModule.armGroups[1].label	"desvenlafaxine succinate sustained-release ([INTERVENTION_1]) 100mg"
+protocolSection.armsInterventionsModule.armGroups[1].type	"EXPERIMENTAL"
+protocolSection.armsInterventionsModule.armGroups[1].interventionNames	["Drug: [INTERVENTION_1]"]
+protocolSection.armsInterventionsModule.armGroups[2].label	"desvenlafaxine succinate sustained-release ([INTERVENTION_1]) 200mg"
+protocolSection.armsInterventionsModule.armGroups[2].type	"EXPERIMENTAL"
+protocolSection.armsInterventionsModule.armGroups[2].interventionNames	["Drug: [INTERVENTION_1]"]
+protocolSection.armsInterventionsModule.armGroups[3].label	"desvenlafaxine succinate sustained-release ([INTERVENTION_1]) 400mg"
+protocolSection.armsInterventionsModule.armGroups[3].type	"EXPERIMENTAL"
+protocolSection.armsInterventionsModule.armGroups[3].interventionNames	["Drug: [INTERVENTION_1]"]
+protocolSection.armsInterventionsModule.armGroups[4].label	"Placebo"
+protocolSection.armsInterventionsModule.armGroups[4].type	"PLACEBO_COMPARATOR"
+protocolSection.armsInterventionsModule.armGroups[4].interventionNames	["Drug: Placebo"]
+protocolSection.armsInterventionsModule.interventions[0].type	"DRUG"
+protocolSection.armsInterventionsModule.interventions[0].name	"[INTERVENTION_1]"
+protocolSection.armsInterventionsModule.interventions[1].type	"DRUG"
+protocolSection.armsInterventionsModule.interventions[1].name	"Placebo"
+resultsSection.outcomeMeasuresModule.outcomeMeasures[0].type	"PRIMARY"
+resultsSection.outcomeMeasuresModule.outcomeMeasures[0].title	"Change in Mean Pain Severity Score From Baseline to 13 Weeks"
+resultsSection.outcomeMeasuresModule.outcomeMeasures[0].description	"Pain severity measured on a Numeric Rating Scale (NRS). Range: 0 (no pain) to 10 (worst possible pain). Change: score at 13 weeks minus score at baseline."
+resultsSection.outcomeMeasuresModule.outcomeMeasures[0].populationDescription	"The analysis population was the intent to treat."
+resultsSection.outcomeMeasuresModule.outcomeMeasures[0].reportingStatus	"POSTED"
+resultsSection.outcomeMeasuresModule.outcomeMeasures[0].paramType	"MEAN"
+resultsSection.outcomeMeasuresModule.outcomeMeasures[0].dispersionType	"Standard Error"
+resultsSection.outcomeMeasuresModule.outcomeMeasures[0].unitOfMeasure	"units on scale"
+resultsSection.outcomeMeasuresModule.outcomeMeasures[0].timeFrame	"Baseline and 13 weeks"
+resultsSection.outcomeMeasuresModule.outcomeMeasures[0].groups[0].id	"OG000"
+resultsSection.outcomeMeasuresModule.outcomeMeasures[0].groups[0].title	"Desvenlafaxine Succinate Sustained-release ([INTERVENTION_1]) 50mg"
+resultsSection.outcomeMeasuresModule.outcomeMeasures[0].groups[0].description	"50mg tablets of desvenlafaxine succinate sustained-release ([INTERVENTION_1]) taken orally"
+resultsSection.outcomeMeasuresModule.outcomeMeasures[0].groups[1].id	"OG001"
+resultsSection.outcomeMeasuresModule.outcomeMeasures[0].groups[1].title	"Desvenlafaxine Succinate Sustained-release ([INTERVENTION_1]) 100mg"
+resultsSection.outcomeMeasuresModule.outcomeMeasures[0].groups[1].description	"100mg tablets of desvenlafaxine succinate sustained-release ([INTERVENTION_1]) taken orally"
+resultsSection.outcomeMeasuresModule.outcomeMeasures[0].groups[2].id	"OG002"
+resultsSection.outcomeMeasuresModule.outcomeMeasures[0].groups[2].title	"Desvenlafaxine Succinate Sustained-release ([INTERVENTION_1]) 200mg"
+resultsSection.outcomeMeasuresModule.outcomeMeasures[0].groups[2].description	"200mg tablets of desvenlafaxine succinate sustained-release ([INTERVENTION_1]) taken orally"
+resultsSection.outcomeMeasuresModule.outcomeMeasures[0].groups[3].id	"OG003"
+resultsSection.outcomeMeasuresModule.outcomeMeasures[0].groups[3].title	"Desvenlafaxine Succinate Sustained-release ([INTERVENTION_1]) 400mg"
+resultsSection.outcomeMeasuresModule.outcomeMeasures[0].groups[3].description	"400mg tablets of desvenlafaxine succinate sustained-release ([INTERVENTION_1]) taken orally"
+resultsSection.outcomeMeasuresModule.outcomeMeasures[0].groups[4].id	"OG004"
+resultsSection.outcomeMeasuresModule.outcomeMeasures[0].groups[4].title	"Placebo"
+resultsSection.outcomeMeasuresModule.outcomeMeasures[0].analyses[0].groupIds	["OG000", "OG001", "OG002", "OG003"]
+resultsSection.outcomeMeasuresModule.outcomeMeasures[0].analyses[0].groupDescription	"Statistical analysis provided for ##mg."
+resultsSection.outcomeMeasuresModule.outcomeMeasures[0].analyses[0].nonInferiorityType	"SUPERIORITY_OR_OTHER"
+resultsSection.outcomeMeasuresModule.outcomeMeasures[0].analyses[0].testedNonInferiority	false
+resultsSection.outcomeMeasuresModule.outcomeMeasures[0].analyses[0].statisticalMethod	"Hochberg"
+resultsSection.outcomeMeasuresModule.outcomeMeasures[0].analyses[1].groupIds	["OG000", "OG001", "OG002", "OG003"]
+resultsSection.outcomeMeasuresModule.outcomeMeasures[0].analyses[1].groupDescription	"Statistical analysis provided for ###mg."
+resultsSection.outcomeMeasuresModule.outcomeMeasures[0].analyses[1].nonInferiorityType	"SUPERIORITY_OR_OTHER"
+resultsSection.outcomeMeasuresModule.outcomeMeasures[0].analyses[1].testedNonInferiority	false
+resultsSection.outcomeMeasuresModule.outcomeMeasures[0].analyses[1].statisticalMethod	"Hochberg"
+resultsSection.outcomeMeasuresModule.outcomeMeasures[0].analyses[2].groupIds	["OG000", "OG001", "OG002", "OG003"]
+resultsSection.outcomeMeasuresModule.outcomeMeasures[0].analyses[2].groupDescription	"Statistical analysis provided for ###mg."
+resultsSection.outcomeMeasuresModule.outcomeMeasures[0].analyses[2].nonInferiorityType	"SUPERIORITY_OR_OTHER"
+resultsSection.outcomeMeasuresModule.outcomeMeasures[0].analyses[2].testedNonInferiority	false
+resultsSection.outcomeMeasuresModule.outcomeMeasures[0].analyses[2].statisticalMethod	"Hochberg"
+resultsSection.outcomeMeasuresModule.outcomeMeasures[0].analyses[3].groupIds	["OG000", "OG001", "OG002", "OG003"]
+resultsSection.outcomeMeasuresModule.outcomeMeasures[0].analyses[3].groupDescription	"Statistical analysis provided for ###mg."
+resultsSection.outcomeMeasuresModule.outcomeMeasures[0].analyses[3].nonInferiorityType	"SUPERIORITY_OR_OTHER"
+resultsSection.outcomeMeasuresModule.outcomeMeasures[0].analyses[3].testedNonInferiority	false
+resultsSection.outcomeMeasuresModule.outcomeMeasures[0].analyses[3].statisticalMethod	"Hochberg"

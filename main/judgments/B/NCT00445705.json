@@ -1,0 +1,20 @@
+{
+  "nct_id": "NCT00445705",
+  "schema_version": "1.3",
+  "agent": "B",
+  "model": "claude-opus-5-5",
+  "j1": {"category": "BUSINESS_FUNDING", "subtype": "UNSPECIFIED_SPONSOR_DECISION", "evidence": {"path": "protocolSection.statusModule.whyStopped", "quote": "terminated early due to company decision"}},
+  "outcomes": [
+    {
+      "outcome_index": 0,
+      "j2": {"experimental_group_ids": ["OG001", "OG002", "OG003"], "control_group_id": "OG000", "pooled_control_group_ids": [],
+             "evidence": [{"path": "resultsSection.outcomeMeasuresModule.outcomeMeasures[0].groups[0].description", "quote": "Part A: Placebo every 12 hours"}, {"path": "resultsSection.outcomeMeasuresModule.outcomeMeasures[0].groups[1].title", "quote": "[INTERVENTION_2] 3 mg"}]},
+      "j3": {"comparison_type": "SUPERIORITY", "evidence": null},
+      "j4": {"better": "LOWER", "favorable_category_index": null, "evidence": {"path": "resultsSection.outcomeMeasuresModule.outcomeMeasures[0].description", "quote": "A negative number change from baseline represents a decrease in average pain (improvement)."}},
+      "j5": {"class_index": 1, "evidence": {"path": "resultsSection.outcomeMeasuresModule.outcomeMeasures[0].classes[1].title", "quote": "Change from Baseline at Week 4"}},
+      "j6": [],
+      "j7": {"outcome_type": "EFFICACY", "evidence": {"path": "resultsSection.outcomeMeasuresModule.outcomeMeasures[0].title", "quote": "Change From Baseline in Mean Daily-Average-Pain Score"}}
+    }
+  ],
+  "notes": ""
+}

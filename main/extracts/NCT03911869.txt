@@ -1,0 +1,21 @@
+#judge_outcomes	[]
+protocolSection.identificationModule.briefTitle	"An Open-Label, Randomized, Multicenter Trial of [INTERVENTION_1] + [INTERVENTION_2] Evaluating a Standard-dose and a High-dose Regimen in Patients With BRAFV600-mutant Melanoma Brain Metastasis"
+protocolSection.statusModule.overallStatus	"TERMINATED"
+protocolSection.statusModule.whyStopped	"Study terminated due to lack of enrollment of the target population. There were no safety, efficacy, or regulatory interaction involved in the decision to stop enrollment."
+protocolSection.conditionsModule.conditions	["Brain Metastases"]
+protocolSection.designModule.phases	["PHASE2"]
+protocolSection.designModule.designInfo.allocation	"RANDOMIZED"
+protocolSection.designModule.designInfo.primaryPurpose	"TREATMENT"
+protocolSection.designModule.designInfo.maskingInfo.masking	"NONE"
+protocolSection.armsInterventionsModule.armGroups[0].label	"Standard Dose Arm"
+protocolSection.armsInterventionsModule.armGroups[0].type	"EXPERIMENTAL"
+protocolSection.armsInterventionsModule.armGroups[0].description	"Patients in the standard-dose treatment arm will receive [INTERVENTION_1] and [INTERVENTION_2] in 28-day cycles.\n\n* 450 mg [INTERVENTION_1] orally once a day (QD)\n* 45 mg [INTERVENTION_2] orally twice a day (BID)\n\nPatients who are able to tolerate the standard dose during the first 4 weeks of treatment (Cycle 1) should be dose-escalated to 600 mg [INTERVENTION_1] QD plus 45 mg [INTERVENTION_2] BID provided they meet protocol-defined criteria."
+protocolSection.armsInterventionsModule.armGroups[0].interventionNames	["Drug: [INTERVENTION_1]", "Drug: [INTERVENTION_2]"]
+protocolSection.armsInterventionsModule.armGroups[1].label	"High Dose Arm"
+protocolSection.armsInterventionsModule.armGroups[1].type	"EXPERIMENTAL"
+protocolSection.armsInterventionsModule.armGroups[1].description	"Patients in the high-dose treatment arm will receive [INTERVENTION_1] and [INTERVENTION_2] in 28-day cycles.\n\n* 300 mg [INTERVENTION_1] orally twice a day (BID)\n* 45 mg [INTERVENTION_2] orally twice a day (BID)"
+protocolSection.armsInterventionsModule.armGroups[1].interventionNames	["Drug: [INTERVENTION_1]", "Drug: [INTERVENTION_2]"]
+protocolSection.armsInterventionsModule.interventions[0].type	"DRUG"
+protocolSection.armsInterventionsModule.interventions[0].name	"[INTERVENTION_1]"
+protocolSection.armsInterventionsModule.interventions[1].type	"DRUG"
+protocolSection.armsInterventionsModule.interventions[1].name	"[INTERVENTION_2]"

@@ -1,0 +1,21 @@
+#judge_outcomes	[]
+protocolSection.identificationModule.briefTitle	"[INTERVENTION_1] Training for Stroke Neurorehabilitation"
+protocolSection.statusModule.overallStatus	"TERMINATED"
+protocolSection.statusModule.whyStopped	"Administrative challenges made it impossible to recruit enough subjects to achieve the study goals."
+protocolSection.conditionsModule.conditions	["Stroke"]
+protocolSection.designModule.phases	["PHASE2"]
+protocolSection.designModule.designInfo.allocation	"RANDOMIZED"
+protocolSection.designModule.designInfo.primaryPurpose	"TREATMENT"
+protocolSection.designModule.designInfo.maskingInfo.masking	"SINGLE"
+protocolSection.armsInterventionsModule.armGroups[0].label	"[INTERVENTION_1]"
+protocolSection.armsInterventionsModule.armGroups[0].type	"EXPERIMENTAL"
+protocolSection.armsInterventionsModule.armGroups[0].description	"The experimental group will receive 1-hour [INTERVENTION_1] training sessions, 3 times per week for a total of 12 sessions supervised by a research assistant. Immediately following this robot training, these subjects will receive the same dosage and schedule (1-hour sessions, 3 times/week, 12 total sessions) of [INTERVENTION_2] one-on-one therapy from an occupational therapist."
+protocolSection.armsInterventionsModule.armGroups[0].interventionNames	["Device: [INTERVENTION_1]", "Other: [INTERVENTION_2]"]
+protocolSection.armsInterventionsModule.armGroups[1].label	"[INTERVENTION_2]"
+protocolSection.armsInterventionsModule.armGroups[1].type	"ACTIVE_COMPARATOR"
+protocolSection.armsInterventionsModule.armGroups[1].description	"Subjects will receive 24 hours of one-on-one treatment from an occupational therapist. The treatment schedule will parallel that given to the experimental group (1-hour sessions, 3 times/week)."
+protocolSection.armsInterventionsModule.armGroups[1].interventionNames	["Other: [INTERVENTION_2]"]
+protocolSection.armsInterventionsModule.interventions[0].type	"DEVICE"
+protocolSection.armsInterventionsModule.interventions[0].name	"[INTERVENTION_1]"
+protocolSection.armsInterventionsModule.interventions[1].type	"OTHER"
+protocolSection.armsInterventionsModule.interventions[1].name	"[INTERVENTION_2]"

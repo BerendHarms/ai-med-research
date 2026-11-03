@@ -1,0 +1,29 @@
+#judge_outcomes	[]
+protocolSection.identificationModule.briefTitle	"A Study to Evaluate Safety and Efficacy of [INTERVENTION_1] in Participants With Endometriosis With Associated Moderate to Severe Pain"
+protocolSection.statusModule.overallStatus	"TERMINATED"
+protocolSection.statusModule.whyStopped	"The study was terminated early for business reasons, not for safety concerns."
+protocolSection.conditionsModule.conditions	["Endometriosis"]
+protocolSection.designModule.phases	["PHASE3"]
+protocolSection.designModule.designInfo.allocation	"RANDOMIZED"
+protocolSection.designModule.designInfo.primaryPurpose	"TREATMENT"
+protocolSection.designModule.designInfo.maskingInfo.masking	"QUADRUPLE"
+protocolSection.armsInterventionsModule.armGroups[0].label	"Arm A"
+protocolSection.armsInterventionsModule.armGroups[0].type	"EXPERIMENTAL"
+protocolSection.armsInterventionsModule.armGroups[0].description	"Day 1 Through Month 3 (Open-Label): Open-Label [INTERVENTION_1] 150 mg QD\n\nMonth 4 Through Month 24 (Double-Blind): Efficacy responders to [INTERVENTION_1] 150 mg QD at Month 3 and continue treatment through Month 24"
+protocolSection.armsInterventionsModule.armGroups[0].interventionNames	["Drug: [INTERVENTION_1]"]
+protocolSection.armsInterventionsModule.armGroups[1].label	"Arm C"
+protocolSection.armsInterventionsModule.armGroups[1].type	"EXPERIMENTAL"
+protocolSection.armsInterventionsModule.armGroups[1].description	"Day 1 Through Month 3 (Open-Label): Open-Label [INTERVENTION_1] 150 mg QD\n\nMonth 4 Through Month 24 (Double-Blind): Incomplete efficacy responders to [INTERVENTION_1] 150 mg QD at Month 3 and randomized to [INTERVENTION_1] 200 mg BID plus E2/[INTERVENTION_2] 1/0.5 mg QD treatment group and continue treatment through Month 24."
+protocolSection.armsInterventionsModule.armGroups[1].interventionNames	["Drug: [INTERVENTION_1]", "Drug: [INTERVENTION_2]"]
+protocolSection.armsInterventionsModule.armGroups[2].label	"Arm D"
+protocolSection.armsInterventionsModule.armGroups[2].type	"EXPERIMENTAL"
+protocolSection.armsInterventionsModule.armGroups[2].description	"Day 1 Through Month 3 (Open-Label): Open-Label [INTERVENTION_1] 150 mg QD\n\nMonth 4 Through Month 6 (Double-Blind): Incomplete efficacy responders to [INTERVENTION_1] 150 mg QD at Month 3 and randomized to [INTERVENTION_1] 150 mg QD treatment group\n\nMonth 7 Through Month 24 (Double-Blind): Incomplete efficacy responders to [INTERVENTION_1] 150 mg QD at Month 6 and assigned to [INTERVENTION_1] 200 mg BID plus E2/[INTERVENTION_2] 1/0.5 mg QD treatment group and continue treatment through Month 24."
+protocolSection.armsInterventionsModule.armGroups[2].interventionNames	["Drug: [INTERVENTION_1]", "Drug: [INTERVENTION_2]"]
+protocolSection.armsInterventionsModule.armGroups[3].label	"Arm B"
+protocolSection.armsInterventionsModule.armGroups[3].type	"EXPERIMENTAL"
+protocolSection.armsInterventionsModule.armGroups[3].description	"Day 1 Through Month 3 (Open-Label): Open-Label [INTERVENTION_1] 150 mg QD\n\nMonth 4 Through Month 6 (Double-Blind): Incomplete efficacy responders to [INTERVENTION_1] 150 mg QD at Month 3 and randomized to [INTERVENTION_1] 150 mg QD treatment group\n\nMonth 7 Through Month 24 (Double-Blind): Efficacy responders to [INTERVENTION_1] 150 mg QD at Month 6 and continue treatment through Month 24."
+protocolSection.armsInterventionsModule.armGroups[3].interventionNames	["Drug: [INTERVENTION_1]"]
+protocolSection.armsInterventionsModule.interventions[0].type	"DRUG"
+protocolSection.armsInterventionsModule.interventions[0].name	"[INTERVENTION_1]"
+protocolSection.armsInterventionsModule.interventions[1].type	"DRUG"
+protocolSection.armsInterventionsModule.interventions[1].name	"[INTERVENTION_2]"

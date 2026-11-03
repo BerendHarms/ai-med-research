@@ -1,0 +1,21 @@
+#judge_outcomes	[]
+protocolSection.identificationModule.briefTitle	"Investigation of Corticosteroid Versus Placebo Injection in Patients With Syndesmotic Ligament Injury or High Ankle Sprain"
+protocolSection.statusModule.overallStatus	"TERMINATED"
+protocolSection.statusModule.whyStopped	"Inability to enroll subjects"
+protocolSection.conditionsModule.conditions	["Ankle Injuries"]
+protocolSection.designModule.phases	["PHASE2"]
+protocolSection.designModule.designInfo.allocation	"RANDOMIZED"
+protocolSection.designModule.designInfo.primaryPurpose	"TREATMENT"
+protocolSection.designModule.designInfo.maskingInfo.masking	"QUADRUPLE"
+protocolSection.armsInterventionsModule.armGroups[0].label	"[INTERVENTION_1]"
+protocolSection.armsInterventionsModule.armGroups[0].type	"EXPERIMENTAL"
+protocolSection.armsInterventionsModule.armGroups[0].description	"When the patient has been randomized to either group, a licensed provider under the direction of the PI, will utilize the ultrasound to identify the inferior tibiofibular ligament (syndesmotic ligament). This provider that performs the injection will not be involved in any follow-up visits or return to play review. When appropriate positioning is confirmed the area will be injected with a mixture of 5 ml of 0.25 % [INTERVENTION_2] and 2 ml of 3 mg/ml [INTERVENTION_1] sodium phosphate ([INTERVENTION_1]® [INTERVENTION_1]®) (BTM)"
+protocolSection.armsInterventionsModule.armGroups[0].interventionNames	["Drug: [INTERVENTION_1]"]
+protocolSection.armsInterventionsModule.armGroups[1].label	"[INTERVENTION_2]"
+protocolSection.armsInterventionsModule.armGroups[1].type	"ACTIVE_COMPARATOR"
+protocolSection.armsInterventionsModule.armGroups[1].description	"When the patient has been randomized to either group, a licensed provider under the direction of the PI, will utilize the ultrasound to identify the inferior tibiofibular ligament (syndesmotic ligament). This provider that performs the injection will not be involved in any follow-up visits or return to play review. When appropriate positioning is confirmed, the area will be injected with 5ml of [INTERVENTION_2]."
+protocolSection.armsInterventionsModule.armGroups[1].interventionNames	["Drug: [INTERVENTION_2]"]
+protocolSection.armsInterventionsModule.interventions[0].type	"DRUG"
+protocolSection.armsInterventionsModule.interventions[0].name	"[INTERVENTION_1]"
+protocolSection.armsInterventionsModule.interventions[1].type	"DRUG"
+protocolSection.armsInterventionsModule.interventions[1].name	"[INTERVENTION_2]"

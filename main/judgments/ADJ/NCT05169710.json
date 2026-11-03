@@ -1,0 +1,27 @@
+{
+  "nct_id": "NCT05169710",
+  "schema_version": "1.3",
+  "agent": "ADJUDICATOR",
+  "model": "claude-opus-5-5",
+  "j1": {"category": "BUSINESS_FUNDING", "subtype": "UNSPECIFIED_SPONSOR_DECISION", "evidence": {"path": "protocolSection.statusModule.whyStopped", "quote": "Company decided not to move forward with further accrual."}},
+  "outcomes": [
+    {
+      "outcome_index": 0,
+      "j2": {"experimental_group_ids": ["OG001", "OG002"], "control_group_id": "OG000", "pooled_control_group_ids": [],
+             "evidence": [
+               {"path": "resultsSection.outcomeMeasuresModule.outcomeMeasures[0].groups[0].description", "quote": "Placebo: Placebo tablet (supplied in two tablets)"},
+               {"path": "resultsSection.outcomeMeasuresModule.outcomeMeasures[0].groups[1].description", "quote": "supplied in one 200mg tablet and one placebo tablet"},
+               {"path": "resultsSection.outcomeMeasuresModule.outcomeMeasures[0].groups[2].description", "quote": "tablet (supplied in two 200mg tablets)"}
+             ]},
+      "j3": {"comparison_type": "SUPERIORITY", "evidence": {"path": "resultsSection.outcomeMeasuresModule.outcomeMeasures[0].analyses[0].nonInferiorityType", "quote": "SUPERIORITY"}},
+      "j4": {"better": "LOWER", "favorable_category_index": null, "evidence": {"path": "resultsSection.outcomeMeasuresModule.outcomeMeasures[0].description", "quote": "with higher scores indicating increased depressive symptoms"}},
+      "j5": {"class_index": null, "evidence": null},
+      "j6": [
+        {"analysis_index": 0, "one_sided": false, "evidence": null},
+        {"analysis_index": 1, "one_sided": false, "evidence": null}
+      ],
+      "j7": {"outcome_type": "EFFICACY", "evidence": {"path": "resultsSection.outcomeMeasuresModule.outcomeMeasures[0].title", "quote": "Change From Baseline in Montgomery-Asberg Depression Rating Scale (MADRS) Total Score"}}
+    }
+  ],
+  "notes": "J1 subtype: company decision with no business, commercial, strategic or portfolio reason stated, so UNSPECIFIED_SPONSOR_DECISION."
+}

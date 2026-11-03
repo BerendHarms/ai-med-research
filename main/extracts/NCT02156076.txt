@@ -1,0 +1,29 @@
+#judge_outcomes	[]
+protocolSection.identificationModule.briefTitle	"A Blinded Study to Evaluate Effect on Atrial Fibrillation Burden in Patients With Paroxysmal Atrial Fibrillation"
+protocolSection.statusModule.overallStatus	"TERMINATED"
+protocolSection.statusModule.whyStopped	"Sponsor decision based on business reasons, unrelated to safety"
+protocolSection.conditionsModule.conditions	["Paroxysmal Atrial Fibrillation"]
+protocolSection.designModule.phases	["PHASE2"]
+protocolSection.designModule.designInfo.allocation	"RANDOMIZED"
+protocolSection.designModule.designInfo.primaryPurpose	"OTHER"
+protocolSection.designModule.designInfo.maskingInfo.masking	"QUADRUPLE"
+protocolSection.armsInterventionsModule.armGroups[0].label	"Arm A: Placebo (Matching with [INTERVENTION_1])"
+protocolSection.armsInterventionsModule.armGroups[0].type	"PLACEBO_COMPARATOR"
+protocolSection.armsInterventionsModule.armGroups[0].description	"Placebo (Matching with [INTERVENTION_1]) 0 mg tablets orally once daily for approximately 28 Days"
+protocolSection.armsInterventionsModule.armGroups[0].interventionNames	["Drug: Placebo (Matching with [INTERVENTION_1])"]
+protocolSection.armsInterventionsModule.armGroups[1].label	"Arm B: [INTERVENTION_1]"
+protocolSection.armsInterventionsModule.armGroups[1].type	"EXPERIMENTAL"
+protocolSection.armsInterventionsModule.armGroups[1].description	"[INTERVENTION_1] 3 mg tablets orally once daily for approximately 28 days"
+protocolSection.armsInterventionsModule.armGroups[1].interventionNames	["Drug: [INTERVENTION_1]"]
+protocolSection.armsInterventionsModule.armGroups[2].label	"Arm C: [INTERVENTION_1]"
+protocolSection.armsInterventionsModule.armGroups[2].type	"EXPERIMENTAL"
+protocolSection.armsInterventionsModule.armGroups[2].description	"[INTERVENTION_1] 5 mg tablets orally once daily for approximately 28 days"
+protocolSection.armsInterventionsModule.armGroups[2].interventionNames	["Drug: [INTERVENTION_1]"]
+protocolSection.armsInterventionsModule.armGroups[3].label	"Arm D: [INTERVENTION_1]"
+protocolSection.armsInterventionsModule.armGroups[3].type	"EXPERIMENTAL"
+protocolSection.armsInterventionsModule.armGroups[3].description	"[INTERVENTION_1] 12 mg tablets orally once daily for approximately 28 days"
+protocolSection.armsInterventionsModule.armGroups[3].interventionNames	["Drug: [INTERVENTION_1]"]
+protocolSection.armsInterventionsModule.interventions[0].type	"DRUG"
+protocolSection.armsInterventionsModule.interventions[0].name	"[INTERVENTION_1]"
+protocolSection.armsInterventionsModule.interventions[1].type	"DRUG"
+protocolSection.armsInterventionsModule.interventions[1].name	"Placebo (Matching with [INTERVENTION_1])"

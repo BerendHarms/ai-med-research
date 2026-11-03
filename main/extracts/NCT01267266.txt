@@ -1,0 +1,41 @@
+#judge_outcomes	[0]
+protocolSection.identificationModule.briefTitle	"[INTERVENTION_1] in Treating Patients With Prostate Cancer"
+protocolSection.statusModule.overallStatus	"TERMINATED"
+protocolSection.statusModule.whyStopped	"Per protocol, study was terminated due to low rate of randomized patients."
+protocolSection.conditionsModule.conditions	["Hormone-resistant Prostate Cancer", "Recurrent Prostate Cancer", "Stage IV Prostate Cancer"]
+protocolSection.designModule.phases	["PHASE2"]
+protocolSection.designModule.designInfo.allocation	"RANDOMIZED"
+protocolSection.designModule.designInfo.primaryPurpose	"TREATMENT"
+protocolSection.designModule.designInfo.maskingInfo.masking	"NONE"
+protocolSection.armsInterventionsModule.armGroups[0].label	"Arm I ([INTERVENTION_1])"
+protocolSection.armsInterventionsModule.armGroups[0].type	"EXPERIMENTAL"
+protocolSection.armsInterventionsModule.armGroups[0].description	"Patients receive oral [INTERVENTION_1] once daily on days 1-28. Courses repeat every 4 weeks in the absence of disease progression or unacceptable toxicity."
+protocolSection.armsInterventionsModule.armGroups[0].interventionNames	["Drug: [INTERVENTION_1]"]
+protocolSection.armsInterventionsModule.armGroups[1].label	"Arm II (placebo)"
+protocolSection.armsInterventionsModule.armGroups[1].type	"PLACEBO_COMPARATOR"
+protocolSection.armsInterventionsModule.armGroups[1].description	"Patients receive oral placebo once daily on days 1-28. Courses repeat every 4 weeks in the absence of disease progression or unacceptable toxicity. Upon progression, patients may crossover to arm I."
+protocolSection.armsInterventionsModule.armGroups[1].interventionNames	["Other: [INTERVENTION_2]/placebo"]
+protocolSection.armsInterventionsModule.interventions[0].type	"DRUG"
+protocolSection.armsInterventionsModule.interventions[0].name	"[INTERVENTION_1]"
+protocolSection.armsInterventionsModule.interventions[1].type	"OTHER"
+protocolSection.armsInterventionsModule.interventions[1].name	"[INTERVENTION_2]/placebo"
+resultsSection.outcomeMeasuresModule.outcomeMeasures[0].type	"PRIMARY"
+resultsSection.outcomeMeasuresModule.outcomeMeasures[0].title	"Duration of Stable Disease. (Time to Disease Progression by CT and/or Bone Scan or Clinical Progression.)"
+resultsSection.outcomeMeasuresModule.outcomeMeasures[0].description	"Time to progression will be assessed using the Kaplan-Meier method and compared between groups via Wilcoxon rank-sum test."
+resultsSection.outcomeMeasuresModule.outcomeMeasures[0].populationDescription	"Two patients in the placebo arm censored at 12 and 17 weeks, respectively."
+resultsSection.outcomeMeasuresModule.outcomeMeasures[0].reportingStatus	"POSTED"
+resultsSection.outcomeMeasuresModule.outcomeMeasures[0].paramType	"MEDIAN"
+resultsSection.outcomeMeasuresModule.outcomeMeasures[0].dispersionType	"Full Range"
+resultsSection.outcomeMeasuresModule.outcomeMeasures[0].unitOfMeasure	"weeks"
+resultsSection.outcomeMeasuresModule.outcomeMeasures[0].timeFrame	"Up to 6 months."
+resultsSection.outcomeMeasuresModule.outcomeMeasures[0].groups[0].id	"OG000"
+resultsSection.outcomeMeasuresModule.outcomeMeasures[0].groups[0].title	"Arm I ([INTERVENTION_1])"
+resultsSection.outcomeMeasuresModule.outcomeMeasures[0].groups[0].description	"Patients receive oral [INTERVENTION_1] once daily on days 1-28. Courses repeat every 4 weeks in the absence of disease progression or unacceptable toxicity.\n\n[INTERVENTION_1]: Given orally"
+resultsSection.outcomeMeasuresModule.outcomeMeasures[0].groups[1].id	"OG001"
+resultsSection.outcomeMeasuresModule.outcomeMeasures[0].groups[1].title	"Arm II (Placebo)"
+resultsSection.outcomeMeasuresModule.outcomeMeasures[0].groups[1].description	"Patients receive oral placebo once daily on days 1-28. Courses repeat every 4 weeks in the absence of disease progression or unacceptable toxicity. Upon progression, patients may crossover to arm I.\n\n[INTERVENTION_2]/placebo: Given orally"
+resultsSection.outcomeMeasuresModule.outcomeMeasures[0].analyses[0].groupIds	["OG000", "OG001"]
+resultsSection.outcomeMeasuresModule.outcomeMeasures[0].analyses[0].nonInferiorityType	"SUPERIORITY_OR_OTHER"
+resultsSection.outcomeMeasuresModule.outcomeMeasures[0].analyses[0].testedNonInferiority	false
+resultsSection.outcomeMeasuresModule.outcomeMeasures[0].analyses[0].statisticalMethod	"Log Rank"
+resultsSection.outcomeMeasuresModule.outcomeMeasures[0].analyses[0].ciNumSides	"TWO_SIDED"

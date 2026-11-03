@@ -1,0 +1,41 @@
+#judge_outcomes	[0]
+protocolSection.identificationModule.briefTitle	"Study of [INTERVENTION_1] and [INTERVENTION_2]/[INTERVENTION_3] in the Treatment of Anaplastic Thyroid Cancer"
+protocolSection.statusModule.overallStatus	"TERMINATED"
+protocolSection.statusModule.whyStopped	"Low rate of subject accrual"
+protocolSection.conditionsModule.conditions	["Anaplastic Thyroid Cancer"]
+protocolSection.designModule.phases	["PHASE2", "PHASE3"]
+protocolSection.designModule.designInfo.allocation	"RANDOMIZED"
+protocolSection.designModule.designInfo.primaryPurpose	"TREATMENT"
+protocolSection.designModule.designInfo.maskingInfo.masking	"NONE"
+protocolSection.armsInterventionsModule.armGroups[0].label	"Arm 1: [INTERVENTION_1] + [INTERVENTION_3] + [INTERVENTION_2]"
+protocolSection.armsInterventionsModule.armGroups[0].type	"EXPERIMENTAL"
+protocolSection.armsInterventionsModule.armGroups[0].description	"Six 21-day cycles: [INTERVENTION_1] (60 mg/m2 on Days 1, 8, 15), [INTERVENTION_3] (AUC 6) + [INTERVENTION_2] (200 mg/m2) on Day 2"
+protocolSection.armsInterventionsModule.armGroups[0].interventionNames	["Drug: [INTERVENTION_1]"]
+protocolSection.armsInterventionsModule.armGroups[1].label	"Arm 2: [INTERVENTION_3] + [INTERVENTION_2]"
+protocolSection.armsInterventionsModule.armGroups[1].type	"ACTIVE_COMPARATOR"
+protocolSection.armsInterventionsModule.armGroups[1].description	"Six 21-day cycles of [INTERVENTION_3] (AUC 6) + [INTERVENTION_2] (200 mg/m2) given on Day 1"
+protocolSection.armsInterventionsModule.armGroups[1].interventionNames	["Drug: [INTERVENTION_2]", "Drug: [INTERVENTION_3]"]
+protocolSection.armsInterventionsModule.interventions[0].type	"DRUG"
+protocolSection.armsInterventionsModule.interventions[0].name	"[INTERVENTION_1]"
+protocolSection.armsInterventionsModule.interventions[1].type	"DRUG"
+protocolSection.armsInterventionsModule.interventions[1].name	"[INTERVENTION_2]"
+protocolSection.armsInterventionsModule.interventions[2].type	"DRUG"
+protocolSection.armsInterventionsModule.interventions[2].name	"[INTERVENTION_3]"
+resultsSection.outcomeMeasuresModule.outcomeMeasures[0].type	"PRIMARY"
+resultsSection.outcomeMeasuresModule.outcomeMeasures[0].title	"Overall Survival"
+resultsSection.outcomeMeasuresModule.outcomeMeasures[0].populationDescription	"All randomized subjects (the Intent-to-treat population) included in the analysis"
+resultsSection.outcomeMeasuresModule.outcomeMeasures[0].reportingStatus	"POSTED"
+resultsSection.outcomeMeasuresModule.outcomeMeasures[0].paramType	"MEDIAN"
+resultsSection.outcomeMeasuresModule.outcomeMeasures[0].dispersionType	"95% Confidence Interval"
+resultsSection.outcomeMeasuresModule.outcomeMeasures[0].unitOfMeasure	"months"
+resultsSection.outcomeMeasuresModule.outcomeMeasures[0].timeFrame	"From randomization to date last known alive"
+resultsSection.outcomeMeasuresModule.outcomeMeasures[0].groups[0].id	"OG000"
+resultsSection.outcomeMeasuresModule.outcomeMeasures[0].groups[0].title	"Arm 1, Active: [INTERVENTION_1] + [INTERVENTION_3] + [INTERVENTION_2]"
+resultsSection.outcomeMeasuresModule.outcomeMeasures[0].groups[0].description	"Six 21-day cycles of [INTERVENTION_1] (60 mg/m2) on days 1, 8, 15, [INTERVENTION_3] (AUC 6) and [INTERVENTION_2] (200 mg/m2) on Day 2"
+resultsSection.outcomeMeasuresModule.outcomeMeasures[0].groups[1].id	"OG001"
+resultsSection.outcomeMeasuresModule.outcomeMeasures[0].groups[1].title	"Arm 2, Comparator: [INTERVENTION_3] + [INTERVENTION_2]"
+resultsSection.outcomeMeasuresModule.outcomeMeasures[0].groups[1].description	"Six 21-day cycles of [INTERVENTION_3] (AUC 6) and [INTERVENTION_2] (200 mg/m2) on Day 1"
+resultsSection.outcomeMeasuresModule.outcomeMeasures[0].analyses[0].groupIds	["OG000", "OG001"]
+resultsSection.outcomeMeasuresModule.outcomeMeasures[0].analyses[0].nonInferiorityType	"SUPERIORITY_OR_OTHER"
+resultsSection.outcomeMeasuresModule.outcomeMeasures[0].analyses[0].testedNonInferiority	false
+resultsSection.outcomeMeasuresModule.outcomeMeasures[0].analyses[0].statisticalMethod	"Log Rank"

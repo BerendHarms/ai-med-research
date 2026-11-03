@@ -1,0 +1,3357 @@
+{
+ "trials": 1021,
+ "fields": {
+  "J1.category": {
+   "n": 1021,
+   "agreement": 0.9784524975514202,
+   "kappa": 0.956990276761882
+  },
+  "J1.subtype": {
+   "n": 1021,
+   "agreement": 0.9823702252693438,
+   "kappa": 0.9741470263031289
+  },
+  "J2": {
+   "n": 1390,
+   "agreement": 0.9366906474820144,
+   "kappa": 0.9163665105034144
+  },
+  "J3": {
+   "n": 1390,
+   "agreement": 0.9755395683453237,
+   "kappa": 0.9002621126873515
+  },
+  "J4": {
+   "n": 1390,
+   "agreement": 0.9712230215827338,
+   "kappa": 0.9474144657508334
+  },
+  "J5": {
+   "n": 1390,
+   "agreement": 0.981294964028777,
+   "kappa": 0.8958023993703169
+  },
+  "J6": {
+   "n": 1390,
+   "agreement": 0.9920863309352518,
+   "kappa": 0.9848892437901611
+  },
+  "J7": {
+   "n": 1390,
+   "agreement": 0.9820143884892086,
+   "kappa": 0.951986912806852
+  }
+ },
+ "disagreements": {
+  "NCT00044083": [
+   {
+    "field": "J2@1",
+    "A": [
+     null,
+     [],
+     []
+    ],
+    "B": [
+     "OG001",
+     [],
+     []
+    ]
+   },
+   {
+    "field": "J2@2",
+    "A": [
+     "OG000",
+     [
+      "OG001",
+      "OG003"
+     ],
+     [
+      "OG002"
+     ]
+    ],
+    "B": [
+     "OG002",
+     [
+      "OG003"
+     ],
+     []
+    ]
+   },
+   {
+    "field": "J3@1",
+    "A": "NO_CONTROL",
+    "B": "SUPERIORITY"
+   },
+   {
+    "field": "J7@1",
+    "A": "OTHER",
+    "B": "EFFICACY"
+   },
+   {
+    "field": "J7@2",
+    "A": "PHARMACOKINETIC",
+    "B": "EFFICACY"
+   }
+  ],
+  "NCT00109577": [
+   {
+    "field": "J1.category",
+    "A": "ENROLLMENT",
+    "B": "DATA_LINKED"
+   }
+  ],
+  "NCT00282971": [
+   {
+    "field": "J5@0",
+    "A": 2,
+    "B": 3
+   }
+  ],
+  "NCT00382863": [
+   {
+    "field": "J1.category",
+    "A": "OTHER",
+    "B": "BUSINESS_FUNDING"
+   },
+   {
+    "field": "J1.subtype",
+    "A": null,
+    "B": "FUNDING"
+   }
+  ],
+  "NCT00415857": [
+   {
+    "field": "J2@0",
+    "A": [
+     "OG000",
+     [
+      "OG001"
+     ],
+     []
+    ],
+    "B": [
+     null,
+     [
+      "OG000",
+      "OG001"
+     ],
+     []
+    ]
+   },
+   {
+    "field": "J3@0",
+    "A": "SUPERIORITY",
+    "B": "NO_CONTROL"
+   }
+  ],
+  "NCT00423683": [
+   {
+    "field": "J2@0",
+    "A": [
+     "OG001",
+     [
+      "OG000"
+     ],
+     []
+    ],
+    "B": [
+     "OG000",
+     [
+      "OG001"
+     ],
+     []
+    ]
+   }
+  ],
+  "NCT00454246": [
+   {
+    "field": "J2@0",
+    "A": [
+     "OG001",
+     [
+      "OG000"
+     ],
+     []
+    ],
+    "B": [
+     "OG001",
+     [
+      "OG000"
+     ],
+     [
+      "OG002"
+     ]
+    ]
+   }
+  ],
+  "NCT00506675": [
+   {
+    "field": "J4@0",
+    "A": [
+     "LOWER",
+     9
+    ],
+    "B": [
+     "HIGHER",
+     9
+    ]
+   }
+  ],
+  "NCT00514917": [
+   {
+    "field": "J1.subtype",
+    "A": "EXPLICIT_BUSINESS",
+    "B": "UNSPECIFIED_SPONSOR_DECISION"
+   },
+   {
+    "field": "J2@0",
+    "A": [
+     "OG000",
+     [
+      "OG001",
+      "OG002",
+      "OG003"
+     ],
+     []
+    ],
+    "B": [
+     "OG001",
+     [
+      "OG000"
+     ],
+     []
+    ]
+   },
+   {
+    "field": "J4@0",
+    "A": [
+     "LOWER",
+     null
+    ],
+    "B": [
+     "HIGHER",
+     null
+    ]
+   },
+   {
+    "field": "J6@0",
+    "A": [],
+    "B": [
+     [
+      0,
+      false
+     ]
+    ]
+   }
+  ],
+  "NCT00518284": [
+   {
+    "field": "J1.subtype",
+    "A": "UNSPECIFIED_SPONSOR_DECISION",
+    "B": "EXPLICIT_BUSINESS"
+   },
+   {
+    "field": "J2@0",
+    "A": [
+     "OG001",
+     [
+      "OG000"
+     ],
+     []
+    ],
+    "B": [
+     "OG000",
+     [
+      "OG001",
+      "OG002",
+      "OG003"
+     ],
+     []
+    ]
+   },
+   {
+    "field": "J4@0",
+    "A": [
+     "HIGHER",
+     null
+    ],
+    "B": [
+     "LOWER",
+     null
+    ]
+   },
+   {
+    "field": "J6@0",
+    "A": [
+     [
+      0,
+      false
+     ]
+    ],
+    "B": []
+   }
+  ],
+  "NCT00624520": [
+   {
+    "field": "J1.category",
+    "A": "DATA_LINKED",
+    "B": "ENROLLMENT"
+   }
+  ],
+  "NCT00633477": [
+   {
+    "field": "J4@1",
+    "A": [
+     "HIGHER",
+     0
+    ],
+    "B": [
+     "LOWER",
+     0
+    ]
+   }
+  ],
+  "NCT00642694": [
+   {
+    "field": "J1.category",
+    "A": "UNCLEAR",
+    "B": "BUSINESS_FUNDING"
+   },
+   {
+    "field": "J1.subtype",
+    "A": null,
+    "B": "UNSPECIFIED_SPONSOR_DECISION"
+   }
+  ],
+  "NCT00682929": [
+   {
+    "field": "J2@0",
+    "A": [
+     "OG002",
+     [
+      "OG000",
+      "OG001"
+     ],
+     []
+    ],
+    "B": [
+     "OG002",
+     [
+      "OG000"
+     ],
+     []
+    ]
+   },
+   {
+    "field": "J2@7",
+    "A": [
+     "OG002",
+     [
+      "OG000",
+      "OG001"
+     ],
+     []
+    ],
+    "B": [
+     "OG002",
+     [
+      "OG000"
+     ],
+     []
+    ]
+   },
+   {
+    "field": "J2@8",
+    "A": [
+     "OG002",
+     [
+      "OG000",
+      "OG001"
+     ],
+     []
+    ],
+    "B": [
+     "OG002",
+     [
+      "OG000"
+     ],
+     []
+    ]
+   }
+  ],
+  "NCT00760929": [
+   {
+    "field": "J4@0",
+    "A": [
+     "HIGHER",
+     0
+    ],
+    "B": [
+     "HIGHER",
+     null
+    ]
+   }
+  ],
+  "NCT00806351": [
+   {
+    "field": "J4@0",
+    "A": [
+     "HIGHER",
+     0
+    ],
+    "B": [
+     "HIGHER",
+     null
+    ]
+   }
+  ],
+  "NCT01111292": [
+   {
+    "field": "J4@0",
+    "A": [
+     null,
+     null
+    ],
+    "B": [
+     "LOWER",
+     null
+    ]
+   },
+   {
+    "field": "J5@0",
+    "A": null,
+    "B": 1
+   },
+   {
+    "field": "J7@0",
+    "A": "PHARMACOKINETIC",
+    "B": "EFFICACY"
+   }
+  ],
+  "NCT01111539": [
+   {
+    "field": "J2@0",
+    "A": [
+     "OG001",
+     [
+      "OG000",
+      "OG002"
+     ],
+     []
+    ],
+    "B": [
+     "OG001",
+     [
+      "OG000"
+     ],
+     []
+    ]
+   }
+  ],
+  "NCT01111552": [
+   {
+    "field": "J2@0",
+    "A": [
+     "OG000",
+     [
+      "OG001",
+      "OG002"
+     ],
+     []
+    ],
+    "B": [
+     "OG000",
+     [
+      "OG002"
+     ],
+     []
+    ]
+   }
+  ],
+  "NCT01111565": [
+   {
+    "field": "J2@0",
+    "A": [
+     "OG001",
+     [
+      "OG000",
+      "OG002"
+     ],
+     []
+    ],
+    "B": [
+     "OG001",
+     [
+      "OG000"
+     ],
+     []
+    ]
+   }
+  ],
+  "NCT01206166": [
+   {
+    "field": "J7@0",
+    "A": "EFFICACY",
+    "B": "FEASIBILITY"
+   },
+   {
+    "field": "J7@11",
+    "A": "EFFICACY",
+    "B": "FEASIBILITY"
+   }
+  ],
+  "NCT01215136": [
+   {
+    "field": "J2@0",
+    "A": [
+     "OG000",
+     [
+      "OG001"
+     ],
+     []
+    ],
+    "B": [
+     null,
+     [
+      "OG000",
+      "OG001"
+     ],
+     []
+    ]
+   },
+   {
+    "field": "J3@0",
+    "A": "SUPERIORITY",
+    "B": "NO_CONTROL"
+   }
+  ],
+  "NCT01248130": [
+   {
+    "field": "J1.category",
+    "A": "OTHER",
+    "B": "ENROLLMENT"
+   }
+  ],
+  "NCT01255163": [
+   {
+    "field": "J1.subtype",
+    "A": "UNSPECIFIED_SPONSOR_DECISION",
+    "B": "FUNDING"
+   }
+  ],
+  "NCT01271907": [
+   {
+    "field": "J1.subtype",
+    "A": "EXPLICIT_BUSINESS",
+    "B": "UNSPECIFIED_SPONSOR_DECISION"
+   }
+  ],
+  "NCT01477853": [
+   {
+    "field": "J2@0",
+    "A": [
+     "OG001",
+     [
+      "OG000",
+      "OG002"
+     ],
+     []
+    ],
+    "B": [
+     "OG001",
+     [
+      "OG002"
+     ],
+     []
+    ]
+   },
+   {
+    "field": "J2@1",
+    "A": [
+     "OG001",
+     [
+      "OG000",
+      "OG002"
+     ],
+     []
+    ],
+    "B": [
+     "OG000",
+     [
+      "OG002"
+     ],
+     []
+    ]
+   }
+  ],
+  "NCT01497197": [
+   {
+    "field": "J2@0",
+    "A": [
+     "OG001",
+     [
+      "OG000"
+     ],
+     []
+    ],
+    "B": [
+     null,
+     [
+      "OG000",
+      "OG001"
+     ],
+     []
+    ]
+   },
+   {
+    "field": "J3@0",
+    "A": "SUPERIORITY",
+    "B": "NO_CONTROL"
+   }
+  ],
+  "NCT01505933": [
+   {
+    "field": "J7@0",
+    "A": "EFFICACY",
+    "B": "SAFETY"
+   }
+  ],
+  "NCT01598896": [
+   {
+    "field": "J1.category",
+    "A": "ENROLLMENT",
+    "B": "MIXED"
+   }
+  ],
+  "NCT01602315": [
+   {
+    "field": "J4@3",
+    "A": [
+     "HIGHER",
+     null
+    ],
+    "B": [
+     "HIGHER",
+     2
+    ]
+   }
+  ],
+  "NCT01676311": [
+   {
+    "field": "J1.category",
+    "A": "BUSINESS_FUNDING",
+    "B": "ENROLLMENT"
+   },
+   {
+    "field": "J1.subtype",
+    "A": "EXPLICIT_BUSINESS",
+    "B": null
+   },
+   {
+    "field": "J2@1",
+    "A": [
+     "OG001",
+     [
+      "OG000"
+     ],
+     []
+    ],
+    "B": "<missing>"
+   },
+   {
+    "field": "J3@1",
+    "A": "SUPERIORITY",
+    "B": "<missing>"
+   },
+   {
+    "field": "J4@0",
+    "A": [
+     "LOWER",
+     null
+    ],
+    "B": [
+     "HIGHER",
+     null
+    ]
+   },
+   {
+    "field": "J4@1",
+    "A": [
+     "LOWER",
+     null
+    ],
+    "B": "<missing>"
+   },
+   {
+    "field": "J5@0",
+    "A": null,
+    "B": 4
+   },
+   {
+    "field": "J5@1",
+    "A": null,
+    "B": "<missing>"
+   },
+   {
+    "field": "J6@0",
+    "A": [
+     [
+      0,
+      false
+     ]
+    ],
+    "B": [
+     [
+      0,
+      false
+     ],
+     [
+      1,
+      false
+     ],
+     [
+      2,
+      false
+     ]
+    ]
+   },
+   {
+    "field": "J6@1",
+    "A": [
+     [
+      0,
+      false
+     ],
+     [
+      1,
+      false
+     ]
+    ],
+    "B": "<missing>"
+   },
+   {
+    "field": "J7@1",
+    "A": "SAFETY",
+    "B": "<missing>"
+   }
+  ],
+  "NCT01678820": [
+   {
+    "field": "J1.category",
+    "A": "ENROLLMENT",
+    "B": "BUSINESS_FUNDING"
+   },
+   {
+    "field": "J1.subtype",
+    "A": null,
+    "B": "EXPLICIT_BUSINESS"
+   },
+   {
+    "field": "J2@1",
+    "A": "<missing>",
+    "B": [
+     "OG001",
+     [
+      "OG000"
+     ],
+     []
+    ]
+   },
+   {
+    "field": "J3@1",
+    "A": "<missing>",
+    "B": "SUPERIORITY"
+   },
+   {
+    "field": "J4@0",
+    "A": [
+     "HIGHER",
+     null
+    ],
+    "B": [
+     "LOWER",
+     null
+    ]
+   },
+   {
+    "field": "J4@1",
+    "A": "<missing>",
+    "B": [
+     "LOWER",
+     null
+    ]
+   },
+   {
+    "field": "J5@0",
+    "A": 14,
+    "B": null
+   },
+   {
+    "field": "J5@1",
+    "A": "<missing>",
+    "B": null
+   },
+   {
+    "field": "J6@0",
+    "A": [
+     [
+      0,
+      false
+     ],
+     [
+      1,
+      false
+     ],
+     [
+      2,
+      false
+     ]
+    ],
+    "B": [
+     [
+      0,
+      false
+     ]
+    ]
+   },
+   {
+    "field": "J6@1",
+    "A": "<missing>",
+    "B": [
+     [
+      0,
+      false
+     ],
+     [
+      1,
+      false
+     ]
+    ]
+   },
+   {
+    "field": "J7@1",
+    "A": "<missing>",
+    "B": "SAFETY"
+   }
+  ],
+  "NCT01703208": [
+   {
+    "field": "J7@2",
+    "A": "EFFICACY",
+    "B": "SAFETY"
+   }
+  ],
+  "NCT01751802": [
+   {
+    "field": "J2@0",
+    "A": [
+     "OG002",
+     [
+      "OG000",
+      "OG001"
+     ],
+     [
+      "OG003"
+     ]
+    ],
+    "B": [
+     null,
+     [
+      "OG000",
+      "OG001",
+      "OG002",
+      "OG003"
+     ],
+     []
+    ]
+   },
+   {
+    "field": "J3@0",
+    "A": "SUPERIORITY",
+    "B": "NO_CONTROL"
+   }
+  ],
+  "NCT01755702": [
+   {
+    "field": "J2@0",
+    "A": [
+     "OG003",
+     [
+      "OG000",
+      "OG001",
+      "OG002"
+     ],
+     []
+    ],
+    "B": [
+     "OG003",
+     [
+      "OG000"
+     ],
+     []
+    ]
+   }
+  ],
+  "NCT01789047": [
+   {
+    "field": "J1.subtype",
+    "A": "UNSPECIFIED_SPONSOR_DECISION",
+    "B": "FUNDING"
+   }
+  ],
+  "NCT01833455": [
+   {
+    "field": "J2@0",
+    "A": [
+     "OG002",
+     [
+      "OG000",
+      "OG003"
+     ],
+     [
+      "OG001"
+     ]
+    ],
+    "B": [
+     "OG001",
+     [
+      "OG000",
+      "OG003"
+     ],
+     [
+      "OG002"
+     ]
+    ]
+   }
+  ],
+  "NCT01891890": [
+   {
+    "field": "J2@0",
+    "A": [
+     "OG000",
+     [
+      "OG001",
+      "OG002"
+     ],
+     []
+    ],
+    "B": [
+     null,
+     [
+      "OG000",
+      "OG001",
+      "OG002"
+     ],
+     []
+    ]
+   },
+   {
+    "field": "J3@0",
+    "A": "SUPERIORITY",
+    "B": "NO_CONTROL"
+   }
+  ],
+  "NCT01917006": [
+   {
+    "field": "J5@0",
+    "A": null,
+    "B": 1
+   }
+  ],
+  "NCT01921751": [
+   {
+    "field": "J1.category",
+    "A": "OTHER",
+    "B": "ENROLLMENT"
+   }
+  ],
+  "NCT01925612": [
+   {
+    "field": "J1.category",
+    "A": "ENROLLMENT",
+    "B": "BUSINESS_FUNDING"
+   },
+   {
+    "field": "J1.subtype",
+    "A": null,
+    "B": "EXPLICIT_BUSINESS"
+   },
+   {
+    "field": "J2@0",
+    "A": [
+     "OG000",
+     [
+      "OG001"
+     ],
+     []
+    ],
+    "B": [
+     "OG004",
+     [
+      "OG000",
+      "OG001",
+      "OG002",
+      "OG003"
+     ],
+     []
+    ]
+   },
+   {
+    "field": "J2@1",
+    "A": "<missing>",
+    "B": [
+     "OG004",
+     [
+      "OG000",
+      "OG001",
+      "OG002",
+      "OG003"
+     ],
+     []
+    ]
+   },
+   {
+    "field": "J2@2",
+    "A": "<missing>",
+    "B": [
+     "OG004",
+     [
+      "OG000",
+      "OG001",
+      "OG002",
+      "OG003"
+     ],
+     []
+    ]
+   },
+   {
+    "field": "J3@1",
+    "A": "<missing>",
+    "B": "SUPERIORITY"
+   },
+   {
+    "field": "J3@2",
+    "A": "<missing>",
+    "B": "SUPERIORITY"
+   },
+   {
+    "field": "J4@1",
+    "A": "<missing>",
+    "B": [
+     "LOWER",
+     null
+    ]
+   },
+   {
+    "field": "J4@2",
+    "A": "<missing>",
+    "B": [
+     "LOWER",
+     null
+    ]
+   },
+   {
+    "field": "J5@1",
+    "A": "<missing>",
+    "B": null
+   },
+   {
+    "field": "J5@2",
+    "A": "<missing>",
+    "B": null
+   },
+   {
+    "field": "J6@1",
+    "A": "<missing>",
+    "B": []
+   },
+   {
+    "field": "J6@2",
+    "A": "<missing>",
+    "B": []
+   },
+   {
+    "field": "J7@1",
+    "A": "<missing>",
+    "B": "SAFETY"
+   },
+   {
+    "field": "J7@2",
+    "A": "<missing>",
+    "B": "SAFETY"
+   }
+  ],
+  "NCT01925950": [
+   {
+    "field": "J1.category",
+    "A": "BUSINESS_FUNDING",
+    "B": "ENROLLMENT"
+   },
+   {
+    "field": "J1.subtype",
+    "A": "EXPLICIT_BUSINESS",
+    "B": null
+   },
+   {
+    "field": "J2@0",
+    "A": [
+     "OG004",
+     [
+      "OG000",
+      "OG001",
+      "OG002",
+      "OG003"
+     ],
+     []
+    ],
+    "B": [
+     "OG000",
+     [
+      "OG001"
+     ],
+     []
+    ]
+   },
+   {
+    "field": "J2@1",
+    "A": [
+     "OG004",
+     [
+      "OG000",
+      "OG001",
+      "OG002",
+      "OG003"
+     ],
+     []
+    ],
+    "B": "<missing>"
+   },
+   {
+    "field": "J2@2",
+    "A": [
+     "OG004",
+     [
+      "OG000",
+      "OG001",
+      "OG002",
+      "OG003"
+     ],
+     []
+    ],
+    "B": "<missing>"
+   },
+   {
+    "field": "J3@1",
+    "A": "SUPERIORITY",
+    "B": "<missing>"
+   },
+   {
+    "field": "J3@2",
+    "A": "SUPERIORITY",
+    "B": "<missing>"
+   },
+   {
+    "field": "J4@1",
+    "A": [
+     "LOWER",
+     null
+    ],
+    "B": "<missing>"
+   },
+   {
+    "field": "J4@2",
+    "A": [
+     "LOWER",
+     null
+    ],
+    "B": "<missing>"
+   },
+   {
+    "field": "J5@1",
+    "A": null,
+    "B": "<missing>"
+   },
+   {
+    "field": "J5@2",
+    "A": null,
+    "B": "<missing>"
+   },
+   {
+    "field": "J6@1",
+    "A": [],
+    "B": "<missing>"
+   },
+   {
+    "field": "J6@2",
+    "A": [],
+    "B": "<missing>"
+   },
+   {
+    "field": "J7@1",
+    "A": "SAFETY",
+    "B": "<missing>"
+   },
+   {
+    "field": "J7@2",
+    "A": "SAFETY",
+    "B": "<missing>"
+   }
+  ],
+  "NCT01928485": [
+   {
+    "field": "J4@2",
+    "A": [
+     "LOWER",
+     null
+    ],
+    "B": [
+     null,
+     null
+    ]
+   },
+   {
+    "field": "J7@2",
+    "A": "EFFICACY",
+    "B": "PHARMACOKINETIC"
+   }
+  ],
+  "NCT01987960": [
+   {
+    "field": "J1.category",
+    "A": "OTHER",
+    "B": "ENROLLMENT"
+   }
+  ],
+  "NCT02010203": [
+   {
+    "field": "J2@1",
+    "A": [
+     "OG002",
+     [
+      "OG000",
+      "OG001",
+      "OG003"
+     ],
+     []
+    ],
+    "B": [
+     "OG002",
+     [
+      "OG000",
+      "OG001"
+     ],
+     []
+    ]
+   }
+  ],
+  "NCT02065336": [
+   {
+    "field": "J2@0",
+    "A": [
+     "OG007",
+     [
+      "OG000",
+      "OG001",
+      "OG002",
+      "OG003",
+      "OG004",
+      "OG005",
+      "OG006"
+     ],
+     []
+    ],
+    "B": [
+     "OG007",
+     [
+      "OG000",
+      "OG001",
+      "OG002",
+      "OG003",
+      "OG004"
+     ],
+     []
+    ]
+   }
+  ],
+  "NCT02155309": [
+   {
+    "field": "J2@0",
+    "A": [
+     null,
+     [
+      "OG000",
+      "OG001"
+     ],
+     []
+    ],
+    "B": [
+     null,
+     [
+      "OG001"
+     ],
+     []
+    ]
+   }
+  ],
+  "NCT02168816": [
+   {
+    "field": "J4@0",
+    "A": [
+     "HIGHER",
+     0
+    ],
+    "B": [
+     "LOWER",
+     0
+    ]
+   }
+  ],
+  "NCT02201524": [
+   {
+    "field": "J5@0",
+    "A": null,
+    "B": 1
+   }
+  ],
+  "NCT02246920": [
+   {
+    "field": "J2@0",
+    "A": [
+     "OG001",
+     [
+      "OG000"
+     ],
+     []
+    ],
+    "B": [
+     "OG002",
+     [
+      "OG000"
+     ],
+     []
+    ]
+   }
+  ],
+  "NCT02285855": [
+   {
+    "field": "J4@0",
+    "A": [
+     "HIGHER",
+     null
+    ],
+    "B": [
+     "HIGHER",
+     1
+    ]
+   },
+   {
+    "field": "J5@0",
+    "A": null,
+    "B": 1
+   }
+  ],
+  "NCT02316548": [
+   {
+    "field": "J4@0",
+    "A": [
+     "HIGHER",
+     null
+    ],
+    "B": [
+     "LOWER",
+     null
+    ]
+   }
+  ],
+  "NCT02349633": [
+   {
+    "field": "J2@0",
+    "A": [
+     null,
+     [
+      "OG000",
+      "OG001",
+      "OG002",
+      "OG003",
+      "OG004",
+      "OG005",
+      "OG006",
+      "OG007",
+      "OG008"
+     ],
+     []
+    ],
+    "B": [
+     null,
+     [
+      "OG000",
+      "OG001",
+      "OG002",
+      "OG003",
+      "OG004",
+      "OG005",
+      "OG006",
+      "OG007",
+      "OG008",
+      "OG009"
+     ],
+     []
+    ]
+   }
+  ],
+  "NCT02356900": [
+   {
+    "field": "J7@0",
+    "A": "OTHER",
+    "B": "EFFICACY"
+   },
+   {
+    "field": "J7@1",
+    "A": "OTHER",
+    "B": "EFFICACY"
+   }
+  ],
+  "NCT02401542": [
+   {
+    "field": "J1.subtype",
+    "A": "EXPLICIT_BUSINESS",
+    "B": "UNSPECIFIED_SPONSOR_DECISION"
+   }
+  ],
+  "NCT02410343": [
+   {
+    "field": "J5@0",
+    "A": 2,
+    "B": 1
+   }
+  ],
+  "NCT02441309": [
+   {
+    "field": "J2@1",
+    "A": [
+     null,
+     [
+      "OG000",
+      "OG001",
+      "OG002"
+     ],
+     []
+    ],
+    "B": [
+     "OG001",
+     [
+      "OG000",
+      "OG002"
+     ],
+     []
+    ]
+   },
+   {
+    "field": "J3@1",
+    "A": "NO_CONTROL",
+    "B": "SUPERIORITY"
+   }
+  ],
+  "NCT02466243": [
+   {
+    "field": "J4@1",
+    "A": [
+     "LOWER",
+     null
+    ],
+    "B": [
+     "LOWER",
+     4
+    ]
+   }
+  ],
+  "NCT02470585": [
+   {
+    "field": "J2@0",
+    "A": [
+     "OG000",
+     [
+      "OG002"
+     ],
+     []
+    ],
+    "B": [
+     "OG000",
+     [
+      "OG001",
+      "OG002"
+     ],
+     []
+    ]
+   },
+   {
+    "field": "J2@1",
+    "A": [
+     "OG000",
+     [
+      "OG002"
+     ],
+     []
+    ],
+    "B": [
+     "OG000",
+     [
+      "OG001",
+      "OG002"
+     ],
+     []
+    ]
+   },
+   {
+    "field": "J2@2",
+    "A": [
+     "OG000",
+     [
+      "OG002"
+     ],
+     []
+    ],
+    "B": [
+     "OG000",
+     [
+      "OG001",
+      "OG002"
+     ],
+     []
+    ]
+   }
+  ],
+  "NCT02519738": [
+   {
+    "field": "J2@0",
+    "A": [
+     "OG002",
+     [
+      "OG000",
+      "OG001"
+     ],
+     []
+    ],
+    "B": [
+     "OG000",
+     [
+      "OG001",
+      "OG002"
+     ],
+     []
+    ]
+   }
+  ],
+  "NCT02586012": [
+   {
+    "field": "J2@0",
+    "A": [
+     "OG001",
+     [
+      "OG000"
+     ],
+     []
+    ],
+    "B": [
+     null,
+     [
+      "OG000",
+      "OG001"
+     ],
+     []
+    ]
+   },
+   {
+    "field": "J3@0",
+    "A": "SUPERIORITY",
+    "B": "NO_CONTROL"
+   }
+  ],
+  "NCT02620384": [
+   {
+    "field": "J1.category",
+    "A": "ENROLLMENT",
+    "B": "MIXED"
+   }
+  ],
+  "NCT02736890": [
+   {
+    "field": "J2@0",
+    "A": [
+     "OG001",
+     [
+      "OG000"
+     ],
+     []
+    ],
+    "B": [
+     null,
+     [
+      "OG000",
+      "OG001"
+     ],
+     []
+    ]
+   },
+   {
+    "field": "J3@0",
+    "A": "SUPERIORITY",
+    "B": "NO_CONTROL"
+   }
+  ],
+  "NCT02750514": [
+   {
+    "field": "J1.category",
+    "A": "OTHER",
+    "B": "ENROLLMENT"
+   }
+  ],
+  "NCT02762266": [
+   {
+    "field": "J1.subtype",
+    "A": "EXPLICIT_BUSINESS",
+    "B": "FUNDING"
+   }
+  ],
+  "NCT02801617": [
+   {
+    "field": "J1.category",
+    "A": "OTHER",
+    "B": "ENROLLMENT"
+   },
+   {
+    "field": "J2@0",
+    "A": [
+     "OG001",
+     [
+      "OG000"
+     ],
+     []
+    ],
+    "B": [
+     null,
+     [
+      "OG000",
+      "OG001"
+     ],
+     []
+    ]
+   },
+   {
+    "field": "J3@0",
+    "A": "NON_INFERIORITY",
+    "B": "NO_CONTROL"
+   }
+  ],
+  "NCT02850081": [
+   {
+    "field": "J2@0",
+    "A": [
+     "OG002",
+     [
+      "OG003"
+     ],
+     []
+    ],
+    "B": [
+     null,
+     [
+      "OG001",
+      "OG002",
+      "OG003"
+     ],
+     []
+    ]
+   },
+   {
+    "field": "J3@0",
+    "A": "SUPERIORITY",
+    "B": "NO_CONTROL"
+   }
+  ],
+  "NCT02864953": [
+   {
+    "field": "J4@0",
+    "A": [
+     "HIGHER",
+     0
+    ],
+    "B": [
+     "LOWER",
+     null
+    ]
+   }
+  ],
+  "NCT02901067": [
+   {
+    "field": "J1.category",
+    "A": "OTHER",
+    "B": "ENROLLMENT"
+   }
+  ],
+  "NCT02917122": [
+   {
+    "field": "J5@0",
+    "A": null,
+    "B": 1
+   }
+  ],
+  "NCT02917265": [
+   {
+    "field": "J4@0",
+    "A": [
+     "HIGHER",
+     0
+    ],
+    "B": [
+     "HIGHER",
+     null
+    ]
+   }
+  ],
+  "NCT02931565": [
+   {
+    "field": "J5@1",
+    "A": null,
+    "B": 1
+   },
+   {
+    "field": "J5@2",
+    "A": null,
+    "B": 1
+   }
+  ],
+  "NCT03110107": [
+   {
+    "field": "J2@0",
+    "A": [
+     null,
+     [
+      "OG000",
+      "OG001",
+      "OG002",
+      "OG003",
+      "OG004",
+      "OG005",
+      "OG006",
+      "OG007",
+      "OG008",
+      "OG009",
+      "OG010",
+      "OG011",
+      "OG012",
+      "OG013",
+      "OG014",
+      "OG015",
+      "OG016",
+      "OG017",
+      "OG018",
+      "OG019",
+      "OG020",
+      "OG021",
+      "OG022",
+      "OG023",
+      "OG024",
+      "OG025"
+     ],
+     []
+    ],
+    "B": [
+     "OG017",
+     [
+      "OG000",
+      "OG001",
+      "OG002",
+      "OG003",
+      "OG004",
+      "OG005",
+      "OG006",
+      "OG007",
+      "OG008",
+      "OG009",
+      "OG010",
+      "OG011",
+      "OG012",
+      "OG013",
+      "OG014",
+      "OG015",
+      "OG016",
+      "OG018",
+      "OG019",
+      "OG020",
+      "OG021",
+      "OG022",
+      "OG023",
+      "OG024",
+      "OG025"
+     ],
+     []
+    ]
+   },
+   {
+    "field": "J2@1",
+    "A": [
+     null,
+     [
+      "OG000",
+      "OG001",
+      "OG002",
+      "OG003",
+      "OG004",
+      "OG005",
+      "OG006",
+      "OG007",
+      "OG008",
+      "OG009",
+      "OG010",
+      "OG011",
+      "OG012",
+      "OG013",
+      "OG014",
+      "OG015",
+      "OG016",
+      "OG017",
+      "OG018",
+      "OG019",
+      "OG020",
+      "OG021",
+      "OG022",
+      "OG023",
+      "OG024",
+      "OG025"
+     ],
+     []
+    ],
+    "B": [
+     "OG017",
+     [
+      "OG000",
+      "OG001",
+      "OG002",
+      "OG003",
+      "OG004",
+      "OG005",
+      "OG006",
+      "OG007",
+      "OG008",
+      "OG009",
+      "OG010",
+      "OG011",
+      "OG012",
+      "OG013",
+      "OG014",
+      "OG015",
+      "OG016",
+      "OG018",
+      "OG019",
+      "OG020",
+      "OG021",
+      "OG022",
+      "OG023",
+      "OG024",
+      "OG025"
+     ],
+     []
+    ]
+   },
+   {
+    "field": "J2@2",
+    "A": [
+     null,
+     [
+      "OG000",
+      "OG001",
+      "OG002",
+      "OG003",
+      "OG004",
+      "OG005",
+      "OG006",
+      "OG007",
+      "OG008",
+      "OG009",
+      "OG010",
+      "OG011",
+      "OG012",
+      "OG013",
+      "OG014",
+      "OG015",
+      "OG016",
+      "OG017",
+      "OG018",
+      "OG019",
+      "OG020",
+      "OG021",
+      "OG022",
+      "OG023",
+      "OG024",
+      "OG025"
+     ],
+     []
+    ],
+    "B": [
+     "OG017",
+     [
+      "OG000",
+      "OG001",
+      "OG002",
+      "OG003",
+      "OG004",
+      "OG005",
+      "OG006",
+      "OG007",
+      "OG008",
+      "OG009",
+      "OG010",
+      "OG011",
+      "OG012",
+      "OG013",
+      "OG014",
+      "OG015",
+      "OG016",
+      "OG018",
+      "OG019",
+      "OG020",
+      "OG021",
+      "OG022",
+      "OG023",
+      "OG024",
+      "OG025"
+     ],
+     []
+    ]
+   },
+   {
+    "field": "J3@0",
+    "A": "NO_CONTROL",
+    "B": "SUPERIORITY"
+   },
+   {
+    "field": "J3@1",
+    "A": "NO_CONTROL",
+    "B": "SUPERIORITY"
+   },
+   {
+    "field": "J3@2",
+    "A": "NO_CONTROL",
+    "B": "SUPERIORITY"
+   }
+  ],
+  "NCT03206788": [
+   {
+    "field": "J4@0",
+    "A": [
+     "HIGHER",
+     null
+    ],
+    "B": [
+     "LOWER",
+     null
+    ]
+   }
+  ],
+  "NCT03281369": [
+   {
+    "field": "J2@0",
+    "A": [
+     "OG001",
+     [
+      "OG002",
+      "OG003",
+      "OG004"
+     ],
+     []
+    ],
+    "B": [
+     "OG001",
+     [
+      "OG000",
+      "OG002",
+      "OG003",
+      "OG004",
+      "OG006",
+      "OG007"
+     ],
+     [
+      "OG005"
+     ]
+    ]
+   }
+  ],
+  "NCT03292731": [
+   {
+    "field": "J7@0",
+    "A": "EFFICACY",
+    "B": "PHARMACOKINETIC"
+   }
+  ],
+  "NCT03297398": [
+   {
+    "field": "J4@0",
+    "A": [
+     null,
+     null
+    ],
+    "B": [
+     "LOWER",
+     null
+    ]
+   },
+   {
+    "field": "J7@0",
+    "A": "PHARMACOKINETIC",
+    "B": "EFFICACY"
+   }
+  ],
+  "NCT03337698": [
+   {
+    "field": "J2@0",
+    "A": [
+     "OG004",
+     [
+      "OG005",
+      "OG006",
+      "OG007",
+      "OG008",
+      "OG009",
+      "OG010",
+      "OG011",
+      "OG012",
+      "OG013",
+      "OG014"
+     ],
+     []
+    ],
+    "B": [
+     "OG004",
+     [
+      "OG001",
+      "OG002",
+      "OG005",
+      "OG006",
+      "OG007",
+      "OG008",
+      "OG009",
+      "OG010",
+      "OG011",
+      "OG012",
+      "OG013",
+      "OG014"
+     ],
+     [
+      "OG000"
+     ]
+    ]
+   }
+  ],
+  "NCT03361189": [
+   {
+    "field": "J4@0",
+    "A": [
+     "LOWER",
+     null
+    ],
+    "B": [
+     "LOWER",
+     0
+    ]
+   }
+  ],
+  "NCT03383146": [
+   {
+    "field": "J5@0",
+    "A": null,
+    "B": 1
+   },
+   {
+    "field": "J5@1",
+    "A": null,
+    "B": 1
+   }
+  ],
+  "NCT03420781": [
+   {
+    "field": "J5@0",
+    "A": null,
+    "B": 1
+   }
+  ],
+  "NCT03426345": [
+   {
+    "field": "J5@0",
+    "A": null,
+    "B": 1
+   }
+  ],
+  "NCT03430063": [
+   {
+    "field": "J2@0",
+    "A": [
+     "OG000",
+     [
+      "OG001",
+      "OG002"
+     ],
+     []
+    ],
+    "B": [
+     null,
+     [
+      "OG000",
+      "OG001",
+      "OG002"
+     ],
+     []
+    ]
+   },
+   {
+    "field": "J3@0",
+    "A": "SUPERIORITY",
+    "B": "NO_CONTROL"
+   }
+  ],
+  "NCT03440372": [
+   {
+    "field": "J4@0",
+    "A": [
+     "HIGHER",
+     0
+    ],
+    "B": [
+     "HIGHER",
+     null
+    ]
+   }
+  ],
+  "NCT03440411": [
+   {
+    "field": "J2@1",
+    "A": [
+     "OG001",
+     [
+      "OG000"
+     ],
+     []
+    ],
+    "B": [
+     "OG000",
+     [
+      "OG001"
+     ],
+     []
+    ]
+   },
+   {
+    "field": "J4@1",
+    "A": [
+     "HIGHER",
+     1
+    ],
+    "B": [
+     "LOWER",
+     1
+    ]
+   }
+  ],
+  "NCT03555149": [
+   {
+    "field": "J4@0",
+    "A": [
+     "HIGHER",
+     0
+    ],
+    "B": [
+     "HIGHER",
+     null
+    ]
+   }
+  ],
+  "NCT03600805": [
+   {
+    "field": "J2@0",
+    "A": [
+     "OG001",
+     [
+      "OG002",
+      "OG003"
+     ],
+     [
+      "OG000"
+     ]
+    ],
+    "B": [
+     "OG001",
+     [
+      "OG002",
+      "OG003"
+     ],
+     []
+    ]
+   },
+   {
+    "field": "J2@1",
+    "A": [
+     "OG001",
+     [
+      "OG002",
+      "OG003"
+     ],
+     [
+      "OG000"
+     ]
+    ],
+    "B": [
+     "OG001",
+     [
+      "OG002",
+      "OG003"
+     ],
+     []
+    ]
+   }
+  ],
+  "NCT03632941": [
+   {
+    "field": "J2@0",
+    "A": [
+     "OG001",
+     [
+      "OG000",
+      "OG002"
+     ],
+     []
+    ],
+    "B": [
+     "OG000",
+     [
+      "OG002"
+     ],
+     []
+    ]
+   }
+  ],
+  "NCT03638466": [
+   {
+    "field": "J2@0",
+    "A": [
+     null,
+     [
+      "OG000"
+     ],
+     []
+    ],
+    "B": [
+     "OG001",
+     [
+      "OG000"
+     ],
+     []
+    ]
+   },
+   {
+    "field": "J2@1",
+    "A": [
+     null,
+     [
+      "OG000"
+     ],
+     []
+    ],
+    "B": [
+     "OG001",
+     [
+      "OG000"
+     ],
+     []
+    ]
+   },
+   {
+    "field": "J3@0",
+    "A": "NO_CONTROL",
+    "B": "SUPERIORITY"
+   },
+   {
+    "field": "J3@1",
+    "A": "NO_CONTROL",
+    "B": "SUPERIORITY"
+   }
+  ],
+  "NCT03696342": [
+   {
+    "field": "J4@0",
+    "A": [
+     "HIGHER",
+     0
+    ],
+    "B": [
+     "LOWER",
+     0
+    ]
+   },
+   {
+    "field": "J4@1",
+    "A": [
+     "HIGHER",
+     0
+    ],
+    "B": [
+     "LOWER",
+     0
+    ]
+   }
+  ],
+  "NCT03712618": [
+   {
+    "field": "J2@0",
+    "A": [
+     "OG000",
+     [
+      "OG001"
+     ],
+     []
+    ],
+    "B": [
+     "OG001",
+     [
+      "OG000"
+     ],
+     []
+    ]
+   }
+  ],
+  "NCT03866577": [
+   {
+    "field": "J2@0",
+    "A": [
+     "OG000",
+     [
+      "OG001",
+      "OG002",
+      "OG003",
+      "OG004",
+      "OG005",
+      "OG006",
+      "OG007",
+      "OG009",
+      "OG011",
+      "OG013",
+      "OG015",
+      "OG018"
+     ],
+     []
+    ],
+    "B": [
+     "OG000",
+     [
+      "OG001",
+      "OG002",
+      "OG003",
+      "OG004",
+      "OG005",
+      "OG006"
+     ],
+     []
+    ]
+   },
+   {
+    "field": "J2@1",
+    "A": [
+     "OG000",
+     [
+      "OG001",
+      "OG002",
+      "OG003",
+      "OG004",
+      "OG005",
+      "OG006",
+      "OG007",
+      "OG008",
+      "OG009",
+      "OG010",
+      "OG011",
+      "OG012"
+     ],
+     []
+    ],
+    "B": [
+     "OG000",
+     [
+      "OG001",
+      "OG002",
+      "OG003",
+      "OG004",
+      "OG005",
+      "OG006"
+     ],
+     []
+    ]
+   },
+   {
+    "field": "J2@2",
+    "A": [
+     "OG000",
+     [
+      "OG001",
+      "OG002",
+      "OG003",
+      "OG004",
+      "OG005",
+      "OG006",
+      "OG007",
+      "OG008",
+      "OG009",
+      "OG010",
+      "OG011",
+      "OG012"
+     ],
+     []
+    ],
+    "B": [
+     "OG000",
+     [
+      "OG001",
+      "OG002",
+      "OG003",
+      "OG004",
+      "OG005",
+      "OG006"
+     ],
+     []
+    ]
+   }
+  ],
+  "NCT03885154": [
+   {
+    "field": "J2@0",
+    "A": [
+     "OG001",
+     [
+      "OG000"
+     ],
+     []
+    ],
+    "B": [
+     "OG001",
+     [
+      "OG000",
+      "OG002",
+      "OG003"
+     ],
+     []
+    ]
+   }
+  ],
+  "NCT04011592": [
+   {
+    "field": "J2@0",
+    "A": [
+     "OG001",
+     [
+      "OG000"
+     ],
+     []
+    ],
+    "B": [
+     null,
+     [
+      "OG000",
+      "OG001"
+     ],
+     []
+    ]
+   },
+   {
+    "field": "J3@0",
+    "A": "SUPERIORITY",
+    "B": "NO_CONTROL"
+   }
+  ],
+  "NCT04028700": [
+   {
+    "field": "J4@0",
+    "A": [
+     null,
+     null
+    ],
+    "B": [
+     "HIGHER",
+     null
+    ]
+   },
+   {
+    "field": "J7@0",
+    "A": "PHARMACOKINETIC",
+    "B": "EFFICACY"
+   }
+  ],
+  "NCT04035668": [
+   {
+    "field": "J2@0",
+    "A": [
+     "OG003",
+     [
+      "OG002"
+     ],
+     []
+    ],
+    "B": [
+     "OG003",
+     [
+      "OG000",
+      "OG001"
+     ],
+     []
+    ]
+   }
+  ],
+  "NCT04055012": [
+   {
+    "field": "J5@0",
+    "A": null,
+    "B": 0
+   },
+   {
+    "field": "J5@1",
+    "A": null,
+    "B": 0
+   }
+  ],
+  "NCT04147195": [
+   {
+    "field": "J2@0",
+    "A": [
+     "OG000",
+     [
+      "OG001"
+     ],
+     []
+    ],
+    "B": [
+     null,
+     [
+      "OG000",
+      "OG001"
+     ],
+     []
+    ]
+   },
+   {
+    "field": "J3@0",
+    "A": "SUPERIORITY",
+    "B": "NO_CONTROL"
+   }
+  ],
+  "NCT04148352": [
+   {
+    "field": "J1.category",
+    "A": "OTHER",
+    "B": "BUSINESS_FUNDING"
+   },
+   {
+    "field": "J1.subtype",
+    "A": null,
+    "B": "FUNDING"
+   }
+  ],
+  "NCT04187404": [
+   {
+    "field": "J2@0",
+    "A": [
+     "OG003",
+     [
+      "OG001",
+      "OG002"
+     ],
+     []
+    ],
+    "B": [
+     "OG003",
+     [
+      "OG000",
+      "OG001",
+      "OG002"
+     ],
+     []
+    ]
+   },
+   {
+    "field": "J2@1",
+    "A": [
+     "OG003",
+     [
+      "OG001",
+      "OG002"
+     ],
+     []
+    ],
+    "B": [
+     "OG003",
+     [
+      "OG000",
+      "OG001",
+      "OG002"
+     ],
+     []
+    ]
+   },
+   {
+    "field": "J2@2",
+    "A": [
+     "OG003",
+     [
+      "OG001",
+      "OG002"
+     ],
+     []
+    ],
+    "B": [
+     "OG003",
+     [
+      "OG000",
+      "OG001",
+      "OG002"
+     ],
+     []
+    ]
+   },
+   {
+    "field": "J7@2",
+    "A": "EFFICACY",
+    "B": "SAFETY"
+   }
+  ],
+  "NCT04203160": [
+   {
+    "field": "J2@0",
+    "A": [
+     "OG001",
+     [
+      "OG000",
+      "OG002",
+      "OG003",
+      "OG004",
+      "OG005"
+     ],
+     []
+    ],
+    "B": [
+     null,
+     [
+      "OG002",
+      "OG003",
+      "OG004",
+      "OG005"
+     ],
+     []
+    ]
+   },
+   {
+    "field": "J2@1",
+    "A": [
+     "OG001",
+     [
+      "OG000",
+      "OG002",
+      "OG003",
+      "OG004",
+      "OG005"
+     ],
+     []
+    ],
+    "B": [
+     "OG001",
+     [
+      "OG000"
+     ],
+     []
+    ]
+   },
+   {
+    "field": "J3@0",
+    "A": "SUPERIORITY",
+    "B": "NO_CONTROL"
+   }
+  ],
+  "NCT04251533": [
+   {
+    "field": "J1.category",
+    "A": "MIXED",
+    "B": "ENROLLMENT"
+   }
+  ],
+  "NCT04324021": [
+   {
+    "field": "J1.category",
+    "A": "OTHER",
+    "B": "ENROLLMENT"
+   }
+  ],
+  "NCT04365985": [
+   {
+    "field": "J2@0",
+    "A": [
+     "OG000",
+     [
+      "OG001",
+      "OG002"
+     ],
+     []
+    ],
+    "B": [
+     "OG000",
+     [
+      "OG001"
+     ],
+     []
+    ]
+   }
+  ],
+  "NCT04374019": [
+   {
+    "field": "J2@0",
+    "A": [
+     "OG000",
+     [
+      "OG002",
+      "OG003"
+     ],
+     []
+    ],
+    "B": [
+     null,
+     [
+      "OG002",
+      "OG003"
+     ],
+     []
+    ]
+   },
+   {
+    "field": "J3@0",
+    "A": "SUPERIORITY",
+    "B": "NO_CONTROL"
+   }
+  ],
+  "NCT04388683": [
+   {
+    "field": "J6@0",
+    "A": [
+     [
+      0,
+      false
+     ]
+    ],
+    "B": []
+   }
+  ],
+  "NCT04410042": [
+   {
+    "field": "J5@0",
+    "A": null,
+    "B": 1
+   }
+  ],
+  "NCT04520607": [
+   {
+    "field": "J1.category",
+    "A": "OTHER",
+    "B": "BUSINESS_FUNDING"
+   },
+   {
+    "field": "J1.subtype",
+    "A": null,
+    "B": "UNSPECIFIED_SPONSOR_DECISION"
+   }
+  ],
+  "NCT04575584": [
+   {
+    "field": "J2@0",
+    "A": [
+     "OG003",
+     [
+      "OG000",
+      "OG001",
+      "OG002"
+     ],
+     []
+    ],
+    "B": [
+     "OG003",
+     [
+      "OG000",
+      "OG001",
+      "OG002",
+      "OG004"
+     ],
+     [
+      "OG005"
+     ]
+    ]
+   },
+   {
+    "field": "J2@1",
+    "A": [
+     "OG003",
+     [
+      "OG000",
+      "OG001",
+      "OG002"
+     ],
+     []
+    ],
+    "B": [
+     "OG003",
+     [
+      "OG000",
+      "OG001",
+      "OG002",
+      "OG004"
+     ],
+     [
+      "OG005"
+     ]
+    ]
+   },
+   {
+    "field": "J2@2",
+    "A": [
+     "OG003",
+     [
+      "OG000",
+      "OG001",
+      "OG002"
+     ],
+     []
+    ],
+    "B": [
+     "OG003",
+     [
+      "OG000",
+      "OG001",
+      "OG002",
+      "OG004"
+     ],
+     [
+      "OG005"
+     ]
+    ]
+   }
+  ],
+  "NCT04583280": [
+   {
+    "field": "J4@0",
+    "A": [
+     "HIGHER",
+     0
+    ],
+    "B": [
+     "LOWER",
+     0
+    ]
+   }
+  ],
+  "NCT04586244": [
+   {
+    "field": "J2@0",
+    "A": [
+     "OG001",
+     [
+      "OG000",
+      "OG002",
+      "OG003",
+      "OG004"
+     ],
+     []
+    ],
+    "B": [
+     null,
+     [
+      "OG000",
+      "OG001",
+      "OG002",
+      "OG003",
+      "OG004"
+     ],
+     []
+    ]
+   },
+   {
+    "field": "J3@0",
+    "A": "SUPERIORITY",
+    "B": "NO_CONTROL"
+   },
+   {
+    "field": "J4@0",
+    "A": [
+     "HIGHER",
+     null
+    ],
+    "B": [
+     null,
+     null
+    ]
+   }
+  ],
+  "NCT04614974": [
+   {
+    "field": "J4@2",
+    "A": [
+     "HIGHER",
+     1
+    ],
+    "B": [
+     "LOWER",
+     1
+    ]
+   }
+  ],
+  "NCT04623216": [
+   {
+    "field": "J2@1",
+    "A": [
+     null,
+     [
+      "OG000",
+      "OG001",
+      "OG002",
+      "OG003"
+     ],
+     []
+    ],
+    "B": [
+     null,
+     [
+      "OG000",
+      "OG001",
+      "OG002"
+     ],
+     []
+    ]
+   }
+  ],
+  "NCT04668209": [
+   {
+    "field": "J4@0",
+    "A": [
+     "HIGHER",
+     1
+    ],
+    "B": [
+     "LOWER",
+     1
+    ]
+   }
+  ],
+  "NCT04764448": [
+   {
+    "field": "J7@2",
+    "A": "EFFICACY",
+    "B": "SAFETY"
+   },
+   {
+    "field": "J7@3",
+    "A": "EFFICACY",
+    "B": "SAFETY"
+   }
+  ],
+  "NCT04774250": [
+   {
+    "field": "J4@0",
+    "A": [
+     "HIGHER",
+     1
+    ],
+    "B": [
+     "LOWER",
+     1
+    ]
+   }
+  ],
+  "NCT04781647": [
+   {
+    "field": "J2@0",
+    "A": [
+     "OG000",
+     [
+      "OG001"
+     ],
+     []
+    ],
+    "B": [
+     "OG002",
+     [
+      "OG000",
+      "OG001"
+     ],
+     []
+    ]
+   },
+   {
+    "field": "J2@1",
+    "A": [
+     "OG000",
+     [
+      "OG001"
+     ],
+     []
+    ],
+    "B": [
+     "OG002",
+     [
+      "OG000",
+      "OG001"
+     ],
+     []
+    ]
+   },
+   {
+    "field": "J2@2",
+    "A": [
+     "OG000",
+     [
+      "OG001"
+     ],
+     []
+    ],
+    "B": [
+     "OG002",
+     [
+      "OG000",
+      "OG001"
+     ],
+     []
+    ]
+   },
+   {
+    "field": "J7@1",
+    "A": "FEASIBILITY",
+    "B": "SAFETY"
+   }
+  ],
+  "NCT04784143": [
+   {
+    "field": "J2@0",
+    "A": [
+     "OG000",
+     [
+      "OG001"
+     ],
+     []
+    ],
+    "B": [
+     null,
+     [
+      "OG000",
+      "OG001"
+     ],
+     []
+    ]
+   },
+   {
+    "field": "J3@0",
+    "A": "SUPERIORITY",
+    "B": "NO_CONTROL"
+   }
+  ],
+  "NCT04820686": [
+   {
+    "field": "J2@0",
+    "A": [
+     "OG001",
+     [
+      "OG000"
+     ],
+     []
+    ],
+    "B": [
+     "OG002",
+     [
+      "OG000",
+      "OG001"
+     ],
+     []
+    ]
+   },
+   {
+    "field": "J2@1",
+    "A": [
+     "OG001",
+     [
+      "OG000"
+     ],
+     []
+    ],
+    "B": [
+     "OG002",
+     [
+      "OG000",
+      "OG001"
+     ],
+     []
+    ]
+   },
+   {
+    "field": "J2@2",
+    "A": [
+     "OG001",
+     [
+      "OG000"
+     ],
+     []
+    ],
+    "B": [
+     "OG002",
+     [
+      "OG000",
+      "OG001"
+     ],
+     []
+    ]
+   }
+  ],
+  "NCT05065567": [
+   {
+    "field": "J2@0",
+    "A": [
+     "OG000",
+     [
+      "OG001",
+      "OG002"
+     ],
+     []
+    ],
+    "B": [
+     null,
+     [
+      "OG000",
+      "OG001",
+      "OG002"
+     ],
+     []
+    ]
+   },
+   {
+    "field": "J2@1",
+    "A": [
+     "OG000",
+     [
+      "OG001",
+      "OG002"
+     ],
+     []
+    ],
+    "B": [
+     null,
+     [
+      "OG000",
+      "OG001",
+      "OG002"
+     ],
+     []
+    ]
+   },
+   {
+    "field": "J2@3",
+    "A": [
+     "OG000",
+     [
+      "OG001",
+      "OG002"
+     ],
+     []
+    ],
+    "B": [
+     null,
+     [
+      "OG000",
+      "OG001",
+      "OG002"
+     ],
+     []
+    ]
+   },
+   {
+    "field": "J3@0",
+    "A": "SUPERIORITY",
+    "B": "NO_CONTROL"
+   },
+   {
+    "field": "J3@1",
+    "A": "SUPERIORITY",
+    "B": "NO_CONTROL"
+   },
+   {
+    "field": "J3@3",
+    "A": "SUPERIORITY",
+    "B": "NO_CONTROL"
+   }
+  ],
+  "NCT05116787": [
+   {
+    "field": "J5@0",
+    "A": null,
+    "B": 1
+   }
+  ],
+  "NCT05169710": [
+   {
+    "field": "J1.subtype",
+    "A": "EXPLICIT_BUSINESS",
+    "B": "UNSPECIFIED_SPONSOR_DECISION"
+   }
+  ],
+  "NCT05178862": [
+   {
+    "field": "J4@0",
+    "A": [
+     "HIGHER",
+     0
+    ],
+    "B": [
+     "LOWER",
+     0
+    ]
+   }
+  ],
+  "NCT05243563": [
+   {
+    "field": "J4@0",
+    "A": [
+     "HIGHER",
+     0
+    ],
+    "B": [
+     "LOWER",
+     0
+    ]
+   }
+  ],
+  "NCT05327556": [
+   {
+    "field": "J2@0",
+    "A": [
+     "OG001",
+     [
+      "OG000"
+     ],
+     []
+    ],
+    "B": [
+     null,
+     [
+      "OG000",
+      "OG001"
+     ],
+     []
+    ]
+   },
+   {
+    "field": "J3@0",
+    "A": "SUPERIORITY",
+    "B": "NO_CONTROL"
+   }
+  ],
+  "NCT05366855": [
+   {
+    "field": "J1.category",
+    "A": "OTHER",
+    "B": "BUSINESS_FUNDING"
+   },
+   {
+    "field": "J1.subtype",
+    "A": null,
+    "B": "UNSPECIFIED_SPONSOR_DECISION"
+   }
+  ],
+  "NCT05409183": [
+   {
+    "field": "J1.category",
+    "A": "BUSINESS_FUNDING",
+    "B": "OTHER"
+   },
+   {
+    "field": "J1.subtype",
+    "A": "EXPLICIT_BUSINESS",
+    "B": null
+   }
+  ],
+  "NCT05415410": [
+   {
+    "field": "J5@2",
+    "A": null,
+    "B": 36
+   }
+  ],
+  "NCT05711862": [
+   {
+    "field": "J4@2",
+    "A": [
+     "LOWER",
+     null
+    ],
+    "B": [
+     null,
+     null
+    ]
+   },
+   {
+    "field": "J7@1",
+    "A": "PHARMACOKINETIC",
+    "B": "EFFICACY"
+   }
+  ],
+  "NCT05879718": [
+   {
+    "field": "J7@0",
+    "A": "EFFICACY",
+    "B": "PHARMACOKINETIC"
+   }
+  ],
+  "NCT05954143": [
+   {
+    "field": "J2@0",
+    "A": [
+     "OG000",
+     [
+      "OG001"
+     ],
+     []
+    ],
+    "B": [
+     null,
+     [
+      "OG000",
+      "OG001"
+     ],
+     []
+    ]
+   },
+   {
+    "field": "J3@0",
+    "A": "SUPERIORITY",
+    "B": "NO_CONTROL"
+   }
+  ],
+  "NCT06142383": [
+   {
+    "field": "J2@0",
+    "A": [
+     "OG000",
+     [
+      "OG001",
+      "OG002"
+     ],
+     []
+    ],
+    "B": [
+     "OG000",
+     [
+      "OG001",
+      "OG002",
+      "OG003"
+     ],
+     []
+    ]
+   }
+  ]
+ }
+}

@@ -1,0 +1,53 @@
+#judge_outcomes	[]
+protocolSection.identificationModule.briefTitle	"Platform Study of Novel [INTERVENTION_1] Combinations in Myelofibrosis Patients"
+protocolSection.statusModule.overallStatus	"TERMINATED"
+protocolSection.statusModule.whyStopped	"Sponsor Decision"
+protocolSection.conditionsModule.conditions	["Myelofibrosis"]
+protocolSection.designModule.phases	["PHASE1", "PHASE2"]
+protocolSection.designModule.designInfo.allocation	"RANDOMIZED"
+protocolSection.designModule.designInfo.primaryPurpose	"TREATMENT"
+protocolSection.designModule.designInfo.maskingInfo.masking	"NONE"
+protocolSection.armsInterventionsModule.armGroups[0].label	"Part 1: [INTERVENTION_1] + [INTERVENTION_2] 20 mg"
+protocolSection.armsInterventionsModule.armGroups[0].type	"EXPERIMENTAL"
+protocolSection.armsInterventionsModule.armGroups[0].description	"Dose escalation of [INTERVENTION_2] added to existing stable dose of [INTERVENTION_1]"
+protocolSection.armsInterventionsModule.armGroups[0].interventionNames	["Drug: [INTERVENTION_1]", "Drug: [INTERVENTION_2]"]
+protocolSection.armsInterventionsModule.armGroups[1].label	"Part 1: [INTERVENTION_1] + [INTERVENTION_2] 30 mg"
+protocolSection.armsInterventionsModule.armGroups[1].type	"EXPERIMENTAL"
+protocolSection.armsInterventionsModule.armGroups[1].description	"Dose escalation of [INTERVENTION_2] added to existing stable dose of [INTERVENTION_1]"
+protocolSection.armsInterventionsModule.armGroups[1].interventionNames	["Drug: [INTERVENTION_1]", "Drug: [INTERVENTION_2]"]
+protocolSection.armsInterventionsModule.armGroups[2].label	"Part 1: [INTERVENTION_1] + [INTERVENTION_2] 40 mg"
+protocolSection.armsInterventionsModule.armGroups[2].type	"EXPERIMENTAL"
+protocolSection.armsInterventionsModule.armGroups[2].description	"Dose escalation of [INTERVENTION_2] added to existing stable dose of [INTERVENTION_1]"
+protocolSection.armsInterventionsModule.armGroups[2].interventionNames	["Drug: [INTERVENTION_1]", "Drug: [INTERVENTION_2]"]
+protocolSection.armsInterventionsModule.armGroups[3].label	"Part 1: [INTERVENTION_1] + [INTERVENTION_5] 200 mg"
+protocolSection.armsInterventionsModule.armGroups[3].type	"EXPERIMENTAL"
+protocolSection.armsInterventionsModule.armGroups[3].description	"Dose escalation of [INTERVENTION_5] added to existing stable dose of [INTERVENTION_1]"
+protocolSection.armsInterventionsModule.armGroups[3].interventionNames	["Drug: [INTERVENTION_1]", "Drug: [INTERVENTION_5]"]
+protocolSection.armsInterventionsModule.armGroups[4].label	"Part 1: [INTERVENTION_1] + [INTERVENTION_3]"
+protocolSection.armsInterventionsModule.armGroups[4].type	"EXPERIMENTAL"
+protocolSection.armsInterventionsModule.armGroups[4].description	"Safety run-in of [INTERVENTION_3] added to existing stable dose of [INTERVENTION_1]"
+protocolSection.armsInterventionsModule.armGroups[4].interventionNames	["Drug: [INTERVENTION_1]", "Drug: [INTERVENTION_3]"]
+protocolSection.armsInterventionsModule.armGroups[5].label	"Part 1: [INTERVENTION_1] + [INTERVENTION_4]"
+protocolSection.armsInterventionsModule.armGroups[5].type	"EXPERIMENTAL"
+protocolSection.armsInterventionsModule.armGroups[5].description	"Safety run-in of [INTERVENTION_4] added to existing stable dose of [INTERVENTION_1]"
+protocolSection.armsInterventionsModule.armGroups[5].interventionNames	["Drug: [INTERVENTION_1]", "Drug: [INTERVENTION_4]"]
+protocolSection.armsInterventionsModule.armGroups[6].label	"Part 1: [INTERVENTION_1] + [INTERVENTION_6]"
+protocolSection.armsInterventionsModule.armGroups[6].type	"EXPERIMENTAL"
+protocolSection.armsInterventionsModule.armGroups[6].description	"Safety run-in of [INTERVENTION_6] added to existing stable dose of [INTERVENTION_1]"
+protocolSection.armsInterventionsModule.armGroups[6].interventionNames	["Drug: [INTERVENTION_1]", "Drug: [INTERVENTION_6]"]
+protocolSection.armsInterventionsModule.armGroups[7].label	"Part 2: [INTERVENTION_1]"
+protocolSection.armsInterventionsModule.armGroups[7].type	"ACTIVE_COMPARATOR"
+protocolSection.armsInterventionsModule.armGroups[7].description	"Existing stable dose of [INTERVENTION_1] as control for Part 2"
+protocolSection.armsInterventionsModule.armGroups[7].interventionNames	["Drug: [INTERVENTION_1]"]
+protocolSection.armsInterventionsModule.interventions[0].type	"DRUG"
+protocolSection.armsInterventionsModule.interventions[0].name	"[INTERVENTION_1]"
+protocolSection.armsInterventionsModule.interventions[1].type	"DRUG"
+protocolSection.armsInterventionsModule.interventions[1].name	"[INTERVENTION_2]"
+protocolSection.armsInterventionsModule.interventions[2].type	"DRUG"
+protocolSection.armsInterventionsModule.interventions[2].name	"[INTERVENTION_3]"
+protocolSection.armsInterventionsModule.interventions[3].type	"DRUG"
+protocolSection.armsInterventionsModule.interventions[3].name	"[INTERVENTION_4]"
+protocolSection.armsInterventionsModule.interventions[4].type	"DRUG"
+protocolSection.armsInterventionsModule.interventions[4].name	"[INTERVENTION_5]"
+protocolSection.armsInterventionsModule.interventions[5].type	"DRUG"
+protocolSection.armsInterventionsModule.interventions[5].name	"[INTERVENTION_6]"

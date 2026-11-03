@@ -1,0 +1,49 @@
+{
+  "nct_id": "NCT00839917",
+  "schema_version": "1.3",
+  "agent": "B",
+  "model": "claude-opus-5-5",
+  "j1": {"category": "ENROLLMENT", "subtype": null, "evidence": {"path": "protocolSection.statusModule.whyStopped", "quote": "insufficient enrollment before expiration date of the investigational vaccine lot"}},
+  "outcomes": [
+    {
+      "outcome_index": 0,
+      "j2": {"experimental_group_ids": ["OG000"], "control_group_id": "OG001", "pooled_control_group_ids": [],
+             "evidence": [
+               {"path": "protocolSection.armsInterventionsModule.armGroups[0].type", "quote": "EXPERIMENTAL"},
+               {"path": "protocolSection.armsInterventionsModule.armGroups[1].type", "quote": "ACTIVE_COMPARATOR"}
+             ]},
+      "j3": {"comparison_type": "NON_INFERIORITY", "evidence": {"path": "resultsSection.outcomeMeasuresModule.outcomeMeasures[0].populationDescription", "quote": "to perform non-inferiority analysis for this outcome measure"}},
+      "j4": {"better": "HIGHER", "favorable_category_index": null, "evidence": {"path": "resultsSection.outcomeMeasuresModule.outcomeMeasures[0].title", "quote": "Percentage of Participants With [INTERVENTION_1] Antibody Levels"}},
+      "j5": {"class_index": null, "evidence": null},
+      "j6": [],
+      "j7": {"outcome_type": "EFFICACY", "evidence": {"path": "resultsSection.outcomeMeasuresModule.outcomeMeasures[0].description", "quote": "Antibody response to [INTERVENTION_1] at 6 weeks after vaccination"}}
+    },
+    {
+      "outcome_index": 1,
+      "j2": {"experimental_group_ids": ["OG000"], "control_group_id": "OG001", "pooled_control_group_ids": [],
+             "evidence": [
+               {"path": "protocolSection.armsInterventionsModule.armGroups[0].type", "quote": "EXPERIMENTAL"},
+               {"path": "protocolSection.armsInterventionsModule.armGroups[1].type", "quote": "ACTIVE_COMPARATOR"}
+             ]},
+      "j3": {"comparison_type": "NON_INFERIORITY", "evidence": {"path": "resultsSection.outcomeMeasuresModule.outcomeMeasures[1].populationDescription", "quote": "to perform non-inferiority analysis for this outcome measure"}},
+      "j4": {"better": "HIGHER", "favorable_category_index": null, "evidence": {"path": "resultsSection.outcomeMeasuresModule.outcomeMeasures[1].title", "quote": "Percentage of Participants With [INTERVENTION_1] Antibody Levels"}},
+      "j5": {"class_index": null, "evidence": null},
+      "j6": [],
+      "j7": {"outcome_type": "EFFICACY", "evidence": {"path": "resultsSection.outcomeMeasuresModule.outcomeMeasures[1].description", "quote": "Antibody response to [INTERVENTION_1] at 6 weeks after vaccination"}}
+    },
+    {
+      "outcome_index": 2,
+      "j2": {"experimental_group_ids": ["OG000"], "control_group_id": "OG001", "pooled_control_group_ids": [],
+             "evidence": [
+               {"path": "protocolSection.armsInterventionsModule.armGroups[0].type", "quote": "EXPERIMENTAL"},
+               {"path": "protocolSection.armsInterventionsModule.armGroups[1].type", "quote": "ACTIVE_COMPARATOR"}
+             ]},
+      "j3": {"comparison_type": "NON_INFERIORITY", "evidence": {"path": "resultsSection.outcomeMeasuresModule.outcomeMeasures[2].populationDescription", "quote": "to perform non-inferiority analysis for this outcome measure"}},
+      "j4": {"better": "HIGHER", "favorable_category_index": null, "evidence": {"path": "resultsSection.outcomeMeasuresModule.outcomeMeasures[2].title", "quote": "Percentage of Participants With [INTERVENTION_1] Antibody Levels"}},
+      "j5": {"class_index": null, "evidence": null},
+      "j6": [],
+      "j7": {"outcome_type": "EFFICACY", "evidence": {"path": "resultsSection.outcomeMeasuresModule.outcomeMeasures[2].description", "quote": "Antibody response to [INTERVENTION_1] at 6 weeks after vaccination"}}
+    }
+  ],
+  "notes": "J3: NI analysis was planned but not performed (too few enrolled); judged NON_INFERIORITY from that text. J7: vaccine immunogenicity in a prevention trial taken as EFFICACY."
+}

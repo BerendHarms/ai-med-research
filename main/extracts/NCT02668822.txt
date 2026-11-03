@@ -1,0 +1,23 @@
+#judge_outcomes	[]
+protocolSection.identificationModule.briefTitle	"Efficacy and Safety of Etonogestrel + 17β-Estradiol [INTERVENTION_1] [INTERVENTION_1] ([INTERVENTION_1]) in the Treatment of Women With Primary Dysmenorrhea ([INTERVENTION_1]-060)"
+protocolSection.statusModule.overallStatus	"TERMINATED"
+protocolSection.statusModule.whyStopped	"Study terminated by Sponsor as a result of a business decision to discontinue the development program for [INTERVENTION_1] for reasons unrelated to safety or efficacy."
+protocolSection.conditionsModule.conditions	["Dysmenorrhea"]
+protocolSection.designModule.phases	["PHASE3"]
+protocolSection.designModule.designInfo.allocation	"RANDOMIZED"
+protocolSection.designModule.designInfo.primaryPurpose	"TREATMENT"
+protocolSection.designModule.designInfo.maskingInfo.masking	"DOUBLE"
+protocolSection.armsInterventionsModule.armGroups[0].label	"ENG 125 μg + E2 300 μg ([INTERVENTION_1])"
+protocolSection.armsInterventionsModule.armGroups[0].type	"EXPERIMENTAL"
+protocolSection.armsInterventionsModule.armGroups[0].description	"Participants received up to 4 cycles of etonogestrel-17β estradiol (ENG-E2) at a daily dose of 125 μg/300 μg via [INTERVENTION_1] [INTERVENTION_1]. Each cycle consisted of 21 days of [INTERVENTION_1] [INTERVENTION_1] [INTERVENTION_1] use followed by 7 [INTERVENTION_1]-free days."
+protocolSection.armsInterventionsModule.armGroups[0].interventionNames	["Drug: [INTERVENTION_1]", "Drug: [INTERVENTION_3]"]
+protocolSection.armsInterventionsModule.armGroups[1].label	"Placebo"
+protocolSection.armsInterventionsModule.armGroups[1].type	"PLACEBO_COMPARATOR"
+protocolSection.armsInterventionsModule.armGroups[1].description	"Participants received up to 4 cycles of placebo via [INTERVENTION_1] [INTERVENTION_1]. Each cycle consisted of 21 days of placebo [INTERVENTION_1] [INTERVENTION_1] use followed by 7 [INTERVENTION_1]-free days."
+protocolSection.armsInterventionsModule.armGroups[1].interventionNames	["Drug: Placebo [INTERVENTION_1] [INTERVENTION_1]", "Drug: [INTERVENTION_3]"]
+protocolSection.armsInterventionsModule.interventions[0].type	"DRUG"
+protocolSection.armsInterventionsModule.interventions[0].name	"[INTERVENTION_1]"
+protocolSection.armsInterventionsModule.interventions[1].type	"DRUG"
+protocolSection.armsInterventionsModule.interventions[1].name	"Placebo [INTERVENTION_1] [INTERVENTION_1]"
+protocolSection.armsInterventionsModule.interventions[2].type	"DRUG"
+protocolSection.armsInterventionsModule.interventions[2].name	"[INTERVENTION_3]"

@@ -1,0 +1,21 @@
+#judge_outcomes	[]
+protocolSection.identificationModule.briefTitle	"Feasibility Study of IV Recombinant Tissue Plasminogen Activator ([INTERVENTION_1]) vs. Primary [INTERVENTION_2] Therapy for Acute Ischemic Stroke"
+protocolSection.statusModule.overallStatus	"TERMINATED"
+protocolSection.statusModule.whyStopped	"Poor recruitment"
+protocolSection.conditionsModule.conditions	["Stroke", "Ischemic Stroke"]
+protocolSection.designModule.phases	["PHASE2"]
+protocolSection.designModule.designInfo.allocation	"RANDOMIZED"
+protocolSection.designModule.designInfo.primaryPurpose	"TREATMENT"
+protocolSection.designModule.designInfo.maskingInfo.masking	"SINGLE"
+protocolSection.armsInterventionsModule.armGroups[0].label	"[INTERVENTION_1]"
+protocolSection.armsInterventionsModule.armGroups[0].type	"ACTIVE_COMPARATOR"
+protocolSection.armsInterventionsModule.armGroups[0].description	"0.9mg/kg intravenous rt-PA (max dose 90mg) - 10% administered as a bolus over 1 minute and the remainder infused over 60 minutes."
+protocolSection.armsInterventionsModule.armGroups[0].interventionNames	["Drug: [INTERVENTION_1]"]
+protocolSection.armsInterventionsModule.armGroups[1].label	"[INTERVENTION_2]"
+protocolSection.armsInterventionsModule.armGroups[1].type	"ACTIVE_COMPARATOR"
+protocolSection.armsInterventionsModule.armGroups[1].description	"Therapeutic options will include mechanical thrombectomy/clot disruption ([INTERVENTION_2] aspiration system, [INTERVENTION_2] device, and/or Reflex catheter) and/or intracranial stent deployment."
+protocolSection.armsInterventionsModule.armGroups[1].interventionNames	["Device: [INTERVENTION_2]"]
+protocolSection.armsInterventionsModule.interventions[0].type	"DRUG"
+protocolSection.armsInterventionsModule.interventions[0].name	"[INTERVENTION_1]"
+protocolSection.armsInterventionsModule.interventions[1].type	"DEVICE"
+protocolSection.armsInterventionsModule.interventions[1].name	"[INTERVENTION_2]"

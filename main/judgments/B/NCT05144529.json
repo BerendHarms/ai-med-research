@@ -1,0 +1,36 @@
+{
+  "nct_id": "NCT05144529",
+  "schema_version": "1.3",
+  "agent": "B",
+  "model": "claude-opus-5-5",
+  "j1": {"category": "ENROLLMENT", "subtype": null, "evidence": {"path": "protocolSection.statusModule.whyStopped", "quote": "Slow enrollment."}},
+  "outcomes": [
+    {
+      "outcome_index": 0,
+      "j2": {"experimental_group_ids": ["OG001"], "control_group_id": "OG000", "pooled_control_group_ids": [],
+             "evidence": [
+               {"path": "protocolSection.armsInterventionsModule.armGroups[1].description", "quote": "plus [INTERVENTION_3] 140 mg SC every 2 weeks"},
+               {"path": "protocolSection.armsInterventionsModule.armGroups[0].description", "quote": "Subjects receive [INTERVENTION_2] 1 mg/kg IV every 6 weeks"}
+             ]},
+      "j3": {"comparison_type": "SUPERIORITY", "evidence": null},
+      "j4": {"better": "LOWER", "favorable_category_index": null, "evidence": {"path": "resultsSection.outcomeMeasuresModule.outcomeMeasures[0].title", "quote": "Number of Participants With DLT (Dose-limiting Toxicity)"}},
+      "j5": {"class_index": null, "evidence": null},
+      "j6": [],
+      "j7": {"outcome_type": "SAFETY", "evidence": {"path": "resultsSection.outcomeMeasuresModule.outcomeMeasures[0].title", "quote": "Number of Participants With DLT (Dose-limiting Toxicity)"}}
+    },
+    {
+      "outcome_index": 1,
+      "j2": {"experimental_group_ids": ["OG001"], "control_group_id": "OG000", "pooled_control_group_ids": [],
+             "evidence": [
+               {"path": "protocolSection.armsInterventionsModule.armGroups[1].description", "quote": "plus [INTERVENTION_3] 140 mg SC every 2 weeks"},
+               {"path": "protocolSection.armsInterventionsModule.armGroups[0].description", "quote": "Subjects receive [INTERVENTION_2] 1 mg/kg IV every 6 weeks"}
+             ]},
+      "j3": {"comparison_type": "SUPERIORITY", "evidence": null},
+      "j4": {"better": null, "favorable_category_index": null, "evidence": {"path": "resultsSection.outcomeMeasuresModule.outcomeMeasures[1].description", "quote": "To characterize treatment-related changes in tumor infiltrating lymphocytes"}},
+      "j5": {"class_index": 1, "evidence": {"path": "resultsSection.outcomeMeasuresModule.outcomeMeasures[1].classes[1].title", "quote": "Day 29"}},
+      "j6": [],
+      "j7": {"outcome_type": "PHARMACOKINETIC", "evidence": {"path": "resultsSection.outcomeMeasuresModule.outcomeMeasures[1].title", "quote": "Change in CD3+ Tumor Infiltrating Lymphocytes"}}
+    }
+  ],
+  "notes": "Outcome 0 DLT population is only subjects treated with [INTERVENTION_3] incl. crossovers, so OG000 as control is weak. Outcome 1 TIL change read as target-engagement marker; direction not stated."
+}

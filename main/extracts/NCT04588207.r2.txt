@@ -1,0 +1,33 @@
+#judge_outcomes	[15]
+protocolSection.identificationModule.briefTitle	"[INTERVENTION_1] for Chronic Hyponatremia"
+protocolSection.statusModule.overallStatus	"TERMINATED"
+protocolSection.statusModule.whyStopped	"Unable to recruit participants"
+protocolSection.conditionsModule.conditions	["Hyponatremia", "Inappropriate ADH Syndrome"]
+protocolSection.designModule.phases	["PHASE2"]
+protocolSection.designModule.designInfo.allocation	"RANDOMIZED"
+protocolSection.designModule.designInfo.primaryPurpose	"TREATMENT"
+protocolSection.designModule.designInfo.maskingInfo.masking	"NONE"
+protocolSection.armsInterventionsModule.armGroups[0].label	"On [INTERVENTION_1], Then Off [INTERVENTION_1]"
+protocolSection.armsInterventionsModule.armGroups[0].type	"EXPERIMENTAL"
+protocolSection.armsInterventionsModule.armGroups[0].description	"Participants assigned to this group will receive oral [INTERVENTION_1] for 42 days (period 1), followed by a 10-day washout period, and then will be off [INTERVENTION_1] for 42 days (period 2)."
+protocolSection.armsInterventionsModule.armGroups[0].interventionNames	["Drug: [INTERVENTION_1]"]
+protocolSection.armsInterventionsModule.armGroups[1].label	"Off [INTERVENTION_1], Then On [INTERVENTION_1]"
+protocolSection.armsInterventionsModule.armGroups[1].type	"EXPERIMENTAL"
+protocolSection.armsInterventionsModule.armGroups[1].description	"Participants assigned to this group will be off [INTERVENTION_1] during for 42 days (period 1), followed by a 10-day washout period, and then on [INTERVENTION_1] for 42 days (period 2)"
+protocolSection.armsInterventionsModule.armGroups[1].interventionNames	["Drug: [INTERVENTION_1]"]
+protocolSection.armsInterventionsModule.interventions[0].type	"DRUG"
+protocolSection.armsInterventionsModule.interventions[0].name	"[INTERVENTION_1]"
+resultsSection.outcomeMeasuresModule.outcomeMeasures[15].type	"PRIMARY"
+resultsSection.outcomeMeasuresModule.outcomeMeasures[15].title	"Number and Proportion of Participants Enrolled in the Study With Adverse Events Related to the Use of [INTERVENTION_1]"
+resultsSection.outcomeMeasuresModule.outcomeMeasures[15].description	"Number and proportion of participants enrolled in the study with adverse events related to the use of [INTERVENTION_1] from baseline to day 42. To be assessed by medication side effect questionnaire."
+resultsSection.outcomeMeasuresModule.outcomeMeasures[15].populationDescription	"This measure is only relevant when on [INTERVENTION_1]"
+resultsSection.outcomeMeasuresModule.outcomeMeasures[15].reportingStatus	"POSTED"
+resultsSection.outcomeMeasuresModule.outcomeMeasures[15].paramType	"COUNT_OF_PARTICIPANTS"
+resultsSection.outcomeMeasuresModule.outcomeMeasures[15].unitOfMeasure	"Participants"
+resultsSection.outcomeMeasuresModule.outcomeMeasures[15].timeFrame	"Baseline to day 42 while taking [INTERVENTION_1]"
+resultsSection.outcomeMeasuresModule.outcomeMeasures[15].groups[0].id	"OG000"
+resultsSection.outcomeMeasuresModule.outcomeMeasures[15].groups[0].title	"[INTERVENTION_1]"
+resultsSection.outcomeMeasuresModule.outcomeMeasures[15].groups[0].description	"Participants assigned to this group will receive oral [INTERVENTION_1] for 42 days"
+resultsSection.outcomeMeasuresModule.outcomeMeasures[15].groups[1].id	"OG001"
+resultsSection.outcomeMeasuresModule.outcomeMeasures[15].groups[1].title	"No [INTERVENTION_1]"
+resultsSection.outcomeMeasuresModule.outcomeMeasures[15].groups[1].description	"Participants assigned to this group will be off [INTERVENTION_1] for 42 days"

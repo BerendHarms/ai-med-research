@@ -1,0 +1,24 @@
+{
+  "nct_id": "NCT03400943",
+  "schema_version": "1.3",
+  "agent": "B",
+  "model": "claude-opus-5-5",
+  "j1": {"category": "BUSINESS_FUNDING", "subtype": "EXPLICIT_BUSINESS", "evidence": {"path": "protocolSection.statusModule.whyStopped", "quote": "Due to a change in the development program"}},
+  "outcomes": [
+    {
+      "outcome_index": 0,
+      "j2": {"experimental_group_ids": ["OG000", "OG001", "OG003"], "control_group_id": "OG002", "pooled_control_group_ids": [],
+             "evidence": [
+               {"path": "resultsSection.outcomeMeasuresModule.outcomeMeasures[0].groups[2].description", "quote": "Placebo in treatment period 1 for 12 weeks"},
+               {"path": "resultsSection.outcomeMeasuresModule.outcomeMeasures[0].timeFrame", "quote": "The last 28 days of treatment period 1"},
+               {"path": "resultsSection.outcomeMeasuresModule.outcomeMeasures[0].groups[3].description", "quote": "(2 mg) in treatment period 1 for 12 weeks and placebo"}
+             ]},
+      "j3": {"comparison_type": "SUPERIORITY", "evidence": {"path": "resultsSection.outcomeMeasuresModule.outcomeMeasures[0].analyses[0].nonInferiorityType", "quote": "SUPERIORITY"}},
+      "j4": {"better": "HIGHER", "favorable_category_index": null, "evidence": {"path": "resultsSection.outcomeMeasuresModule.outcomeMeasures[0].title", "quote": "Number of Participants With Amenorrhea"}},
+      "j5": {"class_index": null, "evidence": null},
+      "j6": [{"analysis_index": 0, "one_sided": false, "evidence": null}],
+      "j7": {"outcome_type": "EFFICACY", "evidence": {"path": "resultsSection.outcomeMeasuresModule.outcomeMeasures[0].title", "quote": "Number of Participants With Amenorrhea"}}
+    }
+  ],
+  "notes": ""
+}

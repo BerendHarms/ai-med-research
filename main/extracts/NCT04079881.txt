@@ -1,0 +1,19 @@
+#judge_outcomes	[]
+protocolSection.identificationModule.briefTitle	"Glucagon Response to Prandial [INTERVENTION_1] Administration in Persons With Type 1 Diabetes"
+protocolSection.statusModule.overallStatus	"TERMINATED"
+protocolSection.statusModule.whyStopped	"Loss of funding"
+protocolSection.conditionsModule.conditions	["Type 1 Diabetes", "Hyperglycemia, [INTERVENTION_1]"]
+protocolSection.designModule.phases	["PHASE1", "PHASE2"]
+protocolSection.designModule.designInfo.allocation	"RANDOMIZED"
+protocolSection.designModule.designInfo.primaryPurpose	"BASIC_SCIENCE"
+protocolSection.designModule.designInfo.maskingInfo.masking	"NONE"
+protocolSection.armsInterventionsModule.armGroups[0].label	"A ([INTERVENTION_1] administration) : B (post-prandial [INTERVENTION_1] administration)"
+protocolSection.armsInterventionsModule.armGroups[0].type	"EXPERIMENTAL"
+protocolSection.armsInterventionsModule.armGroups[0].description	"VISIT 1: [INTERVENTION_1]: will give short acting [INTERVENTION_1] (Humalog, Lispro, etc) with the same regimen patient was using at home 20 min prior the meal.\n\nThen VISIT 2: Post-prandial [INTERVENTION_1]: will give short acting [INTERVENTION_1] (Humalog, Lispro, etc) with the same regimen patient was using at home 20 min post the meal."
+protocolSection.armsInterventionsModule.armGroups[0].interventionNames	["Drug: [INTERVENTION_1]"]
+protocolSection.armsInterventionsModule.armGroups[1].label	"B (post-prandial [INTERVENTION_1] administration) : A ([INTERVENTION_1] administration) :b"
+protocolSection.armsInterventionsModule.armGroups[1].type	"EXPERIMENTAL"
+protocolSection.armsInterventionsModule.armGroups[1].description	"VISIT 1: Post-prandial [INTERVENTION_1]: will give short acting [INTERVENTION_1] (Humalog, Lispro, etc) with the same regimen patient was using at home 20 min post the meal.\n\nThen VISIT 2: [INTERVENTION_1]: will give short acting [INTERVENTION_1] (Humalog, Lispro, etc) with the same regimen patient was using at home 20 min prior the meal."
+protocolSection.armsInterventionsModule.armGroups[1].interventionNames	["Drug: [INTERVENTION_1]"]
+protocolSection.armsInterventionsModule.interventions[0].type	"DRUG"
+protocolSection.armsInterventionsModule.interventions[0].name	"[INTERVENTION_1]"

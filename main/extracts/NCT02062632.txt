@@ -1,0 +1,25 @@
+#judge_outcomes	[]
+protocolSection.identificationModule.briefTitle	"[INTERVENTION_1] in Treating Esophageal Pain in Patients With Thoracic Cancer Receiving Radiation Therapy to the Thorax With or Without Chemotherapy"
+protocolSection.statusModule.overallStatus	"TERMINATED"
+protocolSection.statusModule.whyStopped	"Poor accrual"
+protocolSection.conditionsModule.conditions	["Esophageal Carcinoma", "Hypopharyngeal Carcinoma", "Laryngeal Carcinoma", "Lymphoma", "Mesothelioma", "Metastatic Malignant Neoplasm in the Lung", "Metastatic Malignant Neoplasm in the Pleura", "Metastatic Malignant Neoplasm in the Spinal Cord", "Non-Small Cell Lung Carcinoma", "Sarcoma", "Small Cell Lung Carcinoma", "Thymic Carcinoma", "Thymoma", "Thyroid Gland Carcinoma"]
+protocolSection.designModule.phases	["PHASE2"]
+protocolSection.designModule.designInfo.allocation	"RANDOMIZED"
+protocolSection.designModule.designInfo.primaryPurpose	"SUPPORTIVE_CARE"
+protocolSection.designModule.designInfo.maskingInfo.masking	"DOUBLE"
+protocolSection.armsInterventionsModule.armGroups[0].label	"Group I ([INTERVENTION_1])"
+protocolSection.armsInterventionsModule.armGroups[0].type	"EXPERIMENTAL"
+protocolSection.armsInterventionsModule.armGroups[0].description	"Patients receive [INTERVENTION_1] oral solution (swish, gargle for 30 seconds, and slowly swallow) on day 1. Patients then crossover to Arm II on day 3."
+protocolSection.armsInterventionsModule.armGroups[0].interventionNames	["Drug: [INTERVENTION_1]", "Other: [INTERVENTION_3]", "Other: [INTERVENTION_4]"]
+protocolSection.armsInterventionsModule.armGroups[1].label	"Group II (placebo)"
+protocolSection.armsInterventionsModule.armGroups[1].type	"PLACEBO_COMPARATOR"
+protocolSection.armsInterventionsModule.armGroups[1].description	"Patients receive placebo oral solution (swish, gargle for 30 seconds, and slowly swallow) on day 1. Patients then crossover to Arm I on day 3."
+protocolSection.armsInterventionsModule.armGroups[1].interventionNames	["Other: Placebo", "Other: [INTERVENTION_3]", "Other: [INTERVENTION_4]"]
+protocolSection.armsInterventionsModule.interventions[0].type	"DRUG"
+protocolSection.armsInterventionsModule.interventions[0].name	"[INTERVENTION_1]"
+protocolSection.armsInterventionsModule.interventions[1].type	"OTHER"
+protocolSection.armsInterventionsModule.interventions[1].name	"Placebo"
+protocolSection.armsInterventionsModule.interventions[2].type	"OTHER"
+protocolSection.armsInterventionsModule.interventions[2].name	"[INTERVENTION_3]"
+protocolSection.armsInterventionsModule.interventions[3].type	"OTHER"
+protocolSection.armsInterventionsModule.interventions[3].name	"[INTERVENTION_4]"

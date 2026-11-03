@@ -1,0 +1,21 @@
+#judge_outcomes	[]
+protocolSection.identificationModule.briefTitle	"Randomized Study of [INTERVENTION_1] Dose Escalation in Patients With Previously Untreated Metastatic Renal Cell Carcinoma"
+protocolSection.statusModule.overallStatus	"TERMINATED"
+protocolSection.statusModule.whyStopped	"The study was closed to enrollment when it became clear that enrollment was too slow to complete the full enrollment target within the time frame allowed."
+protocolSection.conditionsModule.conditions	["Renal Cell Carcinoma"]
+protocolSection.designModule.phases	["PHASE2"]
+protocolSection.designModule.designInfo.allocation	"RANDOMIZED"
+protocolSection.designModule.designInfo.primaryPurpose	"TREATMENT"
+protocolSection.designModule.designInfo.maskingInfo.masking	"NONE"
+protocolSection.armsInterventionsModule.armGroups[0].label	"Group A: [INTERVENTION_1] Dose"
+protocolSection.armsInterventionsModule.armGroups[0].type	"ACTIVE_COMPARATOR"
+protocolSection.armsInterventionsModule.armGroups[0].description	"Eligible patients will be randomized 2:1 to either Group A ([INTERVENTION_1] dose regimen) or Group B (standard dose regimen). Patients randomized to Group A will receive [INTERVENTION_1] 600 mg bid for Weeks 5 through 8 (Dose Level 2). Patients who tolerate this dose through Week 8 will be further [INTERVENTION_1] to Dose Level 3 (800 mg po bid) for Weeks 9 through 12."
+protocolSection.armsInterventionsModule.armGroups[0].interventionNames	["Drug: [INTERVENTION_1]"]
+protocolSection.armsInterventionsModule.armGroups[1].label	"Group B: Standard Dose"
+protocolSection.armsInterventionsModule.armGroups[1].type	"ACTIVE_COMPARATOR"
+protocolSection.armsInterventionsModule.armGroups[1].description	"Eligible patients will be randomized 2:1 to either Group A ([INTERVENTION_1] dose regimen) or Group B (standard dose regimen). Patients randomized to Group B will receive Dose Level 1 ([INTERVENTION_1] 400 mg po bid) until progression of disease, intolerable toxicity, patient refusal to continue with the study, or investigator decision to remove the patient from the study."
+protocolSection.armsInterventionsModule.armGroups[1].interventionNames	["Drug: [INTERVENTION_1] Standard Dose"]
+protocolSection.armsInterventionsModule.interventions[0].type	"DRUG"
+protocolSection.armsInterventionsModule.interventions[0].name	"[INTERVENTION_1]"
+protocolSection.armsInterventionsModule.interventions[1].type	"DRUG"
+protocolSection.armsInterventionsModule.interventions[1].name	"[INTERVENTION_1] Standard Dose"

@@ -1,0 +1,25 @@
+#judge_outcomes	[]
+protocolSection.identificationModule.briefTitle	"[INTERVENTION_4], [INTERVENTION_2], and [INTERVENTION_1] in Treating Patients With Metastatic Castration-Resistant Prostate Cancer"
+protocolSection.statusModule.overallStatus	"TERMINATED"
+protocolSection.statusModule.whyStopped	"Terminated due to insufficient funding"
+protocolSection.conditionsModule.conditions	["Castration-Resistant Prostate Carcinoma", "Metastatic Prostate Carcinoma", "Stage IV Prostate Cancer AJCC v7", "Metastatic Malignant Neoplasm in the Bone"]
+protocolSection.designModule.phases	["PHASE1", "PHASE2"]
+protocolSection.designModule.designInfo.allocation	"RANDOMIZED"
+protocolSection.designModule.designInfo.primaryPurpose	"TREATMENT"
+protocolSection.designModule.designInfo.maskingInfo.masking	"NONE"
+protocolSection.armsInterventionsModule.armGroups[0].label	"Arm I ([INTERVENTION_4], [INTERVENTION_2], [INTERVENTION_1])"
+protocolSection.armsInterventionsModule.armGroups[0].type	"EXPERIMENTAL"
+protocolSection.armsInterventionsModule.armGroups[0].description	"Patients receive [INTERVENTION_2] IV over 30-60 minutes and [INTERVENTION_1] IV over 30 minutes on day 1. Beginning in cycle 2 and continuing in subsequent cycles, patients also receive [INTERVENTION_4] PO on day -2. Treatment repeats every 21 days for 10 cycles in the absence of disease progression or unacceptable toxicity."
+protocolSection.armsInterventionsModule.armGroups[0].interventionNames	["Drug: [INTERVENTION_1]", "Drug: [INTERVENTION_2]", "Other: [INTERVENTION_3]", "Drug: [INTERVENTION_4]"]
+protocolSection.armsInterventionsModule.armGroups[1].label	"Arm II ([INTERVENTION_4], [INTERVENTION_2], [INTERVENTION_1])"
+protocolSection.armsInterventionsModule.armGroups[1].type	"EXPERIMENTAL"
+protocolSection.armsInterventionsModule.armGroups[1].description	"Patients receive [INTERVENTION_4] PO on day -2. Patients also receive [INTERVENTION_2] IV over 30-60 minutes and [INTERVENTION_1] IV over 30-60 minutes on day 1. Treatment repeats every 21 days for 10 cycles in the absence of disease progression or unacceptable toxicity."
+protocolSection.armsInterventionsModule.armGroups[1].interventionNames	["Drug: [INTERVENTION_1]", "Drug: [INTERVENTION_2]", "Other: [INTERVENTION_3]", "Drug: [INTERVENTION_4]"]
+protocolSection.armsInterventionsModule.interventions[0].type	"DRUG"
+protocolSection.armsInterventionsModule.interventions[0].name	"[INTERVENTION_1]"
+protocolSection.armsInterventionsModule.interventions[1].type	"DRUG"
+protocolSection.armsInterventionsModule.interventions[1].name	"[INTERVENTION_2]"
+protocolSection.armsInterventionsModule.interventions[2].type	"OTHER"
+protocolSection.armsInterventionsModule.interventions[2].name	"[INTERVENTION_3]"
+protocolSection.armsInterventionsModule.interventions[3].type	"DRUG"
+protocolSection.armsInterventionsModule.interventions[3].name	"[INTERVENTION_4]"

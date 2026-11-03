@@ -1,0 +1,52 @@
+#judge_outcomes	[0]
+protocolSection.identificationModule.briefTitle	"Weight-based Dosing in Hemophilia A"
+protocolSection.statusModule.overallStatus	"TERMINATED"
+protocolSection.statusModule.whyStopped	"Insufficient enrollment"
+protocolSection.conditionsModule.conditions	["Hemophilia"]
+protocolSection.designModule.phases	["PHASE2"]
+protocolSection.designModule.designInfo.allocation	"RANDOMIZED"
+protocolSection.designModule.designInfo.primaryPurpose	"TREATMENT"
+protocolSection.designModule.designInfo.maskingInfo.masking	"NONE"
+protocolSection.armsInterventionsModule.armGroups[0].label	"TBW, LBM, IBW"
+protocolSection.armsInterventionsModule.armGroups[0].type	"EXPERIMENTAL"
+protocolSection.armsInterventionsModule.armGroups[0].description	"Subjects will be randomized to receive [INTERVENTION_1] doses calculated by 3 separate methods over a 3 week period. Week 1, the dose will be based on TBW (Total Body Weight); Week 2, the dose will be based on LBM (Lean Body Mass); and Week 3, the dose will be based on IBW (Ideal Body Weight)."
+protocolSection.armsInterventionsModule.armGroups[0].interventionNames	["Drug: [INTERVENTION_1]"]
+protocolSection.armsInterventionsModule.armGroups[1].label	"LBM, IBW, TBW"
+protocolSection.armsInterventionsModule.armGroups[1].type	"EXPERIMENTAL"
+protocolSection.armsInterventionsModule.armGroups[1].description	"Subjects will be randomized to receive [INTERVENTION_1] doses calculated by 3 separate methods over a 3 week period. Week 1, the dose will be based on LBM (Lean Body Mass); Week 2, the dose will be based on IBW (Ideal Body Weight); and Week 3, the dose will be based on TBW (Total Body Weight)."
+protocolSection.armsInterventionsModule.armGroups[1].interventionNames	["Drug: [INTERVENTION_1]"]
+protocolSection.armsInterventionsModule.armGroups[2].label	"IBW, TBW, LBM"
+protocolSection.armsInterventionsModule.armGroups[2].type	"EXPERIMENTAL"
+protocolSection.armsInterventionsModule.armGroups[2].description	"Subjects will be randomized to receive [INTERVENTION_1] doses calculated by 3 separate methods over a 3 week period. Week 1, the dose will be based on IBW (Ideal Body Weight); Week 2, the dose will be based on TBW (Total Body Weight); and Week 3, the dose will be based on LBM (Lean Body Mass)."
+protocolSection.armsInterventionsModule.armGroups[2].interventionNames	["Drug: [INTERVENTION_1]"]
+protocolSection.armsInterventionsModule.armGroups[3].label	"TBW, IBW, LBM"
+protocolSection.armsInterventionsModule.armGroups[3].type	"EXPERIMENTAL"
+protocolSection.armsInterventionsModule.armGroups[3].description	"Subjects will be randomized to receive [INTERVENTION_1] doses calculated by 3 separate methods over a 3 week period. Week 1, the dose will be based on TBW (Total Body Weight); Week 2, the dose will be based on IBW (Ideal Body Weight); and Week 3, the dose will be based on LBM (Lean Body Mass)."
+protocolSection.armsInterventionsModule.armGroups[3].interventionNames	["Drug: [INTERVENTION_1]"]
+protocolSection.armsInterventionsModule.armGroups[4].label	"LBM, TBW, IBW"
+protocolSection.armsInterventionsModule.armGroups[4].type	"EXPERIMENTAL"
+protocolSection.armsInterventionsModule.armGroups[4].description	"Subjects will be randomized to receive [INTERVENTION_1] doses calculated by 3 separate methods over a 3 week period. Week 1, the dose will be based on LBM (Lean Body Mass); Week 2, the dose will be based on TBW (Total Body Weight); and Week 3, the dose will be based on IBW (Ideal Body Weight)."
+protocolSection.armsInterventionsModule.armGroups[4].interventionNames	["Drug: [INTERVENTION_1]"]
+protocolSection.armsInterventionsModule.armGroups[5].label	"IBW, LBM, TBW"
+protocolSection.armsInterventionsModule.armGroups[5].type	"EXPERIMENTAL"
+protocolSection.armsInterventionsModule.armGroups[5].description	"Subjects will be randomized to receive [INTERVENTION_1] doses calculated by 3 separate methods over a 3 week period. Week 1, the dose will be based on, IBW (Ideal Body Weight); Week 2, the dose will be based on LBM (Lean Body Mass); and Week 3, the dose will be based on TBW (Total Body Weight)."
+protocolSection.armsInterventionsModule.armGroups[5].interventionNames	["Drug: [INTERVENTION_1]"]
+protocolSection.armsInterventionsModule.interventions[0].type	"DRUG"
+protocolSection.armsInterventionsModule.interventions[0].name	"[INTERVENTION_1]"
+resultsSection.outcomeMeasuresModule.outcomeMeasures[0].type	"PRIMARY"
+resultsSection.outcomeMeasuresModule.outcomeMeasures[0].title	"Proportion of Subjects Dosed Based on LBM (Lean Body Mass) and TBW (Total Body Weight) Achieving Desired Peak FVIII Recovery."
+resultsSection.outcomeMeasuresModule.outcomeMeasures[0].description	"Desired peak FVIII recovery value of 2 +/- 0.2 IU/dl per IU/kg (100 +/- 10%) at 10 minutes following infusion based on LBM and TBW. FVIII recovery values will be calculated as follows: \\[(weight in kg x observed FVIII recovery in IU/dL)/(dose in IU)\\] and expressed as IU/dL per IU/kg."
+resultsSection.outcomeMeasuresModule.outcomeMeasures[0].populationDescription	"Subjects receiving [INTERVENTION_1] based on LBM and TBW."
+resultsSection.outcomeMeasuresModule.outcomeMeasures[0].reportingStatus	"POSTED"
+resultsSection.outcomeMeasuresModule.outcomeMeasures[0].paramType	"COUNT_OF_PARTICIPANTS"
+resultsSection.outcomeMeasuresModule.outcomeMeasures[0].unitOfMeasure	"Participants"
+resultsSection.outcomeMeasuresModule.outcomeMeasures[0].timeFrame	"3 weeks"
+resultsSection.outcomeMeasuresModule.outcomeMeasures[0].groups[0].id	"OG000"
+resultsSection.outcomeMeasuresModule.outcomeMeasures[0].groups[0].title	"Lean Body Mass"
+resultsSection.outcomeMeasuresModule.outcomeMeasures[0].groups[0].description	"Subjects receiving [INTERVENTION_1] based on LBM."
+resultsSection.outcomeMeasuresModule.outcomeMeasures[0].groups[1].id	"OG001"
+resultsSection.outcomeMeasuresModule.outcomeMeasures[0].groups[1].title	"Total Body Weight"
+resultsSection.outcomeMeasuresModule.outcomeMeasures[0].groups[1].description	"Subjects receiving [INTERVENTION_1] based on TBW."
+resultsSection.outcomeMeasuresModule.outcomeMeasures[0].analyses[0].groupIds	["OG000", "OG001"]
+resultsSection.outcomeMeasuresModule.outcomeMeasures[0].analyses[0].nonInferiorityType	"SUPERIORITY"
+resultsSection.outcomeMeasuresModule.outcomeMeasures[0].analyses[0].statisticalMethod	"Mixed Models Analysis"

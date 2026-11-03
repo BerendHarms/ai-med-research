@@ -1,0 +1,21 @@
+#judge_outcomes	[]
+protocolSection.identificationModule.briefTitle	"A Study to Test Whether [INTERVENTION_2] Helps People With Liver Cirrhosis and High Blood Pressure in the Portal Vein (Main Vessel Going to the Liver) Who Had Bleeding in the Esophagus or Fluid Accumulation in the Belly"
+protocolSection.statusModule.overallStatus	"TERMINATED"
+protocolSection.statusModule.whyStopped	"Company decision"
+protocolSection.conditionsModule.conditions	["Hypertension, Portal", "Liver Cirrhosis"]
+protocolSection.designModule.phases	["PHASE2"]
+protocolSection.designModule.designInfo.allocation	"RANDOMIZED"
+protocolSection.designModule.designInfo.primaryPurpose	"TREATMENT"
+protocolSection.designModule.designInfo.maskingInfo.masking	"DOUBLE"
+protocolSection.armsInterventionsModule.armGroups[0].label	"Placebo"
+protocolSection.armsInterventionsModule.armGroups[0].type	"PLACEBO_COMPARATOR"
+protocolSection.armsInterventionsModule.armGroups[0].description	"Participants with stabilized decompensated cirrhosis due to non-cholestatic liver disease, following their first decompensation event, received 1 milligram (mg), 2 mg, or 3 mg film-coated tablets of placebo-matching [INTERVENTION_2] ([INTERVENTION_2]) orally twice daily (bid). Participants started the treatment with a 1 mg film-coated tablet of placebo-matching [INTERVENTION_2] administered bid. One week later (Visit 3), the dosage was increased to 2 mg film-coated tablets bid, and after another week, participants started on 3 mg film-coated tablet bid (Visit 4), which was maintained for the rest of the treatment."
+protocolSection.armsInterventionsModule.armGroups[0].interventionNames	["Drug: Placebo"]
+protocolSection.armsInterventionsModule.armGroups[1].label	"[INTERVENTION_2]"
+protocolSection.armsInterventionsModule.armGroups[1].type	"EXPERIMENTAL"
+protocolSection.armsInterventionsModule.armGroups[1].description	"Participants with stabilized decompensated cirrhosis due to non-cholestatic liver disease, following their first decompensation event, received 1 milligram (mg), 2 mg, or 3 mg film-coated tablets of [INTERVENTION_2] ([INTERVENTION_2]) orally twice daily (bid), up to a total dose of 6 milligrams (mg). The treatment period began (Visit 2) with a 1 mg film-coated tablet of [INTERVENTION_2] administered bid. If the dose was well-tolerated, it was increased to 2 mg film-coated tablets bid after one week (Visit 3), followed by an increase to the maintenance dose of 3 mg film-coated tablet one week later (Visit 4). If the maintenance dose of [INTERVENTION_2] was not well-tolerated, it was reduced, with the participants remaining on the highest tolerated dose for the rest of the treatment period."
+protocolSection.armsInterventionsModule.armGroups[1].interventionNames	["Drug: [INTERVENTION_2]"]
+protocolSection.armsInterventionsModule.interventions[0].type	"DRUG"
+protocolSection.armsInterventionsModule.interventions[0].name	"Placebo"
+protocolSection.armsInterventionsModule.interventions[1].type	"DRUG"
+protocolSection.armsInterventionsModule.interventions[1].name	"[INTERVENTION_2]"

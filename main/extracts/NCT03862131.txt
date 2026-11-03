@@ -1,0 +1,19 @@
+#judge_outcomes	[]
+protocolSection.identificationModule.briefTitle	"PROactive Evaluation of Function to Avoid CardioToxicity"
+protocolSection.statusModule.overallStatus	"TERMINATED"
+protocolSection.statusModule.whyStopped	"Insufficient funding/staff"
+protocolSection.conditionsModule.conditions	["Cardiotoxicity", "Breast Cancer", "Lymphoma", "Sarcoma", "Leukemia", "Myeloma", "Lung Cancer"]
+protocolSection.designModule.phases	["PHASE2"]
+protocolSection.designModule.designInfo.allocation	"RANDOMIZED"
+protocolSection.designModule.designInfo.primaryPurpose	"SUPPORTIVE_CARE"
+protocolSection.designModule.designInfo.maskingInfo.masking	"DOUBLE"
+protocolSection.armsInterventionsModule.armGroups[0].label	"[INTERVENTION_1] unblinded treatment arm"
+protocolSection.armsInterventionsModule.armGroups[0].type	"EXPERIMENTAL"
+protocolSection.armsInterventionsModule.armGroups[0].description	"* After consenting to the PROACT study, patients will undergo a baseline MRI to determine their risk stratification for the study. This baseline [INTERVENTION_1] MRI must demonstrate 2 or more segments measuring \\>-10% or 9 or more segments \\>-17% for entrance into the study as the Higher Risk Group\n* The unblinded treatment arm will enhance patient management by augmenting standard of care with serial [INTERVENTION_1] monitoring of the impact of cancer therapy on myocardial function.\n* Higher Risk unblinded patients will continue to undergo [INTERVENTION_1] MRI testing, regardless of study arm, at 1 month (+1 week), 3 months (+ 1 week), 6 months (+1 week), 12 months (+ 30 days), 24 months (+30 days), and 36 months (+30 days) after the baseline visit.\n* In addition to the [INTERVENTION_1] testing, patients will also be asked to complete a brief patient satisfaction questionnaire at each PROACT time point."
+protocolSection.armsInterventionsModule.armGroups[0].interventionNames	["Device: [INTERVENTION_1]"]
+protocolSection.armsInterventionsModule.armGroups[1].label	"[INTERVENTION_1] blinded control arm"
+protocolSection.armsInterventionsModule.armGroups[1].type	"ACTIVE_COMPARATOR"
+protocolSection.armsInterventionsModule.armGroups[1].description	"* After consenting to the PROACT study, patients will undergo a baseline MRI to determine their risk stratification for the study. This baseline [INTERVENTION_1] MRI must demonstrate 2 or more segments measuring \\>-10% or 9 or more segments \\>-17% for entrance into the study as the Higher Risk group\n* The blinded control arm will provide investigators with LVEF and LVEDV/LVESV measurements, which are clinical, in conjunction with standard of care\n* Higher Risk blinded patients will continue to undergo [INTERVENTION_1] MRI testing, regardless of study arm, at 1 month (+1 week), 3 months (+ 1 week), 6 months (+1 week), 12 months (+ 30 days), 24 months (+30 days), and 36 months (+30 days) after the baseline visit.\n* In addition to the [INTERVENTION_1] testing, patients will also be asked to complete a brief patient satisfaction questionnaire at each PROACT time point."
+protocolSection.armsInterventionsModule.armGroups[1].interventionNames	["Device: [INTERVENTION_1]"]
+protocolSection.armsInterventionsModule.interventions[0].type	"DEVICE"
+protocolSection.armsInterventionsModule.interventions[0].name	"[INTERVENTION_1]"

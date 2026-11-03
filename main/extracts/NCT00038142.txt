@@ -1,0 +1,27 @@
+#judge_outcomes	[]
+protocolSection.identificationModule.briefTitle	"[INTERVENTION_1], [INTERVENTION_2], [INTERVENTION_3] and [INTERVENTION_4] (VACdxr) in High Risk Ewing's Sarcoma Patients"
+protocolSection.statusModule.overallStatus	"TERMINATED"
+protocolSection.statusModule.whyStopped	"Low Accrual"
+protocolSection.conditionsModule.conditions	["Ewing's Sarcoma"]
+protocolSection.designModule.phases	["PHASE2"]
+protocolSection.designModule.designInfo.allocation	"RANDOMIZED"
+protocolSection.designModule.designInfo.primaryPurpose	"TREATMENT"
+protocolSection.designModule.designInfo.maskingInfo.masking	"NONE"
+protocolSection.armsInterventionsModule.armGroups[0].label	"Arm A: VACdxr With [INTERVENTION_5]"
+protocolSection.armsInterventionsModule.armGroups[0].type	"EXPERIMENTAL"
+protocolSection.armsInterventionsModule.armGroups[0].description	"Chemotherapy repeated every 3 weeks for 6 cycles: [INTERVENTION_1] 2.0 mg/m\\^2 (max 2.0 mg) intravenous (IV), [INTERVENTION_2] 90 mg/m\\^2 IV over 30 minutes, [INTERVENTION_3] 2.0 g/m\\^2 IV daily for 2 days. [INTERVENTION_4] 900 mg/m\\^2 IV (30 minutes prior to [INTERVENTION_2]). [INTERVENTION_5] 900 mcg/m\\^2 IV over 1 hour every week x 50-52 weeks."
+protocolSection.armsInterventionsModule.armGroups[0].interventionNames	["Drug: [INTERVENTION_1]", "Drug: [INTERVENTION_2]", "Drug: [INTERVENTION_3]", "Drug: [INTERVENTION_4]", "Biological: [INTERVENTION_5]"]
+protocolSection.armsInterventionsModule.armGroups[1].label	"Arm B: VACdxr"
+protocolSection.armsInterventionsModule.armGroups[1].type	"ACTIVE_COMPARATOR"
+protocolSection.armsInterventionsModule.armGroups[1].description	"Chemotherapy repeated every 3 weeks for 6 cycles: [INTERVENTION_1] 2.0 mg/m\\^2 (max 2.0 mg) IV. [INTERVENTION_2] 90 mg/m\\^2 IV over 30 minutes, [INTERVENTION_3] 2.0 g/m\\^2 IV daily for 2 days, [INTERVENTION_4] 900 mg/m\\^2 IV (30 minutes prior to [INTERVENTION_2])."
+protocolSection.armsInterventionsModule.armGroups[1].interventionNames	["Drug: [INTERVENTION_1]", "Drug: [INTERVENTION_2]", "Drug: [INTERVENTION_3]", "Drug: [INTERVENTION_4]"]
+protocolSection.armsInterventionsModule.interventions[0].type	"DRUG"
+protocolSection.armsInterventionsModule.interventions[0].name	"[INTERVENTION_1]"
+protocolSection.armsInterventionsModule.interventions[1].type	"DRUG"
+protocolSection.armsInterventionsModule.interventions[1].name	"[INTERVENTION_2]"
+protocolSection.armsInterventionsModule.interventions[2].type	"DRUG"
+protocolSection.armsInterventionsModule.interventions[2].name	"[INTERVENTION_3]"
+protocolSection.armsInterventionsModule.interventions[3].type	"DRUG"
+protocolSection.armsInterventionsModule.interventions[3].name	"[INTERVENTION_4]"
+protocolSection.armsInterventionsModule.interventions[4].type	"BIOLOGICAL"
+protocolSection.armsInterventionsModule.interventions[4].name	"[INTERVENTION_5]"

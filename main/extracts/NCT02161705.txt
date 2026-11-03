@@ -1,0 +1,21 @@
+#judge_outcomes	[]
+protocolSection.identificationModule.briefTitle	"Pre-op Paravertebral Blocks to Decrease Post-op Pain Following Mastectomy With Immediate Tissue Expander (TE) Reconstruction"
+protocolSection.statusModule.overallStatus	"TERMINATED"
+protocolSection.statusModule.whyStopped	"Poor accrual due to change in standard of care procedure."
+protocolSection.conditionsModule.conditions	["Postoperative Pain", "Postoperative Nausea and Vomiting", "Quality of Life"]
+protocolSection.designModule.phases	["PHASE3"]
+protocolSection.designModule.designInfo.allocation	"RANDOMIZED"
+protocolSection.designModule.designInfo.primaryPurpose	"TREATMENT"
+protocolSection.designModule.designInfo.maskingInfo.masking	"DOUBLE"
+protocolSection.armsInterventionsModule.armGroups[0].label	"[INTERVENTION_1] Group"
+protocolSection.armsInterventionsModule.armGroups[0].type	"EXPERIMENTAL"
+protocolSection.armsInterventionsModule.armGroups[0].description	"Paravertebral block injections of study solution will occur using the landmark-based classic technique with a 22-gauge Tuohy needle to deliver 0.5% [INTERVENTION_1] (up to 0.8 mL/kg, equivalent to 4mg/kg)."
+protocolSection.armsInterventionsModule.armGroups[0].interventionNames	["Drug: [INTERVENTION_1]"]
+protocolSection.armsInterventionsModule.armGroups[1].label	"Saline Group"
+protocolSection.armsInterventionsModule.armGroups[1].type	"PLACEBO_COMPARATOR"
+protocolSection.armsInterventionsModule.armGroups[1].description	"Paravertebral block injections of [INTERVENTION_2] saline (up to 0.8 mL/kg) will occur using the landmark-based classic technique with a 22-gauge Tuohy needle. Immediately after completion of the injections, patients will be repositioned supine and general anesthesia induced in the standard manner."
+protocolSection.armsInterventionsModule.armGroups[1].interventionNames	["Drug: Saline"]
+protocolSection.armsInterventionsModule.interventions[0].type	"DRUG"
+protocolSection.armsInterventionsModule.interventions[0].name	"[INTERVENTION_1]"
+protocolSection.armsInterventionsModule.interventions[1].type	"DRUG"
+protocolSection.armsInterventionsModule.interventions[1].name	"Saline"

@@ -1,0 +1,57 @@
+{
+ "nct_id": "NCT04941703",
+ "schema_version": "1.3",
+ "agent": "A",
+ "model": "claude-sonnet-5-5",
+ "j1": {
+  "category": "ENROLLMENT",
+  "subtype": null,
+  "evidence": {
+   "path": "protocolSection.statusModule.whyStopped",
+   "quote": "Recruitment issues after COVID-19 abated"
+  }
+ },
+ "outcomes": [
+  {
+   "outcome_index": 0,
+   "j2": {
+    "experimental_group_ids": [
+     "OG000"
+    ],
+    "control_group_id": "OG001",
+    "pooled_control_group_ids": [],
+    "evidence": [
+     {
+      "path": "resultsSection.outcomeMeasuresModule.outcomeMeasures[0].groups[1].title",
+      "quote": "Placebo"
+     }
+    ]
+   },
+   "j3": {
+    "comparison_type": "SUPERIORITY",
+    "evidence": null
+   },
+   "j4": {
+    "better": "LOWER",
+    "favorable_category_index": null,
+    "evidence": {
+     "path": "resultsSection.outcomeMeasuresModule.outcomeMeasures[0].description",
+     "quote": "Outcome measured clinical status of the participant"
+    }
+   },
+   "j5": {
+    "class_index": null,
+    "evidence": null
+   },
+   "j6": [],
+   "j7": {
+    "outcome_type": "EFFICACY",
+    "evidence": {
+     "path": "resultsSection.outcomeMeasuresModule.outcomeMeasures[0].title",
+     "quote": "COVID Ordinal Outcome Scale"
+    }
+   }
+  }
+ ],
+ "notes": "Classes are ordinal score levels, not time points or responder categories; set null."
+}

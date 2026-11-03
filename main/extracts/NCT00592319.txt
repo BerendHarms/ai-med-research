@@ -1,0 +1,23 @@
+#judge_outcomes	[]
+protocolSection.identificationModule.briefTitle	"[INTERVENTION_1] ([INTERVENTION_1]) Treatment of Laryngeal Papilloma"
+protocolSection.statusModule.overallStatus	"TERMINATED"
+protocolSection.statusModule.whyStopped	"03/01/2009,due to date close to termination of this funding/study period"
+protocolSection.conditionsModule.conditions	["Laryngeal Papilloma"]
+protocolSection.designModule.phases	["PHASE2"]
+protocolSection.designModule.designInfo.allocation	"RANDOMIZED"
+protocolSection.designModule.designInfo.primaryPurpose	"TREATMENT"
+protocolSection.designModule.designInfo.maskingInfo.masking	"NONE"
+protocolSection.armsInterventionsModule.armGroups[0].label	"[INTERVENTION_2]+[INTERVENTION_1]"
+protocolSection.armsInterventionsModule.armGroups[0].type	"EXPERIMENTAL"
+protocolSection.armsInterventionsModule.armGroups[0].description	"endoscopic treatment with once-time [INTERVENTION_2] radiation at 6.0-8.0 J on laryngeal papilloma, followed by oral taking of 9-month [INTERVENTION_1] (100mg, BID), in 15 subjects"
+protocolSection.armsInterventionsModule.armGroups[0].interventionNames	["Drug: [INTERVENTION_1]", "Device: [INTERVENTION_2]"]
+protocolSection.armsInterventionsModule.armGroups[1].label	"standard surgery"
+protocolSection.armsInterventionsModule.armGroups[1].type	"ACTIVE_COMPARATOR"
+protocolSection.armsInterventionsModule.armGroups[1].description	"once-time and routine surgery, with either of carbon dioxide (CO2) [INTERVENTION_3] radiation at 10.0-20.0 W or \"cold\" surgery with microinstruments, in 15 subjects"
+protocolSection.armsInterventionsModule.armGroups[1].interventionNames	["Procedure: [INTERVENTION_3]"]
+protocolSection.armsInterventionsModule.interventions[0].type	"DRUG"
+protocolSection.armsInterventionsModule.interventions[0].name	"[INTERVENTION_1]"
+protocolSection.armsInterventionsModule.interventions[1].type	"DEVICE"
+protocolSection.armsInterventionsModule.interventions[1].name	"[INTERVENTION_2]"
+protocolSection.armsInterventionsModule.interventions[2].type	"PROCEDURE"
+protocolSection.armsInterventionsModule.interventions[2].name	"[INTERVENTION_3]"

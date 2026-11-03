@@ -1,0 +1,29 @@
+#judge_outcomes	[]
+protocolSection.identificationModule.briefTitle	"[INTERVENTION_1] + [INTERVENTION_2] vs [INTERVENTION_1] Alone vs Standard of Care for Urothelial Carcinoma (FIGHT-205)"
+protocolSection.statusModule.overallStatus	"TERMINATED"
+protocolSection.statusModule.whyStopped	"The reason this study was terminated was due to a business decision. There were no safety concerns that contributed to this decision."
+protocolSection.conditionsModule.conditions	["Metastatic Urothelial Carcinoma", "Unresectable Urothelial Carcinoma"]
+protocolSection.designModule.phases	["PHASE2"]
+protocolSection.designModule.designInfo.allocation	"RANDOMIZED"
+protocolSection.designModule.designInfo.primaryPurpose	"TREATMENT"
+protocolSection.designModule.designInfo.maskingInfo.masking	"NONE"
+protocolSection.armsInterventionsModule.armGroups[0].label	"[INTERVENTION_1] + [INTERVENTION_2]"
+protocolSection.armsInterventionsModule.armGroups[0].type	"EXPERIMENTAL"
+protocolSection.armsInterventionsModule.armGroups[0].description	"Combination of [INTERVENTION_1] (13.5 milligrams \\[mg\\] once a day orally) plus [INTERVENTION_2] (200 mg every 3 weeks \\[Q3W\\] intravenously \\[IV\\])"
+protocolSection.armsInterventionsModule.armGroups[0].interventionNames	["Drug: [INTERVENTION_1]", "Drug: [INTERVENTION_2]"]
+protocolSection.armsInterventionsModule.armGroups[1].label	"[INTERVENTION_1]"
+protocolSection.armsInterventionsModule.armGroups[1].type	"EXPERIMENTAL"
+protocolSection.armsInterventionsModule.armGroups[1].description	"[INTERVENTION_1] (13.5 mg once a day orally) alone"
+protocolSection.armsInterventionsModule.armGroups[1].interventionNames	["Drug: [INTERVENTION_1]"]
+protocolSection.armsInterventionsModule.armGroups[2].label	"Standard of Care"
+protocolSection.armsInterventionsModule.armGroups[2].type	"ACTIVE_COMPARATOR"
+protocolSection.armsInterventionsModule.armGroups[2].description	"Either [INTERVENTION_3] plus [INTERVENTION_4] or [INTERVENTION_2] as standard of care. [INTERVENTION_3] 1000 mg/meters squared (m\\^2) IV over 30 minutes on Days 1 and 8, followed by [INTERVENTION_4] (dosed to target area under the concentration-time curve \\[AUC\\] of 5 mg/milliliters \\[mL\\]/minute \\[min\\] or 4.5 mg/mL/min if required per local guidelines) on Day 1 or 2 of each 3-week cycle. [INTERVENTION_2] 200 mg IV on Day 1 of each 21-day treatment cycle for up to 35 cycles or disease progression."
+protocolSection.armsInterventionsModule.armGroups[2].interventionNames	["Drug: [INTERVENTION_3]", "Drug: [INTERVENTION_4]"]
+protocolSection.armsInterventionsModule.interventions[0].type	"DRUG"
+protocolSection.armsInterventionsModule.interventions[0].name	"[INTERVENTION_1]"
+protocolSection.armsInterventionsModule.interventions[1].type	"DRUG"
+protocolSection.armsInterventionsModule.interventions[1].name	"[INTERVENTION_2]"
+protocolSection.armsInterventionsModule.interventions[2].type	"DRUG"
+protocolSection.armsInterventionsModule.interventions[2].name	"[INTERVENTION_3]"
+protocolSection.armsInterventionsModule.interventions[3].type	"DRUG"
+protocolSection.armsInterventionsModule.interventions[3].name	"[INTERVENTION_4]"

@@ -1,0 +1,27 @@
+#judge_outcomes	[]
+protocolSection.identificationModule.briefTitle	"Surgical Idiopathic Intracranial Hypertension Treatment Trial"
+protocolSection.statusModule.overallStatus	"TERMINATED"
+protocolSection.statusModule.whyStopped	"Low enrollment"
+protocolSection.conditionsModule.conditions	["Idiopathic Intracranial Hypertension"]
+protocolSection.designModule.phases	["PHASE3"]
+protocolSection.designModule.designInfo.allocation	"RANDOMIZED"
+protocolSection.designModule.designInfo.primaryPurpose	"TREATMENT"
+protocolSection.designModule.designInfo.maskingInfo.masking	"SINGLE"
+protocolSection.armsInterventionsModule.armGroups[0].label	"[INTERVENTION_1] including Diet"
+protocolSection.armsInterventionsModule.armGroups[0].type	"ACTIVE_COMPARATOR"
+protocolSection.armsInterventionsModule.armGroups[0].description	"Subjects will use 250 mg tablets of [INTERVENTION_1], divided into two doses, taken with meals. Initial dose will be 1,000 mg twice per day and increased per titration schedule (Table 6 in protocol).\n\nDietary consultation will include advising subjects to adopt a low sodium weight reduced diet."
+protocolSection.armsInterventionsModule.armGroups[0].interventionNames	["Drug: [INTERVENTION_1]"]
+protocolSection.armsInterventionsModule.armGroups[1].label	"[INTERVENTION_2]"
+protocolSection.armsInterventionsModule.armGroups[1].type	"ACTIVE_COMPARATOR"
+protocolSection.armsInterventionsModule.armGroups[1].description	"[INTERVENTION_1] including Diet plus [INTERVENTION_2] ([INTERVENTION_2]) Subjects will use 250 mg tablets of [INTERVENTION_1], divided into two doses, taken with meals. Initial dose will be 1,000 mg twice per day and increased per titration schedule (Table 6 in protocol).\n\nDietary consultation will include advising subjects to adopt a low sodium weight reduced diet.\n\n[INTERVENTION_2] performed by qualified, certified orbital surgeon using either a medial or supero-medial lid crease approach. [INTERVENTION_2] will be performed in one or both eyes, depending on criteria."
+protocolSection.armsInterventionsModule.armGroups[1].interventionNames	["Procedure: [INTERVENTION_2]"]
+protocolSection.armsInterventionsModule.armGroups[2].label	"[INTERVENTION_3]"
+protocolSection.armsInterventionsModule.armGroups[2].type	"ACTIVE_COMPARATOR"
+protocolSection.armsInterventionsModule.armGroups[2].description	"[INTERVENTION_1] including Diet plus [INTERVENTION_3] ([INTERVENTION_3]) Subjects will use 250 mg tablets of [INTERVENTION_1], divided into two doses, taken with meals. Initial dose will be 1,000 mg twice per day and increased per titration schedule (Table 6 in protocol).\n\nDietary consultation will include advising subjects to adopt a low sodium weight reduced diet.\n\n[INTERVENTION_3] performed by qualified, certified neurosurgeon using a frameless image-guided stereotactic system and positioning a [INTERVENTION_3] catheter in the lateral ventricle of the cerebral hemisphere not associated with speech. The catheter will be connected to an adjustable valve, and a distal [INTERVENTION_3] system will be placed in the peritoneal cavity."
+protocolSection.armsInterventionsModule.armGroups[2].interventionNames	["Procedure: [INTERVENTION_3]"]
+protocolSection.armsInterventionsModule.interventions[0].type	"DRUG"
+protocolSection.armsInterventionsModule.interventions[0].name	"[INTERVENTION_1]"
+protocolSection.armsInterventionsModule.interventions[1].type	"PROCEDURE"
+protocolSection.armsInterventionsModule.interventions[1].name	"[INTERVENTION_2]"
+protocolSection.armsInterventionsModule.interventions[2].type	"PROCEDURE"
+protocolSection.armsInterventionsModule.interventions[2].name	"[INTERVENTION_3]"

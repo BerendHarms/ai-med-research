@@ -1,0 +1,33 @@
+#judge_outcomes	[]
+protocolSection.identificationModule.briefTitle	"Vaccines and Dietary [INTERVENTION_1] in the Treatment of Ulcerative Colitis"
+protocolSection.statusModule.overallStatus	"TERMINATED"
+protocolSection.statusModule.whyStopped	"Lack of patients compatible with the protocol´s criteria"
+protocolSection.conditionsModule.conditions	["Ulcerative Colitis"]
+protocolSection.designModule.phases	["PHASE2"]
+protocolSection.designModule.designInfo.allocation	"RANDOMIZED"
+protocolSection.designModule.designInfo.primaryPurpose	"TREATMENT"
+protocolSection.designModule.designInfo.maskingInfo.masking	"TRIPLE"
+protocolSection.armsInterventionsModule.armGroups[0].label	"2"
+protocolSection.armsInterventionsModule.armGroups[0].type	"EXPERIMENTAL"
+protocolSection.armsInterventionsModule.armGroups[0].description	"Vaccination with [INTERVENTION_1] and [INTERVENTION_1]"
+protocolSection.armsInterventionsModule.armGroups[0].interventionNames	["Biological: [INTERVENTION_2]"]
+protocolSection.armsInterventionsModule.armGroups[1].label	"3"
+protocolSection.armsInterventionsModule.armGroups[1].type	"EXPERIMENTAL"
+protocolSection.armsInterventionsModule.armGroups[1].description	"Dietary supplement with [INTERVENTION_1]"
+protocolSection.armsInterventionsModule.armGroups[1].interventionNames	["Dietary Supplement: [INTERVENTION_1]"]
+protocolSection.armsInterventionsModule.armGroups[2].label	"4"
+protocolSection.armsInterventionsModule.armGroups[2].type	"PLACEBO_COMPARATOR"
+protocolSection.armsInterventionsModule.armGroups[2].description	"Placebo instead of vaccines No dietary supplement"
+protocolSection.armsInterventionsModule.armGroups[2].interventionNames	["Other: Placebo"]
+protocolSection.armsInterventionsModule.armGroups[3].label	"1"
+protocolSection.armsInterventionsModule.armGroups[3].type	"EXPERIMENTAL"
+protocolSection.armsInterventionsModule.armGroups[3].description	"Vaccination with [INTERVENTION_1] and [INTERVENTION_1] + dietary supplement with [INTERVENTION_1]."
+protocolSection.armsInterventionsModule.armGroups[3].interventionNames	["Biological: [INTERVENTION_1]"]
+protocolSection.armsInterventionsModule.interventions[0].type	"BIOLOGICAL"
+protocolSection.armsInterventionsModule.interventions[0].name	"[INTERVENTION_1]"
+protocolSection.armsInterventionsModule.interventions[1].type	"BIOLOGICAL"
+protocolSection.armsInterventionsModule.interventions[1].name	"[INTERVENTION_2]"
+protocolSection.armsInterventionsModule.interventions[2].type	"DIETARY_SUPPLEMENT"
+protocolSection.armsInterventionsModule.interventions[2].name	"[INTERVENTION_1]"
+protocolSection.armsInterventionsModule.interventions[3].type	"OTHER"
+protocolSection.armsInterventionsModule.interventions[3].name	"Placebo"

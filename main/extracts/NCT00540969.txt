@@ -1,0 +1,21 @@
+#judge_outcomes	[]
+protocolSection.identificationModule.briefTitle	"Cryoablation or External-Beam [INTERVENTION_2] in Treating Patients With Painful Bone Metastases"
+protocolSection.statusModule.overallStatus	"TERMINATED"
+protocolSection.statusModule.whyStopped	"Low accrual"
+protocolSection.conditionsModule.conditions	["Kidney Cancer", "Melanoma (Skin)", "Metastatic Cancer", "Pain", "Unspecified Adult Solid Tumor, Protocol Specific"]
+protocolSection.designModule.phases	["PHASE3"]
+protocolSection.designModule.designInfo.allocation	"RANDOMIZED"
+protocolSection.designModule.designInfo.primaryPurpose	"TREATMENT"
+protocolSection.designModule.designInfo.maskingInfo.masking	"NONE"
+protocolSection.armsInterventionsModule.armGroups[0].label	"Arm I (percutaneous cryoablation)"
+protocolSection.armsInterventionsModule.armGroups[0].type	"EXPERIMENTAL"
+protocolSection.armsInterventionsModule.armGroups[0].description	"Cryoprobes are inserted percutaneously under CT scan or ultrasound guidance, to the malignant soft tissue-bone interface. Patients undergo ablations using a freeze-thaw-freeze cycle lasting approximately 10-5-10 minutes, respectively."
+protocolSection.armsInterventionsModule.armGroups[0].interventionNames	["Procedure: [INTERVENTION_1]"]
+protocolSection.armsInterventionsModule.armGroups[1].label	"Arm II (external-beam radiotherapy)"
+protocolSection.armsInterventionsModule.armGroups[1].type	"ACTIVE_COMPARATOR"
+protocolSection.armsInterventionsModule.armGroups[1].description	"Patients undergo external-beam radiotherapy comprising either a single 8 Gy dose or 20 Gy/5 fractions administered over 1 week."
+protocolSection.armsInterventionsModule.armGroups[1].interventionNames	["Radiation: [INTERVENTION_2]"]
+protocolSection.armsInterventionsModule.interventions[0].type	"PROCEDURE"
+protocolSection.armsInterventionsModule.interventions[0].name	"[INTERVENTION_1]"
+protocolSection.armsInterventionsModule.interventions[1].type	"RADIATION"
+protocolSection.armsInterventionsModule.interventions[1].name	"[INTERVENTION_2]"

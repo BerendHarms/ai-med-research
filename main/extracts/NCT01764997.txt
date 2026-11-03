@@ -1,0 +1,41 @@
+#judge_outcomes	[]
+protocolSection.identificationModule.briefTitle	"An Evaluation of [INTERVENTION_1] Plus [INTERVENTION_3] Compared to [INTERVENTION_2] Plus [INTERVENTION_3] in RA Patients Not Responding to [INTERVENTION_6] Plus [INTERVENTION_3]"
+protocolSection.statusModule.overallStatus	"TERMINATED"
+protocolSection.statusModule.whyStopped	"Due to small number of participants entering randomization. Not a safety issue."
+protocolSection.conditionsModule.conditions	["Rheumatoid Arthritis"]
+protocolSection.designModule.phases	["PHASE3"]
+protocolSection.designModule.designInfo.allocation	"RANDOMIZED"
+protocolSection.designModule.designInfo.primaryPurpose	"TREATMENT"
+protocolSection.designModule.designInfo.maskingInfo.masking	"QUADRUPLE"
+protocolSection.armsInterventionsModule.armGroups[0].label	"[INTERVENTION_6] Open Label run-in"
+protocolSection.armsInterventionsModule.armGroups[0].type	"EXPERIMENTAL"
+protocolSection.armsInterventionsModule.armGroups[0].description	"[INTERVENTION_6] 40 mg every 2 weeks (Q2W) for 16 weeks added to stable dose of MTX."
+protocolSection.armsInterventionsModule.armGroups[0].interventionNames	["Drug: [INTERVENTION_3]", "Drug: [INTERVENTION_6]"]
+protocolSection.armsInterventionsModule.armGroups[1].label	"[INTERVENTION_2] + MTX (Randomized)"
+protocolSection.armsInterventionsModule.armGroups[1].type	"ACTIVE_COMPARATOR"
+protocolSection.armsInterventionsModule.armGroups[1].description	"[INTERVENTION_2] 50 mg in combination with Placebo for [INTERVENTION_1] Q2W and [INTERVENTION_2] 50 mg on alternating weeks for 24 weeks added to stable dose of MTX."
+protocolSection.armsInterventionsModule.armGroups[1].interventionNames	["Drug: [INTERVENTION_2]", "Drug: [INTERVENTION_3]", "Drug: Placebo (for [INTERVENTION_1])"]
+protocolSection.armsInterventionsModule.armGroups[2].label	"[INTERVENTION_1] 150 mg + MTX (Randomized)"
+protocolSection.armsInterventionsModule.armGroups[2].type	"EXPERIMENTAL"
+protocolSection.armsInterventionsModule.armGroups[2].description	"[INTERVENTION_1] 150 mg in combination with placebo for [INTERVENTION_2] Q2W and placebo for [INTERVENTION_2] on alternating weeks for 24 weeks added to stable dose of MTX."
+protocolSection.armsInterventionsModule.armGroups[2].interventionNames	["Drug: [INTERVENTION_1]", "Drug: [INTERVENTION_3]", "Drug: Placebo (for [INTERVENTION_2])"]
+protocolSection.armsInterventionsModule.armGroups[3].label	"[INTERVENTION_1] 200 mg + MTX (Randomized)"
+protocolSection.armsInterventionsModule.armGroups[3].type	"EXPERIMENTAL"
+protocolSection.armsInterventionsModule.armGroups[3].description	"[INTERVENTION_1] 200 mg in combination with placebo for [INTERVENTION_2] Q2W and placebo for [INTERVENTION_2] on alternating weeks for 24 weeks added to stable dose of MTX."
+protocolSection.armsInterventionsModule.armGroups[3].interventionNames	["Drug: [INTERVENTION_1]", "Drug: [INTERVENTION_3]", "Drug: Placebo (for [INTERVENTION_2])"]
+protocolSection.armsInterventionsModule.armGroups[4].label	"[INTERVENTION_1] 150 mg + MTX Open Label Sub-study"
+protocolSection.armsInterventionsModule.armGroups[4].type	"EXPERIMENTAL"
+protocolSection.armsInterventionsModule.armGroups[4].description	"[INTERVENTION_1] 150 mg Q2W for 52 weeks added to stable dose of MTX."
+protocolSection.armsInterventionsModule.armGroups[4].interventionNames	["Drug: [INTERVENTION_1]", "Drug: [INTERVENTION_3]"]
+protocolSection.armsInterventionsModule.interventions[0].type	"DRUG"
+protocolSection.armsInterventionsModule.interventions[0].name	"[INTERVENTION_1]"
+protocolSection.armsInterventionsModule.interventions[1].type	"DRUG"
+protocolSection.armsInterventionsModule.interventions[1].name	"[INTERVENTION_2]"
+protocolSection.armsInterventionsModule.interventions[2].type	"DRUG"
+protocolSection.armsInterventionsModule.interventions[2].name	"[INTERVENTION_3]"
+protocolSection.armsInterventionsModule.interventions[3].type	"DRUG"
+protocolSection.armsInterventionsModule.interventions[3].name	"Placebo (for [INTERVENTION_1])"
+protocolSection.armsInterventionsModule.interventions[4].type	"DRUG"
+protocolSection.armsInterventionsModule.interventions[4].name	"Placebo (for [INTERVENTION_2])"
+protocolSection.armsInterventionsModule.interventions[5].type	"DRUG"
+protocolSection.armsInterventionsModule.interventions[5].name	"[INTERVENTION_6]"

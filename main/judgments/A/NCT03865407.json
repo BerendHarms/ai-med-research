@@ -1,0 +1,30 @@
+{
+  "nct_id": "NCT03865407",
+  "schema_version": "1.3",
+  "agent": "A",
+  "model": "claude-sonnet-5-5",
+  "j1": {"category": "ENROLLMENT", "subtype": null, "evidence": {"path": "protocolSection.statusModule.whyStopped", "quote": "inability to achieve recruitment goals"}},
+  "outcomes": [
+    {
+      "outcome_index": 0,
+      "j2": {"experimental_group_ids": ["OG000"], "control_group_id": "OG001", "pooled_control_group_ids": [],
+             "evidence": [{"path": "resultsSection.outcomeMeasuresModule.outcomeMeasures[0].groups[0].description", "quote": "will be administered to this treatment arm group for 6 months"}, {"path": "resultsSection.outcomeMeasuresModule.outcomeMeasures[0].groups[1].title", "quote": "Standard of Care Control"}]},
+      "j3": {"comparison_type": "SUPERIORITY", "evidence": {"path": "resultsSection.outcomeMeasuresModule.outcomeMeasures[0].analyses[0].nonInferiorityType", "quote": "SUPERIORITY"}},
+      "j4": {"better": "HIGHER", "favorable_category_index": null, "evidence": {"path": "resultsSection.outcomeMeasuresModule.outcomeMeasures[0].title", "quote": "eGFR Change"}},
+      "j5": {"class_index": null, "evidence": null},
+      "j6": [{"analysis_index": 0, "one_sided": false, "evidence": null}],
+      "j7": {"outcome_type": "EFFICACY", "evidence": {"path": "resultsSection.outcomeMeasuresModule.outcomeMeasures[0].description", "quote": "Change in Cys-C eGFR over time"}}
+    },
+    {
+      "outcome_index": 1,
+      "j2": {"experimental_group_ids": ["OG000"], "control_group_id": "OG001", "pooled_control_group_ids": [],
+             "evidence": [{"path": "resultsSection.outcomeMeasuresModule.outcomeMeasures[1].groups[0].description", "quote": "will be administered to this treatment arm group for 6 months"}, {"path": "resultsSection.outcomeMeasuresModule.outcomeMeasures[1].groups[1].title", "quote": "Standard of Care Control"}]},
+      "j3": {"comparison_type": "SUPERIORITY", "evidence": {"path": "resultsSection.outcomeMeasuresModule.outcomeMeasures[1].analyses[0].nonInferiorityType", "quote": "SUPERIORITY"}},
+      "j4": {"better": "HIGHER", "favorable_category_index": null, "evidence": {"path": "resultsSection.outcomeMeasuresModule.outcomeMeasures[1].title", "quote": "eGFR Change"}},
+      "j5": {"class_index": null, "evidence": null},
+      "j6": [{"analysis_index": 0, "one_sided": false, "evidence": null}],
+      "j7": {"outcome_type": "EFFICACY", "evidence": {"path": "resultsSection.outcomeMeasuresModule.outcomeMeasures[1].description", "quote": "Change in Creatinine eGFR over time"}}
+    }
+  ],
+  "notes": ""
+}

@@ -1,0 +1,38 @@
+#judge_outcomes	[0]
+protocolSection.identificationModule.briefTitle	"A Study to Assess Efficacy/Safety of [INTERVENTION_1] in Type 1 Diabetes Patients With Preserved ß-cell Function at Baseline."
+protocolSection.statusModule.overallStatus	"TERMINATED"
+protocolSection.statusModule.whyStopped	"low recruitment rate"
+protocolSection.conditionsModule.conditions	["New-onset Type 1 Diabetes"]
+protocolSection.designModule.phases	["PHASE2"]
+protocolSection.designModule.designInfo.allocation	"RANDOMIZED"
+protocolSection.designModule.designInfo.primaryPurpose	"TREATMENT"
+protocolSection.designModule.designInfo.maskingInfo.masking	"QUADRUPLE"
+protocolSection.armsInterventionsModule.armGroups[0].label	"[INTERVENTION_1]"
+protocolSection.armsInterventionsModule.armGroups[0].type	"EXPERIMENTAL"
+protocolSection.armsInterventionsModule.armGroups[0].description	"The treatment group received 400 mg b.i.d. for 13 cycles of 14 days on/14 days off)"
+protocolSection.armsInterventionsModule.armGroups[0].interventionNames	["Drug: [INTERVENTION_1]"]
+protocolSection.armsInterventionsModule.armGroups[1].label	"Placebo"
+protocolSection.armsInterventionsModule.armGroups[1].type	"PLACEBO_COMPARATOR"
+protocolSection.armsInterventionsModule.armGroups[1].description	"The control group received matched placebo"
+protocolSection.armsInterventionsModule.armGroups[1].interventionNames	["Other: Placebo"]
+protocolSection.armsInterventionsModule.interventions[0].type	"DRUG"
+protocolSection.armsInterventionsModule.interventions[0].name	"[INTERVENTION_1]"
+protocolSection.armsInterventionsModule.interventions[1].type	"OTHER"
+protocolSection.armsInterventionsModule.interventions[1].name	"Placebo"
+resultsSection.outcomeMeasuresModule.outcomeMeasures[0].type	"PRIMARY"
+resultsSection.outcomeMeasuresModule.outcomeMeasures[0].title	"Number of Patients With HbA1c <7% and Daily Insulin Requirement <0.50 IU/Kg/Day at Month 12"
+resultsSection.outcomeMeasuresModule.outcomeMeasures[0].description	"The sample size of the study is calculated on the \"proportion of patients with a HbA1c \\< 7% and daily insulin requirement \\<0.50 IU/Kg/day\", a post-hoc composite endpoint derived from data of the phase 2 trial (MEX0114), considering a larger effect size expected from the longer treatment length (one year versus 3 months).\n\nThe time frame for the primary endpoint has been set at Month 12 (Week 52) in order to evaluate the potential of [INTERVENTION_1] effects on a long-term projection.\n\nPlease note that \"proportion\" is expressed as \"count\" (number + % of participants)"
+resultsSection.outcomeMeasuresModule.outcomeMeasures[0].populationDescription	"FAS: The Full Analysis Set consisted of all randomized patients who received at least one dose of the IMP (either [INTERVENTION_1] or placebo). The FAS was analyzed according to the ITT principle, i.e., by treatment allocation regardless happening of intercurrent events (treatment policy strategy). The FAS was used for the primary analyses of the study and to present results on efficacy data."
+resultsSection.outcomeMeasuresModule.outcomeMeasures[0].reportingStatus	"POSTED"
+resultsSection.outcomeMeasuresModule.outcomeMeasures[0].paramType	"COUNT_OF_PARTICIPANTS"
+resultsSection.outcomeMeasuresModule.outcomeMeasures[0].unitOfMeasure	"Participants"
+resultsSection.outcomeMeasuresModule.outcomeMeasures[0].timeFrame	"Month 12 (52±2 weeks)"
+resultsSection.outcomeMeasuresModule.outcomeMeasures[0].groups[0].id	"OG000"
+resultsSection.outcomeMeasuresModule.outcomeMeasures[0].groups[0].title	"[INTERVENTION_1]"
+resultsSection.outcomeMeasuresModule.outcomeMeasures[0].groups[0].description	"The treatment group will receive 400 mg b.i.d. for 13 cycles of 14 days on/14 days off)\n\n[INTERVENTION_1]: 400 mg b.i.d. for 13 cycles of 14 days on/14 days off"
+resultsSection.outcomeMeasuresModule.outcomeMeasures[0].groups[1].id	"OG001"
+resultsSection.outcomeMeasuresModule.outcomeMeasures[0].groups[1].title	"Placebo"
+resultsSection.outcomeMeasuresModule.outcomeMeasures[0].groups[1].description	"The control group will receive matched placebo\n\nPlacebo: Placebo will be administered orally with the same scheme of administration of [INTERVENTION_1] to preserve blinding"
+resultsSection.outcomeMeasuresModule.outcomeMeasures[0].analyses[0].groupIds	["OG000", "OG001"]
+resultsSection.outcomeMeasuresModule.outcomeMeasures[0].analyses[0].nonInferiorityType	"SUPERIORITY"
+resultsSection.outcomeMeasuresModule.outcomeMeasures[0].analyses[0].statisticalMethod	"Chi-squared"

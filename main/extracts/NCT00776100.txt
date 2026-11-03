@@ -1,0 +1,21 @@
+#judge_outcomes	[]
+protocolSection.identificationModule.briefTitle	"[INTERVENTION_2] or Observation After Chemotherapy in Treating Patients With Stage IV Non-Small Cell Lung Cancer"
+protocolSection.statusModule.overallStatus	"TERMINATED"
+protocolSection.statusModule.whyStopped	"Study was terminated prematurely due to slow accrual."
+protocolSection.conditionsModule.conditions	["Lung Cancer"]
+protocolSection.designModule.phases	["PHASE2"]
+protocolSection.designModule.designInfo.allocation	"RANDOMIZED"
+protocolSection.designModule.designInfo.primaryPurpose	"TREATMENT"
+protocolSection.designModule.designInfo.maskingInfo.masking	"NONE"
+protocolSection.armsInterventionsModule.armGroups[0].label	"Arm I"
+protocolSection.armsInterventionsModule.armGroups[0].type	"OTHER"
+protocolSection.armsInterventionsModule.armGroups[0].description	"Patients undergo observation for 6 weeks."
+protocolSection.armsInterventionsModule.armGroups[0].interventionNames	["Other: [INTERVENTION_1] observation"]
+protocolSection.armsInterventionsModule.armGroups[1].label	"Arm II"
+protocolSection.armsInterventionsModule.armGroups[1].type	"EXPERIMENTAL"
+protocolSection.armsInterventionsModule.armGroups[1].description	"Patients undergo radiotherapy 5 days a week for 6 weeks to all sites of gross disease."
+protocolSection.armsInterventionsModule.armGroups[1].interventionNames	["Radiation: [INTERVENTION_2]"]
+protocolSection.armsInterventionsModule.interventions[0].type	"OTHER"
+protocolSection.armsInterventionsModule.interventions[0].name	"[INTERVENTION_1] observation"
+protocolSection.armsInterventionsModule.interventions[1].type	"RADIATION"
+protocolSection.armsInterventionsModule.interventions[1].name	"[INTERVENTION_2]"

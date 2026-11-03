@@ -1,0 +1,31 @@
+#judge_outcomes	[]
+protocolSection.identificationModule.briefTitle	"Phase 2 Study of [INTERVENTION_1] Combined With [INTERVENTION_2] Plus [INTERVENTION_3] Versus [INTERVENTION_2] Plus [INTERVENTION_3] in Relapsed or Refractory (R/R) Diffuse Large-cell B-cell Lymphoma (DLBCL)"
+protocolSection.statusModule.overallStatus	"TERMINATED"
+protocolSection.statusModule.whyStopped	"The study has been terminated early by the sponsor due to business decision."
+protocolSection.conditionsModule.conditions	["Diffuse Large-cell B-cell Lymphoma"]
+protocolSection.designModule.phases	["PHASE2"]
+protocolSection.designModule.designInfo.allocation	"RANDOMIZED"
+protocolSection.designModule.designInfo.primaryPurpose	"TREATMENT"
+protocolSection.designModule.designInfo.maskingInfo.masking	"NONE"
+protocolSection.armsInterventionsModule.armGroups[0].label	"Part 1A: [INTERVENTION_1] (lower dose), [INTERVENTION_2], and [INTERVENTION_3]"
+protocolSection.armsInterventionsModule.armGroups[0].type	"EXPERIMENTAL"
+protocolSection.armsInterventionsModule.armGroups[0].description	"Drug: [INTERVENTION_1] will be administered at a lower dose in addition to [INTERVENTION_2] (12 milligrams \\[mg\\]/kilograms \\[kg\\] intravenously) plus [INTERVENTION_3] (25 mg orally). This cohort was planned to enroll sequentially prior to Part 1B."
+protocolSection.armsInterventionsModule.armGroups[0].interventionNames	["Biological: [INTERVENTION_1]", "Biological: [INTERVENTION_2]", "Drug: [INTERVENTION_3]"]
+protocolSection.armsInterventionsModule.armGroups[1].label	"Part 1B: [INTERVENTION_1] (target dose), [INTERVENTION_2], and [INTERVENTION_3]"
+protocolSection.armsInterventionsModule.armGroups[1].type	"EXPERIMENTAL"
+protocolSection.armsInterventionsModule.armGroups[1].description	"Drug: [INTERVENTION_1] will be administered at the target dose in addition to [INTERVENTION_2] (12 mg/kg intravenously) plus [INTERVENTION_3] (25 mg orally). This cohort was planned to enroll sequentially after Part 1A."
+protocolSection.armsInterventionsModule.armGroups[1].interventionNames	["Biological: [INTERVENTION_1]", "Biological: [INTERVENTION_2]", "Drug: [INTERVENTION_3]"]
+protocolSection.armsInterventionsModule.armGroups[2].label	"Part 2A :[INTERVENTION_1], [INTERVENTION_2], and [INTERVENTION_3]"
+protocolSection.armsInterventionsModule.armGroups[2].type	"EXPERIMENTAL"
+protocolSection.armsInterventionsModule.armGroups[2].description	"Drug: [INTERVENTION_1] will be administered at protocol defined dose in addition to [INTERVENTION_2] (12 mg/kg intravenously) plus [INTERVENTION_3] 25 mg (orally)."
+protocolSection.armsInterventionsModule.armGroups[2].interventionNames	["Biological: [INTERVENTION_1]", "Biological: [INTERVENTION_2]", "Drug: [INTERVENTION_3]"]
+protocolSection.armsInterventionsModule.armGroups[3].label	"Part 2B: [INTERVENTION_2] and [INTERVENTION_3]"
+protocolSection.armsInterventionsModule.armGroups[3].type	"ACTIVE_COMPARATOR"
+protocolSection.armsInterventionsModule.armGroups[3].description	"Drug: [INTERVENTION_2] (12 mg/kg intravenously) plus [INTERVENTION_3] 25 mg (orally)."
+protocolSection.armsInterventionsModule.armGroups[3].interventionNames	["Biological: [INTERVENTION_2]", "Drug: [INTERVENTION_3]"]
+protocolSection.armsInterventionsModule.interventions[0].type	"BIOLOGICAL"
+protocolSection.armsInterventionsModule.interventions[0].name	"[INTERVENTION_1]"
+protocolSection.armsInterventionsModule.interventions[1].type	"BIOLOGICAL"
+protocolSection.armsInterventionsModule.interventions[1].name	"[INTERVENTION_2]"
+protocolSection.armsInterventionsModule.interventions[2].type	"DRUG"
+protocolSection.armsInterventionsModule.interventions[2].name	"[INTERVENTION_3]"

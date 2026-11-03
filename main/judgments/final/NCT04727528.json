@@ -1,0 +1,70 @@
+{
+ "nct_id": "NCT04727528",
+ "schema_version": "1.3",
+ "agent": "ADJUDICATOR",
+ "model": "claude-opus-5-5",
+ "j1": {
+  "category": "ENROLLMENT",
+  "subtype": null,
+  "evidence": {
+   "path": "protocolSection.statusModule.whyStopped",
+   "quote": "which lead to very low patient enrollment into the study"
+  }
+ },
+ "outcomes": [
+  {
+   "outcome_index": 0,
+   "j2": {
+    "experimental_group_ids": [
+     "OG000"
+    ],
+    "control_group_id": "OG001",
+    "pooled_control_group_ids": [],
+    "evidence": [
+     {
+      "path": "resultsSection.outcomeMeasuresModule.outcomeMeasures[0].groups[0].description",
+      "quote": "Double-blind treatment phase: Double-blind TID 10 g [INTERVENTION_1]"
+     },
+     {
+      "path": "resultsSection.outcomeMeasuresModule.outcomeMeasures[0].groups[1].description",
+      "quote": "Double-blind treatment phase: Double-blind placebo for up to 48 hours"
+     }
+    ]
+   },
+   "j3": {
+    "comparison_type": "SUPERIORITY",
+    "evidence": {
+     "path": "resultsSection.outcomeMeasuresModule.outcomeMeasures[0].analyses[0].nonInferiorityType",
+     "quote": "SUPERIORITY"
+    }
+   },
+   "j4": {
+    "better": "HIGHER",
+    "favorable_category_index": null,
+    "evidence": {
+     "path": "resultsSection.outcomeMeasuresModule.outcomeMeasures[0].description",
+     "quote": "Response was defined as a subject having serum potassium"
+    }
+   },
+   "j5": {
+    "class_index": null,
+    "evidence": null
+   },
+   "j6": [
+    {
+     "analysis_index": 0,
+     "one_sided": false,
+     "evidence": null
+    }
+   ],
+   "j7": {
+    "outcome_type": "EFFICACY",
+    "evidence": {
+     "path": "resultsSection.outcomeMeasuresModule.outcomeMeasures[0].title",
+     "quote": "Participants Having Normal Serum Potassium (sK+) Between 3.5 and 5.0 mmol/L"
+    }
+   }
+  }
+ ],
+ "notes": "J4: Response/No response/Missing are classes, not categories within a class, so favorable_category_index index 1 was out of range; set to null per rule. More responders is better: HIGHER."
+}

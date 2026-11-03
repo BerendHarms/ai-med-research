@@ -1,0 +1,31 @@
+{
+  "nct_id": "NCT01917006",
+  "schema_version": "1.3",
+  "agent": "ADJUDICATOR",
+  "model": "claude-opus-5-5",
+  "j1": {"category": "BUSINESS_FUNDING", "subtype": "EXPLICIT_BUSINESS", "evidence": {"path": "protocolSection.statusModule.whyStopped", "quote": "Strategic business decision was made to terminate the program"}},
+  "outcomes": [
+    {
+      "outcome_index": 0,
+      "j2": {"experimental_group_ids": ["OG000", "OG001", "OG002", "OG003", "OG004", "OG005"], "control_group_id": "OG006", "pooled_control_group_ids": [],
+             "evidence": [
+               {"path": "resultsSection.outcomeMeasuresModule.outcomeMeasures[0].groups[0].title", "quote": "[INTERVENTION_1] Dose 1"},
+               {"path": "resultsSection.outcomeMeasuresModule.outcomeMeasures[0].groups[5].title", "quote": "[INTERVENTION_1] Dose 6"},
+               {"path": "resultsSection.outcomeMeasuresModule.outcomeMeasures[0].groups[6].description", "quote": "Placebo ([INTERVENTION_2] saline) injected into specified muscle"}
+             ]},
+      "j3": {"comparison_type": "SUPERIORITY", "evidence": {"path": "resultsSection.outcomeMeasuresModule.outcomeMeasures[0].analyses[0].nonInferiorityType", "quote": "SUPERIORITY"}},
+      "j4": {"better": "HIGHER", "favorable_category_index": null, "evidence": {"path": "resultsSection.outcomeMeasuresModule.outcomeMeasures[0].description", "quote": "A positive change from Baseline indicates improvement"}},
+      "j5": {"class_index": 1, "evidence": {"path": "resultsSection.outcomeMeasuresModule.outcomeMeasures[0].classes[1].title", "quote": "Change from Baseline to Week 12"}},
+      "j6": [
+        {"analysis_index": 0, "one_sided": true, "evidence": {"path": "resultsSection.outcomeMeasuresModule.outcomeMeasures[0].analyses[0].pValueComment", "quote": "one-sided p-value of mean difference vs placebo"}},
+        {"analysis_index": 1, "one_sided": true, "evidence": {"path": "resultsSection.outcomeMeasuresModule.outcomeMeasures[0].analyses[1].pValueComment", "quote": "one-sided p-value of mean difference vs placebo"}},
+        {"analysis_index": 2, "one_sided": true, "evidence": {"path": "resultsSection.outcomeMeasuresModule.outcomeMeasures[0].analyses[2].pValueComment", "quote": "one-sided p-value of mean difference vs placebo"}},
+        {"analysis_index": 3, "one_sided": true, "evidence": {"path": "resultsSection.outcomeMeasuresModule.outcomeMeasures[0].analyses[3].pValueComment", "quote": "one-sided p-value of mean difference vs placebo"}},
+        {"analysis_index": 4, "one_sided": true, "evidence": {"path": "resultsSection.outcomeMeasuresModule.outcomeMeasures[0].analyses[4].pValueComment", "quote": "one-sided p-value of mean difference vs placebo"}},
+        {"analysis_index": 5, "one_sided": true, "evidence": {"path": "resultsSection.outcomeMeasuresModule.outcomeMeasures[0].analyses[5].pValueComment", "quote": "one-sided p-value of mean difference vs placebo"}}
+      ],
+      "j7": {"outcome_type": "EFFICACY", "evidence": {"path": "resultsSection.outcomeMeasuresModule.outcomeMeasures[0].title", "quote": "Change From Baseline in Geometric Mean Intravaginal Ejaculatory Latency Time"}}
+    }
+  ],
+  "notes": "J5: the two classes are time points (Baseline, Week 12); the latest is class 1."
+}

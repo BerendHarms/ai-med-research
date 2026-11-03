@@ -1,0 +1,29 @@
+#judge_outcomes	[]
+protocolSection.identificationModule.briefTitle	"A Study of [INTERVENTION_1] in Small Cell Lung Cancer"
+protocolSection.statusModule.overallStatus	"TERMINATED"
+protocolSection.statusModule.whyStopped	"Change in clinical strategy."
+protocolSection.conditionsModule.conditions	["Small Cell Lung Carcinoma"]
+protocolSection.designModule.phases	["PHASE1", "PHASE2"]
+protocolSection.designModule.designInfo.allocation	"RANDOMIZED"
+protocolSection.designModule.designInfo.primaryPurpose	"TREATMENT"
+protocolSection.designModule.designInfo.maskingInfo.masking	"QUADRUPLE"
+protocolSection.armsInterventionsModule.armGroups[0].label	"Phase 1b: [INTERVENTION_1] + C + E"
+protocolSection.armsInterventionsModule.armGroups[0].type	"EXPERIMENTAL"
+protocolSection.armsInterventionsModule.armGroups[0].description	"Phase 1b Dose Escalation: Cycles 1-6 (21 day cycles) [INTERVENTION_1] administered orally, once daily at escalating doses (100 milligrams \\[mg\\] up to 400 mg) in combination with [INTERVENTION_3] (E) 100 milligram per square meter (mg/m\\^2) administered by intravenous (IV) infusion on days 1, 2, 3 of each cycle and [INTERVENTION_2] (C) Area Under the Curve \\[AUC\\] 5 (mg•min/mL) administered by IV infusion on day 1 each cycle.\n\nPhase 1b Maintenance: Cycles 7+ (21 day cycles) [INTERVENTION_1] administered orally, once daily at the same dose as induction. Participants receiving benefit may continue until disease progression, unacceptable toxicity, or discontinuation."
+protocolSection.armsInterventionsModule.armGroups[0].interventionNames	["Drug: [INTERVENTION_1]", "Drug: [INTERVENTION_2]", "Drug: [INTERVENTION_3]"]
+protocolSection.armsInterventionsModule.armGroups[1].label	"Phase 2: Placebo + C + E"
+protocolSection.armsInterventionsModule.armGroups[1].type	"PLACEBO_COMPARATOR"
+protocolSection.armsInterventionsModule.armGroups[1].description	"Induction: Cycles 1-6 (21 day cycles) Placebo administered orally once daily in combination with [INTERVENTION_3] 100 mg/m2 administered by IV infusion on days 1, 2, 3 of each cycle and [INTERVENTION_2] AUC 5 administered by IV infusion on day 1 each cycle.\n\nMaintenance: Cycles 7+ (21 day cycles) Placebo administered orally once daily. Participants receiving benefit may continue until disease progression, unacceptable toxicity, or discontinuation."
+protocolSection.armsInterventionsModule.armGroups[1].interventionNames	["Drug: [INTERVENTION_2]", "Drug: [INTERVENTION_3]", "Drug: Placebo"]
+protocolSection.armsInterventionsModule.armGroups[2].label	"Phase 2: [INTERVENTION_1] + C+ E"
+protocolSection.armsInterventionsModule.armGroups[2].type	"EXPERIMENTAL"
+protocolSection.armsInterventionsModule.armGroups[2].description	"Induction: Cycles 1-6 (21 day cycles) [INTERVENTION_1] (dose to be determined in Phase 1b portion) administered orally once daily in combination with [INTERVENTION_3] 100 mg/m\\^2 administered by IV infusion on days 1, 2, 3 of each cycle and [INTERVENTION_2] AUC 5 administered by IV infusion on day 1 each cycle.\n\nMaintenance: Cycles 7+ (21 day cycles). [INTERVENTION_1] (dose to be determined in Phase 1 portion) administered orally once daily."
+protocolSection.armsInterventionsModule.armGroups[2].interventionNames	["Drug: [INTERVENTION_1]", "Drug: [INTERVENTION_2]", "Drug: [INTERVENTION_3]"]
+protocolSection.armsInterventionsModule.interventions[0].type	"DRUG"
+protocolSection.armsInterventionsModule.interventions[0].name	"[INTERVENTION_1]"
+protocolSection.armsInterventionsModule.interventions[1].type	"DRUG"
+protocolSection.armsInterventionsModule.interventions[1].name	"[INTERVENTION_2]"
+protocolSection.armsInterventionsModule.interventions[2].type	"DRUG"
+protocolSection.armsInterventionsModule.interventions[2].name	"[INTERVENTION_3]"
+protocolSection.armsInterventionsModule.interventions[3].type	"DRUG"
+protocolSection.armsInterventionsModule.interventions[3].name	"Placebo"

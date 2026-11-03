@@ -1,0 +1,36 @@
+#judge_outcomes	[]
+protocolSection.identificationModule.briefTitle	"[INTERVENTION_1], [INTERVENTION_2] and [INTERVENTION_4] in Adults With Recurrent Glioblastoma Multiforme (GBM)"
+protocolSection.statusModule.overallStatus	"TERMINATED"
+protocolSection.statusModule.whyStopped	"No Sponsor funding for continuation of trial"
+protocolSection.conditionsModule.conditions	["Glioblastoma Multiforme", "Anaplastic Glioma"]
+protocolSection.designModule.phases	["PHASE1", "PHASE2"]
+protocolSection.designModule.designInfo.allocation	"RANDOMIZED"
+protocolSection.designModule.designInfo.primaryPurpose	"TREATMENT"
+protocolSection.designModule.designInfo.maskingInfo.masking	"NONE"
+protocolSection.armsInterventionsModule.armGroups[0].label	"Ph I: Arm 1"
+protocolSection.armsInterventionsModule.armGroups[0].type	"EXPERIMENTAL"
+protocolSection.armsInterventionsModule.armGroups[0].description	"[INTERVENTION_1] plus [INTERVENTION_2]"
+protocolSection.armsInterventionsModule.armGroups[0].interventionNames	["Drug: [INTERVENTION_1]", "Drug: [INTERVENTION_2]"]
+protocolSection.armsInterventionsModule.armGroups[1].label	"Ph I: Arm 2"
+protocolSection.armsInterventionsModule.armGroups[1].type	"EXPERIMENTAL"
+protocolSection.armsInterventionsModule.armGroups[1].description	"[INTERVENTION_4] plus [INTERVENTION_2]"
+protocolSection.armsInterventionsModule.armGroups[1].interventionNames	["Drug: [INTERVENTION_2]", "Drug: [INTERVENTION_4]"]
+protocolSection.armsInterventionsModule.armGroups[2].label	"Ph I: Arm 3"
+protocolSection.armsInterventionsModule.armGroups[2].type	"EXPERIMENTAL"
+protocolSection.armsInterventionsModule.armGroups[2].description	"[INTERVENTION_1] plus [INTERVENTION_2] plus [INTERVENTION_4]"
+protocolSection.armsInterventionsModule.armGroups[2].interventionNames	["Drug: [INTERVENTION_1]", "Drug: [INTERVENTION_2]", "Drug: [INTERVENTION_4]"]
+protocolSection.armsInterventionsModule.armGroups[3].label	"Ph II: Arm 1"
+protocolSection.armsInterventionsModule.armGroups[3].type	"NO_INTERVENTION"
+protocolSection.armsInterventionsModule.armGroups[3].description	"Non-[INTERVENTION_3]"
+protocolSection.armsInterventionsModule.armGroups[4].label	"Ph II: Arm 2"
+protocolSection.armsInterventionsModule.armGroups[4].type	"OTHER"
+protocolSection.armsInterventionsModule.armGroups[4].description	"[INTERVENTION_3] Arm"
+protocolSection.armsInterventionsModule.armGroups[4].interventionNames	["Procedure: [INTERVENTION_3]"]
+protocolSection.armsInterventionsModule.interventions[0].type	"DRUG"
+protocolSection.armsInterventionsModule.interventions[0].name	"[INTERVENTION_1]"
+protocolSection.armsInterventionsModule.interventions[1].type	"DRUG"
+protocolSection.armsInterventionsModule.interventions[1].name	"[INTERVENTION_2]"
+protocolSection.armsInterventionsModule.interventions[2].type	"PROCEDURE"
+protocolSection.armsInterventionsModule.interventions[2].name	"[INTERVENTION_3]"
+protocolSection.armsInterventionsModule.interventions[3].type	"DRUG"
+protocolSection.armsInterventionsModule.interventions[3].name	"[INTERVENTION_4]"

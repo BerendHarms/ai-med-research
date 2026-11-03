@@ -1,0 +1,4676 @@
+{
+ "total": {
+  "A": 40,
+  "B": 212,
+  "neither": 12
+ },
+ "by_judgment": {
+  "J2": {
+   "A": 10,
+   "B": 73,
+   "neither": 5
+  },
+  "J3": {
+   "A": 4,
+   "B": 30
+  },
+  "J7": {
+   "A": 8,
+   "B": 17
+  },
+  "J1.category": {
+   "B": 16,
+   "A": 5,
+   "neither": 1
+  },
+  "J5": {
+   "B": 23,
+   "A": 3
+  },
+  "J1.subtype": {
+   "A": 2,
+   "B": 16
+  },
+  "J4": {
+   "neither": 6,
+   "B": 26,
+   "A": 8
+  },
+  "J6": {
+   "B": 11
+  }
+ },
+ "items": [
+  {
+   "file": "NCT00044083",
+   "field": "J2@1",
+   "A": [
+    null,
+    [],
+    []
+   ],
+   "B": [
+    "OG001",
+    [],
+    []
+   ],
+   "ADJ": [
+    null,
+    [],
+    []
+   ],
+   "side": "A"
+  },
+  {
+   "file": "NCT00044083",
+   "field": "J2@2",
+   "A": [
+    "OG000",
+    [
+     "OG001",
+     "OG003"
+    ],
+    [
+     "OG002"
+    ]
+   ],
+   "B": [
+    "OG002",
+    [
+     "OG003"
+    ],
+    []
+   ],
+   "ADJ": [
+    "OG002",
+    [
+     "OG003"
+    ],
+    []
+   ],
+   "side": "B"
+  },
+  {
+   "file": "NCT00044083",
+   "field": "J3@1",
+   "A": "NO_CONTROL",
+   "B": "SUPERIORITY",
+   "ADJ": "NO_CONTROL",
+   "side": "A"
+  },
+  {
+   "file": "NCT00044083",
+   "field": "J7@1",
+   "A": "OTHER",
+   "B": "EFFICACY",
+   "ADJ": "OTHER",
+   "side": "A"
+  },
+  {
+   "file": "NCT00044083",
+   "field": "J7@2",
+   "A": "PHARMACOKINETIC",
+   "B": "EFFICACY",
+   "ADJ": "EFFICACY",
+   "side": "B"
+  },
+  {
+   "file": "NCT00109577",
+   "field": "J1.category",
+   "A": "ENROLLMENT",
+   "B": "DATA_LINKED",
+   "ADJ": "DATA_LINKED",
+   "side": "B"
+  },
+  {
+   "file": "NCT00282971",
+   "field": "J5@0",
+   "A": 2,
+   "B": 3,
+   "ADJ": 3,
+   "side": "B"
+  },
+  {
+   "file": "NCT00382863",
+   "field": "J1.category",
+   "A": "OTHER",
+   "B": "BUSINESS_FUNDING",
+   "ADJ": "OTHER",
+   "side": "A"
+  },
+  {
+   "file": "NCT00382863",
+   "field": "J1.subtype",
+   "A": null,
+   "B": "FUNDING",
+   "ADJ": null,
+   "side": "A"
+  },
+  {
+   "file": "NCT00415857",
+   "field": "J2@0",
+   "A": [
+    "OG000",
+    [
+     "OG001"
+    ],
+    []
+   ],
+   "B": [
+    null,
+    [
+     "OG000",
+     "OG001"
+    ],
+    []
+   ],
+   "ADJ": [
+    null,
+    [
+     "OG000",
+     "OG001"
+    ],
+    []
+   ],
+   "side": "B"
+  },
+  {
+   "file": "NCT00415857",
+   "field": "J3@0",
+   "A": "SUPERIORITY",
+   "B": "NO_CONTROL",
+   "ADJ": "NO_CONTROL",
+   "side": "B"
+  },
+  {
+   "file": "NCT00423683",
+   "field": "J2@0",
+   "A": [
+    "OG001",
+    [
+     "OG000"
+    ],
+    []
+   ],
+   "B": [
+    "OG000",
+    [
+     "OG001"
+    ],
+    []
+   ],
+   "ADJ": [
+    "OG000",
+    [
+     "OG001"
+    ],
+    []
+   ],
+   "side": "B"
+  },
+  {
+   "file": "NCT00454246",
+   "field": "J2@0",
+   "A": [
+    "OG001",
+    [
+     "OG000"
+    ],
+    []
+   ],
+   "B": [
+    "OG001",
+    [
+     "OG000"
+    ],
+    [
+     "OG002"
+    ]
+   ],
+   "ADJ": [
+    "OG001",
+    [
+     "OG000"
+    ],
+    [
+     "OG002"
+    ]
+   ],
+   "side": "B"
+  },
+  {
+   "file": "NCT00506675",
+   "field": "J4@0",
+   "A": [
+    "LOWER",
+    9
+   ],
+   "B": [
+    "HIGHER",
+    9
+   ],
+   "ADJ": [
+    "LOWER",
+    null
+   ],
+   "side": "neither"
+  },
+  {
+   "file": "NCT00514917",
+   "field": "J1.subtype",
+   "A": "EXPLICIT_BUSINESS",
+   "B": "UNSPECIFIED_SPONSOR_DECISION",
+   "ADJ": "UNSPECIFIED_SPONSOR_DECISION",
+   "side": "B"
+  },
+  {
+   "file": "NCT00514917",
+   "field": "J2@0",
+   "A": [
+    "OG000",
+    [
+     "OG001",
+     "OG002",
+     "OG003"
+    ],
+    []
+   ],
+   "B": [
+    "OG001",
+    [
+     "OG000"
+    ],
+    []
+   ],
+   "ADJ": [
+    "OG001",
+    [
+     "OG000"
+    ],
+    []
+   ],
+   "side": "B"
+  },
+  {
+   "file": "NCT00514917",
+   "field": "J4@0",
+   "A": [
+    "LOWER",
+    null
+   ],
+   "B": [
+    "HIGHER",
+    null
+   ],
+   "ADJ": [
+    "HIGHER",
+    null
+   ],
+   "side": "B"
+  },
+  {
+   "file": "NCT00514917",
+   "field": "J6@0",
+   "A": [],
+   "B": [
+    [
+     0,
+     false
+    ]
+   ],
+   "ADJ": [
+    [
+     0,
+     false
+    ]
+   ],
+   "side": "B"
+  },
+  {
+   "file": "NCT00518284",
+   "field": "J1.subtype",
+   "A": "UNSPECIFIED_SPONSOR_DECISION",
+   "B": "EXPLICIT_BUSINESS",
+   "ADJ": "EXPLICIT_BUSINESS",
+   "side": "B"
+  },
+  {
+   "file": "NCT00518284",
+   "field": "J2@0",
+   "A": [
+    "OG001",
+    [
+     "OG000"
+    ],
+    []
+   ],
+   "B": [
+    "OG000",
+    [
+     "OG001",
+     "OG002",
+     "OG003"
+    ],
+    []
+   ],
+   "ADJ": [
+    "OG000",
+    [
+     "OG001",
+     "OG002",
+     "OG003"
+    ],
+    []
+   ],
+   "side": "B"
+  },
+  {
+   "file": "NCT00518284",
+   "field": "J4@0",
+   "A": [
+    "HIGHER",
+    null
+   ],
+   "B": [
+    "LOWER",
+    null
+   ],
+   "ADJ": [
+    "LOWER",
+    null
+   ],
+   "side": "B"
+  },
+  {
+   "file": "NCT00518284",
+   "field": "J6@0",
+   "A": [
+    [
+     0,
+     false
+    ]
+   ],
+   "B": [],
+   "ADJ": [],
+   "side": "B"
+  },
+  {
+   "file": "NCT00624520",
+   "field": "J1.category",
+   "A": "DATA_LINKED",
+   "B": "ENROLLMENT",
+   "ADJ": "DATA_LINKED",
+   "side": "A"
+  },
+  {
+   "file": "NCT00633477",
+   "field": "J4@1",
+   "A": [
+    "HIGHER",
+    0
+   ],
+   "B": [
+    "LOWER",
+    0
+   ],
+   "ADJ": [
+    "LOWER",
+    null
+   ],
+   "side": "neither"
+  },
+  {
+   "file": "NCT00642694",
+   "field": "J1.category",
+   "A": "UNCLEAR",
+   "B": "BUSINESS_FUNDING",
+   "ADJ": "BUSINESS_FUNDING",
+   "side": "B"
+  },
+  {
+   "file": "NCT00642694",
+   "field": "J1.subtype",
+   "A": null,
+   "B": "UNSPECIFIED_SPONSOR_DECISION",
+   "ADJ": "UNSPECIFIED_SPONSOR_DECISION",
+   "side": "B"
+  },
+  {
+   "file": "NCT00682929",
+   "field": "J2@0",
+   "A": [
+    "OG002",
+    [
+     "OG000",
+     "OG001"
+    ],
+    []
+   ],
+   "B": [
+    "OG002",
+    [
+     "OG000"
+    ],
+    []
+   ],
+   "ADJ": [
+    "OG002",
+    [
+     "OG000"
+    ],
+    []
+   ],
+   "side": "B"
+  },
+  {
+   "file": "NCT00682929",
+   "field": "J2@7",
+   "A": [
+    "OG002",
+    [
+     "OG000",
+     "OG001"
+    ],
+    []
+   ],
+   "B": [
+    "OG002",
+    [
+     "OG000"
+    ],
+    []
+   ],
+   "ADJ": [
+    "OG002",
+    [
+     "OG000"
+    ],
+    []
+   ],
+   "side": "B"
+  },
+  {
+   "file": "NCT00682929",
+   "field": "J2@8",
+   "A": [
+    "OG002",
+    [
+     "OG000",
+     "OG001"
+    ],
+    []
+   ],
+   "B": [
+    "OG002",
+    [
+     "OG000"
+    ],
+    []
+   ],
+   "ADJ": [
+    "OG002",
+    [
+     "OG000"
+    ],
+    []
+   ],
+   "side": "B"
+  },
+  {
+   "file": "NCT00760929",
+   "field": "J4@0",
+   "A": [
+    "HIGHER",
+    0
+   ],
+   "B": [
+    "HIGHER",
+    null
+   ],
+   "ADJ": [
+    "HIGHER",
+    null
+   ],
+   "side": "B"
+  },
+  {
+   "file": "NCT00806351",
+   "field": "J4@0",
+   "A": [
+    "HIGHER",
+    0
+   ],
+   "B": [
+    "HIGHER",
+    null
+   ],
+   "ADJ": [
+    "HIGHER",
+    null
+   ],
+   "side": "B"
+  },
+  {
+   "file": "NCT01111292",
+   "field": "J4@0",
+   "A": [
+    null,
+    null
+   ],
+   "B": [
+    "LOWER",
+    null
+   ],
+   "ADJ": [
+    "LOWER",
+    null
+   ],
+   "side": "B"
+  },
+  {
+   "file": "NCT01111292",
+   "field": "J5@0",
+   "A": null,
+   "B": 1,
+   "ADJ": 1,
+   "side": "B"
+  },
+  {
+   "file": "NCT01111292",
+   "field": "J7@0",
+   "A": "PHARMACOKINETIC",
+   "B": "EFFICACY",
+   "ADJ": "EFFICACY",
+   "side": "B"
+  },
+  {
+   "file": "NCT01111539",
+   "field": "J2@0",
+   "A": [
+    "OG001",
+    [
+     "OG000",
+     "OG002"
+    ],
+    []
+   ],
+   "B": [
+    "OG001",
+    [
+     "OG000"
+    ],
+    []
+   ],
+   "ADJ": [
+    "OG001",
+    [
+     "OG000"
+    ],
+    []
+   ],
+   "side": "B"
+  },
+  {
+   "file": "NCT01111552",
+   "field": "J2@0",
+   "A": [
+    "OG000",
+    [
+     "OG001",
+     "OG002"
+    ],
+    []
+   ],
+   "B": [
+    "OG000",
+    [
+     "OG002"
+    ],
+    []
+   ],
+   "ADJ": [
+    "OG000",
+    [
+     "OG002"
+    ],
+    []
+   ],
+   "side": "B"
+  },
+  {
+   "file": "NCT01111565",
+   "field": "J2@0",
+   "A": [
+    "OG001",
+    [
+     "OG000",
+     "OG002"
+    ],
+    []
+   ],
+   "B": [
+    "OG001",
+    [
+     "OG000"
+    ],
+    []
+   ],
+   "ADJ": [
+    "OG001",
+    [
+     "OG000"
+    ],
+    []
+   ],
+   "side": "B"
+  },
+  {
+   "file": "NCT01206166",
+   "field": "J7@0",
+   "A": "EFFICACY",
+   "B": "FEASIBILITY",
+   "ADJ": "FEASIBILITY",
+   "side": "B"
+  },
+  {
+   "file": "NCT01206166",
+   "field": "J7@11",
+   "A": "EFFICACY",
+   "B": "FEASIBILITY",
+   "ADJ": "FEASIBILITY",
+   "side": "B"
+  },
+  {
+   "file": "NCT01215136",
+   "field": "J2@0",
+   "A": [
+    "OG000",
+    [
+     "OG001"
+    ],
+    []
+   ],
+   "B": [
+    null,
+    [
+     "OG000",
+     "OG001"
+    ],
+    []
+   ],
+   "ADJ": [
+    null,
+    [
+     "OG000",
+     "OG001"
+    ],
+    []
+   ],
+   "side": "B"
+  },
+  {
+   "file": "NCT01215136",
+   "field": "J3@0",
+   "A": "SUPERIORITY",
+   "B": "NO_CONTROL",
+   "ADJ": "NO_CONTROL",
+   "side": "B"
+  },
+  {
+   "file": "NCT01248130",
+   "field": "J1.category",
+   "A": "OTHER",
+   "B": "ENROLLMENT",
+   "ADJ": "ENROLLMENT",
+   "side": "B"
+  },
+  {
+   "file": "NCT01255163",
+   "field": "J1.subtype",
+   "A": "UNSPECIFIED_SPONSOR_DECISION",
+   "B": "FUNDING",
+   "ADJ": "FUNDING",
+   "side": "B"
+  },
+  {
+   "file": "NCT01271907",
+   "field": "J1.subtype",
+   "A": "EXPLICIT_BUSINESS",
+   "B": "UNSPECIFIED_SPONSOR_DECISION",
+   "ADJ": "UNSPECIFIED_SPONSOR_DECISION",
+   "side": "B"
+  },
+  {
+   "file": "NCT01477853",
+   "field": "J2@0",
+   "A": [
+    "OG001",
+    [
+     "OG000",
+     "OG002"
+    ],
+    []
+   ],
+   "B": [
+    "OG001",
+    [
+     "OG002"
+    ],
+    []
+   ],
+   "ADJ": [
+    "OG001",
+    [
+     "OG000",
+     "OG002"
+    ],
+    []
+   ],
+   "side": "A"
+  },
+  {
+   "file": "NCT01477853",
+   "field": "J2@1",
+   "A": [
+    "OG001",
+    [
+     "OG000",
+     "OG002"
+    ],
+    []
+   ],
+   "B": [
+    "OG000",
+    [
+     "OG002"
+    ],
+    []
+   ],
+   "ADJ": [
+    "OG001",
+    [
+     "OG000",
+     "OG002"
+    ],
+    []
+   ],
+   "side": "A"
+  },
+  {
+   "file": "NCT01497197",
+   "field": "J2@0",
+   "A": [
+    "OG001",
+    [
+     "OG000"
+    ],
+    []
+   ],
+   "B": [
+    null,
+    [
+     "OG000",
+     "OG001"
+    ],
+    []
+   ],
+   "ADJ": [
+    null,
+    [
+     "OG000",
+     "OG001"
+    ],
+    []
+   ],
+   "side": "B"
+  },
+  {
+   "file": "NCT01497197",
+   "field": "J3@0",
+   "A": "SUPERIORITY",
+   "B": "NO_CONTROL",
+   "ADJ": "NO_CONTROL",
+   "side": "B"
+  },
+  {
+   "file": "NCT01505933",
+   "field": "J7@0",
+   "A": "EFFICACY",
+   "B": "SAFETY",
+   "ADJ": "SAFETY",
+   "side": "B"
+  },
+  {
+   "file": "NCT01598896",
+   "field": "J1.category",
+   "A": "ENROLLMENT",
+   "B": "MIXED",
+   "ADJ": "ENROLLMENT",
+   "side": "A"
+  },
+  {
+   "file": "NCT01602315",
+   "field": "J4@3",
+   "A": [
+    "HIGHER",
+    null
+   ],
+   "B": [
+    "HIGHER",
+    2
+   ],
+   "ADJ": [
+    "LOWER",
+    null
+   ],
+   "side": "neither"
+  },
+  {
+   "file": "NCT01676311",
+   "field": "J1.category",
+   "A": "BUSINESS_FUNDING",
+   "B": "ENROLLMENT",
+   "ADJ": "ENROLLMENT",
+   "side": "B"
+  },
+  {
+   "file": "NCT01676311",
+   "field": "J1.subtype",
+   "A": "EXPLICIT_BUSINESS",
+   "B": null,
+   "ADJ": null,
+   "side": "B"
+  },
+  {
+   "file": "NCT01676311",
+   "field": "J2@1",
+   "A": [
+    "OG001",
+    [
+     "OG000"
+    ],
+    []
+   ],
+   "B": "<missing>",
+   "ADJ": "<missing>",
+   "side": "B"
+  },
+  {
+   "file": "NCT01676311",
+   "field": "J3@1",
+   "A": "SUPERIORITY",
+   "B": "<missing>",
+   "ADJ": "<missing>",
+   "side": "B"
+  },
+  {
+   "file": "NCT01676311",
+   "field": "J4@0",
+   "A": [
+    "LOWER",
+    null
+   ],
+   "B": [
+    "HIGHER",
+    null
+   ],
+   "ADJ": [
+    "HIGHER",
+    null
+   ],
+   "side": "B"
+  },
+  {
+   "file": "NCT01676311",
+   "field": "J4@1",
+   "A": [
+    "LOWER",
+    null
+   ],
+   "B": "<missing>",
+   "ADJ": "<missing>",
+   "side": "B"
+  },
+  {
+   "file": "NCT01676311",
+   "field": "J5@0",
+   "A": null,
+   "B": 4,
+   "ADJ": 4,
+   "side": "B"
+  },
+  {
+   "file": "NCT01676311",
+   "field": "J5@1",
+   "A": null,
+   "B": "<missing>",
+   "ADJ": "<missing>",
+   "side": "B"
+  },
+  {
+   "file": "NCT01676311",
+   "field": "J6@0",
+   "A": [
+    [
+     0,
+     false
+    ]
+   ],
+   "B": [
+    [
+     0,
+     false
+    ],
+    [
+     1,
+     false
+    ],
+    [
+     2,
+     false
+    ]
+   ],
+   "ADJ": [
+    [
+     0,
+     false
+    ],
+    [
+     1,
+     false
+    ],
+    [
+     2,
+     false
+    ]
+   ],
+   "side": "B"
+  },
+  {
+   "file": "NCT01676311",
+   "field": "J6@1",
+   "A": [
+    [
+     0,
+     false
+    ],
+    [
+     1,
+     false
+    ]
+   ],
+   "B": "<missing>",
+   "ADJ": "<missing>",
+   "side": "B"
+  },
+  {
+   "file": "NCT01676311",
+   "field": "J7@1",
+   "A": "SAFETY",
+   "B": "<missing>",
+   "ADJ": "<missing>",
+   "side": "B"
+  },
+  {
+   "file": "NCT01678820",
+   "field": "J1.category",
+   "A": "ENROLLMENT",
+   "B": "BUSINESS_FUNDING",
+   "ADJ": "BUSINESS_FUNDING",
+   "side": "B"
+  },
+  {
+   "file": "NCT01678820",
+   "field": "J1.subtype",
+   "A": null,
+   "B": "EXPLICIT_BUSINESS",
+   "ADJ": "EXPLICIT_BUSINESS",
+   "side": "B"
+  },
+  {
+   "file": "NCT01678820",
+   "field": "J2@1",
+   "A": "<missing>",
+   "B": [
+    "OG001",
+    [
+     "OG000"
+    ],
+    []
+   ],
+   "ADJ": [
+    "OG001",
+    [
+     "OG000"
+    ],
+    []
+   ],
+   "side": "B"
+  },
+  {
+   "file": "NCT01678820",
+   "field": "J3@1",
+   "A": "<missing>",
+   "B": "SUPERIORITY",
+   "ADJ": "SUPERIORITY",
+   "side": "B"
+  },
+  {
+   "file": "NCT01678820",
+   "field": "J4@0",
+   "A": [
+    "HIGHER",
+    null
+   ],
+   "B": [
+    "LOWER",
+    null
+   ],
+   "ADJ": [
+    "LOWER",
+    null
+   ],
+   "side": "B"
+  },
+  {
+   "file": "NCT01678820",
+   "field": "J4@1",
+   "A": "<missing>",
+   "B": [
+    "LOWER",
+    null
+   ],
+   "ADJ": [
+    "LOWER",
+    null
+   ],
+   "side": "B"
+  },
+  {
+   "file": "NCT01678820",
+   "field": "J5@0",
+   "A": 14,
+   "B": null,
+   "ADJ": null,
+   "side": "B"
+  },
+  {
+   "file": "NCT01678820",
+   "field": "J5@1",
+   "A": "<missing>",
+   "B": null,
+   "ADJ": null,
+   "side": "B"
+  },
+  {
+   "file": "NCT01678820",
+   "field": "J6@0",
+   "A": [
+    [
+     0,
+     false
+    ],
+    [
+     1,
+     false
+    ],
+    [
+     2,
+     false
+    ]
+   ],
+   "B": [
+    [
+     0,
+     false
+    ]
+   ],
+   "ADJ": [
+    [
+     0,
+     false
+    ]
+   ],
+   "side": "B"
+  },
+  {
+   "file": "NCT01678820",
+   "field": "J6@1",
+   "A": "<missing>",
+   "B": [
+    [
+     0,
+     false
+    ],
+    [
+     1,
+     false
+    ]
+   ],
+   "ADJ": [
+    [
+     0,
+     false
+    ],
+    [
+     1,
+     false
+    ]
+   ],
+   "side": "B"
+  },
+  {
+   "file": "NCT01678820",
+   "field": "J7@1",
+   "A": "<missing>",
+   "B": "SAFETY",
+   "ADJ": "SAFETY",
+   "side": "B"
+  },
+  {
+   "file": "NCT01703208",
+   "field": "J7@2",
+   "A": "EFFICACY",
+   "B": "SAFETY",
+   "ADJ": "SAFETY",
+   "side": "B"
+  },
+  {
+   "file": "NCT01751802",
+   "field": "J2@0",
+   "A": [
+    "OG002",
+    [
+     "OG000",
+     "OG001"
+    ],
+    [
+     "OG003"
+    ]
+   ],
+   "B": [
+    null,
+    [
+     "OG000",
+     "OG001",
+     "OG002",
+     "OG003"
+    ],
+    []
+   ],
+   "ADJ": [
+    null,
+    [
+     "OG000",
+     "OG001",
+     "OG002",
+     "OG003"
+    ],
+    []
+   ],
+   "side": "B"
+  },
+  {
+   "file": "NCT01751802",
+   "field": "J3@0",
+   "A": "SUPERIORITY",
+   "B": "NO_CONTROL",
+   "ADJ": "NO_CONTROL",
+   "side": "B"
+  },
+  {
+   "file": "NCT01755702",
+   "field": "J2@0",
+   "A": [
+    "OG003",
+    [
+     "OG000",
+     "OG001",
+     "OG002"
+    ],
+    []
+   ],
+   "B": [
+    "OG003",
+    [
+     "OG000"
+    ],
+    []
+   ],
+   "ADJ": [
+    "OG003",
+    [
+     "OG000"
+    ],
+    []
+   ],
+   "side": "B"
+  },
+  {
+   "file": "NCT01789047",
+   "field": "J1.subtype",
+   "A": "UNSPECIFIED_SPONSOR_DECISION",
+   "B": "FUNDING",
+   "ADJ": "FUNDING",
+   "side": "B"
+  },
+  {
+   "file": "NCT01833455",
+   "field": "J2@0",
+   "A": [
+    "OG002",
+    [
+     "OG000",
+     "OG003"
+    ],
+    [
+     "OG001"
+    ]
+   ],
+   "B": [
+    "OG001",
+    [
+     "OG000",
+     "OG003"
+    ],
+    [
+     "OG002"
+    ]
+   ],
+   "ADJ": [
+    "OG002",
+    [
+     "OG000",
+     "OG003"
+    ],
+    [
+     "OG001"
+    ]
+   ],
+   "side": "A"
+  },
+  {
+   "file": "NCT01891890",
+   "field": "J2@0",
+   "A": [
+    "OG000",
+    [
+     "OG001",
+     "OG002"
+    ],
+    []
+   ],
+   "B": [
+    null,
+    [
+     "OG000",
+     "OG001",
+     "OG002"
+    ],
+    []
+   ],
+   "ADJ": [
+    null,
+    [
+     "OG000",
+     "OG001",
+     "OG002"
+    ],
+    []
+   ],
+   "side": "B"
+  },
+  {
+   "file": "NCT01891890",
+   "field": "J3@0",
+   "A": "SUPERIORITY",
+   "B": "NO_CONTROL",
+   "ADJ": "NO_CONTROL",
+   "side": "B"
+  },
+  {
+   "file": "NCT01917006",
+   "field": "J5@0",
+   "A": null,
+   "B": 1,
+   "ADJ": 1,
+   "side": "B"
+  },
+  {
+   "file": "NCT01921751",
+   "field": "J1.category",
+   "A": "OTHER",
+   "B": "ENROLLMENT",
+   "ADJ": "OTHER",
+   "side": "A"
+  },
+  {
+   "file": "NCT01925612",
+   "field": "J1.category",
+   "A": "ENROLLMENT",
+   "B": "BUSINESS_FUNDING",
+   "ADJ": "BUSINESS_FUNDING",
+   "side": "B"
+  },
+  {
+   "file": "NCT01925612",
+   "field": "J1.subtype",
+   "A": null,
+   "B": "EXPLICIT_BUSINESS",
+   "ADJ": "EXPLICIT_BUSINESS",
+   "side": "B"
+  },
+  {
+   "file": "NCT01925612",
+   "field": "J2@0",
+   "A": [
+    "OG000",
+    [
+     "OG001"
+    ],
+    []
+   ],
+   "B": [
+    "OG004",
+    [
+     "OG000",
+     "OG001",
+     "OG002",
+     "OG003"
+    ],
+    []
+   ],
+   "ADJ": [
+    "OG004",
+    [
+     "OG000",
+     "OG001",
+     "OG002",
+     "OG003"
+    ],
+    []
+   ],
+   "side": "B"
+  },
+  {
+   "file": "NCT01925612",
+   "field": "J2@1",
+   "A": "<missing>",
+   "B": [
+    "OG004",
+    [
+     "OG000",
+     "OG001",
+     "OG002",
+     "OG003"
+    ],
+    []
+   ],
+   "ADJ": [
+    "OG004",
+    [
+     "OG000",
+     "OG001",
+     "OG002",
+     "OG003"
+    ],
+    []
+   ],
+   "side": "B"
+  },
+  {
+   "file": "NCT01925612",
+   "field": "J2@2",
+   "A": "<missing>",
+   "B": [
+    "OG004",
+    [
+     "OG000",
+     "OG001",
+     "OG002",
+     "OG003"
+    ],
+    []
+   ],
+   "ADJ": [
+    "OG004",
+    [
+     "OG000",
+     "OG001",
+     "OG002",
+     "OG003"
+    ],
+    []
+   ],
+   "side": "B"
+  },
+  {
+   "file": "NCT01925612",
+   "field": "J3@1",
+   "A": "<missing>",
+   "B": "SUPERIORITY",
+   "ADJ": "SUPERIORITY",
+   "side": "B"
+  },
+  {
+   "file": "NCT01925612",
+   "field": "J3@2",
+   "A": "<missing>",
+   "B": "SUPERIORITY",
+   "ADJ": "SUPERIORITY",
+   "side": "B"
+  },
+  {
+   "file": "NCT01925612",
+   "field": "J4@1",
+   "A": "<missing>",
+   "B": [
+    "LOWER",
+    null
+   ],
+   "ADJ": [
+    "LOWER",
+    null
+   ],
+   "side": "B"
+  },
+  {
+   "file": "NCT01925612",
+   "field": "J4@2",
+   "A": "<missing>",
+   "B": [
+    "LOWER",
+    null
+   ],
+   "ADJ": [
+    "LOWER",
+    null
+   ],
+   "side": "B"
+  },
+  {
+   "file": "NCT01925612",
+   "field": "J5@1",
+   "A": "<missing>",
+   "B": null,
+   "ADJ": null,
+   "side": "B"
+  },
+  {
+   "file": "NCT01925612",
+   "field": "J5@2",
+   "A": "<missing>",
+   "B": null,
+   "ADJ": null,
+   "side": "B"
+  },
+  {
+   "file": "NCT01925612",
+   "field": "J6@1",
+   "A": "<missing>",
+   "B": [],
+   "ADJ": [],
+   "side": "B"
+  },
+  {
+   "file": "NCT01925612",
+   "field": "J6@2",
+   "A": "<missing>",
+   "B": [],
+   "ADJ": [],
+   "side": "B"
+  },
+  {
+   "file": "NCT01925612",
+   "field": "J7@1",
+   "A": "<missing>",
+   "B": "SAFETY",
+   "ADJ": "SAFETY",
+   "side": "B"
+  },
+  {
+   "file": "NCT01925612",
+   "field": "J7@2",
+   "A": "<missing>",
+   "B": "SAFETY",
+   "ADJ": "SAFETY",
+   "side": "B"
+  },
+  {
+   "file": "NCT01925950",
+   "field": "J1.category",
+   "A": "BUSINESS_FUNDING",
+   "B": "ENROLLMENT",
+   "ADJ": "ENROLLMENT",
+   "side": "B"
+  },
+  {
+   "file": "NCT01925950",
+   "field": "J1.subtype",
+   "A": "EXPLICIT_BUSINESS",
+   "B": null,
+   "ADJ": null,
+   "side": "B"
+  },
+  {
+   "file": "NCT01925950",
+   "field": "J2@0",
+   "A": [
+    "OG004",
+    [
+     "OG000",
+     "OG001",
+     "OG002",
+     "OG003"
+    ],
+    []
+   ],
+   "B": [
+    "OG000",
+    [
+     "OG001"
+    ],
+    []
+   ],
+   "ADJ": [
+    "OG000",
+    [
+     "OG001"
+    ],
+    []
+   ],
+   "side": "B"
+  },
+  {
+   "file": "NCT01925950",
+   "field": "J2@1",
+   "A": [
+    "OG004",
+    [
+     "OG000",
+     "OG001",
+     "OG002",
+     "OG003"
+    ],
+    []
+   ],
+   "B": "<missing>",
+   "ADJ": "<missing>",
+   "side": "B"
+  },
+  {
+   "file": "NCT01925950",
+   "field": "J2@2",
+   "A": [
+    "OG004",
+    [
+     "OG000",
+     "OG001",
+     "OG002",
+     "OG003"
+    ],
+    []
+   ],
+   "B": "<missing>",
+   "ADJ": "<missing>",
+   "side": "B"
+  },
+  {
+   "file": "NCT01925950",
+   "field": "J3@1",
+   "A": "SUPERIORITY",
+   "B": "<missing>",
+   "ADJ": "<missing>",
+   "side": "B"
+  },
+  {
+   "file": "NCT01925950",
+   "field": "J3@2",
+   "A": "SUPERIORITY",
+   "B": "<missing>",
+   "ADJ": "<missing>",
+   "side": "B"
+  },
+  {
+   "file": "NCT01925950",
+   "field": "J4@1",
+   "A": [
+    "LOWER",
+    null
+   ],
+   "B": "<missing>",
+   "ADJ": "<missing>",
+   "side": "B"
+  },
+  {
+   "file": "NCT01925950",
+   "field": "J4@2",
+   "A": [
+    "LOWER",
+    null
+   ],
+   "B": "<missing>",
+   "ADJ": "<missing>",
+   "side": "B"
+  },
+  {
+   "file": "NCT01925950",
+   "field": "J5@1",
+   "A": null,
+   "B": "<missing>",
+   "ADJ": "<missing>",
+   "side": "B"
+  },
+  {
+   "file": "NCT01925950",
+   "field": "J5@2",
+   "A": null,
+   "B": "<missing>",
+   "ADJ": "<missing>",
+   "side": "B"
+  },
+  {
+   "file": "NCT01925950",
+   "field": "J6@1",
+   "A": [],
+   "B": "<missing>",
+   "ADJ": "<missing>",
+   "side": "B"
+  },
+  {
+   "file": "NCT01925950",
+   "field": "J6@2",
+   "A": [],
+   "B": "<missing>",
+   "ADJ": "<missing>",
+   "side": "B"
+  },
+  {
+   "file": "NCT01925950",
+   "field": "J7@1",
+   "A": "SAFETY",
+   "B": "<missing>",
+   "ADJ": "<missing>",
+   "side": "B"
+  },
+  {
+   "file": "NCT01925950",
+   "field": "J7@2",
+   "A": "SAFETY",
+   "B": "<missing>",
+   "ADJ": "<missing>",
+   "side": "B"
+  },
+  {
+   "file": "NCT01928485",
+   "field": "J4@2",
+   "A": [
+    "LOWER",
+    null
+   ],
+   "B": [
+    null,
+    null
+   ],
+   "ADJ": [
+    null,
+    null
+   ],
+   "side": "B"
+  },
+  {
+   "file": "NCT01928485",
+   "field": "J7@2",
+   "A": "EFFICACY",
+   "B": "PHARMACOKINETIC",
+   "ADJ": "PHARMACOKINETIC",
+   "side": "B"
+  },
+  {
+   "file": "NCT01987960",
+   "field": "J1.category",
+   "A": "OTHER",
+   "B": "ENROLLMENT",
+   "ADJ": "ENROLLMENT",
+   "side": "B"
+  },
+  {
+   "file": "NCT02010203",
+   "field": "J2@1",
+   "A": [
+    "OG002",
+    [
+     "OG000",
+     "OG001",
+     "OG003"
+    ],
+    []
+   ],
+   "B": [
+    "OG002",
+    [
+     "OG000",
+     "OG001"
+    ],
+    []
+   ],
+   "ADJ": [
+    "OG002",
+    [
+     "OG000",
+     "OG001"
+    ],
+    []
+   ],
+   "side": "B"
+  },
+  {
+   "file": "NCT02065336",
+   "field": "J2@0",
+   "A": [
+    "OG007",
+    [
+     "OG000",
+     "OG001",
+     "OG002",
+     "OG003",
+     "OG004",
+     "OG005",
+     "OG006"
+    ],
+    []
+   ],
+   "B": [
+    "OG007",
+    [
+     "OG000",
+     "OG001",
+     "OG002",
+     "OG003",
+     "OG004"
+    ],
+    []
+   ],
+   "ADJ": [
+    "OG007",
+    [
+     "OG000",
+     "OG001",
+     "OG002",
+     "OG003",
+     "OG004"
+    ],
+    []
+   ],
+   "side": "B"
+  },
+  {
+   "file": "NCT02155309",
+   "field": "J2@0",
+   "A": [
+    null,
+    [
+     "OG000",
+     "OG001"
+    ],
+    []
+   ],
+   "B": [
+    null,
+    [
+     "OG001"
+    ],
+    []
+   ],
+   "ADJ": [
+    null,
+    [
+     "OG001"
+    ],
+    []
+   ],
+   "side": "B"
+  },
+  {
+   "file": "NCT02168816",
+   "field": "J4@0",
+   "A": [
+    "HIGHER",
+    0
+   ],
+   "B": [
+    "LOWER",
+    0
+   ],
+   "ADJ": [
+    "LOWER",
+    0
+   ],
+   "side": "B"
+  },
+  {
+   "file": "NCT02201524",
+   "field": "J5@0",
+   "A": null,
+   "B": 1,
+   "ADJ": 1,
+   "side": "B"
+  },
+  {
+   "file": "NCT02246920",
+   "field": "J2@0",
+   "A": [
+    "OG001",
+    [
+     "OG000"
+    ],
+    []
+   ],
+   "B": [
+    "OG002",
+    [
+     "OG000"
+    ],
+    []
+   ],
+   "ADJ": [
+    "OG002",
+    [
+     "OG000"
+    ],
+    []
+   ],
+   "side": "B"
+  },
+  {
+   "file": "NCT02285855",
+   "field": "J4@0",
+   "A": [
+    "HIGHER",
+    null
+   ],
+   "B": [
+    "HIGHER",
+    1
+   ],
+   "ADJ": [
+    "HIGHER",
+    null
+   ],
+   "side": "A"
+  },
+  {
+   "file": "NCT02285855",
+   "field": "J5@0",
+   "A": null,
+   "B": 1,
+   "ADJ": null,
+   "side": "A"
+  },
+  {
+   "file": "NCT02316548",
+   "field": "J4@0",
+   "A": [
+    "HIGHER",
+    null
+   ],
+   "B": [
+    "LOWER",
+    null
+   ],
+   "ADJ": [
+    "LOWER",
+    null
+   ],
+   "side": "B"
+  },
+  {
+   "file": "NCT02349633",
+   "field": "J2@0",
+   "A": [
+    null,
+    [
+     "OG000",
+     "OG001",
+     "OG002",
+     "OG003",
+     "OG004",
+     "OG005",
+     "OG006",
+     "OG007",
+     "OG008"
+    ],
+    []
+   ],
+   "B": [
+    null,
+    [
+     "OG000",
+     "OG001",
+     "OG002",
+     "OG003",
+     "OG004",
+     "OG005",
+     "OG006",
+     "OG007",
+     "OG008",
+     "OG009"
+    ],
+    []
+   ],
+   "ADJ": [
+    null,
+    [
+     "OG000",
+     "OG001",
+     "OG002",
+     "OG003",
+     "OG004",
+     "OG005",
+     "OG006",
+     "OG007",
+     "OG008",
+     "OG009"
+    ],
+    []
+   ],
+   "side": "B"
+  },
+  {
+   "file": "NCT02356900",
+   "field": "J7@0",
+   "A": "OTHER",
+   "B": "EFFICACY",
+   "ADJ": "OTHER",
+   "side": "A"
+  },
+  {
+   "file": "NCT02356900",
+   "field": "J7@1",
+   "A": "OTHER",
+   "B": "EFFICACY",
+   "ADJ": "OTHER",
+   "side": "A"
+  },
+  {
+   "file": "NCT02401542",
+   "field": "J1.subtype",
+   "A": "EXPLICIT_BUSINESS",
+   "B": "UNSPECIFIED_SPONSOR_DECISION",
+   "ADJ": "UNSPECIFIED_SPONSOR_DECISION",
+   "side": "B"
+  },
+  {
+   "file": "NCT02410343",
+   "field": "J5@0",
+   "A": 2,
+   "B": 1,
+   "ADJ": 1,
+   "side": "B"
+  },
+  {
+   "file": "NCT02441309",
+   "field": "J2@1",
+   "A": [
+    null,
+    [
+     "OG000",
+     "OG001",
+     "OG002"
+    ],
+    []
+   ],
+   "B": [
+    "OG001",
+    [
+     "OG000",
+     "OG002"
+    ],
+    []
+   ],
+   "ADJ": [
+    null,
+    [
+     "OG000",
+     "OG001",
+     "OG002"
+    ],
+    []
+   ],
+   "side": "A"
+  },
+  {
+   "file": "NCT02441309",
+   "field": "J3@1",
+   "A": "NO_CONTROL",
+   "B": "SUPERIORITY",
+   "ADJ": "NO_CONTROL",
+   "side": "A"
+  },
+  {
+   "file": "NCT02466243",
+   "field": "J4@1",
+   "A": [
+    "LOWER",
+    null
+   ],
+   "B": [
+    "LOWER",
+    4
+   ],
+   "ADJ": [
+    "LOWER",
+    4
+   ],
+   "side": "B"
+  },
+  {
+   "file": "NCT02470585",
+   "field": "J2@0",
+   "A": [
+    "OG000",
+    [
+     "OG002"
+    ],
+    []
+   ],
+   "B": [
+    "OG000",
+    [
+     "OG001",
+     "OG002"
+    ],
+    []
+   ],
+   "ADJ": [
+    "OG000",
+    [
+     "OG001",
+     "OG002"
+    ],
+    []
+   ],
+   "side": "B"
+  },
+  {
+   "file": "NCT02470585",
+   "field": "J2@1",
+   "A": [
+    "OG000",
+    [
+     "OG002"
+    ],
+    []
+   ],
+   "B": [
+    "OG000",
+    [
+     "OG001",
+     "OG002"
+    ],
+    []
+   ],
+   "ADJ": [
+    "OG000",
+    [
+     "OG001",
+     "OG002"
+    ],
+    []
+   ],
+   "side": "B"
+  },
+  {
+   "file": "NCT02470585",
+   "field": "J2@2",
+   "A": [
+    "OG000",
+    [
+     "OG002"
+    ],
+    []
+   ],
+   "B": [
+    "OG000",
+    [
+     "OG001",
+     "OG002"
+    ],
+    []
+   ],
+   "ADJ": [
+    "OG000",
+    [
+     "OG001",
+     "OG002"
+    ],
+    []
+   ],
+   "side": "B"
+  },
+  {
+   "file": "NCT02519738",
+   "field": "J2@0",
+   "A": [
+    "OG002",
+    [
+     "OG000",
+     "OG001"
+    ],
+    []
+   ],
+   "B": [
+    "OG000",
+    [
+     "OG001",
+     "OG002"
+    ],
+    []
+   ],
+   "ADJ": [
+    null,
+    [
+     "OG000",
+     "OG001",
+     "OG002"
+    ],
+    []
+   ],
+   "side": "neither"
+  },
+  {
+   "file": "NCT02586012",
+   "field": "J2@0",
+   "A": [
+    "OG001",
+    [
+     "OG000"
+    ],
+    []
+   ],
+   "B": [
+    null,
+    [
+     "OG000",
+     "OG001"
+    ],
+    []
+   ],
+   "ADJ": [
+    null,
+    [
+     "OG000",
+     "OG001"
+    ],
+    []
+   ],
+   "side": "B"
+  },
+  {
+   "file": "NCT02586012",
+   "field": "J3@0",
+   "A": "SUPERIORITY",
+   "B": "NO_CONTROL",
+   "ADJ": "NO_CONTROL",
+   "side": "B"
+  },
+  {
+   "file": "NCT02620384",
+   "field": "J1.category",
+   "A": "ENROLLMENT",
+   "B": "MIXED",
+   "ADJ": "ENROLLMENT",
+   "side": "A"
+  },
+  {
+   "file": "NCT02736890",
+   "field": "J2@0",
+   "A": [
+    "OG001",
+    [
+     "OG000"
+    ],
+    []
+   ],
+   "B": [
+    null,
+    [
+     "OG000",
+     "OG001"
+    ],
+    []
+   ],
+   "ADJ": [
+    null,
+    [
+     "OG000",
+     "OG001"
+    ],
+    []
+   ],
+   "side": "B"
+  },
+  {
+   "file": "NCT02736890",
+   "field": "J3@0",
+   "A": "SUPERIORITY",
+   "B": "NO_CONTROL",
+   "ADJ": "NO_CONTROL",
+   "side": "B"
+  },
+  {
+   "file": "NCT02750514",
+   "field": "J1.category",
+   "A": "OTHER",
+   "B": "ENROLLMENT",
+   "ADJ": "ENROLLMENT",
+   "side": "B"
+  },
+  {
+   "file": "NCT02762266",
+   "field": "J1.subtype",
+   "A": "EXPLICIT_BUSINESS",
+   "B": "FUNDING",
+   "ADJ": "FUNDING",
+   "side": "B"
+  },
+  {
+   "file": "NCT02801617",
+   "field": "J1.category",
+   "A": "OTHER",
+   "B": "ENROLLMENT",
+   "ADJ": "ENROLLMENT",
+   "side": "B"
+  },
+  {
+   "file": "NCT02801617",
+   "field": "J2@0",
+   "A": [
+    "OG001",
+    [
+     "OG000"
+    ],
+    []
+   ],
+   "B": [
+    null,
+    [
+     "OG000",
+     "OG001"
+    ],
+    []
+   ],
+   "ADJ": [
+    null,
+    [
+     "OG000",
+     "OG001"
+    ],
+    []
+   ],
+   "side": "B"
+  },
+  {
+   "file": "NCT02801617",
+   "field": "J3@0",
+   "A": "NON_INFERIORITY",
+   "B": "NO_CONTROL",
+   "ADJ": "NO_CONTROL",
+   "side": "B"
+  },
+  {
+   "file": "NCT02850081",
+   "field": "J2@0",
+   "A": [
+    "OG002",
+    [
+     "OG003"
+    ],
+    []
+   ],
+   "B": [
+    null,
+    [
+     "OG001",
+     "OG002",
+     "OG003"
+    ],
+    []
+   ],
+   "ADJ": [
+    null,
+    [
+     "OG001",
+     "OG002",
+     "OG003"
+    ],
+    []
+   ],
+   "side": "B"
+  },
+  {
+   "file": "NCT02850081",
+   "field": "J3@0",
+   "A": "SUPERIORITY",
+   "B": "NO_CONTROL",
+   "ADJ": "NO_CONTROL",
+   "side": "B"
+  },
+  {
+   "file": "NCT02864953",
+   "field": "J4@0",
+   "A": [
+    "HIGHER",
+    0
+   ],
+   "B": [
+    "LOWER",
+    null
+   ],
+   "ADJ": [
+    null,
+    null
+   ],
+   "side": "neither"
+  },
+  {
+   "file": "NCT02901067",
+   "field": "J1.category",
+   "A": "OTHER",
+   "B": "ENROLLMENT",
+   "ADJ": "ENROLLMENT",
+   "side": "B"
+  },
+  {
+   "file": "NCT02917122",
+   "field": "J5@0",
+   "A": null,
+   "B": 1,
+   "ADJ": null,
+   "side": "A"
+  },
+  {
+   "file": "NCT02917265",
+   "field": "J4@0",
+   "A": [
+    "HIGHER",
+    0
+   ],
+   "B": [
+    "HIGHER",
+    null
+   ],
+   "ADJ": [
+    "HIGHER",
+    null
+   ],
+   "side": "B"
+  },
+  {
+   "file": "NCT02931565",
+   "field": "J5@1",
+   "A": null,
+   "B": 1,
+   "ADJ": 1,
+   "side": "B"
+  },
+  {
+   "file": "NCT02931565",
+   "field": "J5@2",
+   "A": null,
+   "B": 1,
+   "ADJ": 1,
+   "side": "B"
+  },
+  {
+   "file": "NCT03110107",
+   "field": "J2@0",
+   "A": [
+    null,
+    [
+     "OG000",
+     "OG001",
+     "OG002",
+     "OG003",
+     "OG004",
+     "OG005",
+     "OG006",
+     "OG007",
+     "OG008",
+     "OG009",
+     "OG010",
+     "OG011",
+     "OG012",
+     "OG013",
+     "OG014",
+     "OG015",
+     "OG016",
+     "OG017",
+     "OG018",
+     "OG019",
+     "OG020",
+     "OG021",
+     "OG022",
+     "OG023",
+     "OG024",
+     "OG025"
+    ],
+    []
+   ],
+   "B": [
+    "OG017",
+    [
+     "OG000",
+     "OG001",
+     "OG002",
+     "OG003",
+     "OG004",
+     "OG005",
+     "OG006",
+     "OG007",
+     "OG008",
+     "OG009",
+     "OG010",
+     "OG011",
+     "OG012",
+     "OG013",
+     "OG014",
+     "OG015",
+     "OG016",
+     "OG018",
+     "OG019",
+     "OG020",
+     "OG021",
+     "OG022",
+     "OG023",
+     "OG024",
+     "OG025"
+    ],
+    []
+   ],
+   "ADJ": [
+    "OG017",
+    [
+     "OG018",
+     "OG019",
+     "OG020"
+    ],
+    []
+   ],
+   "side": "neither"
+  },
+  {
+   "file": "NCT03110107",
+   "field": "J2@1",
+   "A": [
+    null,
+    [
+     "OG000",
+     "OG001",
+     "OG002",
+     "OG003",
+     "OG004",
+     "OG005",
+     "OG006",
+     "OG007",
+     "OG008",
+     "OG009",
+     "OG010",
+     "OG011",
+     "OG012",
+     "OG013",
+     "OG014",
+     "OG015",
+     "OG016",
+     "OG017",
+     "OG018",
+     "OG019",
+     "OG020",
+     "OG021",
+     "OG022",
+     "OG023",
+     "OG024",
+     "OG025"
+    ],
+    []
+   ],
+   "B": [
+    "OG017",
+    [
+     "OG000",
+     "OG001",
+     "OG002",
+     "OG003",
+     "OG004",
+     "OG005",
+     "OG006",
+     "OG007",
+     "OG008",
+     "OG009",
+     "OG010",
+     "OG011",
+     "OG012",
+     "OG013",
+     "OG014",
+     "OG015",
+     "OG016",
+     "OG018",
+     "OG019",
+     "OG020",
+     "OG021",
+     "OG022",
+     "OG023",
+     "OG024",
+     "OG025"
+    ],
+    []
+   ],
+   "ADJ": [
+    "OG017",
+    [
+     "OG018",
+     "OG019",
+     "OG020"
+    ],
+    []
+   ],
+   "side": "neither"
+  },
+  {
+   "file": "NCT03110107",
+   "field": "J2@2",
+   "A": [
+    null,
+    [
+     "OG000",
+     "OG001",
+     "OG002",
+     "OG003",
+     "OG004",
+     "OG005",
+     "OG006",
+     "OG007",
+     "OG008",
+     "OG009",
+     "OG010",
+     "OG011",
+     "OG012",
+     "OG013",
+     "OG014",
+     "OG015",
+     "OG016",
+     "OG017",
+     "OG018",
+     "OG019",
+     "OG020",
+     "OG021",
+     "OG022",
+     "OG023",
+     "OG024",
+     "OG025"
+    ],
+    []
+   ],
+   "B": [
+    "OG017",
+    [
+     "OG000",
+     "OG001",
+     "OG002",
+     "OG003",
+     "OG004",
+     "OG005",
+     "OG006",
+     "OG007",
+     "OG008",
+     "OG009",
+     "OG010",
+     "OG011",
+     "OG012",
+     "OG013",
+     "OG014",
+     "OG015",
+     "OG016",
+     "OG018",
+     "OG019",
+     "OG020",
+     "OG021",
+     "OG022",
+     "OG023",
+     "OG024",
+     "OG025"
+    ],
+    []
+   ],
+   "ADJ": [
+    "OG017",
+    [
+     "OG018",
+     "OG019",
+     "OG020"
+    ],
+    []
+   ],
+   "side": "neither"
+  },
+  {
+   "file": "NCT03110107",
+   "field": "J3@0",
+   "A": "NO_CONTROL",
+   "B": "SUPERIORITY",
+   "ADJ": "SUPERIORITY",
+   "side": "B"
+  },
+  {
+   "file": "NCT03110107",
+   "field": "J3@1",
+   "A": "NO_CONTROL",
+   "B": "SUPERIORITY",
+   "ADJ": "SUPERIORITY",
+   "side": "B"
+  },
+  {
+   "file": "NCT03110107",
+   "field": "J3@2",
+   "A": "NO_CONTROL",
+   "B": "SUPERIORITY",
+   "ADJ": "SUPERIORITY",
+   "side": "B"
+  },
+  {
+   "file": "NCT03206788",
+   "field": "J4@0",
+   "A": [
+    "HIGHER",
+    null
+   ],
+   "B": [
+    "LOWER",
+    null
+   ],
+   "ADJ": [
+    null,
+    null
+   ],
+   "side": "neither"
+  },
+  {
+   "file": "NCT03281369",
+   "field": "J2@0",
+   "A": [
+    "OG001",
+    [
+     "OG002",
+     "OG003",
+     "OG004"
+    ],
+    []
+   ],
+   "B": [
+    "OG001",
+    [
+     "OG000",
+     "OG002",
+     "OG003",
+     "OG004",
+     "OG006",
+     "OG007"
+    ],
+    [
+     "OG005"
+    ]
+   ],
+   "ADJ": [
+    "OG001",
+    [
+     "OG002",
+     "OG003",
+     "OG004"
+    ],
+    []
+   ],
+   "side": "A"
+  },
+  {
+   "file": "NCT03292731",
+   "field": "J7@0",
+   "A": "EFFICACY",
+   "B": "PHARMACOKINETIC",
+   "ADJ": "PHARMACOKINETIC",
+   "side": "B"
+  },
+  {
+   "file": "NCT03297398",
+   "field": "J4@0",
+   "A": [
+    null,
+    null
+   ],
+   "B": [
+    "LOWER",
+    null
+   ],
+   "ADJ": [
+    "LOWER",
+    null
+   ],
+   "side": "B"
+  },
+  {
+   "file": "NCT03297398",
+   "field": "J7@0",
+   "A": "PHARMACOKINETIC",
+   "B": "EFFICACY",
+   "ADJ": "EFFICACY",
+   "side": "B"
+  },
+  {
+   "file": "NCT03337698",
+   "field": "J2@0",
+   "A": [
+    "OG004",
+    [
+     "OG005",
+     "OG006",
+     "OG007",
+     "OG008",
+     "OG009",
+     "OG010",
+     "OG011",
+     "OG012",
+     "OG013",
+     "OG014"
+    ],
+    []
+   ],
+   "B": [
+    "OG004",
+    [
+     "OG001",
+     "OG002",
+     "OG005",
+     "OG006",
+     "OG007",
+     "OG008",
+     "OG009",
+     "OG010",
+     "OG011",
+     "OG012",
+     "OG013",
+     "OG014"
+    ],
+    [
+     "OG000"
+    ]
+   ],
+   "ADJ": [
+    "OG004",
+    [
+     "OG005",
+     "OG006",
+     "OG007",
+     "OG008",
+     "OG009",
+     "OG010",
+     "OG011",
+     "OG012",
+     "OG013",
+     "OG014"
+    ],
+    []
+   ],
+   "side": "A"
+  },
+  {
+   "file": "NCT03361189",
+   "field": "J4@0",
+   "A": [
+    "LOWER",
+    null
+   ],
+   "B": [
+    "LOWER",
+    0
+   ],
+   "ADJ": [
+    null,
+    null
+   ],
+   "side": "neither"
+  },
+  {
+   "file": "NCT03383146",
+   "field": "J5@0",
+   "A": null,
+   "B": 1,
+   "ADJ": 1,
+   "side": "B"
+  },
+  {
+   "file": "NCT03383146",
+   "field": "J5@1",
+   "A": null,
+   "B": 1,
+   "ADJ": 1,
+   "side": "B"
+  },
+  {
+   "file": "NCT03420781",
+   "field": "J5@0",
+   "A": null,
+   "B": 1,
+   "ADJ": 1,
+   "side": "B"
+  },
+  {
+   "file": "NCT03426345",
+   "field": "J5@0",
+   "A": null,
+   "B": 1,
+   "ADJ": 1,
+   "side": "B"
+  },
+  {
+   "file": "NCT03430063",
+   "field": "J2@0",
+   "A": [
+    "OG000",
+    [
+     "OG001",
+     "OG002"
+    ],
+    []
+   ],
+   "B": [
+    null,
+    [
+     "OG000",
+     "OG001",
+     "OG002"
+    ],
+    []
+   ],
+   "ADJ": [
+    null,
+    [
+     "OG000",
+     "OG001",
+     "OG002"
+    ],
+    []
+   ],
+   "side": "B"
+  },
+  {
+   "file": "NCT03430063",
+   "field": "J3@0",
+   "A": "SUPERIORITY",
+   "B": "NO_CONTROL",
+   "ADJ": "NO_CONTROL",
+   "side": "B"
+  },
+  {
+   "file": "NCT03440372",
+   "field": "J4@0",
+   "A": [
+    "HIGHER",
+    0
+   ],
+   "B": [
+    "HIGHER",
+    null
+   ],
+   "ADJ": [
+    "HIGHER",
+    null
+   ],
+   "side": "B"
+  },
+  {
+   "file": "NCT03440411",
+   "field": "J2@1",
+   "A": [
+    "OG001",
+    [
+     "OG000"
+    ],
+    []
+   ],
+   "B": [
+    "OG000",
+    [
+     "OG001"
+    ],
+    []
+   ],
+   "ADJ": [
+    "OG001",
+    [
+     "OG000"
+    ],
+    []
+   ],
+   "side": "A"
+  },
+  {
+   "file": "NCT03440411",
+   "field": "J4@1",
+   "A": [
+    "HIGHER",
+    1
+   ],
+   "B": [
+    "LOWER",
+    1
+   ],
+   "ADJ": [
+    "HIGHER",
+    1
+   ],
+   "side": "A"
+  },
+  {
+   "file": "NCT03555149",
+   "field": "J4@0",
+   "A": [
+    "HIGHER",
+    0
+   ],
+   "B": [
+    "HIGHER",
+    null
+   ],
+   "ADJ": [
+    "HIGHER",
+    null
+   ],
+   "side": "B"
+  },
+  {
+   "file": "NCT03600805",
+   "field": "J2@0",
+   "A": [
+    "OG001",
+    [
+     "OG002",
+     "OG003"
+    ],
+    [
+     "OG000"
+    ]
+   ],
+   "B": [
+    "OG001",
+    [
+     "OG002",
+     "OG003"
+    ],
+    []
+   ],
+   "ADJ": [
+    "OG001",
+    [
+     "OG002",
+     "OG003"
+    ],
+    []
+   ],
+   "side": "B"
+  },
+  {
+   "file": "NCT03600805",
+   "field": "J2@1",
+   "A": [
+    "OG001",
+    [
+     "OG002",
+     "OG003"
+    ],
+    [
+     "OG000"
+    ]
+   ],
+   "B": [
+    "OG001",
+    [
+     "OG002",
+     "OG003"
+    ],
+    []
+   ],
+   "ADJ": [
+    "OG001",
+    [
+     "OG002",
+     "OG003"
+    ],
+    []
+   ],
+   "side": "B"
+  },
+  {
+   "file": "NCT03632941",
+   "field": "J2@0",
+   "A": [
+    "OG001",
+    [
+     "OG000",
+     "OG002"
+    ],
+    []
+   ],
+   "B": [
+    "OG000",
+    [
+     "OG002"
+    ],
+    []
+   ],
+   "ADJ": [
+    "OG000",
+    [
+     "OG002"
+    ],
+    []
+   ],
+   "side": "B"
+  },
+  {
+   "file": "NCT03638466",
+   "field": "J2@0",
+   "A": [
+    null,
+    [
+     "OG000"
+    ],
+    []
+   ],
+   "B": [
+    "OG001",
+    [
+     "OG000"
+    ],
+    []
+   ],
+   "ADJ": [
+    null,
+    [
+     "OG000"
+    ],
+    []
+   ],
+   "side": "A"
+  },
+  {
+   "file": "NCT03638466",
+   "field": "J2@1",
+   "A": [
+    null,
+    [
+     "OG000"
+    ],
+    []
+   ],
+   "B": [
+    "OG001",
+    [
+     "OG000"
+    ],
+    []
+   ],
+   "ADJ": [
+    null,
+    [
+     "OG000"
+    ],
+    []
+   ],
+   "side": "A"
+  },
+  {
+   "file": "NCT03638466",
+   "field": "J3@0",
+   "A": "NO_CONTROL",
+   "B": "SUPERIORITY",
+   "ADJ": "NO_CONTROL",
+   "side": "A"
+  },
+  {
+   "file": "NCT03638466",
+   "field": "J3@1",
+   "A": "NO_CONTROL",
+   "B": "SUPERIORITY",
+   "ADJ": "NO_CONTROL",
+   "side": "A"
+  },
+  {
+   "file": "NCT03696342",
+   "field": "J4@0",
+   "A": [
+    "HIGHER",
+    0
+   ],
+   "B": [
+    "LOWER",
+    0
+   ],
+   "ADJ": [
+    "HIGHER",
+    0
+   ],
+   "side": "A"
+  },
+  {
+   "file": "NCT03696342",
+   "field": "J4@1",
+   "A": [
+    "HIGHER",
+    0
+   ],
+   "B": [
+    "LOWER",
+    0
+   ],
+   "ADJ": [
+    "HIGHER",
+    0
+   ],
+   "side": "A"
+  },
+  {
+   "file": "NCT03712618",
+   "field": "J2@0",
+   "A": [
+    "OG000",
+    [
+     "OG001"
+    ],
+    []
+   ],
+   "B": [
+    "OG001",
+    [
+     "OG000"
+    ],
+    []
+   ],
+   "ADJ": [
+    null,
+    [
+     "OG000",
+     "OG001"
+    ],
+    []
+   ],
+   "side": "neither"
+  },
+  {
+   "file": "NCT03866577",
+   "field": "J2@0",
+   "A": [
+    "OG000",
+    [
+     "OG001",
+     "OG002",
+     "OG003",
+     "OG004",
+     "OG005",
+     "OG006",
+     "OG007",
+     "OG009",
+     "OG011",
+     "OG013",
+     "OG015",
+     "OG018"
+    ],
+    []
+   ],
+   "B": [
+    "OG000",
+    [
+     "OG001",
+     "OG002",
+     "OG003",
+     "OG004",
+     "OG005",
+     "OG006"
+    ],
+    []
+   ],
+   "ADJ": [
+    "OG000",
+    [
+     "OG001",
+     "OG002",
+     "OG003",
+     "OG004",
+     "OG005",
+     "OG006"
+    ],
+    []
+   ],
+   "side": "B"
+  },
+  {
+   "file": "NCT03866577",
+   "field": "J2@1",
+   "A": [
+    "OG000",
+    [
+     "OG001",
+     "OG002",
+     "OG003",
+     "OG004",
+     "OG005",
+     "OG006",
+     "OG007",
+     "OG008",
+     "OG009",
+     "OG010",
+     "OG011",
+     "OG012"
+    ],
+    []
+   ],
+   "B": [
+    "OG000",
+    [
+     "OG001",
+     "OG002",
+     "OG003",
+     "OG004",
+     "OG005",
+     "OG006"
+    ],
+    []
+   ],
+   "ADJ": [
+    "OG000",
+    [
+     "OG001",
+     "OG002",
+     "OG003",
+     "OG004",
+     "OG005",
+     "OG006"
+    ],
+    []
+   ],
+   "side": "B"
+  },
+  {
+   "file": "NCT03866577",
+   "field": "J2@2",
+   "A": [
+    "OG000",
+    [
+     "OG001",
+     "OG002",
+     "OG003",
+     "OG004",
+     "OG005",
+     "OG006",
+     "OG007",
+     "OG008",
+     "OG009",
+     "OG010",
+     "OG011",
+     "OG012"
+    ],
+    []
+   ],
+   "B": [
+    "OG000",
+    [
+     "OG001",
+     "OG002",
+     "OG003",
+     "OG004",
+     "OG005",
+     "OG006"
+    ],
+    []
+   ],
+   "ADJ": [
+    "OG000",
+    [
+     "OG001",
+     "OG002",
+     "OG003",
+     "OG004",
+     "OG005",
+     "OG006"
+    ],
+    []
+   ],
+   "side": "B"
+  },
+  {
+   "file": "NCT03885154",
+   "field": "J2@0",
+   "A": [
+    "OG001",
+    [
+     "OG000"
+    ],
+    []
+   ],
+   "B": [
+    "OG001",
+    [
+     "OG000",
+     "OG002",
+     "OG003"
+    ],
+    []
+   ],
+   "ADJ": [
+    "OG001",
+    [
+     "OG000",
+     "OG002",
+     "OG003"
+    ],
+    []
+   ],
+   "side": "B"
+  },
+  {
+   "file": "NCT04011592",
+   "field": "J2@0",
+   "A": [
+    "OG001",
+    [
+     "OG000"
+    ],
+    []
+   ],
+   "B": [
+    null,
+    [
+     "OG000",
+     "OG001"
+    ],
+    []
+   ],
+   "ADJ": [
+    null,
+    [
+     "OG000",
+     "OG001"
+    ],
+    []
+   ],
+   "side": "B"
+  },
+  {
+   "file": "NCT04011592",
+   "field": "J3@0",
+   "A": "SUPERIORITY",
+   "B": "NO_CONTROL",
+   "ADJ": "NO_CONTROL",
+   "side": "B"
+  },
+  {
+   "file": "NCT04028700",
+   "field": "J4@0",
+   "A": [
+    null,
+    null
+   ],
+   "B": [
+    "HIGHER",
+    null
+   ],
+   "ADJ": [
+    null,
+    null
+   ],
+   "side": "A"
+  },
+  {
+   "file": "NCT04028700",
+   "field": "J7@0",
+   "A": "PHARMACOKINETIC",
+   "B": "EFFICACY",
+   "ADJ": "PHARMACOKINETIC",
+   "side": "A"
+  },
+  {
+   "file": "NCT04035668",
+   "field": "J2@0",
+   "A": [
+    "OG003",
+    [
+     "OG002"
+    ],
+    []
+   ],
+   "B": [
+    "OG003",
+    [
+     "OG000",
+     "OG001"
+    ],
+    []
+   ],
+   "ADJ": [
+    "OG003",
+    [
+     "OG000",
+     "OG001"
+    ],
+    []
+   ],
+   "side": "B"
+  },
+  {
+   "file": "NCT04055012",
+   "field": "J5@0",
+   "A": null,
+   "B": 0,
+   "ADJ": 0,
+   "side": "B"
+  },
+  {
+   "file": "NCT04055012",
+   "field": "J5@1",
+   "A": null,
+   "B": 0,
+   "ADJ": 0,
+   "side": "B"
+  },
+  {
+   "file": "NCT04147195",
+   "field": "J2@0",
+   "A": [
+    "OG000",
+    [
+     "OG001"
+    ],
+    []
+   ],
+   "B": [
+    null,
+    [
+     "OG000",
+     "OG001"
+    ],
+    []
+   ],
+   "ADJ": [
+    null,
+    [
+     "OG000",
+     "OG001"
+    ],
+    []
+   ],
+   "side": "B"
+  },
+  {
+   "file": "NCT04147195",
+   "field": "J3@0",
+   "A": "SUPERIORITY",
+   "B": "NO_CONTROL",
+   "ADJ": "NO_CONTROL",
+   "side": "B"
+  },
+  {
+   "file": "NCT04148352",
+   "field": "J1.category",
+   "A": "OTHER",
+   "B": "BUSINESS_FUNDING",
+   "ADJ": "UNCLEAR",
+   "side": "neither"
+  },
+  {
+   "file": "NCT04148352",
+   "field": "J1.subtype",
+   "A": null,
+   "B": "FUNDING",
+   "ADJ": null,
+   "side": "A"
+  },
+  {
+   "file": "NCT04187404",
+   "field": "J2@0",
+   "A": [
+    "OG003",
+    [
+     "OG001",
+     "OG002"
+    ],
+    []
+   ],
+   "B": [
+    "OG003",
+    [
+     "OG000",
+     "OG001",
+     "OG002"
+    ],
+    []
+   ],
+   "ADJ": [
+    "OG003",
+    [
+     "OG000",
+     "OG001",
+     "OG002"
+    ],
+    []
+   ],
+   "side": "B"
+  },
+  {
+   "file": "NCT04187404",
+   "field": "J2@1",
+   "A": [
+    "OG003",
+    [
+     "OG001",
+     "OG002"
+    ],
+    []
+   ],
+   "B": [
+    "OG003",
+    [
+     "OG000",
+     "OG001",
+     "OG002"
+    ],
+    []
+   ],
+   "ADJ": [
+    "OG003",
+    [
+     "OG000",
+     "OG001",
+     "OG002"
+    ],
+    []
+   ],
+   "side": "B"
+  },
+  {
+   "file": "NCT04187404",
+   "field": "J2@2",
+   "A": [
+    "OG003",
+    [
+     "OG001",
+     "OG002"
+    ],
+    []
+   ],
+   "B": [
+    "OG003",
+    [
+     "OG000",
+     "OG001",
+     "OG002"
+    ],
+    []
+   ],
+   "ADJ": [
+    "OG003",
+    [
+     "OG000",
+     "OG001",
+     "OG002"
+    ],
+    []
+   ],
+   "side": "B"
+  },
+  {
+   "file": "NCT04187404",
+   "field": "J7@2",
+   "A": "EFFICACY",
+   "B": "SAFETY",
+   "ADJ": "EFFICACY",
+   "side": "A"
+  },
+  {
+   "file": "NCT04203160",
+   "field": "J2@0",
+   "A": [
+    "OG001",
+    [
+     "OG000",
+     "OG002",
+     "OG003",
+     "OG004",
+     "OG005"
+    ],
+    []
+   ],
+   "B": [
+    null,
+    [
+     "OG002",
+     "OG003",
+     "OG004",
+     "OG005"
+    ],
+    []
+   ],
+   "ADJ": [
+    null,
+    [
+     "OG002",
+     "OG003",
+     "OG004",
+     "OG005"
+    ],
+    []
+   ],
+   "side": "B"
+  },
+  {
+   "file": "NCT04203160",
+   "field": "J2@1",
+   "A": [
+    "OG001",
+    [
+     "OG000",
+     "OG002",
+     "OG003",
+     "OG004",
+     "OG005"
+    ],
+    []
+   ],
+   "B": [
+    "OG001",
+    [
+     "OG000"
+    ],
+    []
+   ],
+   "ADJ": [
+    "OG001",
+    [
+     "OG000"
+    ],
+    []
+   ],
+   "side": "B"
+  },
+  {
+   "file": "NCT04203160",
+   "field": "J3@0",
+   "A": "SUPERIORITY",
+   "B": "NO_CONTROL",
+   "ADJ": "NO_CONTROL",
+   "side": "B"
+  },
+  {
+   "file": "NCT04251533",
+   "field": "J1.category",
+   "A": "MIXED",
+   "B": "ENROLLMENT",
+   "ADJ": "ENROLLMENT",
+   "side": "B"
+  },
+  {
+   "file": "NCT04324021",
+   "field": "J1.category",
+   "A": "OTHER",
+   "B": "ENROLLMENT",
+   "ADJ": "ENROLLMENT",
+   "side": "B"
+  },
+  {
+   "file": "NCT04365985",
+   "field": "J2@0",
+   "A": [
+    "OG000",
+    [
+     "OG001",
+     "OG002"
+    ],
+    []
+   ],
+   "B": [
+    "OG000",
+    [
+     "OG001"
+    ],
+    []
+   ],
+   "ADJ": [
+    "OG000",
+    [
+     "OG001"
+    ],
+    []
+   ],
+   "side": "B"
+  },
+  {
+   "file": "NCT04374019",
+   "field": "J2@0",
+   "A": [
+    "OG000",
+    [
+     "OG002",
+     "OG003"
+    ],
+    []
+   ],
+   "B": [
+    null,
+    [
+     "OG002",
+     "OG003"
+    ],
+    []
+   ],
+   "ADJ": [
+    null,
+    [
+     "OG002",
+     "OG003"
+    ],
+    []
+   ],
+   "side": "B"
+  },
+  {
+   "file": "NCT04374019",
+   "field": "J3@0",
+   "A": "SUPERIORITY",
+   "B": "NO_CONTROL",
+   "ADJ": "NO_CONTROL",
+   "side": "B"
+  },
+  {
+   "file": "NCT04388683",
+   "field": "J6@0",
+   "A": [
+    [
+     0,
+     false
+    ]
+   ],
+   "B": [],
+   "ADJ": [],
+   "side": "B"
+  },
+  {
+   "file": "NCT04410042",
+   "field": "J5@0",
+   "A": null,
+   "B": 1,
+   "ADJ": 1,
+   "side": "B"
+  },
+  {
+   "file": "NCT04520607",
+   "field": "J1.category",
+   "A": "OTHER",
+   "B": "BUSINESS_FUNDING",
+   "ADJ": "BUSINESS_FUNDING",
+   "side": "B"
+  },
+  {
+   "file": "NCT04520607",
+   "field": "J1.subtype",
+   "A": null,
+   "B": "UNSPECIFIED_SPONSOR_DECISION",
+   "ADJ": "UNSPECIFIED_SPONSOR_DECISION",
+   "side": "B"
+  },
+  {
+   "file": "NCT04575584",
+   "field": "J2@0",
+   "A": [
+    "OG003",
+    [
+     "OG000",
+     "OG001",
+     "OG002"
+    ],
+    []
+   ],
+   "B": [
+    "OG003",
+    [
+     "OG000",
+     "OG001",
+     "OG002",
+     "OG004"
+    ],
+    [
+     "OG005"
+    ]
+   ],
+   "ADJ": [
+    "OG003",
+    [
+     "OG000",
+     "OG001",
+     "OG002",
+     "OG004"
+    ],
+    [
+     "OG005"
+    ]
+   ],
+   "side": "B"
+  },
+  {
+   "file": "NCT04575584",
+   "field": "J2@1",
+   "A": [
+    "OG003",
+    [
+     "OG000",
+     "OG001",
+     "OG002"
+    ],
+    []
+   ],
+   "B": [
+    "OG003",
+    [
+     "OG000",
+     "OG001",
+     "OG002",
+     "OG004"
+    ],
+    [
+     "OG005"
+    ]
+   ],
+   "ADJ": [
+    "OG003",
+    [
+     "OG000",
+     "OG001",
+     "OG002",
+     "OG004"
+    ],
+    [
+     "OG005"
+    ]
+   ],
+   "side": "B"
+  },
+  {
+   "file": "NCT04575584",
+   "field": "J2@2",
+   "A": [
+    "OG003",
+    [
+     "OG000",
+     "OG001",
+     "OG002"
+    ],
+    []
+   ],
+   "B": [
+    "OG003",
+    [
+     "OG000",
+     "OG001",
+     "OG002",
+     "OG004"
+    ],
+    [
+     "OG005"
+    ]
+   ],
+   "ADJ": [
+    "OG003",
+    [
+     "OG000",
+     "OG001",
+     "OG002",
+     "OG004"
+    ],
+    [
+     "OG005"
+    ]
+   ],
+   "side": "B"
+  },
+  {
+   "file": "NCT04583280",
+   "field": "J4@0",
+   "A": [
+    "HIGHER",
+    0
+   ],
+   "B": [
+    "LOWER",
+    0
+   ],
+   "ADJ": [
+    "HIGHER",
+    0
+   ],
+   "side": "A"
+  },
+  {
+   "file": "NCT04586244",
+   "field": "J2@0",
+   "A": [
+    "OG001",
+    [
+     "OG000",
+     "OG002",
+     "OG003",
+     "OG004"
+    ],
+    []
+   ],
+   "B": [
+    null,
+    [
+     "OG000",
+     "OG001",
+     "OG002",
+     "OG003",
+     "OG004"
+    ],
+    []
+   ],
+   "ADJ": [
+    null,
+    [
+     "OG000",
+     "OG001",
+     "OG002",
+     "OG003",
+     "OG004"
+    ],
+    []
+   ],
+   "side": "B"
+  },
+  {
+   "file": "NCT04586244",
+   "field": "J3@0",
+   "A": "SUPERIORITY",
+   "B": "NO_CONTROL",
+   "ADJ": "NO_CONTROL",
+   "side": "B"
+  },
+  {
+   "file": "NCT04586244",
+   "field": "J4@0",
+   "A": [
+    "HIGHER",
+    null
+   ],
+   "B": [
+    null,
+    null
+   ],
+   "ADJ": [
+    null,
+    null
+   ],
+   "side": "B"
+  },
+  {
+   "file": "NCT04614974",
+   "field": "J4@2",
+   "A": [
+    "HIGHER",
+    1
+   ],
+   "B": [
+    "LOWER",
+    1
+   ],
+   "ADJ": [
+    "LOWER",
+    1
+   ],
+   "side": "B"
+  },
+  {
+   "file": "NCT04623216",
+   "field": "J2@1",
+   "A": [
+    null,
+    [
+     "OG000",
+     "OG001",
+     "OG002",
+     "OG003"
+    ],
+    []
+   ],
+   "B": [
+    null,
+    [
+     "OG000",
+     "OG001",
+     "OG002"
+    ],
+    []
+   ],
+   "ADJ": [
+    null,
+    [
+     "OG000",
+     "OG001",
+     "OG002"
+    ],
+    []
+   ],
+   "side": "B"
+  },
+  {
+   "file": "NCT04668209",
+   "field": "J4@0",
+   "A": [
+    "HIGHER",
+    1
+   ],
+   "B": [
+    "LOWER",
+    1
+   ],
+   "ADJ": [
+    "LOWER",
+    1
+   ],
+   "side": "B"
+  },
+  {
+   "file": "NCT04764448",
+   "field": "J7@2",
+   "A": "EFFICACY",
+   "B": "SAFETY",
+   "ADJ": "SAFETY",
+   "side": "B"
+  },
+  {
+   "file": "NCT04764448",
+   "field": "J7@3",
+   "A": "EFFICACY",
+   "B": "SAFETY",
+   "ADJ": "SAFETY",
+   "side": "B"
+  },
+  {
+   "file": "NCT04774250",
+   "field": "J4@0",
+   "A": [
+    "HIGHER",
+    1
+   ],
+   "B": [
+    "LOWER",
+    1
+   ],
+   "ADJ": [
+    "HIGHER",
+    1
+   ],
+   "side": "A"
+  },
+  {
+   "file": "NCT04781647",
+   "field": "J2@0",
+   "A": [
+    "OG000",
+    [
+     "OG001"
+    ],
+    []
+   ],
+   "B": [
+    "OG002",
+    [
+     "OG000",
+     "OG001"
+    ],
+    []
+   ],
+   "ADJ": [
+    "OG002",
+    [
+     "OG000",
+     "OG001"
+    ],
+    []
+   ],
+   "side": "B"
+  },
+  {
+   "file": "NCT04781647",
+   "field": "J2@1",
+   "A": [
+    "OG000",
+    [
+     "OG001"
+    ],
+    []
+   ],
+   "B": [
+    "OG002",
+    [
+     "OG000",
+     "OG001"
+    ],
+    []
+   ],
+   "ADJ": [
+    "OG002",
+    [
+     "OG000",
+     "OG001"
+    ],
+    []
+   ],
+   "side": "B"
+  },
+  {
+   "file": "NCT04781647",
+   "field": "J2@2",
+   "A": [
+    "OG000",
+    [
+     "OG001"
+    ],
+    []
+   ],
+   "B": [
+    "OG002",
+    [
+     "OG000",
+     "OG001"
+    ],
+    []
+   ],
+   "ADJ": [
+    "OG002",
+    [
+     "OG000",
+     "OG001"
+    ],
+    []
+   ],
+   "side": "B"
+  },
+  {
+   "file": "NCT04781647",
+   "field": "J7@1",
+   "A": "FEASIBILITY",
+   "B": "SAFETY",
+   "ADJ": "FEASIBILITY",
+   "side": "A"
+  },
+  {
+   "file": "NCT04784143",
+   "field": "J2@0",
+   "A": [
+    "OG000",
+    [
+     "OG001"
+    ],
+    []
+   ],
+   "B": [
+    null,
+    [
+     "OG000",
+     "OG001"
+    ],
+    []
+   ],
+   "ADJ": [
+    null,
+    [
+     "OG000",
+     "OG001"
+    ],
+    []
+   ],
+   "side": "B"
+  },
+  {
+   "file": "NCT04784143",
+   "field": "J3@0",
+   "A": "SUPERIORITY",
+   "B": "NO_CONTROL",
+   "ADJ": "NO_CONTROL",
+   "side": "B"
+  },
+  {
+   "file": "NCT04820686",
+   "field": "J2@0",
+   "A": [
+    "OG001",
+    [
+     "OG000"
+    ],
+    []
+   ],
+   "B": [
+    "OG002",
+    [
+     "OG000",
+     "OG001"
+    ],
+    []
+   ],
+   "ADJ": [
+    "OG002",
+    [
+     "OG000",
+     "OG001"
+    ],
+    []
+   ],
+   "side": "B"
+  },
+  {
+   "file": "NCT04820686",
+   "field": "J2@1",
+   "A": [
+    "OG001",
+    [
+     "OG000"
+    ],
+    []
+   ],
+   "B": [
+    "OG002",
+    [
+     "OG000",
+     "OG001"
+    ],
+    []
+   ],
+   "ADJ": [
+    "OG002",
+    [
+     "OG000",
+     "OG001"
+    ],
+    []
+   ],
+   "side": "B"
+  },
+  {
+   "file": "NCT04820686",
+   "field": "J2@2",
+   "A": [
+    "OG001",
+    [
+     "OG000"
+    ],
+    []
+   ],
+   "B": [
+    "OG002",
+    [
+     "OG000",
+     "OG001"
+    ],
+    []
+   ],
+   "ADJ": [
+    "OG002",
+    [
+     "OG000",
+     "OG001"
+    ],
+    []
+   ],
+   "side": "B"
+  },
+  {
+   "file": "NCT05065567",
+   "field": "J2@0",
+   "A": [
+    "OG000",
+    [
+     "OG001",
+     "OG002"
+    ],
+    []
+   ],
+   "B": [
+    null,
+    [
+     "OG000",
+     "OG001",
+     "OG002"
+    ],
+    []
+   ],
+   "ADJ": [
+    null,
+    [
+     "OG000",
+     "OG001",
+     "OG002"
+    ],
+    []
+   ],
+   "side": "B"
+  },
+  {
+   "file": "NCT05065567",
+   "field": "J2@1",
+   "A": [
+    "OG000",
+    [
+     "OG001",
+     "OG002"
+    ],
+    []
+   ],
+   "B": [
+    null,
+    [
+     "OG000",
+     "OG001",
+     "OG002"
+    ],
+    []
+   ],
+   "ADJ": [
+    null,
+    [
+     "OG000",
+     "OG001",
+     "OG002"
+    ],
+    []
+   ],
+   "side": "B"
+  },
+  {
+   "file": "NCT05065567",
+   "field": "J2@3",
+   "A": [
+    "OG000",
+    [
+     "OG001",
+     "OG002"
+    ],
+    []
+   ],
+   "B": [
+    null,
+    [
+     "OG000",
+     "OG001",
+     "OG002"
+    ],
+    []
+   ],
+   "ADJ": [
+    null,
+    [
+     "OG000",
+     "OG001",
+     "OG002"
+    ],
+    []
+   ],
+   "side": "B"
+  },
+  {
+   "file": "NCT05065567",
+   "field": "J3@0",
+   "A": "SUPERIORITY",
+   "B": "NO_CONTROL",
+   "ADJ": "NO_CONTROL",
+   "side": "B"
+  },
+  {
+   "file": "NCT05065567",
+   "field": "J3@1",
+   "A": "SUPERIORITY",
+   "B": "NO_CONTROL",
+   "ADJ": "NO_CONTROL",
+   "side": "B"
+  },
+  {
+   "file": "NCT05065567",
+   "field": "J3@3",
+   "A": "SUPERIORITY",
+   "B": "NO_CONTROL",
+   "ADJ": "NO_CONTROL",
+   "side": "B"
+  },
+  {
+   "file": "NCT05116787",
+   "field": "J5@0",
+   "A": null,
+   "B": 1,
+   "ADJ": 1,
+   "side": "B"
+  },
+  {
+   "file": "NCT05169710",
+   "field": "J1.subtype",
+   "A": "EXPLICIT_BUSINESS",
+   "B": "UNSPECIFIED_SPONSOR_DECISION",
+   "ADJ": "UNSPECIFIED_SPONSOR_DECISION",
+   "side": "B"
+  },
+  {
+   "file": "NCT05178862",
+   "field": "J4@0",
+   "A": [
+    "HIGHER",
+    0
+   ],
+   "B": [
+    "LOWER",
+    0
+   ],
+   "ADJ": [
+    "LOWER",
+    0
+   ],
+   "side": "B"
+  },
+  {
+   "file": "NCT05243563",
+   "field": "J4@0",
+   "A": [
+    "HIGHER",
+    0
+   ],
+   "B": [
+    "LOWER",
+    0
+   ],
+   "ADJ": [
+    "HIGHER",
+    0
+   ],
+   "side": "A"
+  },
+  {
+   "file": "NCT05327556",
+   "field": "J2@0",
+   "A": [
+    "OG001",
+    [
+     "OG000"
+    ],
+    []
+   ],
+   "B": [
+    null,
+    [
+     "OG000",
+     "OG001"
+    ],
+    []
+   ],
+   "ADJ": [
+    null,
+    [
+     "OG000",
+     "OG001"
+    ],
+    []
+   ],
+   "side": "B"
+  },
+  {
+   "file": "NCT05327556",
+   "field": "J3@0",
+   "A": "SUPERIORITY",
+   "B": "NO_CONTROL",
+   "ADJ": "NO_CONTROL",
+   "side": "B"
+  },
+  {
+   "file": "NCT05366855",
+   "field": "J1.category",
+   "A": "OTHER",
+   "B": "BUSINESS_FUNDING",
+   "ADJ": "BUSINESS_FUNDING",
+   "side": "B"
+  },
+  {
+   "file": "NCT05366855",
+   "field": "J1.subtype",
+   "A": null,
+   "B": "UNSPECIFIED_SPONSOR_DECISION",
+   "ADJ": "UNSPECIFIED_SPONSOR_DECISION",
+   "side": "B"
+  },
+  {
+   "file": "NCT05409183",
+   "field": "J1.category",
+   "A": "BUSINESS_FUNDING",
+   "B": "OTHER",
+   "ADJ": "OTHER",
+   "side": "B"
+  },
+  {
+   "file": "NCT05409183",
+   "field": "J1.subtype",
+   "A": "EXPLICIT_BUSINESS",
+   "B": null,
+   "ADJ": null,
+   "side": "B"
+  },
+  {
+   "file": "NCT05415410",
+   "field": "J5@2",
+   "A": null,
+   "B": 36,
+   "ADJ": null,
+   "side": "A"
+  },
+  {
+   "file": "NCT05711862",
+   "field": "J4@2",
+   "A": [
+    "LOWER",
+    null
+   ],
+   "B": [
+    null,
+    null
+   ],
+   "ADJ": [
+    null,
+    null
+   ],
+   "side": "B"
+  },
+  {
+   "file": "NCT05711862",
+   "field": "J7@1",
+   "A": "PHARMACOKINETIC",
+   "B": "EFFICACY",
+   "ADJ": "PHARMACOKINETIC",
+   "side": "A"
+  },
+  {
+   "file": "NCT05879718",
+   "field": "J7@0",
+   "A": "EFFICACY",
+   "B": "PHARMACOKINETIC",
+   "ADJ": "EFFICACY",
+   "side": "A"
+  },
+  {
+   "file": "NCT05954143",
+   "field": "J2@0",
+   "A": [
+    "OG000",
+    [
+     "OG001"
+    ],
+    []
+   ],
+   "B": [
+    null,
+    [
+     "OG000",
+     "OG001"
+    ],
+    []
+   ],
+   "ADJ": [
+    null,
+    [
+     "OG000",
+     "OG001"
+    ],
+    []
+   ],
+   "side": "B"
+  },
+  {
+   "file": "NCT05954143",
+   "field": "J3@0",
+   "A": "SUPERIORITY",
+   "B": "NO_CONTROL",
+   "ADJ": "NO_CONTROL",
+   "side": "B"
+  },
+  {
+   "file": "NCT06142383",
+   "field": "J2@0",
+   "A": [
+    "OG000",
+    [
+     "OG001",
+     "OG002"
+    ],
+    []
+   ],
+   "B": [
+    "OG000",
+    [
+     "OG001",
+     "OG002",
+     "OG003"
+    ],
+    []
+   ],
+   "ADJ": [
+    "OG000",
+    [
+     "OG001",
+     "OG002",
+     "OG003"
+    ],
+    []
+   ],
+   "side": "B"
+  }
+ ]
+}

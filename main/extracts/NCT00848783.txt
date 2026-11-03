@@ -1,0 +1,27 @@
+#judge_outcomes	[]
+protocolSection.identificationModule.briefTitle	"[INTERVENTION_1]/[INTERVENTION_2], Potentially Curative [INTERVENTION_3] With or Without [INTERVENTION_4], Followed by [INTERVENTION_5] for Stomach and Gastro-esophageal Junction (GEJ) Cancers"
+protocolSection.statusModule.overallStatus	"TERMINATED"
+protocolSection.statusModule.whyStopped	"Due to slow accrual"
+protocolSection.conditionsModule.conditions	["Gastric Cancer", "Gastric Adenocarcinoma", "Esophageal Cancer"]
+protocolSection.designModule.phases	["PHASE2"]
+protocolSection.designModule.designInfo.allocation	"RANDOMIZED"
+protocolSection.designModule.designInfo.primaryPurpose	"TREATMENT"
+protocolSection.designModule.designInfo.maskingInfo.masking	"NONE"
+protocolSection.armsInterventionsModule.armGroups[0].label	"A-with IP [INTERVENTION_4]"
+protocolSection.armsInterventionsModule.armGroups[0].type	"EXPERIMENTAL"
+protocolSection.armsInterventionsModule.armGroups[0].description	"1. Induction treatment:\n\n   [INTERVENTION_2] 25 mg/m\\^2 and [INTERVENTION_1] 75 mg/m\\^2 once a week for 4 weeks, both intravenous; Two weeks without treatment; Repeat the course once.\n2. Re-evaluation, [INTERVENTION_3] if complete response, partial response or stable disease, or off the protocol if progression of disease.\n3. Randomization\n4. [INTERVENTION_3].\n5. Postoperative IP treatment:\n\n   Day 1,2,3: [INTERVENTION_4] 3 gm/day, IP; Day 3: [INTERVENTION_2] 60 mg/m\\^2, IP; 2 weeks without treatment; repeat the course once\n6. Postoperative systemic treatment: courses 1-9: [INTERVENTION_5] 2,000 mg/m\\^2/day x14 every 3 weeks/course, Oral"
+protocolSection.armsInterventionsModule.armGroups[0].interventionNames	["Drug: [INTERVENTION_1]", "Drug: [INTERVENTION_2]", "Procedure: [INTERVENTION_3]", "Drug: [INTERVENTION_4]", "Drug: [INTERVENTION_5]"]
+protocolSection.armsInterventionsModule.armGroups[1].label	"B-Without IP [INTERVENTION_4]"
+protocolSection.armsInterventionsModule.armGroups[1].type	"EXPERIMENTAL"
+protocolSection.armsInterventionsModule.armGroups[1].description	"Same as Arm A except no postoperative IP treatment."
+protocolSection.armsInterventionsModule.armGroups[1].interventionNames	["Drug: [INTERVENTION_1]", "Drug: [INTERVENTION_2]", "Procedure: [INTERVENTION_3]", "Drug: [INTERVENTION_5]"]
+protocolSection.armsInterventionsModule.interventions[0].type	"DRUG"
+protocolSection.armsInterventionsModule.interventions[0].name	"[INTERVENTION_1]"
+protocolSection.armsInterventionsModule.interventions[1].type	"DRUG"
+protocolSection.armsInterventionsModule.interventions[1].name	"[INTERVENTION_2]"
+protocolSection.armsInterventionsModule.interventions[2].type	"PROCEDURE"
+protocolSection.armsInterventionsModule.interventions[2].name	"[INTERVENTION_3]"
+protocolSection.armsInterventionsModule.interventions[3].type	"DRUG"
+protocolSection.armsInterventionsModule.interventions[3].name	"[INTERVENTION_4]"
+protocolSection.armsInterventionsModule.interventions[4].type	"DRUG"
+protocolSection.armsInterventionsModule.interventions[4].name	"[INTERVENTION_5]"

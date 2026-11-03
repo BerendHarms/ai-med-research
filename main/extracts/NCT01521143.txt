@@ -1,0 +1,28 @@
+#judge_outcomes	[]
+protocolSection.identificationModule.briefTitle	"[INTERVENTION_1] as Maintenance Treatment in Patients With Epithelial Ovarian Cancer in Complete Remission Following First-line Chemotherapy or Second-line Treatment"
+protocolSection.statusModule.overallStatus	"TERMINATED"
+protocolSection.statusModule.whyStopped	"The study was terminated due to company restructuring and changes in drug development priorities."
+protocolSection.conditionsModule.conditions	["Epithelial Ovarian Cancer"]
+protocolSection.designModule.phases	["PHASE2"]
+protocolSection.designModule.designInfo.allocation	"RANDOMIZED"
+protocolSection.designModule.designInfo.primaryPurpose	"TREATMENT"
+protocolSection.designModule.designInfo.maskingInfo.masking	"QUADRUPLE"
+protocolSection.armsInterventionsModule.armGroups[0].label	"Part A - [INTERVENTION_1]"
+protocolSection.armsInterventionsModule.armGroups[0].type	"EXPERIMENTAL"
+protocolSection.armsInterventionsModule.armGroups[0].description	"Participants received intradermal injections of [INTERVENTION_1] given at 4-week intervals for the first 3 doses, and then every 12 weeks for 3 additional doses, for a total of 6 doses over 44 weeks. Each injection had an approximate concentration of 60 × 10\\^6 viable dendritic cells/mL."
+protocolSection.armsInterventionsModule.armGroups[0].interventionNames	["Biological: [INTERVENTION_1]"]
+protocolSection.armsInterventionsModule.armGroups[1].label	"Part A - Placebo"
+protocolSection.armsInterventionsModule.armGroups[1].type	"PLACEBO_COMPARATOR"
+protocolSection.armsInterventionsModule.armGroups[1].description	"Participants received intradermal injections of placebo given at 4-week intervals for the first 3 doses, and then every 12 weeks for 3 additional doses, for a total of 6 doses over 44 weeks."
+protocolSection.armsInterventionsModule.armGroups[1].interventionNames	["Biological: Placebo"]
+protocolSection.armsInterventionsModule.armGroups[2].label	"Part B - [INTERVENTION_1]"
+protocolSection.armsInterventionsModule.armGroups[2].type	"EXPERIMENTAL"
+protocolSection.armsInterventionsModule.armGroups[2].description	"Participants received intradermal injections of [INTERVENTION_1] given at 4-week intervals for the first 3 doses, and then every 12 weeks for 3 additional doses, for a total of 6 doses over 44 weeks. Each injection had an approximate concentration of 60 × 10\\^6 viable dendritic cells/mL."
+protocolSection.armsInterventionsModule.armGroups[2].interventionNames	["Biological: [INTERVENTION_1]"]
+protocolSection.armsInterventionsModule.armGroups[3].label	"Part B - Observational standard of care"
+protocolSection.armsInterventionsModule.armGroups[3].type	"NO_INTERVENTION"
+protocolSection.armsInterventionsModule.armGroups[3].description	"Participants in this group did not receive any treatment during the study."
+protocolSection.armsInterventionsModule.interventions[0].type	"BIOLOGICAL"
+protocolSection.armsInterventionsModule.interventions[0].name	"[INTERVENTION_1]"
+protocolSection.armsInterventionsModule.interventions[1].type	"BIOLOGICAL"
+protocolSection.armsInterventionsModule.interventions[1].name	"Placebo"

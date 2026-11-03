@@ -1,0 +1,24 @@
+{
+  "nct_id": "NCT03885154",
+  "schema_version": "1.3",
+  "agent": "ADJUDICATOR",
+  "model": "claude-opus-5-5",
+  "j1": {"category": "ENROLLMENT", "subtype": null, "evidence": {"path": "protocolSection.statusModule.whyStopped", "quote": "Difficulty recruiting participants"}},
+  "outcomes": [
+    {
+      "outcome_index": 0,
+      "j2": {"experimental_group_ids": ["OG000", "OG002", "OG003"], "control_group_id": "OG001", "pooled_control_group_ids": [],
+             "evidence": [
+               {"path": "resultsSection.outcomeMeasuresModule.outcomeMeasures[0].groups[0].title", "quote": "[INTERVENTION_1] Acid"},
+               {"path": "resultsSection.outcomeMeasuresModule.outcomeMeasures[0].groups[1].description", "quote": "[INTERVENTION_2] will be given as weight-based dosing"},
+               {"path": "resultsSection.outcomeMeasuresModule.outcomeMeasures[0].groups[3].title", "quote": "Cross-Over to [INTERVENTION_1] Acid"}
+             ]},
+      "j3": {"comparison_type": "SUPERIORITY", "evidence": null},
+      "j4": {"better": "LOWER", "favorable_category_index": null, "evidence": {"path": "resultsSection.outcomeMeasuresModule.outcomeMeasures[0].description", "quote": "Change in pain perception measured by the 10-point visual analogue scale"}},
+      "j5": {"class_index": null, "evidence": null},
+      "j6": [],
+      "j7": {"outcome_type": "EFFICACY", "evidence": {"path": "resultsSection.outcomeMeasuresModule.outcomeMeasures[0].title", "quote": "Change in Pain Perception"}}
+    }
+  ],
+  "notes": "J2: crossover groups OG002/OG003 also receive INTERVENTION_1; rule puts every group receiving the tested intervention in experimental, so they are included."
+}

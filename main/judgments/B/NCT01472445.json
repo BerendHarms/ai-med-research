@@ -1,0 +1,23 @@
+{
+  "nct_id": "NCT01472445",
+  "schema_version": "1.3",
+  "agent": "B",
+  "model": "claude-opus-5-5",
+  "j1": {"category": "ENROLLMENT", "subtype": null, "evidence": {"path": "protocolSection.statusModule.whyStopped", "quote": "Slow accrual"}},
+  "outcomes": [
+    {
+      "outcome_index": 0,
+      "j2": {"experimental_group_ids": ["OG000", "OG001"], "control_group_id": null, "pooled_control_group_ids": [],
+             "evidence": [
+               {"path": "resultsSection.outcomeMeasuresModule.outcomeMeasures[0].groups[0].description", "quote": "Non-obese participants receive [INTERVENTION_1] at 400 or 10,000 IU/day"},
+               {"path": "resultsSection.outcomeMeasuresModule.outcomeMeasures[0].groups[1].description", "quote": "Obese participants receive [INTERVENTION_1] at 400 or 10,000 IU/day"}
+             ]},
+      "j3": {"comparison_type": "NO_CONTROL", "evidence": {"path": "resultsSection.outcomeMeasuresModule.outcomeMeasures[0].populationDescription", "quote": "Study cohorts (non-obese vs obese) are stratified by [INTERVENTION_1] dose level."}},
+      "j4": {"better": null, "favorable_category_index": null, "evidence": {"path": "resultsSection.outcomeMeasuresModule.outcomeMeasures[0].description", "quote": "the larger values (positive or negative) indicating greater effect"}},
+      "j5": {"class_index": null, "evidence": null},
+      "j6": [],
+      "j7": {"outcome_type": "PHARMACOKINETIC", "evidence": {"path": "resultsSection.outcomeMeasuresModule.outcomeMeasures[0].title", "quote": "Expression Level of Insulin-like Growth Factor-binding Protein 3 (IGFBP-3) Gene"}}
+    }
+  ],
+  "notes": "Groups are BMI strata, both on the drug; the 400 IU/day 'control' dose is a class, not a group, so no control group. Tumour gene expression read as a target-effect marker (PHARMACOKINETIC); EFFICACY possible."
+}

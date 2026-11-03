@@ -1,0 +1,37 @@
+#judge_outcomes	[0]
+protocolSection.identificationModule.briefTitle	"Safety, Tolerability, Pharmacokinetics, Pharmacodynamics, and Efficacy of [INTERVENTION_1] in Pediatric Participants With Achondroplasia"
+protocolSection.statusModule.overallStatus	"TERMINATED"
+protocolSection.statusModule.whyStopped	"Sponsor decision. Not related to safety concern."
+protocolSection.conditionsModule.conditions	["Osteochondrodysplasia"]
+protocolSection.designModule.phases	["PHASE2"]
+protocolSection.designModule.designInfo.allocation	"RANDOMIZED"
+protocolSection.designModule.designInfo.primaryPurpose	"TREATMENT"
+protocolSection.designModule.designInfo.maskingInfo.masking	"NONE"
+protocolSection.armsInterventionsModule.armGroups[0].label	"Cohort 1"
+protocolSection.armsInterventionsModule.armGroups[0].type	"EXPERIMENTAL"
+protocolSection.armsInterventionsModule.armGroups[0].interventionNames	["Drug: [INTERVENTION_1]"]
+protocolSection.armsInterventionsModule.armGroups[1].label	"Cohort 2"
+protocolSection.armsInterventionsModule.armGroups[1].type	"EXPERIMENTAL"
+protocolSection.armsInterventionsModule.armGroups[1].interventionNames	["Drug: [INTERVENTION_1]"]
+protocolSection.armsInterventionsModule.armGroups[2].label	"Cohort 3"
+protocolSection.armsInterventionsModule.armGroups[2].type	"EXPERIMENTAL"
+protocolSection.armsInterventionsModule.armGroups[2].interventionNames	["Drug: [INTERVENTION_1]"]
+protocolSection.armsInterventionsModule.interventions[0].type	"DRUG"
+protocolSection.armsInterventionsModule.interventions[0].name	"[INTERVENTION_1]"
+resultsSection.outcomeMeasuresModule.outcomeMeasures[0].type	"PRIMARY"
+resultsSection.outcomeMeasuresModule.outcomeMeasures[0].title	"Stage 1: Number of Participants With Treatment-Emergent Adverse Events (TEAEs), Treatment-Emergent Serious Adverse Events (SAEs) and Adverse Events of Special Interest (AESIs)"
+resultsSection.outcomeMeasuresModule.outcomeMeasures[0].description	"An adverse event (AE) was any untoward medical occurrence in a clinical study participant, temporally associated with the use of study drug, whether or not considered related to the study drug. An SAE was defined as any untoward medical occurrence (whether considered to be related to study drug or not) that at any dose: resulted in death; or was life-threatening; or required inpatient hospitalization or prolongation of existing hospitalization; or resulted in persistent or significant disability/incapacity; or was a congenital anomaly/birth defect; or was an important medical event. An AESI was an AE (serious or nonserious) of scientific and medical concern specific to the Sponsor's product or program, for which ongoing monitoring and immediate notification by the Investigator to the Sponsor was required. The TEAEs were defined as events that were newly reported or reported to worsen in severity after the start of study drug up to 5 days post last dose of the study drug."
+resultsSection.outcomeMeasuresModule.outcomeMeasures[0].populationDescription	"The Safety population included all enrolled participants who had received at least 1 dose of study drug, regardless of the amount of study drug administered."
+resultsSection.outcomeMeasuresModule.outcomeMeasures[0].reportingStatus	"POSTED"
+resultsSection.outcomeMeasuresModule.outcomeMeasures[0].paramType	"COUNT_OF_PARTICIPANTS"
+resultsSection.outcomeMeasuresModule.outcomeMeasures[0].unitOfMeasure	"Participants"
+resultsSection.outcomeMeasuresModule.outcomeMeasures[0].timeFrame	"From the first dose of study drug administration (Day 1) up to early termination of the study, approximately 58 weeks (Stage 1: [INTERVENTION_1] Dose A) and 46 weeks (Stage 1: [INTERVENTION_1] Dose B)"
+resultsSection.outcomeMeasuresModule.outcomeMeasures[0].groups[0].id	"OG000"
+resultsSection.outcomeMeasuresModule.outcomeMeasures[0].groups[0].title	"Stage 1: [INTERVENTION_1] Dose A (Low Dose)"
+resultsSection.outcomeMeasuresModule.outcomeMeasures[0].groups[0].description	"Participants received [INTERVENTION_1] dose A via SC injection BIW for 58 weeks."
+resultsSection.outcomeMeasuresModule.outcomeMeasures[0].groups[1].id	"OG001"
+resultsSection.outcomeMeasuresModule.outcomeMeasures[0].groups[1].title	"Stage 1: [INTERVENTION_1] Dose B (High Dose)"
+resultsSection.outcomeMeasuresModule.outcomeMeasures[0].groups[1].description	"Participants received [INTERVENTION_1] dose B via SC injection BIW for 46 weeks."
+resultsSection.outcomeMeasuresModule.outcomeMeasures[0].classes[0].title	"Any TEAE"
+resultsSection.outcomeMeasuresModule.outcomeMeasures[0].classes[1].title	"Any serious TEAE"
+resultsSection.outcomeMeasuresModule.outcomeMeasures[0].classes[2].title	"Any AESI"

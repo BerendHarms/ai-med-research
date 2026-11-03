@@ -1,0 +1,25 @@
+#judge_outcomes	[]
+protocolSection.identificationModule.briefTitle	"Randomized Controlled Trial of [INTERVENTION_1] Infusion With Continuous [INTERVENTION_1] Infusion for Treatment of Complex Regional Pain Syndrome"
+protocolSection.statusModule.overallStatus	"TERMINATED"
+protocolSection.statusModule.whyStopped	"The study was unable to enroll efficiently despite trying various technique."
+protocolSection.conditionsModule.conditions	["Complex Regional Pain Syndrome"]
+protocolSection.designModule.phases	["PHASE2"]
+protocolSection.designModule.designInfo.allocation	"RANDOMIZED"
+protocolSection.designModule.designInfo.primaryPurpose	"TREATMENT"
+protocolSection.designModule.designInfo.maskingInfo.masking	"TRIPLE"
+protocolSection.armsInterventionsModule.armGroups[0].label	"[INTERVENTION_1] + [INTERVENTION_3] Infusion"
+protocolSection.armsInterventionsModule.armGroups[0].type	"EXPERIMENTAL"
+protocolSection.armsInterventionsModule.armGroups[0].description	"Inpatient: Patients will receive a subanesthetic continuous intravenous infusion of [INTERVENTION_1] 500mg/500ml in 0.9% Sodium Chloride with an [INTERVENTION_1] infusion.\n\nOutpatient: Patients will receive three [INTERVENTION_1] [INTERVENTION_3] infusions over the course of three months."
+protocolSection.armsInterventionsModule.armGroups[0].interventionNames	["Drug: [INTERVENTION_1]", "Drug: [INTERVENTION_3]"]
+protocolSection.armsInterventionsModule.armGroups[1].label	"Control Group + [INTERVENTION_1] Infusion + [INTERVENTION_3] Infusion"
+protocolSection.armsInterventionsModule.armGroups[1].type	"PLACEBO_COMPARATOR"
+protocolSection.armsInterventionsModule.armGroups[1].description	"Inpatient: Patients will receive a subanesthetic continuous intravenous infusion of SALINE 500mg/500ml in 0.9% Sodium Chloride with an [INTERVENTION_1] infusion.\n\nOutpatient: Patients will receive three saline [INTERVENTION_3] infusions over the course of three months."
+protocolSection.armsInterventionsModule.armGroups[1].interventionNames	["Drug: Control Group + [INTERVENTION_1] infusion", "Drug: Control Group [INTERVENTION_3] Infusion"]
+protocolSection.armsInterventionsModule.interventions[0].type	"DRUG"
+protocolSection.armsInterventionsModule.interventions[0].name	"[INTERVENTION_1]"
+protocolSection.armsInterventionsModule.interventions[1].type	"DRUG"
+protocolSection.armsInterventionsModule.interventions[1].name	"Control Group + [INTERVENTION_1] infusion"
+protocolSection.armsInterventionsModule.interventions[2].type	"DRUG"
+protocolSection.armsInterventionsModule.interventions[2].name	"[INTERVENTION_3]"
+protocolSection.armsInterventionsModule.interventions[3].type	"DRUG"
+protocolSection.armsInterventionsModule.interventions[3].name	"Control Group [INTERVENTION_3] Infusion"

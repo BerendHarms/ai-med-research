@@ -1,0 +1,41 @@
+#judge_outcomes	[0]
+protocolSection.identificationModule.briefTitle	"[INTERVENTION_1] to Treat Acute Chest Syndrome in People With Sickle Cell Disease"
+protocolSection.statusModule.overallStatus	"TERMINATED"
+protocolSection.statusModule.whyStopped	"Study was closed June 23, 2008 due to low enrollment."
+protocolSection.conditionsModule.conditions	["Anemia, Sickle Cell"]
+protocolSection.designModule.phases	["PHASE3"]
+protocolSection.designModule.designInfo.allocation	"RANDOMIZED"
+protocolSection.designModule.designInfo.primaryPurpose	"TREATMENT"
+protocolSection.designModule.designInfo.maskingInfo.masking	"QUADRUPLE"
+protocolSection.armsInterventionsModule.armGroups[0].label	"[INTERVENTION_1]"
+protocolSection.armsInterventionsModule.armGroups[0].type	"ACTIVE_COMPARATOR"
+protocolSection.armsInterventionsModule.armGroups[0].interventionNames	["Drug: [INTERVENTION_1]"]
+protocolSection.armsInterventionsModule.armGroups[1].label	"Placebo"
+protocolSection.armsInterventionsModule.armGroups[1].type	"PLACEBO_COMPARATOR"
+protocolSection.armsInterventionsModule.armGroups[1].interventionNames	["Drug: Placebo"]
+protocolSection.armsInterventionsModule.interventions[0].type	"DRUG"
+protocolSection.armsInterventionsModule.interventions[0].name	"[INTERVENTION_1]"
+protocolSection.armsInterventionsModule.interventions[1].type	"DRUG"
+protocolSection.armsInterventionsModule.interventions[1].name	"Placebo"
+resultsSection.outcomeMeasuresModule.outcomeMeasures[0].type	"PRIMARY"
+resultsSection.outcomeMeasuresModule.outcomeMeasures[0].title	"Log (Natural) of Duration of Signs and Symptoms of Acute Chest Syndrome (ACS) or Duration of Hospitalization, Whichever is Less"
+resultsSection.outcomeMeasuresModule.outcomeMeasures[0].description	"Resolution of symptoms of ACS includes respiratory rate \\<= upper limit of normal +2, no work of breathing (retractions, nasal flaring, and use of accessory muscles), thoracic pain \\<= 4, no use of supplemental oxygen, no use of ventilary support, and saturation of peripheral oxygen (Sp02) \\>= steady state value -2. Symptoms were measured every 4 hours from the first dose of study drug to resolution of symptoms or hospital discharge."
+resultsSection.outcomeMeasuresModule.outcomeMeasures[0].populationDescription	"Subject without major protocol violation and received treatment."
+resultsSection.outcomeMeasuresModule.outcomeMeasures[0].reportingStatus	"POSTED"
+resultsSection.outcomeMeasuresModule.outcomeMeasures[0].paramType	"LOG_MEAN"
+resultsSection.outcomeMeasuresModule.outcomeMeasures[0].dispersionType	"Standard Deviation"
+resultsSection.outcomeMeasuresModule.outcomeMeasures[0].unitOfMeasure	"hours (log transformed)"
+resultsSection.outcomeMeasuresModule.outcomeMeasures[0].timeFrame	"Measured from first dose to end of the hospital stay, no maximum number of days"
+resultsSection.outcomeMeasuresModule.outcomeMeasures[0].groups[0].id	"OG000"
+resultsSection.outcomeMeasuresModule.outcomeMeasures[0].groups[0].title	"[INTERVENTION_1]"
+resultsSection.outcomeMeasuresModule.outcomeMeasures[0].groups[0].description	"0.3 mg/kg (12 mg maximum single dose) every 12 hours until discharge from the hospital or for a maximum of 4 doses, whichever comes first. Thereafter, study drug will be tapered over 6 days (not to exceed 8 days)."
+resultsSection.outcomeMeasuresModule.outcomeMeasures[0].groups[1].id	"OG001"
+resultsSection.outcomeMeasuresModule.outcomeMeasures[0].groups[1].title	"Placebo"
+resultsSection.outcomeMeasuresModule.outcomeMeasures[0].groups[1].description	"0.3 mg/kg (12 mg maximum single dose) every 12 hours until discharge from the hospital or for a maximum of 4 doses, whichever comes first. Thereafter, study drug will be tapered over 6 days (not to exceed 8 days)."
+resultsSection.outcomeMeasuresModule.outcomeMeasures[0].analyses[0].groupIds	["OG000", "OG001"]
+resultsSection.outcomeMeasuresModule.outcomeMeasures[0].analyses[0].groupDescription	"The null hypothesis of no difference in the log duration of signs and symptoms or hospitalization between the two treatment groups was tested using an F test from a generalized mixed model with fixed effects for treatment group, age group and ACS severity. Please note that the study was stopped prematurely so only ## of the ### originally planned were included in the analysis."
+resultsSection.outcomeMeasuresModule.outcomeMeasures[0].analyses[0].nonInferiorityType	"SUPERIORITY_OR_OTHER"
+resultsSection.outcomeMeasuresModule.outcomeMeasures[0].analyses[0].testedNonInferiority	false
+resultsSection.outcomeMeasuresModule.outcomeMeasures[0].analyses[0].statisticalMethod	"Mixed Models Analysis"
+resultsSection.outcomeMeasuresModule.outcomeMeasures[0].analyses[0].pValueComment	"A two-sided alpha of #.## was used. No multiple comparison adjustments were made."
+resultsSection.outcomeMeasuresModule.outcomeMeasures[0].analyses[0].ciPctValue	"95"

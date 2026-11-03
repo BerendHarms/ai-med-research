@@ -1,0 +1,21 @@
+#judge_outcomes	[]
+protocolSection.identificationModule.briefTitle	"Use of [INTERVENTION_1] Technique to Measure [INTERVENTION_1] 5-ASA Levels in Healthy Volunteers Receiving Asacol"
+protocolSection.statusModule.overallStatus	"TERMINATED"
+protocolSection.statusModule.whyStopped	"Insufficient enrollment"
+protocolSection.conditionsModule.conditions	["Ulcerative Colitis"]
+protocolSection.designModule.phases	["PHASE2"]
+protocolSection.designModule.designInfo.allocation	"RANDOMIZED"
+protocolSection.designModule.designInfo.primaryPurpose	"OTHER"
+protocolSection.designModule.designInfo.maskingInfo.masking	"NONE"
+protocolSection.armsInterventionsModule.armGroups[0].label	"1200 mg Asacol once daily for 1 week"
+protocolSection.armsInterventionsModule.armGroups[0].type	"ACTIVE_COMPARATOR"
+protocolSection.armsInterventionsModule.armGroups[0].description	"[INTERVENTION_1] will be done after 1 week on 1200 mg asacol"
+protocolSection.armsInterventionsModule.armGroups[0].interventionNames	["Procedure: [INTERVENTION_1]", "Drug: [INTERVENTION_1]"]
+protocolSection.armsInterventionsModule.armGroups[1].label	"2400 mg Asacol once daily for 1 week"
+protocolSection.armsInterventionsModule.armGroups[1].type	"ACTIVE_COMPARATOR"
+protocolSection.armsInterventionsModule.armGroups[1].description	"[INTERVENTION_1] will be done after 1 week on 2400 mg asacol"
+protocolSection.armsInterventionsModule.armGroups[1].interventionNames	["Procedure: [INTERVENTION_1]", "Drug: [INTERVENTION_1]"]
+protocolSection.armsInterventionsModule.interventions[0].type	"PROCEDURE"
+protocolSection.armsInterventionsModule.interventions[0].name	"[INTERVENTION_1]"
+protocolSection.armsInterventionsModule.interventions[1].type	"DRUG"
+protocolSection.armsInterventionsModule.interventions[1].name	"[INTERVENTION_1]"

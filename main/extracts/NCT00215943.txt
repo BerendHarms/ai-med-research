@@ -1,0 +1,27 @@
+#judge_outcomes	[]
+protocolSection.identificationModule.briefTitle	"Phase III Randomized Trial of [INTERVENTION_3]/[INTERVENTION_2] Versus [INTERVENTION_4]+[INTERVENTION_5]+[INTERVENTION_2] (VAD)"
+protocolSection.statusModule.overallStatus	"TERMINATED"
+protocolSection.statusModule.whyStopped	"Poor accrual, changes in management of newly diagnosed myeloma patients, new drugs/more effective regimens."
+protocolSection.conditionsModule.conditions	["Multiple Myeloma"]
+protocolSection.designModule.phases	["PHASE3"]
+protocolSection.designModule.designInfo.allocation	"RANDOMIZED"
+protocolSection.designModule.designInfo.primaryPurpose	"TREATMENT"
+protocolSection.designModule.designInfo.maskingInfo.masking	"NONE"
+protocolSection.armsInterventionsModule.armGroups[0].label	"VAD Treatment"
+protocolSection.armsInterventionsModule.armGroups[0].type	"ACTIVE_COMPARATOR"
+protocolSection.armsInterventionsModule.armGroups[0].description	"VAD ([INTERVENTION_4], [INTERVENTION_5], [INTERVENTION_2]). [INTERVENTION_4] and [INTERVENTION_5] was administered by continuous infusion via a venous catheter for 96 hours every 28 days. Each 28 days is considered one \"cycle\" of therapy. Patients were to receive 4 to 6 cycles of therapy. [INTERVENTION_2] was taken in pill form. During the first 2 cycles it was taken on days 1-4, 9-12, 17-20. For all other cycles [INTERVENTION_2] was taken only on days 1-4. Patients were randomized to receive [INTERVENTION_1] IV on either Day 1 or 15 of each cycle."
+protocolSection.armsInterventionsModule.armGroups[0].interventionNames	["Drug: [INTERVENTION_1]", "Drug: [INTERVENTION_4]", "Drug: [INTERVENTION_5]"]
+protocolSection.armsInterventionsModule.armGroups[1].label	"[INTERVENTION_3] and [INTERVENTION_2] Treatment"
+protocolSection.armsInterventionsModule.armGroups[1].type	"ACTIVE_COMPARATOR"
+protocolSection.armsInterventionsModule.armGroups[1].description	"[INTERVENTION_3] was taken orally once every day in the evening for four to six months. The [INTERVENTION_2] was taken in a pill form. During the first 2 cycles it was taken on days 1-4, 9-12, 17-20. For all other cycles [INTERVENTION_2] was taken only on days 1-4."
+protocolSection.armsInterventionsModule.armGroups[1].interventionNames	["Drug: [INTERVENTION_1]", "Drug: [INTERVENTION_2]", "Drug: [INTERVENTION_3]"]
+protocolSection.armsInterventionsModule.interventions[0].type	"DRUG"
+protocolSection.armsInterventionsModule.interventions[0].name	"[INTERVENTION_1]"
+protocolSection.armsInterventionsModule.interventions[1].type	"DRUG"
+protocolSection.armsInterventionsModule.interventions[1].name	"[INTERVENTION_2]"
+protocolSection.armsInterventionsModule.interventions[2].type	"DRUG"
+protocolSection.armsInterventionsModule.interventions[2].name	"[INTERVENTION_3]"
+protocolSection.armsInterventionsModule.interventions[3].type	"DRUG"
+protocolSection.armsInterventionsModule.interventions[3].name	"[INTERVENTION_4]"
+protocolSection.armsInterventionsModule.interventions[4].type	"DRUG"
+protocolSection.armsInterventionsModule.interventions[4].name	"[INTERVENTION_5]"

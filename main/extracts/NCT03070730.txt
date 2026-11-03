@@ -1,0 +1,27 @@
+#judge_outcomes	[]
+protocolSection.identificationModule.briefTitle	"Hemodynamic Response of Neuropathic And Non-Neuropathic POTS Patients To Adrenoreceptor Agonist And Antagonist"
+protocolSection.statusModule.overallStatus	"TERMINATED"
+protocolSection.statusModule.whyStopped	"Recruitment was slow and subjects declined participation after signing the ICF."
+protocolSection.conditionsModule.conditions	["Postural Orthostatic Tachycardia Syndrome", "Orthostatic Intolerance"]
+protocolSection.designModule.phases	["PHASE1", "PHASE2"]
+protocolSection.designModule.designInfo.allocation	"RANDOMIZED"
+protocolSection.designModule.designInfo.primaryPurpose	"TREATMENT"
+protocolSection.designModule.designInfo.maskingInfo.masking	"TRIPLE"
+protocolSection.armsInterventionsModule.armGroups[0].label	"[INTERVENTION_2]"
+protocolSection.armsInterventionsModule.armGroups[0].type	"OTHER"
+protocolSection.armsInterventionsModule.armGroups[0].description	"In this arm subjects are randomized to [INTERVENTION_2] 50 mg qd, [INTERVENTION_1] 100 mg/300 mg tid and placebo tid.\n\n[INTERVENTION_2] is used to examine the effect of non-selective beta adrenoreceptor antagonist on primary and secondary endpoints in neuropathic and non-neuropathic postural tachycardia patients.\n\n[INTERVENTION_1] is used to examine the effect of direct alpha-1 adrenoreceptor agonist on primary and secondary endpoints in neuropathic and non-neuropathic postural tachycardia (POTS) patients."
+protocolSection.armsInterventionsModule.armGroups[0].interventionNames	["Drug: [INTERVENTION_1]", "Drug: [INTERVENTION_2]", "Drug: [INTERVENTION_3]"]
+protocolSection.armsInterventionsModule.armGroups[1].label	"[INTERVENTION_3]"
+protocolSection.armsInterventionsModule.armGroups[1].type	"OTHER"
+protocolSection.armsInterventionsModule.armGroups[1].description	"In this arm subjects are randomized to placebo tid.\n\nPlacebo is used to control the administration effect."
+protocolSection.armsInterventionsModule.armGroups[1].interventionNames	["Drug: [INTERVENTION_3]"]
+protocolSection.armsInterventionsModule.armGroups[2].label	"[INTERVENTION_1]"
+protocolSection.armsInterventionsModule.armGroups[2].type	"OTHER"
+protocolSection.armsInterventionsModule.armGroups[2].description	"In this arm subjects are randomized to [INTERVENTION_1] 100 mg/300 mg tid, [INTERVENTION_2] 50 mg qd, and placebo tid.\n\n[INTERVENTION_2] is used to examine the effect of non-selective beta adrenoreceptor antagonist on primary and secondary endpoints in neuropathic and non-neuropathic postural tachycardia patients.\n\n[INTERVENTION_1] is used to examine the effect of direct alpha-1 adrenoreceptor agonist on primary and secondary endpoints in neuropathic and non-neuropathic postural tachycardia (POTS) patients."
+protocolSection.armsInterventionsModule.armGroups[2].interventionNames	["Drug: [INTERVENTION_1]", "Drug: [INTERVENTION_2]", "Drug: [INTERVENTION_3]"]
+protocolSection.armsInterventionsModule.interventions[0].type	"DRUG"
+protocolSection.armsInterventionsModule.interventions[0].name	"[INTERVENTION_1]"
+protocolSection.armsInterventionsModule.interventions[1].type	"DRUG"
+protocolSection.armsInterventionsModule.interventions[1].name	"[INTERVENTION_2]"
+protocolSection.armsInterventionsModule.interventions[2].type	"DRUG"
+protocolSection.armsInterventionsModule.interventions[2].name	"[INTERVENTION_3]"

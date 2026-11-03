@@ -1,0 +1,25 @@
+#judge_outcomes	[]
+protocolSection.identificationModule.briefTitle	"Preoperative Chemotherapy ([INTERVENTION_1] and [INTERVENTION_3]) With or Without [INTERVENTION_2]"
+protocolSection.statusModule.overallStatus	"TERMINATED"
+protocolSection.statusModule.whyStopped	"Slow Accrual"
+protocolSection.conditionsModule.conditions	["Pancreatic Cancer"]
+protocolSection.designModule.phases	["PHASE2"]
+protocolSection.designModule.designInfo.allocation	"RANDOMIZED"
+protocolSection.designModule.designInfo.primaryPurpose	"TREATMENT"
+protocolSection.designModule.designInfo.maskingInfo.masking	"NONE"
+protocolSection.armsInterventionsModule.armGroups[0].label	"[INTERVENTION_1] + [INTERVENTION_3] Without Radiation"
+protocolSection.armsInterventionsModule.armGroups[0].type	"EXPERIMENTAL"
+protocolSection.armsInterventionsModule.armGroups[0].description	"[INTERVENTION_1] + [INTERVENTION_3] without radiation - Arm A: [INTERVENTION_1] 1000 mg/M\\^2 given intravenously over 100 min. every week for 6 doses beginning day 1 (days 1, 8, 15, 22, 29, 36) +/- 1 day. [INTERVENTION_3] 100 mg daily by mouth on days 1-42.\n\nSurgical removal of the pancreas and duodenum."
+protocolSection.armsInterventionsModule.armGroups[0].interventionNames	["Drug: [INTERVENTION_1]", "Drug: [INTERVENTION_3]", "Procedure: [INTERVENTION_4]"]
+protocolSection.armsInterventionsModule.armGroups[1].label	"[INTERVENTION_1] + [INTERVENTION_3] With Radiation"
+protocolSection.armsInterventionsModule.armGroups[1].type	"EXPERIMENTAL"
+protocolSection.armsInterventionsModule.armGroups[1].description	"[INTERVENTION_1] + [INTERVENTION_3] with radiation - Arm B: [INTERVENTION_1] 400 mg/M\\^2 given intravenously over 40 min. every week for 6 doses beginning day 1 (days 1, 8, 15, 22, 29, 36) +/- 1 day. [INTERVENTION_3] 100 mg daily by mouth on days 1-42. [INTERVENTION_2] 1 time each day for 5 days in a row for 5 1/2 weeks starting on Day 1 for a total of 50.4 Gy. Surgical removal of the pancreas and duodenum."
+protocolSection.armsInterventionsModule.armGroups[1].interventionNames	["Drug: [INTERVENTION_1]", "Radiation: [INTERVENTION_2]", "Drug: [INTERVENTION_3]", "Procedure: [INTERVENTION_4]"]
+protocolSection.armsInterventionsModule.interventions[0].type	"DRUG"
+protocolSection.armsInterventionsModule.interventions[0].name	"[INTERVENTION_1]"
+protocolSection.armsInterventionsModule.interventions[1].type	"RADIATION"
+protocolSection.armsInterventionsModule.interventions[1].name	"[INTERVENTION_2]"
+protocolSection.armsInterventionsModule.interventions[2].type	"DRUG"
+protocolSection.armsInterventionsModule.interventions[2].name	"[INTERVENTION_3]"
+protocolSection.armsInterventionsModule.interventions[3].type	"PROCEDURE"
+protocolSection.armsInterventionsModule.interventions[3].name	"[INTERVENTION_4]"

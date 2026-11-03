@@ -1,0 +1,37 @@
+#judge_outcomes	[0]
+protocolSection.identificationModule.briefTitle	"Evaluation of The [INTERVENTION_1] [INTERVENTION_1]™ [INTERVENTION_1] in Gynecologic Cancer Patients Experiencing Sexual Dysfunction"
+protocolSection.statusModule.overallStatus	"TERMINATED"
+protocolSection.statusModule.whyStopped	"Slow accrual"
+protocolSection.conditionsModule.conditions	["Sexual Dysfunction, Physiological"]
+protocolSection.designModule.phases	["PHASE2"]
+protocolSection.designModule.designInfo.allocation	"RANDOMIZED"
+protocolSection.designModule.designInfo.primaryPurpose	"SUPPORTIVE_CARE"
+protocolSection.designModule.designInfo.maskingInfo.masking	"NONE"
+protocolSection.armsInterventionsModule.armGroups[0].label	"[INTERVENTION_1]"
+protocolSection.armsInterventionsModule.armGroups[0].type	"EXPERIMENTAL"
+protocolSection.armsInterventionsModule.armGroups[0].interventionNames	["Device: [INTERVENTION_1]"]
+protocolSection.armsInterventionsModule.armGroups[1].label	"Standard of care"
+protocolSection.armsInterventionsModule.armGroups[1].type	"ACTIVE_COMPARATOR"
+protocolSection.armsInterventionsModule.armGroups[1].description	"This will consist of still [INTERVENTION_2] and/or lubricant."
+protocolSection.armsInterventionsModule.armGroups[1].interventionNames	["Device: [INTERVENTION_2]"]
+protocolSection.armsInterventionsModule.interventions[0].type	"DEVICE"
+protocolSection.armsInterventionsModule.interventions[0].name	"[INTERVENTION_1]"
+protocolSection.armsInterventionsModule.interventions[1].type	"DEVICE"
+protocolSection.armsInterventionsModule.interventions[1].name	"[INTERVENTION_2]"
+resultsSection.outcomeMeasuresModule.outcomeMeasures[0].type	"PRIMARY"
+resultsSection.outcomeMeasuresModule.outcomeMeasures[0].title	"Change From Baseline in Female Sexual Function Index (FSFI) Score at 6 Months"
+resultsSection.outcomeMeasuresModule.outcomeMeasures[0].description	"Female Sexual Function Index (FSFI), uses a 19-item sexual functioning questionnaire to rate sexual function between 2.0 and 36.0, where 2.0 is low sexual function and 36.0 is high sexual function. Difference in FSFI scores are reported."
+resultsSection.outcomeMeasuresModule.outcomeMeasures[0].reportingStatus	"POSTED"
+resultsSection.outcomeMeasuresModule.outcomeMeasures[0].paramType	"MEAN"
+resultsSection.outcomeMeasuresModule.outcomeMeasures[0].dispersionType	"Full Range"
+resultsSection.outcomeMeasuresModule.outcomeMeasures[0].unitOfMeasure	"Units on a scale"
+resultsSection.outcomeMeasuresModule.outcomeMeasures[0].timeFrame	"At baseline and 6 months"
+resultsSection.outcomeMeasuresModule.outcomeMeasures[0].groups[0].id	"OG000"
+resultsSection.outcomeMeasuresModule.outcomeMeasures[0].groups[0].title	"[INTERVENTION_1]"
+resultsSection.outcomeMeasuresModule.outcomeMeasures[0].groups[0].description	"[INTERVENTION_1]: The [INTERVENTION_1] [INTERVENTION_1]™ [INTERVENTION_1] (VRP) consists of instructions on the use of a vibrating [INTERVENTION_1] wand along with a particular water based lubricant."
+resultsSection.outcomeMeasuresModule.outcomeMeasures[0].groups[1].id	"OG001"
+resultsSection.outcomeMeasuresModule.outcomeMeasures[0].groups[1].title	"Standard of Care"
+resultsSection.outcomeMeasuresModule.outcomeMeasures[0].groups[1].description	"This will consist of still [INTERVENTION_2] and/or lubricant.\n\n[INTERVENTION_2]: Still [INTERVENTION_2] with lubricant."
+resultsSection.outcomeMeasuresModule.outcomeMeasures[0].analyses[0].groupIds	["OG000", "OG001"]
+resultsSection.outcomeMeasuresModule.outcomeMeasures[0].analyses[0].nonInferiorityType	"SUPERIORITY_OR_OTHER_LEGACY"
+resultsSection.outcomeMeasuresModule.outcomeMeasures[0].analyses[0].statisticalMethod	"ANOVA"

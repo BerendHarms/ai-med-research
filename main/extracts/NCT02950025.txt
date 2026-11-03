@@ -1,0 +1,23 @@
+#judge_outcomes	[]
+protocolSection.identificationModule.briefTitle	"Daily [INTERVENTION_1] Adaptation Versus Localization for MRI-Guided [INTERVENTION_1] for Unresectable Primary or Oligometastatic Abdominal Malignancies"
+protocolSection.statusModule.overallStatus	"TERMINATED"
+protocolSection.statusModule.whyStopped	"Low accrual"
+protocolSection.conditionsModule.conditions	["Pancreatic [INTERVENTION_3]", "Pancreas [INTERVENTION_3]", "[INTERVENTION_3] of the Pancreas", "Hepatocellular Carcinoma"]
+protocolSection.designModule.phases	["PHASE2"]
+protocolSection.designModule.designInfo.allocation	"RANDOMIZED"
+protocolSection.designModule.designInfo.primaryPurpose	"TREATMENT"
+protocolSection.designModule.designInfo.maskingInfo.masking	"NONE"
+protocolSection.armsInterventionsModule.armGroups[0].label	"[INTERVENTION_1] [INTERVENTION_2] MRI-guided [INTERVENTION_1]"
+protocolSection.armsInterventionsModule.armGroups[0].type	"ACTIVE_COMPARATOR"
+protocolSection.armsInterventionsModule.armGroups[0].description	"* All patients will be initially planned for stereotactic body radiation therapy to a minimum dose of 50Gy in five fractions to the planning target volume (PTV)\n* Radiotherapy will consist of stereotactic body therapy, to be given over five fractions, delivered once daily or once every other day for a period of one to two weeks, for a total of five treatments\n* All patients will undergo both CT and MRI simulation in positioning appropriate for the specific treatment site\n* Quality of life questionnaire baseline, 6 weeks after treatment conclusion, and 6 months after treatment conclusion"
+protocolSection.armsInterventionsModule.armGroups[0].interventionNames	["Device: [INTERVENTION_2]", "Other: [INTERVENTION_3]"]
+protocolSection.armsInterventionsModule.armGroups[1].label	"Arm B: [INTERVENTION_1]-[INTERVENTION_1] MRI-guided [INTERVENTION_1]"
+protocolSection.armsInterventionsModule.armGroups[1].type	"EXPERIMENTAL"
+protocolSection.armsInterventionsModule.armGroups[1].description	"* All patients will be initially planned for stereotactic body radiation therapy to a minimum dose of 50Gy in five fractions to the planning target volume (PTV)\n* Radiotherapy will consist of stereotactic body therapy, to be given over five fractions, delivered once daily or once every other day for a period of one to two weeks, for a total of five treatments\n* All patients will undergo both CT and MRI simulation in positioning appropriate for the specific treatment site\n* When patients present for their first [INTERVENTION_1] treatment session, the treating physician will evaluate their individual anatomy to determine if [INTERVENTION_1] planning is indicated. Patients randomized to the [INTERVENTION_1]-[INTERVENTION_1] treatment planning arm will have all tumor volumes and critical structures within 3 axial slices of the PTV re-contoured on the MR-localization image of the day\n* Quality of life questionnaire baseline, 6 weeks after treatment conclusion, and 6 months after treatment conclusion"
+protocolSection.armsInterventionsModule.armGroups[1].interventionNames	["Device: [INTERVENTION_1]", "Other: [INTERVENTION_3]"]
+protocolSection.armsInterventionsModule.interventions[0].type	"DEVICE"
+protocolSection.armsInterventionsModule.interventions[0].name	"[INTERVENTION_1]"
+protocolSection.armsInterventionsModule.interventions[1].type	"DEVICE"
+protocolSection.armsInterventionsModule.interventions[1].name	"[INTERVENTION_2]"
+protocolSection.armsInterventionsModule.interventions[2].type	"OTHER"
+protocolSection.armsInterventionsModule.interventions[2].name	"[INTERVENTION_3]"

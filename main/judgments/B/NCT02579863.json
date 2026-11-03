@@ -1,0 +1,21 @@
+{
+  "nct_id": "NCT02579863",
+  "schema_version": "1.3",
+  "agent": "B",
+  "model": "claude-opus-5-5",
+  "j1": {"category": "BUSINESS_FUNDING", "subtype": "EXPLICIT_BUSINESS", "evidence": {"path": "protocolSection.statusModule.whyStopped", "quote": "terminated early due to business reasons"}},
+  "outcomes": [
+    {
+      "outcome_index": 0,
+      "j2": {"experimental_group_ids": ["OG000"], "control_group_id": "OG001", "pooled_control_group_ids": [],
+             "evidence": [{"path": "resultsSection.outcomeMeasuresModule.outcomeMeasures[0].groups[0].title", "quote": "[INTERVENTION_1] + [INTERVENTION_2] + [INTERVENTION_3]"},
+                          {"path": "resultsSection.outcomeMeasuresModule.outcomeMeasures[0].groups[1].description", "quote": "Participants received [INTERVENTION_2] 25 mg PO on Days 1 to 21"}]},
+      "j3": {"comparison_type": "SUPERIORITY", "evidence": {"path": "resultsSection.outcomeMeasuresModule.outcomeMeasures[0].analyses[0].nonInferiorityType", "quote": "SUPERIORITY"}},
+      "j4": {"better": "HIGHER", "favorable_category_index": null, "evidence": {"path": "resultsSection.outcomeMeasuresModule.outcomeMeasures[0].title", "quote": "Progression Free Survival (PFS) Evaluated According to the International Myeloma"}},
+      "j5": {"class_index": null, "evidence": null},
+      "j6": [{"analysis_index": 0, "one_sided": true, "evidence": {"path": "resultsSection.outcomeMeasuresModule.outcomeMeasures[0].analyses[0].statisticalComment", "quote": "One-sided p-value based on Stratified log-rank test."}}],
+      "j7": {"outcome_type": "EFFICACY", "evidence": {"path": "resultsSection.outcomeMeasuresModule.outcomeMeasures[0].title", "quote": "Progression Free Survival (PFS) Evaluated According to the International Myeloma"}}
+    }
+  ],
+  "notes": ""
+}

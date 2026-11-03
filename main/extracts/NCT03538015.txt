@@ -1,0 +1,27 @@
+#judge_outcomes	[]
+protocolSection.identificationModule.briefTitle	"[INTERVENTION_1] in Treating Hypoglycemia Unawareness"
+protocolSection.statusModule.overallStatus	"TERMINATED"
+protocolSection.statusModule.whyStopped	"Sponsor was impacted by COVID-19 and did not have sufficient funds to continue."
+protocolSection.conditionsModule.conditions	["Hypoglycemia Unawareness"]
+protocolSection.designModule.phases	["PHASE2"]
+protocolSection.designModule.designInfo.allocation	"RANDOMIZED"
+protocolSection.designModule.designInfo.primaryPurpose	"TREATMENT"
+protocolSection.designModule.designInfo.maskingInfo.masking	"DOUBLE"
+protocolSection.armsInterventionsModule.armGroups[0].label	"[INTERVENTION_1]"
+protocolSection.armsInterventionsModule.armGroups[0].type	"EXPERIMENTAL"
+protocolSection.armsInterventionsModule.armGroups[0].description	"After enrollment, participants will be placed on continuous glucose monitoring (CGM). One week after CGM placement, participants will undergo the first hypoglycemic clamp study to obtain baseline measures of hypoglycemia frequency, hypoglycemia awareness scores and hormone responses. Following the initial clamp procedure, participants will receive 4 weeks of low-dose [INTERVENTION_1] treatment. After 4 weeks of treatment, the participants will undergo a second hypoglycemic clamp session."
+protocolSection.armsInterventionsModule.armGroups[0].interventionNames	["Drug: [INTERVENTION_1]"]
+protocolSection.armsInterventionsModule.armGroups[1].label	"[INTERVENTION_2]"
+protocolSection.armsInterventionsModule.armGroups[1].type	"EXPERIMENTAL"
+protocolSection.armsInterventionsModule.armGroups[1].description	"After enrollment, participants will be placed on continuous glucose monitoring (CGM). One week after CGM placement, participants will undergo the first hypoglycemic clamp study to obtain baseline measures of hypoglycemia frequency, hypoglycemia awareness scores and hormone responses. Following the initial clamp procedure, participants will receive 4 weeks of low-dose [INTERVENTION_1] treatment. After 4 weeks of treatment, the participants will undergo a second hypoglycemic clamp session."
+protocolSection.armsInterventionsModule.armGroups[1].interventionNames	["Drug: [INTERVENTION_2]"]
+protocolSection.armsInterventionsModule.armGroups[2].label	"Placebo capsule"
+protocolSection.armsInterventionsModule.armGroups[2].type	"PLACEBO_COMPARATOR"
+protocolSection.armsInterventionsModule.armGroups[2].description	"After enrollment, participants will be placed on continuous glucose monitoring (CGM). One week after CGM placement, participants will undergo the first hypoglycemic clamp study to obtain baseline measures of hypoglycemia frequency, hypoglycemia awareness scores and hormone responses. Following the initial clamp procedure, participants will receive 4 weeks of placebo treatment. After 4 weeks of treatment, the participants will undergo a second hypoglycemic clamp session."
+protocolSection.armsInterventionsModule.armGroups[2].interventionNames	["Drug: Placebo capsule"]
+protocolSection.armsInterventionsModule.interventions[0].type	"DRUG"
+protocolSection.armsInterventionsModule.interventions[0].name	"[INTERVENTION_1]"
+protocolSection.armsInterventionsModule.interventions[1].type	"DRUG"
+protocolSection.armsInterventionsModule.interventions[1].name	"[INTERVENTION_2]"
+protocolSection.armsInterventionsModule.interventions[2].type	"DRUG"
+protocolSection.armsInterventionsModule.interventions[2].name	"Placebo capsule"

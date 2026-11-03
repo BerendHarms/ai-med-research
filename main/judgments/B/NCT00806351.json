@@ -1,0 +1,23 @@
+{
+  "nct_id": "NCT00806351",
+  "schema_version": "1.3",
+  "agent": "B",
+  "model": "claude-opus-5-5",
+  "j1": {"category": "ENROLLMENT", "subtype": null, "evidence": {"path": "protocolSection.statusModule.whyStopped", "quote": "due to slow enrollment"}},
+  "outcomes": [
+    {
+      "outcome_index": 0,
+      "j2": {"experimental_group_ids": ["OG000"], "control_group_id": "OG001", "pooled_control_group_ids": [],
+             "evidence": [
+               {"path": "protocolSection.identificationModule.briefTitle", "quote": "Effectiveness And Safety Of [INTERVENTION_1] Compared To [INTERVENTION_2]"},
+               {"path": "protocolSection.armsInterventionsModule.armGroups[0].description", "quote": "Subjects were randomized 2:1"}
+             ]},
+      "j3": {"comparison_type": "SUPERIORITY", "evidence": null},
+      "j4": {"better": "HIGHER", "favorable_category_index": null, "evidence": {"path": "resultsSection.outcomeMeasuresModule.outcomeMeasures[0].description", "quote": "Participant counts of global response of success, failure, or indeterminate"}},
+      "j5": {"class_index": null, "evidence": null},
+      "j6": [{"analysis_index": 0, "one_sided": false, "evidence": null}],
+      "j7": {"outcome_type": "EFFICACY", "evidence": {"path": "resultsSection.outcomeMeasuresModule.outcomeMeasures[0].title", "quote": "Global Response at End of Intravenous Treatment (EOIVT)"}}
+    }
+  ],
+  "notes": "Classes Success/Failure/Indeterminate are outcome states, not categories; class 0 'Success' is favorable. Analysis text '#-sided' is masked; ciNumSides is TWO_SIDED, so one_sided false."
+}

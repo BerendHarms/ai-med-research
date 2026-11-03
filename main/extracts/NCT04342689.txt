@@ -1,0 +1,38 @@
+#judge_outcomes	[0]
+protocolSection.identificationModule.briefTitle	"The Role of [INTERVENTION_1] in COVID-19 Infection"
+protocolSection.statusModule.overallStatus	"TERMINATED"
+protocolSection.statusModule.whyStopped	"Study was terminated due to low enrollment."
+protocolSection.conditionsModule.conditions	["COVID-19"]
+protocolSection.designModule.phases	["PHASE2", "PHASE3"]
+protocolSection.designModule.designInfo.allocation	"RANDOMIZED"
+protocolSection.designModule.designInfo.primaryPurpose	"TREATMENT"
+protocolSection.designModule.designInfo.maskingInfo.masking	"QUADRUPLE"
+protocolSection.armsInterventionsModule.armGroups[0].label	"Intervention"
+protocolSection.armsInterventionsModule.armGroups[0].type	"EXPERIMENTAL"
+protocolSection.armsInterventionsModule.armGroups[0].description	"Subjects will receive a [INTERVENTION_1] and be instructed to take 2 tablespoons (\\~20 grams) twice daily for 14 days. Initially subjects will take 2 tablespoons once daily for the first three days prior to increasing to 2 tablespoons twice daily."
+protocolSection.armsInterventionsModule.armGroups[0].interventionNames	["Drug: [INTERVENTION_1]"]
+protocolSection.armsInterventionsModule.armGroups[1].label	"Control"
+protocolSection.armsInterventionsModule.armGroups[1].type	"PLACEBO_COMPARATOR"
+protocolSection.armsInterventionsModule.armGroups[1].description	"Subjects will receive a placebo [INTERVENTION_1], consisting of [INTERVENTION_2] and be instructed to take 2 tablespoons (\\~ 20 grams) twice daily for 14 days. Initially subjects will take 2 tablespoons once daily for the first three days."
+protocolSection.armsInterventionsModule.armGroups[1].interventionNames	["Dietary Supplement: Placebo [INTERVENTION_1]"]
+protocolSection.armsInterventionsModule.interventions[0].type	"DRUG"
+protocolSection.armsInterventionsModule.interventions[0].name	"[INTERVENTION_1]"
+protocolSection.armsInterventionsModule.interventions[1].type	"DIETARY_SUPPLEMENT"
+protocolSection.armsInterventionsModule.interventions[1].name	"Placebo [INTERVENTION_1]"
+resultsSection.outcomeMeasuresModule.outcomeMeasures[0].type	"PRIMARY"
+resultsSection.outcomeMeasuresModule.outcomeMeasures[0].title	"Count of Participant Hospitalization for a COVID-19 Related Complication (Phase 3)"
+resultsSection.outcomeMeasuresModule.outcomeMeasures[0].description	"Hospitalization for a COVID-19 related admission during the first month of follow up. Death prior to hospitalization thought to be secondary to COVID-19 will also be defined as an event."
+resultsSection.outcomeMeasuresModule.outcomeMeasures[0].populationDescription	"Intention to treat"
+resultsSection.outcomeMeasuresModule.outcomeMeasures[0].reportingStatus	"POSTED"
+resultsSection.outcomeMeasuresModule.outcomeMeasures[0].paramType	"COUNT_OF_PARTICIPANTS"
+resultsSection.outcomeMeasuresModule.outcomeMeasures[0].unitOfMeasure	"Participants"
+resultsSection.outcomeMeasuresModule.outcomeMeasures[0].timeFrame	"One month from the start of treatment"
+resultsSection.outcomeMeasuresModule.outcomeMeasures[0].groups[0].id	"OG000"
+resultsSection.outcomeMeasuresModule.outcomeMeasures[0].groups[0].title	"Control"
+resultsSection.outcomeMeasuresModule.outcomeMeasures[0].groups[0].description	"Subjects will receive a placebo [INTERVENTION_1], consisting of [INTERVENTION_2] and be instructed to take 2 tablespoons (\\~ 20 grams) twice daily for 14 days. Initially subjects will take 2 tablespoons once daily for the first three days.\n\nPlacebo [INTERVENTION_1]: Two tablespoons (\\~ 20 grams) to be taken twice daily for 14 days (start with 2 tablespoons once daily for three days, followed by twice daily on days 4 through 14)"
+resultsSection.outcomeMeasuresModule.outcomeMeasures[0].groups[1].id	"OG001"
+resultsSection.outcomeMeasuresModule.outcomeMeasures[0].groups[1].title	"Intervention"
+resultsSection.outcomeMeasuresModule.outcomeMeasures[0].groups[1].description	"Subjects will receive a [INTERVENTION_1] and be instructed to take 2 tablespoons (\\~20 grams) twice daily for 14 days. Initially subjects will take 2 tablespoons once daily for the first three days prior to increasing to 2 tablespoons twice daily.\n\n[INTERVENTION_1]: Two tablespoons (\\~ 20 grams) to be taken twice daily for 14 days (start with 2 tablespoons once daily for three days, followed by twice daily on days 4 through 14)"
+resultsSection.outcomeMeasuresModule.outcomeMeasures[0].analyses[0].groupIds	["OG000", "OG001"]
+resultsSection.outcomeMeasuresModule.outcomeMeasures[0].analyses[0].nonInferiorityType	"SUPERIORITY"
+resultsSection.outcomeMeasuresModule.outcomeMeasures[0].analyses[0].statisticalMethod	"Chi-squared"

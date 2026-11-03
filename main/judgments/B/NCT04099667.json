@@ -1,0 +1,38 @@
+{
+  "nct_id": "NCT04099667",
+  "schema_version": "1.3",
+  "agent": "B",
+  "model": "claude-opus-5-5",
+  "j1": {"category": "BUSINESS_FUNDING", "subtype": "EXPLICIT_BUSINESS", "evidence": {"path": "protocolSection.statusModule.whyStopped", "quote": "Company/sponsor business decision"}},
+  "outcomes": [
+    {
+      "outcome_index": 0,
+      "j2": {"experimental_group_ids": ["OG000", "OG001"], "control_group_id": "OG002", "pooled_control_group_ids": [],
+             "evidence": [
+               {"path": "resultsSection.outcomeMeasuresModule.outcomeMeasures[0].groups[0].title", "quote": "Phase 2 (DBP); High Dose [INTERVENTION_1]"},
+               {"path": "resultsSection.outcomeMeasuresModule.outcomeMeasures[0].groups[1].title", "quote": "Phase 2 (DBP); Low Dose [INTERVENTION_1]"},
+               {"path": "resultsSection.outcomeMeasuresModule.outcomeMeasures[0].groups[2].title", "quote": "Phase 2 (DBP); Placebo"}
+             ]},
+      "j3": {"comparison_type": "SUPERIORITY", "evidence": null},
+      "j4": {"better": "LOWER", "favorable_category_index": null, "evidence": {"path": "resultsSection.outcomeMeasuresModule.outcomeMeasures[0].description", "quote": "ranging from 0 (no increase in muscle tone)"}},
+      "j5": {"class_index": 2, "evidence": {"path": "resultsSection.outcomeMeasuresModule.outcomeMeasures[0].classes[2].title", "quote": "Week 4; change from baseline score"}},
+      "j6": [],
+      "j7": {"outcome_type": "EFFICACY", "evidence": {"path": "resultsSection.outcomeMeasuresModule.outcomeMeasures[0].title", "quote": "Change From Baseline in the Modified Ashworth Scale (MAS) Score"}}
+    },
+    {
+      "outcome_index": 1,
+      "j2": {"experimental_group_ids": ["OG000", "OG001"], "control_group_id": "OG002", "pooled_control_group_ids": [],
+             "evidence": [
+               {"path": "resultsSection.outcomeMeasuresModule.outcomeMeasures[1].groups[0].title", "quote": "Phase 2 (DBP); High Dose [INTERVENTION_1]"},
+               {"path": "resultsSection.outcomeMeasuresModule.outcomeMeasures[1].groups[1].title", "quote": "Phase 2 (DBP); Low Dose [INTERVENTION_1]"},
+               {"path": "resultsSection.outcomeMeasuresModule.outcomeMeasures[1].groups[2].title", "quote": "Phase 2 (DBP); Placebo"}
+             ]},
+      "j3": {"comparison_type": "SUPERIORITY", "evidence": null},
+      "j4": {"better": "LOWER", "favorable_category_index": null, "evidence": {"path": "resultsSection.outcomeMeasuresModule.outcomeMeasures[1].description", "quote": "Very much improved"}},
+      "j5": {"class_index": null, "evidence": null},
+      "j6": [],
+      "j7": {"outcome_type": "EFFICACY", "evidence": {"path": "resultsSection.outcomeMeasuresModule.outcomeMeasures[1].title", "quote": "Clinical Global Impression of Change (CGI-C) Score in Functional Ability"}}
+    }
+  ],
+  "notes": "J5 outcome 0: class 1 (Week 4 absolute) and class 2 (Week 4 change) share the latest time point; chose class 2 because the title names change from baseline."
+}

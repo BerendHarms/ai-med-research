@@ -1,0 +1,30 @@
+{
+  "nct_id": "NCT06784973",
+  "schema_version": "1.3",
+  "agent": "B",
+  "model": "claude-opus-5-5",
+  "j1": {"category": "BUSINESS_FUNDING", "subtype": "UNSPECIFIED_SPONSOR_DECISION", "evidence": {"path": "protocolSection.statusModule.whyStopped", "quote": "Study was terminated by Sponsor"}},
+  "outcomes": [
+    {
+      "outcome_index": 0,
+      "j2": {"experimental_group_ids": ["OG000", "OG001"], "control_group_id": "OG002", "pooled_control_group_ids": [],
+             "evidence": [{"path": "resultsSection.outcomeMeasuresModule.outcomeMeasures[0].groups[2].title", "quote": "Cohort 1: Part A (Group 3) - Placebo"}, {"path": "resultsSection.outcomeMeasuresModule.outcomeMeasures[0].groups[1].title", "quote": "Cohort 1: Part A (Group 3) - [INTERVENTION_1]"}]},
+      "j3": {"comparison_type": "SUPERIORITY", "evidence": null},
+      "j4": {"better": "LOWER", "favorable_category_index": null, "evidence": {"path": "resultsSection.outcomeMeasuresModule.outcomeMeasures[0].title", "quote": "Percentage of Participants Who Experienced Treatment-Emergent Adverse Events (TEAEs)"}},
+      "j5": {"class_index": null, "evidence": null},
+      "j6": [],
+      "j7": {"outcome_type": "SAFETY", "evidence": {"path": "resultsSection.outcomeMeasuresModule.outcomeMeasures[0].title", "quote": "Percentage of Participants Who Experienced Treatment-Emergent Adverse Events (TEAEs)"}}
+    },
+    {
+      "outcome_index": 1,
+      "j2": {"experimental_group_ids": ["OG000", "OG001"], "control_group_id": "OG002", "pooled_control_group_ids": [],
+             "evidence": [{"path": "resultsSection.outcomeMeasuresModule.outcomeMeasures[1].groups[2].title", "quote": "Cohort 1: Part A (Group 3) - Placebo"}, {"path": "resultsSection.outcomeMeasuresModule.outcomeMeasures[1].groups[1].title", "quote": "Cohort 1: Part A (Group 3) - [INTERVENTION_1]"}]},
+      "j3": {"comparison_type": "SUPERIORITY", "evidence": null},
+      "j4": {"better": "LOWER", "favorable_category_index": null, "evidence": {"path": "resultsSection.outcomeMeasuresModule.outcomeMeasures[1].title", "quote": "Grade 3 or 4 Treatment-Emergent Laboratory Abnormalities by Day 28"}},
+      "j5": {"class_index": null, "evidence": null},
+      "j6": [],
+      "j7": {"outcome_type": "SAFETY", "evidence": {"path": "resultsSection.outcomeMeasuresModule.outcomeMeasures[1].title", "quote": "Grade 3 or 4 Treatment-Emergent Laboratory Abnormalities by Day 28"}}
+    }
+  ],
+  "notes": "OG000 (Group 2, 12-20 kg) has no matching placebo but receives the tested drug, so it is kept as experimental."
+}

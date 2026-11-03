@@ -1,0 +1,21 @@
+#judge_outcomes	[]
+protocolSection.identificationModule.briefTitle	"A Phase 1/2A Study to Evaluate the Safety, Immunogenicity, and Shedding of [INTERVENTION_1] in Infants 1 to < 12 Months of Age"
+protocolSection.statusModule.overallStatus	"TERMINATED"
+protocolSection.statusModule.whyStopped	"The study was closed prior to enrollment of Cohort 2 due to a non-safety related sponsor decision."
+protocolSection.conditionsModule.conditions	["Healthy"]
+protocolSection.designModule.phases	["PHASE1", "PHASE2"]
+protocolSection.designModule.designInfo.allocation	"RANDOMIZED"
+protocolSection.designModule.designInfo.primaryPurpose	"PREVENTION"
+protocolSection.designModule.designInfo.maskingInfo.masking	"QUADRUPLE"
+protocolSection.armsInterventionsModule.armGroups[0].label	"Cohort 1 [INTERVENTION_1]"
+protocolSection.armsInterventionsModule.armGroups[0].type	"EXPERIMENTAL"
+protocolSection.armsInterventionsModule.armGroups[0].description	"[INTERVENTION_1] vaccine was a frozen preparation of live, attenuated rHPIV3cp45 virus filled into Becton Dickinson\\^TM Luer slip tip syringes. Each 0.2 mL dose contained 10\\^5 TCID50 of [INTERVENTION_1] in a sucrose phosphate glutamate buffer."
+protocolSection.armsInterventionsModule.armGroups[0].interventionNames	["Biological: [INTERVENTION_1]"]
+protocolSection.armsInterventionsModule.armGroups[1].label	"Cohort 1 Placebo"
+protocolSection.armsInterventionsModule.armGroups[1].type	"PLACEBO_COMPARATOR"
+protocolSection.armsInterventionsModule.armGroups[1].description	"Placebo was a frozen preparation filled into Becton Dickinson\\^TM Luer slip-tip syringes. Each 0.2 mL dose contained sucrose phosphate buffer."
+protocolSection.armsInterventionsModule.armGroups[1].interventionNames	["Biological: Placebo"]
+protocolSection.armsInterventionsModule.interventions[0].type	"BIOLOGICAL"
+protocolSection.armsInterventionsModule.interventions[0].name	"[INTERVENTION_1]"
+protocolSection.armsInterventionsModule.interventions[1].type	"BIOLOGICAL"
+protocolSection.armsInterventionsModule.interventions[1].name	"Placebo"

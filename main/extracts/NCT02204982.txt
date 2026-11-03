@@ -1,0 +1,23 @@
+#judge_outcomes	[]
+protocolSection.identificationModule.briefTitle	"Study of [INTERVENTION_1] in Combination With [INTERVENTION_3] vs [INTERVENTION_3] in Subjects With Previously Treated Follicular Lymphoma"
+protocolSection.statusModule.overallStatus	"TERMINATED"
+protocolSection.statusModule.whyStopped	"Sponsor is focusing on studies which can enable registration of [INTERVENTION_1]"
+protocolSection.conditionsModule.conditions	["Follicular Lymphoma"]
+protocolSection.designModule.phases	["PHASE3"]
+protocolSection.designModule.designInfo.allocation	"RANDOMIZED"
+protocolSection.designModule.designInfo.primaryPurpose	"TREATMENT"
+protocolSection.designModule.designInfo.maskingInfo.masking	"QUADRUPLE"
+protocolSection.armsInterventionsModule.armGroups[0].label	"[INTERVENTION_1] + [INTERVENTION_3]"
+protocolSection.armsInterventionsModule.armGroups[0].type	"EXPERIMENTAL"
+protocolSection.armsInterventionsModule.armGroups[0].description	"[INTERVENTION_1] is administered orally and supplied as 5 mg and 25 mg formulated capsules.\n\n[INTERVENTION_3] is administered as an intravenous (IV) infusion and is supplied in single-use vials at two strengths, 100 mg and 500 mg."
+protocolSection.armsInterventionsModule.armGroups[0].interventionNames	["Drug: [INTERVENTION_1]", "Drug: [INTERVENTION_3]"]
+protocolSection.armsInterventionsModule.armGroups[1].label	"Placebo + [INTERVENTION_3]"
+protocolSection.armsInterventionsModule.armGroups[1].type	"PLACEBO_COMPARATOR"
+protocolSection.armsInterventionsModule.armGroups[1].description	"Placebo is administered orally and supplied as formulated capsules to match the active 5 mg and 25 mg capsules.\n\n[INTERVENTION_3] is administered as an intravenous (IV) infusion and is supplied in single-use vials at two strengths, 100 mg and 500 mg."
+protocolSection.armsInterventionsModule.armGroups[1].interventionNames	["Drug: Placebo", "Drug: [INTERVENTION_3]"]
+protocolSection.armsInterventionsModule.interventions[0].type	"DRUG"
+protocolSection.armsInterventionsModule.interventions[0].name	"[INTERVENTION_1]"
+protocolSection.armsInterventionsModule.interventions[1].type	"DRUG"
+protocolSection.armsInterventionsModule.interventions[1].name	"Placebo"
+protocolSection.armsInterventionsModule.interventions[2].type	"DRUG"
+protocolSection.armsInterventionsModule.interventions[2].name	"[INTERVENTION_3]"

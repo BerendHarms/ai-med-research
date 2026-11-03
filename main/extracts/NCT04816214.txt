@@ -1,0 +1,31 @@
+#judge_outcomes	[]
+protocolSection.identificationModule.briefTitle	"Study Evaluating Efficacy and Safety of [INTERVENTION_1] in Combination With [INTERVENTION_2] in Adult Subjects With Non-small Cell Lung Cancers as Second Line Therapy"
+protocolSection.statusModule.overallStatus	"TERMINATED"
+protocolSection.statusModule.whyStopped	"Novartis decided to terminate the study based on a business consideration and not related with any safety concerns. Randomized part was not initiated"
+protocolSection.conditionsModule.conditions	["Carcinoma, Non-Small-Cell Lung"]
+protocolSection.designModule.phases	["PHASE3"]
+protocolSection.designModule.designInfo.allocation	"RANDOMIZED"
+protocolSection.designModule.designInfo.primaryPurpose	"TREATMENT"
+protocolSection.designModule.designInfo.maskingInfo.masking	"NONE"
+protocolSection.armsInterventionsModule.armGroups[0].label	"Run-in part: [INTERVENTION_1] + [INTERVENTION_2]"
+protocolSection.armsInterventionsModule.armGroups[0].type	"EXPERIMENTAL"
+protocolSection.armsInterventionsModule.armGroups[0].description	"In the run-in part, up to two dose levels of [INTERVENTION_1] in combination with [INTERVENTION_2] were planned to be investigated. The initial dose level for the combination therapy was [INTERVENTION_1] 400 mg orally twice daily (b.i.d) and [INTERVENTION_2] 80 mg orally once per day (q.d). If a dose de-escalation was necessary, a lower dose level was defined as [INTERVENTION_1] 400 mg orally b.i.d and [INTERVENTION_2] 40 mg orally q.d."
+protocolSection.armsInterventionsModule.armGroups[0].interventionNames	["Drug: [INTERVENTION_1]", "Drug: [INTERVENTION_2]"]
+protocolSection.armsInterventionsModule.armGroups[1].label	"Randomized part: [INTERVENTION_1] + [INTERVENTION_2]"
+protocolSection.armsInterventionsModule.armGroups[1].type	"EXPERIMENTAL"
+protocolSection.armsInterventionsModule.armGroups[1].description	"In the randomized part, [INTERVENTION_1] in combination with [INTERVENTION_2] was to be administered at the recommended Phase III regimen (defined in the safety run-in part).\n\nThe study was terminated early based on Sponsor's decision unrelated to safety concerns and the randomized part of the study was not initiated."
+protocolSection.armsInterventionsModule.armGroups[1].interventionNames	["Drug: [INTERVENTION_1]", "Drug: [INTERVENTION_2]"]
+protocolSection.armsInterventionsModule.armGroups[2].label	"Randomized Part: Platinum + [INTERVENTION_3] Based Doublet Chemotherapy"
+protocolSection.armsInterventionsModule.armGroups[2].type	"ACTIVE_COMPARATOR"
+protocolSection.armsInterventionsModule.armGroups[2].description	"In the randomized part, platinum-[INTERVENTION_3] based doublet chemotherapy was to follow local guidelines as per standard of care and products labels. Participants randomized to platinum-[INTERVENTION_3] based doublet chemotherapy arm were to be allowed to crossover to receive [INTERVENTION_1] in combination with [INTERVENTION_2]. The study was terminated early based on Sponsor's decision unrelated to safety concerns and the randomized part of the study was not initiated."
+protocolSection.armsInterventionsModule.armGroups[2].interventionNames	["Drug: [INTERVENTION_3]", "Drug: [INTERVENTION_4]", "Drug: [INTERVENTION_5]"]
+protocolSection.armsInterventionsModule.interventions[0].type	"DRUG"
+protocolSection.armsInterventionsModule.interventions[0].name	"[INTERVENTION_1]"
+protocolSection.armsInterventionsModule.interventions[1].type	"DRUG"
+protocolSection.armsInterventionsModule.interventions[1].name	"[INTERVENTION_2]"
+protocolSection.armsInterventionsModule.interventions[2].type	"DRUG"
+protocolSection.armsInterventionsModule.interventions[2].name	"[INTERVENTION_3]"
+protocolSection.armsInterventionsModule.interventions[3].type	"DRUG"
+protocolSection.armsInterventionsModule.interventions[3].name	"[INTERVENTION_4]"
+protocolSection.armsInterventionsModule.interventions[4].type	"DRUG"
+protocolSection.armsInterventionsModule.interventions[4].name	"[INTERVENTION_5]"

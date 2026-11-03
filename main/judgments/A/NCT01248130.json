@@ -1,0 +1,11 @@
+{"nct_id":"NCT01248130","schema_version":"1.3","agent":"A","model":"claude-sonnet-5-5",
+"j1":{"category":"OTHER","subtype":null,"evidence":{"path":"protocolSection.statusModule.whyStopped","quote":"change in the research priorities of the principal investigator"}},
+"outcomes":[
+{"outcome_index":0,"j2":{"experimental_group_ids":["OG000"],"control_group_id":"OG001","pooled_control_group_ids":[],"evidence":[{"path":"resultsSection.outcomeMeasuresModule.outcomeMeasures[0].groups[1].title","quote":"Placebo (Sugar Pill)"}]},
+"j3":{"comparison_type":"SUPERIORITY","evidence":null},
+"j4":{"better":"LOWER","favorable_category_index":null,"evidence":{"path":"resultsSection.outcomeMeasuresModule.outcomeMeasures[0].description","quote":"negative scores represent improvement"}},
+"j5":{"class_index":null,"evidence":null},
+"j6":[],
+"j7":{"outcome_type":"EFFICACY","evidence":{"path":"resultsSection.outcomeMeasuresModule.outcomeMeasures[0].title","quote":"Social Responsiveness Scale (SRS) Total Raw Score"}}}
+],
+"notes":"J1: PI priority change plus low subject interest; chose OTHER over ENROLLMENT."}

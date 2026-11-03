@@ -1,0 +1,69 @@
+{
+ "nct_id": "NCT03297398",
+ "schema_version": "1.3",
+ "agent": "ADJUDICATOR",
+ "model": "claude-opus-5-5",
+ "j1": {
+  "category": "BUSINESS_FUNDING",
+  "subtype": "UNSPECIFIED_SPONSOR_DECISION",
+  "evidence": {
+   "path": "protocolSection.statusModule.whyStopped",
+   "quote": "study terminated by sponsor decision"
+  }
+ },
+ "outcomes": [
+  {
+   "outcome_index": 0,
+   "j2": {
+    "experimental_group_ids": [
+     "OG001",
+     "OG002"
+    ],
+    "control_group_id": "OG000",
+    "pooled_control_group_ids": [],
+    "evidence": [
+     {
+      "path": "resultsSection.outcomeMeasuresModule.outcomeMeasures[0].groups[0].description",
+      "quote": "Placebo Group"
+     },
+     {
+      "path": "resultsSection.outcomeMeasuresModule.outcomeMeasures[0].groups[1].description",
+      "quote": "15mg, [INTERVENTION_1]"
+     },
+     {
+      "path": "resultsSection.outcomeMeasuresModule.outcomeMeasures[0].groups[2].description",
+      "quote": "25,mg [INTERVENTION_1]"
+     }
+    ]
+   },
+   "j3": {
+    "comparison_type": "SUPERIORITY",
+    "evidence": {
+     "path": "resultsSection.outcomeMeasuresModule.outcomeMeasures[0].description",
+     "quote": "on serum PSA compared with placebo"
+    }
+   },
+   "j4": {
+    "better": "LOWER",
+    "favorable_category_index": null,
+    "evidence": {
+     "path": "resultsSection.outcomeMeasuresModule.outcomeMeasures[0].title",
+     "quote": "Change From Baseline in PSA (%) to Week 16"
+    }
+   },
+   "j5": {
+    "class_index": null,
+    "evidence": null
+   },
+   "j6": [],
+   "j7": {
+    "outcome_type": "EFFICACY",
+    "evidence": {
+     "path": "resultsSection.outcomeMeasuresModule.outcomeMeasures[0].title",
+     "quote": "Change From Baseline in PSA (%) to Week 16"
+    }
+   }
+  }
+ ],
+ "notes": "J4/J7: PSA is a prostate disease marker in a trial that targets BPH, in participants with the disease; nothing says it only shows target engagement, so EFFICACY with lower better."
+}

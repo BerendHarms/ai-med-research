@@ -1,0 +1,21 @@
+#judge_outcomes	[]
+protocolSection.identificationModule.briefTitle	"Treatment of Resistant Hypertension by Prevention of T-Cell Co-Stimulation"
+protocolSection.statusModule.overallStatus	"TERMINATED"
+protocolSection.statusModule.whyStopped	"failure to recruit"
+protocolSection.conditionsModule.conditions	["Hypertension"]
+protocolSection.designModule.phases	["PHASE2"]
+protocolSection.designModule.designInfo.allocation	"RANDOMIZED"
+protocolSection.designModule.designInfo.primaryPurpose	"TREATMENT"
+protocolSection.designModule.designInfo.maskingInfo.masking	"DOUBLE"
+protocolSection.armsInterventionsModule.armGroups[0].label	"[INTERVENTION_1]"
+protocolSection.armsInterventionsModule.armGroups[0].type	"ACTIVE_COMPARATOR"
+protocolSection.armsInterventionsModule.armGroups[0].description	"Subjects randomized to [INTERVENTION_1] weighing 60 to 100 kg will receive 750 mg, and those \\>100 kg will receive 1000 mg [INTERVENTION_1] by intravenous infusion at 0 \\[randomization\\], 2, and 4 weeks and then every 4 weeks thereafter for a total of 24 weeks.\n\nAll subjects will be treated with chlorthalidone 25 mg/day, lisinopril 20 mg/day \\[Patients with a history of adverse reaction to lisinopril will be treated with losartan 50 mg/day\\], amlodipine 5 mg/day and spironolactone 25 mg bid as standardized treatment of hypertension prior to randomization and throughout the active treatment phase."
+protocolSection.armsInterventionsModule.armGroups[0].interventionNames	["Drug: [INTERVENTION_1]"]
+protocolSection.armsInterventionsModule.armGroups[1].label	"placebo"
+protocolSection.armsInterventionsModule.armGroups[1].type	"PLACEBO_COMPARATOR"
+protocolSection.armsInterventionsModule.armGroups[1].description	"Subjects randomized to placebo will receive 100 ml normal saline by intravenous infusion at 0 \\[randomization\\], 2, and 4 weeks and then every 4 weeks thereafter for a total of 24 weeks.\n\nAll subjects will be treated with chlorthalidone 25 mg/day, lisinopril 20 mg/day \\[Patients with a history of adverse reaction to lisinopril will be treated with losartan 50 mg/day\\], amlodipine 5 mg/day and spironolactone 25 mg bid as standardized treatment of hypertension prior to randomization and throughout the active treatment phase."
+protocolSection.armsInterventionsModule.armGroups[1].interventionNames	["Drug: Placebo"]
+protocolSection.armsInterventionsModule.interventions[0].type	"DRUG"
+protocolSection.armsInterventionsModule.interventions[0].name	"[INTERVENTION_1]"
+protocolSection.armsInterventionsModule.interventions[1].type	"DRUG"
+protocolSection.armsInterventionsModule.interventions[1].name	"Placebo"

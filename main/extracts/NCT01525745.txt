@@ -1,0 +1,21 @@
+#judge_outcomes	[]
+protocolSection.identificationModule.briefTitle	"Randomized Study of Stereotactic Body Radiotherapy vs. Conventional Radiation for Spine Metastasis"
+protocolSection.statusModule.overallStatus	"TERMINATED"
+protocolSection.statusModule.whyStopped	"Local IRB decision due to poor accrual"
+protocolSection.conditionsModule.conditions	["Primary Tumor", "Metastatic Cancer"]
+protocolSection.designModule.phases	["PHASE2"]
+protocolSection.designModule.designInfo.allocation	"RANDOMIZED"
+protocolSection.designModule.designInfo.primaryPurpose	"TREATMENT"
+protocolSection.designModule.designInfo.maskingInfo.masking	"NONE"
+protocolSection.armsInterventionsModule.armGroups[0].label	"[INTERVENTION_1]"
+protocolSection.armsInterventionsModule.armGroups[0].type	"ACTIVE_COMPARATOR"
+protocolSection.armsInterventionsModule.armGroups[0].description	"[INTERVENTION_1]"
+protocolSection.armsInterventionsModule.armGroups[0].interventionNames	["Radiation: [INTERVENTION_1]"]
+protocolSection.armsInterventionsModule.armGroups[1].label	"[INTERVENTION_2]"
+protocolSection.armsInterventionsModule.armGroups[1].type	"ACTIVE_COMPARATOR"
+protocolSection.armsInterventionsModule.armGroups[1].description	"[INTERVENTION_2]"
+protocolSection.armsInterventionsModule.armGroups[1].interventionNames	["Radiation: [INTERVENTION_2]"]
+protocolSection.armsInterventionsModule.interventions[0].type	"RADIATION"
+protocolSection.armsInterventionsModule.interventions[0].name	"[INTERVENTION_1]"
+protocolSection.armsInterventionsModule.interventions[1].type	"RADIATION"
+protocolSection.armsInterventionsModule.interventions[1].name	"[INTERVENTION_2]"

@@ -1,0 +1,25 @@
+#judge_outcomes	[]
+protocolSection.identificationModule.briefTitle	"Study of Advanced Bulky Malignancies With [INTERVENTION_1]"
+protocolSection.statusModule.overallStatus	"TERMINATED"
+protocolSection.statusModule.whyStopped	"Accrual too slow - would not enroll enough subjects to determine outcome"
+protocolSection.conditionsModule.conditions	["Advanced Bulky Malignancies"]
+protocolSection.designModule.phases	["PHASE2"]
+protocolSection.designModule.designInfo.allocation	"RANDOMIZED"
+protocolSection.designModule.designInfo.primaryPurpose	"TREATMENT"
+protocolSection.designModule.designInfo.maskingInfo.masking	"NONE"
+protocolSection.armsInterventionsModule.armGroups[0].label	"[INTERVENTION_2]"
+protocolSection.armsInterventionsModule.armGroups[0].type	"ACTIVE_COMPARATOR"
+protocolSection.armsInterventionsModule.armGroups[0].description	"[INTERVENTION_2]-one treatment of [INTERVENTION_1] therapy followed by 15 treatments with standard radiation"
+protocolSection.armsInterventionsModule.armGroups[0].interventionNames	["Radiation: [INTERVENTION_1]", "Radiation: [INTERVENTION_2]"]
+protocolSection.armsInterventionsModule.armGroups[1].label	"[INTERVENTION_3]"
+protocolSection.armsInterventionsModule.armGroups[1].type	"ACTIVE_COMPARATOR"
+protocolSection.armsInterventionsModule.armGroups[1].description	"[INTERVENTION_3]-15 treatments with standard radiation"
+protocolSection.armsInterventionsModule.armGroups[1].interventionNames	["Radiation: Standard radiation"]
+protocolSection.armsInterventionsModule.interventions[0].type	"RADIATION"
+protocolSection.armsInterventionsModule.interventions[0].name	"[INTERVENTION_1]"
+protocolSection.armsInterventionsModule.interventions[1].type	"RADIATION"
+protocolSection.armsInterventionsModule.interventions[1].name	"[INTERVENTION_2]"
+protocolSection.armsInterventionsModule.interventions[2].type	"RADIATION"
+protocolSection.armsInterventionsModule.interventions[2].name	"Standard radiation"
+protocolSection.armsInterventionsModule.interventions[3].type	"RADIATION"
+protocolSection.armsInterventionsModule.interventions[3].name	"Standard radiation"

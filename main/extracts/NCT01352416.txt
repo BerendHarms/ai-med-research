@@ -1,0 +1,29 @@
+#judge_outcomes	[]
+protocolSection.identificationModule.briefTitle	"Suppression Of Atrial Fibrillation With [INTERVENTION_1] After Cardiac Surgery"
+protocolSection.statusModule.overallStatus	"TERMINATED"
+protocolSection.statusModule.whyStopped	"lack of enrollment"
+protocolSection.conditionsModule.conditions	["Heart; Dysfunction Postoperative, Cardiac Surgery"]
+protocolSection.designModule.phases	["PHASE3"]
+protocolSection.designModule.designInfo.allocation	"RANDOMIZED"
+protocolSection.designModule.designInfo.primaryPurpose	"TREATMENT"
+protocolSection.designModule.designInfo.maskingInfo.masking	"QUADRUPLE"
+protocolSection.armsInterventionsModule.armGroups[0].label	"CABG surgery with [INTERVENTION_1]"
+protocolSection.armsInterventionsModule.armGroups[0].type	"ACTIVE_COMPARATOR"
+protocolSection.armsInterventionsModule.armGroups[0].description	"Patient will undergo Coronary Artery Bypass Graft (open heart surgery) and will receive, [INTERVENTION_1] 1000 mg (2-500mg tablets) twice daily. If intolerant to the study drug due to adverse effects,or the patient is started on diltiazem or verapamil post operative then the dose will be reduced to 500 mg (1-500mg tablet) twice daily."
+protocolSection.armsInterventionsModule.armGroups[0].interventionNames	["Drug: [INTERVENTION_1]"]
+protocolSection.armsInterventionsModule.armGroups[1].label	"CABG surgery with placebo"
+protocolSection.armsInterventionsModule.armGroups[1].type	"PLACEBO_COMPARATOR"
+protocolSection.armsInterventionsModule.armGroups[1].description	"Patient will undergo Coronary Artery Bypass Graft (open heart surgery) and will receive, Placebo 1000mg mg (2-500mg tablets)twice daily. If intolerant to the study drug due to adverse effects, or the patient is started on diltiazem or verapamil post operative then the dose will be reduced to 500mg (1-500mg tablet) twice daily."
+protocolSection.armsInterventionsModule.armGroups[1].interventionNames	["Drug: Placebo"]
+protocolSection.armsInterventionsModule.armGroups[2].label	"Heart Valve surgery with [INTERVENTION_1]"
+protocolSection.armsInterventionsModule.armGroups[2].type	"ACTIVE_COMPARATOR"
+protocolSection.armsInterventionsModule.armGroups[2].description	"Patient will undergo heart Valve surgery and will receive, [INTERVENTION_1]1000mg (2-500 mg tablets) twice a day. If intolerant to the study drug due to adverse effects, or the patient is started on diltiazem or verapamil post operative then the dose will be reduced to 500 mg (1-500mg tablet) twice a day."
+protocolSection.armsInterventionsModule.armGroups[2].interventionNames	["Drug: [INTERVENTION_1]"]
+protocolSection.armsInterventionsModule.armGroups[3].label	"Heart Valve surgery with placebo"
+protocolSection.armsInterventionsModule.armGroups[3].type	"PLACEBO_COMPARATOR"
+protocolSection.armsInterventionsModule.armGroups[3].description	"Patient will undergo heart Valve surgery and will receive, Placebo 1000mg (2-500mg tablets) twice a day. If intolerant to the study drug due to adverse effects, or the patient is started on diltiazem or verapamil post operative then the dose will be reduced to 500mg (1-500mg tablet) twice a day."
+protocolSection.armsInterventionsModule.armGroups[3].interventionNames	["Drug: Placebo"]
+protocolSection.armsInterventionsModule.interventions[0].type	"DRUG"
+protocolSection.armsInterventionsModule.interventions[0].name	"[INTERVENTION_1]"
+protocolSection.armsInterventionsModule.interventions[1].type	"DRUG"
+protocolSection.armsInterventionsModule.interventions[1].name	"Placebo"

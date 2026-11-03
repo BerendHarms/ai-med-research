@@ -1,0 +1,27 @@
+#judge_outcomes	[]
+protocolSection.identificationModule.briefTitle	"A Study of [INTERVENTION_1] ([INTERVENTION_1]) Plus [INTERVENTION_2] Followed by [INTERVENTION_1] Monotherapy in Newly Diagnosed, Stage III Subjects With Locally Advanced, Unresectable Non-small Cell Lung Cancer"
+protocolSection.statusModule.overallStatus	"TERMINATED"
+protocolSection.statusModule.whyStopped	"BeiGene and Celgene Corporation terminated the parties' global collaboration for the compound, pending the acquisition of Celgene by Bristol Myers Squibb"
+protocolSection.conditionsModule.conditions	["Carcinoma, Non-Small-Cell Lung"]
+protocolSection.designModule.phases	["PHASE3"]
+protocolSection.designModule.designInfo.allocation	"RANDOMIZED"
+protocolSection.designModule.designInfo.primaryPurpose	"TREATMENT"
+protocolSection.designModule.designInfo.maskingInfo.masking	"QUADRUPLE"
+protocolSection.armsInterventionsModule.armGroups[0].label	"Arm 1:[INTERVENTION_1] + [INTERVENTION_2] followed by [INTERVENTION_1] monotherapy"
+protocolSection.armsInterventionsModule.armGroups[0].type	"EXPERIMENTAL"
+protocolSection.armsInterventionsModule.armGroups[0].description	"[INTERVENTION_1] 200 mg is administered by intravenous (IV) administration and given together upfront with [INTERVENTION_2] platinum-based [INTERVENTION_2] ([INTERVENTION_2]) for the first 6 weeks, followed by [INTERVENTION_1] 200 mg by IV adminstration monotherapy. The standard platinum-based chemotherapy options include carboplatin/ paclitaxel and cisplatin/etoposide"
+protocolSection.armsInterventionsModule.armGroups[0].interventionNames	["Drug: [INTERVENTION_1]", "Drug: [INTERVENTION_2]"]
+protocolSection.armsInterventionsModule.armGroups[1].label	"Arm 2: Placebo + [INTERVENTION_2] followed by [INTERVENTION_1] monotherapy"
+protocolSection.armsInterventionsModule.armGroups[1].type	"EXPERIMENTAL"
+protocolSection.armsInterventionsModule.armGroups[1].description	"Placebo is given with [INTERVENTION_2] platinum-based [INTERVENTION_2] ([INTERVENTION_2]) for the first 6 weeks, followed by [INTERVENTION_1] 200 mg by IV administration monotherapy. The standard platinum-based chemotherapy options include carboplatin/paclitaxel and cisplatin/etoposide."
+protocolSection.armsInterventionsModule.armGroups[1].interventionNames	["Drug: [INTERVENTION_1]", "Drug: [INTERVENTION_2]", "Other: Placebo"]
+protocolSection.armsInterventionsModule.armGroups[2].label	"Arm 3: Placebo + [INTERVENTION_2] followed by placebo monotherapy"
+protocolSection.armsInterventionsModule.armGroups[2].type	"PLACEBO_COMPARATOR"
+protocolSection.armsInterventionsModule.armGroups[2].description	"Placebo is given with [INTERVENTION_2] platinum-based [INTERVENTION_2] ([INTERVENTION_2]) for the first 6 weeks, followed by placebo monotherapy. The standard platinum-based chemotherapy options include carboplatin/paclitaxel and cisplatin/etoposide."
+protocolSection.armsInterventionsModule.armGroups[2].interventionNames	["Drug: [INTERVENTION_2]", "Other: Placebo"]
+protocolSection.armsInterventionsModule.interventions[0].type	"DRUG"
+protocolSection.armsInterventionsModule.interventions[0].name	"[INTERVENTION_1]"
+protocolSection.armsInterventionsModule.interventions[1].type	"DRUG"
+protocolSection.armsInterventionsModule.interventions[1].name	"[INTERVENTION_2]"
+protocolSection.armsInterventionsModule.interventions[2].type	"OTHER"
+protocolSection.armsInterventionsModule.interventions[2].name	"Placebo"

@@ -1,0 +1,21 @@
+#judge_outcomes	[]
+protocolSection.identificationModule.briefTitle	"[INTERVENTION_1] Therapy: Optimizing Access in Pediatric Populations Everywhere"
+protocolSection.statusModule.overallStatus	"TERMINATED"
+protocolSection.statusModule.whyStopped	"The study terminated early due to challenges with recruitment during the COVID pandemic."
+protocolSection.conditionsModule.conditions	["Sickle Cell Disease", "Thalassemia"]
+protocolSection.designModule.phases	["PHASE2"]
+protocolSection.designModule.designInfo.allocation	"RANDOMIZED"
+protocolSection.designModule.designInfo.primaryPurpose	"TREATMENT"
+protocolSection.designModule.designInfo.maskingInfo.masking	"NONE"
+protocolSection.armsInterventionsModule.armGroups[0].label	"Arm 1 [INTERVENTION_1]"
+protocolSection.armsInterventionsModule.armGroups[0].type	"ACTIVE_COMPARATOR"
+protocolSection.armsInterventionsModule.armGroups[0].description	"In Arm 1 of this study, n=18 infants ages 9 months to 2 years will be administered an extemporaneous oral [INTERVENTION_1] formulation of [INTERVENTION_1] on a single occasion followed by PK sampling. The dose administered will be \\~20 mg/kg/day or the infant's usual daily dose."
+protocolSection.armsInterventionsModule.armGroups[0].interventionNames	["Drug: [INTERVENTION_1]"]
+protocolSection.armsInterventionsModule.armGroups[1].label	"Arm 2 [INTERVENTION_2]"
+protocolSection.armsInterventionsModule.armGroups[1].type	"ACTIVE_COMPARATOR"
+protocolSection.armsInterventionsModule.armGroups[1].description	"In Arm 2, n=30 children who range in age from 2 to 18 years will be administered oral capsule [INTERVENTION_1], both a [INTERVENTION_2] formulation and capsules (Droxia® 200 mg), on two separate occasions separated by at least 1 but no more than 30 days in a randomized, crossover fashion. The doses of [INTERVENTION_1] on each occasion will be rounded to the nearest 200 mg and will not exceed 35 mg/kg or 2000 mg"
+protocolSection.armsInterventionsModule.armGroups[1].interventionNames	["Drug: [INTERVENTION_2]"]
+protocolSection.armsInterventionsModule.interventions[0].type	"DRUG"
+protocolSection.armsInterventionsModule.interventions[0].name	"[INTERVENTION_1]"
+protocolSection.armsInterventionsModule.interventions[1].type	"DRUG"
+protocolSection.armsInterventionsModule.interventions[1].name	"[INTERVENTION_2]"

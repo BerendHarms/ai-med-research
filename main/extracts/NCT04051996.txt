@@ -1,0 +1,21 @@
+#judge_outcomes	[]
+protocolSection.identificationModule.briefTitle	"GLAD-AML - [INTERVENTION_1] (Pf-04449913) With Two Standard [INTERVENTION_2] Regimens for Older Patients With Poor-risk Acute Myeloid Leukemia"
+protocolSection.statusModule.overallStatus	"TERMINATED"
+protocolSection.statusModule.whyStopped	"Unable to accrue patients following COVID-19 study pause."
+protocolSection.conditionsModule.conditions	["ACUTE MYELOID LEUKEMIA"]
+protocolSection.designModule.phases	["PHASE2"]
+protocolSection.designModule.designInfo.allocation	"RANDOMIZED"
+protocolSection.designModule.designInfo.primaryPurpose	"TREATMENT"
+protocolSection.designModule.designInfo.maskingInfo.masking	"SINGLE"
+protocolSection.armsInterventionsModule.armGroups[0].label	"DAC5"
+protocolSection.armsInterventionsModule.armGroups[0].type	"EXPERIMENTAL"
+protocolSection.armsInterventionsModule.armGroups[0].description	"[INTERVENTION_1] will be administered at the starting dose of 100 mg orally once daily and continuously in combination with either DAC5 ([INTERVENTION_2] 20 mg/m2 IV on a 5-day schedule) or DAC10 ([INTERVENTION_2] 20 mg/m2 IV on a 10-day schedule) as per randomization. Treatment will be administered in 28-day cycles."
+protocolSection.armsInterventionsModule.armGroups[0].interventionNames	["Drug: [INTERVENTION_1]", "Drug: [INTERVENTION_2]"]
+protocolSection.armsInterventionsModule.armGroups[1].label	"DAC10"
+protocolSection.armsInterventionsModule.armGroups[1].type	"EXPERIMENTAL"
+protocolSection.armsInterventionsModule.armGroups[1].description	"[INTERVENTION_1] will be administered at the starting dose of 100 mg orally once daily and continuously in combination with either DAC5 ([INTERVENTION_2] 20 mg/m2 IV on a 5-day schedule) or DAC10 ([INTERVENTION_2] 20 mg/m2 IV on a 10-day schedule) as per randomization. Treatment will be administered in 28-day cycles."
+protocolSection.armsInterventionsModule.armGroups[1].interventionNames	["Drug: [INTERVENTION_1]", "Drug: [INTERVENTION_2]"]
+protocolSection.armsInterventionsModule.interventions[0].type	"DRUG"
+protocolSection.armsInterventionsModule.interventions[0].name	"[INTERVENTION_1]"
+protocolSection.armsInterventionsModule.interventions[1].type	"DRUG"
+protocolSection.armsInterventionsModule.interventions[1].name	"[INTERVENTION_2]"

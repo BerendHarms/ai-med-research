@@ -1,0 +1,27 @@
+#judge_outcomes	[]
+protocolSection.identificationModule.briefTitle	"Effects of a Supplement Derived From [INTERVENTION_1] Oil on Cholesterol Levels in the Blood"
+protocolSection.statusModule.overallStatus	"TERMINATED"
+protocolSection.statusModule.whyStopped	"Unable to obtain supplement for this study. Unable to recruit."
+protocolSection.conditionsModule.conditions	["Hypercholesterolemia"]
+protocolSection.designModule.phases	["PHASE3"]
+protocolSection.designModule.designInfo.allocation	"RANDOMIZED"
+protocolSection.designModule.designInfo.primaryPurpose	"PREVENTION"
+protocolSection.designModule.designInfo.maskingInfo.masking	"DOUBLE"
+protocolSection.armsInterventionsModule.armGroups[0].label	"[INTERVENTION_1] [INTERVENTION_1] [INTERVENTION_1] - Low Dose"
+protocolSection.armsInterventionsModule.armGroups[0].type	"ACTIVE_COMPARATOR"
+protocolSection.armsInterventionsModule.armGroups[0].description	"33 subjects with cholesterol level (\\>180 mg/dl), ages 35-70, currently taking statins who meet all of the eligibility criteria in the screening phase of the study will be assigned to the TRF (63mg) arm of the study to evaluate the cholesterol suppressive actions of TRF. Subjects will be asked to take 2 tablets per day and to maintain the American Heart Association (AHA) diet for 12 weeks."
+protocolSection.armsInterventionsModule.armGroups[0].interventionNames	["Drug: [INTERVENTION_1] [INTERVENTION_1] [INTERVENTION_1] - Low Dose"]
+protocolSection.armsInterventionsModule.armGroups[1].label	"[INTERVENTION_1] [INTERVENTION_1] [INTERVENTION_1] - High Dose"
+protocolSection.armsInterventionsModule.armGroups[1].type	"ACTIVE_COMPARATOR"
+protocolSection.armsInterventionsModule.armGroups[1].description	"33 subjects with cholesterol level (\\>180 mg/dl), ages 35-70, currently taking statins who meet all of the eligibility criteria in the screening phase of the study will be assigned to the TRF (127mg) arm of the study to evaluate the cholesterol suppressive actions of TRF. Subjects will be asked to take 2 tablets per day and to maintain the American Heart Association (AHA) diet for 12 weeks."
+protocolSection.armsInterventionsModule.armGroups[1].interventionNames	["Drug: [INTERVENTION_1] [INTERVENTION_1] [INTERVENTION_1] - High Dose"]
+protocolSection.armsInterventionsModule.armGroups[2].label	"[INTERVENTION_3]"
+protocolSection.armsInterventionsModule.armGroups[2].type	"PLACEBO_COMPARATOR"
+protocolSection.armsInterventionsModule.armGroups[2].description	"33 subjects with cholesterol level (\\>180 mg/dl), ages 35-70, currently taking statins who meet all of the eligibility criteria in the screening phase of the study will be assigned to the Placebo arm of the study to evaluate the cholesterol suppressive actions of Placebo. Subjects will be asked to take 2 tablets per day and to maintain the American Heart Association (AHA) diet for 12 weeks."
+protocolSection.armsInterventionsModule.armGroups[2].interventionNames	["Drug: [INTERVENTION_3]"]
+protocolSection.armsInterventionsModule.interventions[0].type	"DRUG"
+protocolSection.armsInterventionsModule.interventions[0].name	"[INTERVENTION_1] [INTERVENTION_1] [INTERVENTION_1] - Low Dose"
+protocolSection.armsInterventionsModule.interventions[1].type	"DRUG"
+protocolSection.armsInterventionsModule.interventions[1].name	"[INTERVENTION_1] [INTERVENTION_1] [INTERVENTION_1] - High Dose"
+protocolSection.armsInterventionsModule.interventions[2].type	"DRUG"
+protocolSection.armsInterventionsModule.interventions[2].name	"[INTERVENTION_3]"

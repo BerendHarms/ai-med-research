@@ -1,0 +1,31 @@
+#judge_outcomes	[]
+protocolSection.identificationModule.briefTitle	"Biologics in Refractory Vasculitis: A Trial of Biologic Therapy for Refractory Primary Non-ANCA Associated Vasculitis"
+protocolSection.statusModule.overallStatus	"TERMINATED"
+protocolSection.statusModule.whyStopped	"NIHR withdrawal of funding"
+protocolSection.conditionsModule.conditions	["Giant Cell Arteritis", "Takayasu Arteritis", "Cogan Syndrome", "Relapsing Polychondritis", "Cryoglobulinemic Vasculitis", "IgA Vasculitis", "Polyarteritis Nodosa", "Cutaneous Polyarteritis Nodosa", "Primary Angiitis of Central Nervous System"]
+protocolSection.designModule.phases	["PHASE2"]
+protocolSection.designModule.designInfo.allocation	"RANDOMIZED"
+protocolSection.designModule.designInfo.primaryPurpose	"TREATMENT"
+protocolSection.designModule.designInfo.maskingInfo.masking	"TRIPLE"
+protocolSection.armsInterventionsModule.armGroups[0].label	"[INTERVENTION_1]"
+protocolSection.armsInterventionsModule.armGroups[0].type	"ACTIVE_COMPARATOR"
+protocolSection.armsInterventionsModule.armGroups[0].description	"[INTERVENTION_1] 1g IV on Days 1, 15 (+/-3d), 180 (+/-14d), 360 (+/-14d) and 540 (+/-14d). (Children, 750mg/m2/dose, maximum 1 g per dose)."
+protocolSection.armsInterventionsModule.armGroups[0].interventionNames	["Biological: [INTERVENTION_2]", "Biological: [INTERVENTION_3]"]
+protocolSection.armsInterventionsModule.armGroups[1].label	"[INTERVENTION_2]"
+protocolSection.armsInterventionsModule.armGroups[1].type	"ACTIVE_COMPARATOR"
+protocolSection.armsInterventionsModule.armGroups[1].description	"[INTERVENTION_2] 5mg/kg IV on days 1, 15(+/- 3d), 43 (+/-3d), 70 (+/-3d) then every 56 days (+/-14d) thereafter."
+protocolSection.armsInterventionsModule.armGroups[1].interventionNames	["Biological: [INTERVENTION_1]", "Biological: [INTERVENTION_3]"]
+protocolSection.armsInterventionsModule.armGroups[2].label	"[INTERVENTION_3]"
+protocolSection.armsInterventionsModule.armGroups[2].type	"ACTIVE_COMPARATOR"
+protocolSection.armsInterventionsModule.armGroups[2].description	"[INTERVENTION_3] 8mg/kg IV (maximum 800mg) every 30 days (+/- 7d); 10 mg/kg (maximum 800 mg) for children \\< 30 kg."
+protocolSection.armsInterventionsModule.armGroups[2].interventionNames	["Biological: [INTERVENTION_1]", "Biological: [INTERVENTION_2]"]
+protocolSection.armsInterventionsModule.armGroups[3].label	"Placebo"
+protocolSection.armsInterventionsModule.armGroups[3].type	"PLACEBO_COMPARATOR"
+protocolSection.armsInterventionsModule.armGroups[3].description	"Placebo may be to one of the active biologics (ie placebo to [INTERVENTION_1], Placebo to [INTERVENTION_2], placebo to [INTERVENTION_3]). Only 1 placebo is in a randomised sequence of interventions."
+protocolSection.armsInterventionsModule.armGroups[3].interventionNames	["Biological: [INTERVENTION_1]", "Biological: [INTERVENTION_2]", "Biological: [INTERVENTION_3]"]
+protocolSection.armsInterventionsModule.interventions[0].type	"BIOLOGICAL"
+protocolSection.armsInterventionsModule.interventions[0].name	"[INTERVENTION_1]"
+protocolSection.armsInterventionsModule.interventions[1].type	"BIOLOGICAL"
+protocolSection.armsInterventionsModule.interventions[1].name	"[INTERVENTION_2]"
+protocolSection.armsInterventionsModule.interventions[2].type	"BIOLOGICAL"
+protocolSection.armsInterventionsModule.interventions[2].name	"[INTERVENTION_3]"

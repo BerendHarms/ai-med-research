@@ -1,0 +1,33 @@
+#judge_outcomes	[]
+protocolSection.identificationModule.briefTitle	"Proof-of-Concept Trial of [INTERVENTION_1] Augmentation of Antidepressant Therapy in Treatment-Resistant Depression"
+protocolSection.statusModule.overallStatus	"TERMINATED"
+protocolSection.statusModule.whyStopped	"slow enrollment"
+protocolSection.conditionsModule.conditions	["Treatment Resistant Depression"]
+protocolSection.designModule.phases	["PHASE2"]
+protocolSection.designModule.designInfo.allocation	"RANDOMIZED"
+protocolSection.designModule.designInfo.primaryPurpose	"TREATMENT"
+protocolSection.designModule.designInfo.maskingInfo.masking	"QUADRUPLE"
+protocolSection.armsInterventionsModule.armGroups[0].label	"Low Dose Drug-Drug Arm"
+protocolSection.armsInterventionsModule.armGroups[0].type	"ACTIVE_COMPARATOR"
+protocolSection.armsInterventionsModule.armGroups[0].description	"Patients in this arm will receive [INTERVENTION_1] 10.0 mg/day for 3 days (in Phase 1) and for 3 subsequent days (in Phase 2)"
+protocolSection.armsInterventionsModule.armGroups[0].interventionNames	["Drug: [INTERVENTION_1]"]
+protocolSection.armsInterventionsModule.armGroups[1].label	"High Dose Drug-Drug Arm"
+protocolSection.armsInterventionsModule.armGroups[1].type	"ACTIVE_COMPARATOR"
+protocolSection.armsInterventionsModule.armGroups[1].description	"Patients in this arm will receive [INTERVENTION_1] 20.0 mg/day for 3 days (in Phase 1) and for 3 subsequent days (in Phase 2)"
+protocolSection.armsInterventionsModule.armGroups[1].interventionNames	["Drug: [INTERVENTION_1]"]
+protocolSection.armsInterventionsModule.armGroups[2].label	"Placebo/Low-Dose Drug Arm"
+protocolSection.armsInterventionsModule.armGroups[2].type	"OTHER"
+protocolSection.armsInterventionsModule.armGroups[2].description	"Patients in this arm will receive placebo for 3 days (in Phase 1) and [INTERVENTION_1] 10.0 mg/day for 3 days (in Phase 2)"
+protocolSection.armsInterventionsModule.armGroups[2].interventionNames	["Drug: [INTERVENTION_1]", "Drug: Placebo"]
+protocolSection.armsInterventionsModule.armGroups[3].label	"Placebo/High-Dose Drug Arm"
+protocolSection.armsInterventionsModule.armGroups[3].type	"OTHER"
+protocolSection.armsInterventionsModule.armGroups[3].description	"Patients in this arm will receive placebo for 3 days (in Phase 1) and [INTERVENTION_1] 20.0 mg/day for 3 days (in Phase 2)"
+protocolSection.armsInterventionsModule.armGroups[3].interventionNames	["Drug: [INTERVENTION_1]", "Drug: Placebo"]
+protocolSection.armsInterventionsModule.armGroups[4].label	"Placebo/Placebo Arm"
+protocolSection.armsInterventionsModule.armGroups[4].type	"PLACEBO_COMPARATOR"
+protocolSection.armsInterventionsModule.armGroups[4].description	"Patients in this arm will receive placebo for 3 days (in Phase 1) and for 3 subsequent days (in Phase 2)"
+protocolSection.armsInterventionsModule.armGroups[4].interventionNames	["Drug: Placebo"]
+protocolSection.armsInterventionsModule.interventions[0].type	"DRUG"
+protocolSection.armsInterventionsModule.interventions[0].name	"[INTERVENTION_1]"
+protocolSection.armsInterventionsModule.interventions[1].type	"DRUG"
+protocolSection.armsInterventionsModule.interventions[1].name	"Placebo"

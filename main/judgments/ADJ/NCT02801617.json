@@ -1,0 +1,36 @@
+{
+  "nct_id": "NCT02801617",
+  "schema_version": "1.3",
+  "agent": "ADJUDICATOR",
+  "model": "claude-opus-5-5",
+  "j1": {"category": "ENROLLMENT", "subtype": null, "evidence": {"path": "protocolSection.statusModule.whyStopped", "quote": "expiration time limit of recruitment"}},
+  "outcomes": [
+    {
+      "outcome_index": 0,
+      "j2": {"experimental_group_ids": ["OG000", "OG001"], "control_group_id": null, "pooled_control_group_ids": [],
+             "evidence": [
+               {"path": "resultsSection.outcomeMeasuresModule.outcomeMeasures[0].groups[0].title", "quote": "Sequence A ([INTERVENTION_1]- [INTERVENTION_2])"},
+               {"path": "resultsSection.outcomeMeasuresModule.outcomeMeasures[0].groups[1].title", "quote": "Sequence B ([INTERVENTION_2] - [INTERVENTION_1])"}
+             ]},
+      "j3": {"comparison_type": "NO_CONTROL", "evidence": {"path": "protocolSection.armsInterventionsModule.armGroups[0].description", "quote": "after which they will be crossed over to the other medication"}},
+      "j4": {"better": "LOWER", "favorable_category_index": null, "evidence": {"path": "protocolSection.armsInterventionsModule.armGroups[0].description", "quote": "The Intraocular pressure-reducing effect of the medications"}},
+      "j5": {"class_index": 2, "evidence": {"path": "resultsSection.outcomeMeasuresModule.outcomeMeasures[0].classes[2].title", "quote": "final visit"}},
+      "j6": [{"analysis_index": 0, "one_sided": false, "evidence": null}, {"analysis_index": 1, "one_sided": false, "evidence": null}],
+      "j7": {"outcome_type": "EFFICACY", "evidence": {"path": "resultsSection.outcomeMeasuresModule.outcomeMeasures[0].title", "quote": "Target Intraocular Pressure (TIOP)"}}
+    },
+    {
+      "outcome_index": 1,
+      "j2": {"experimental_group_ids": ["OG000"], "control_group_id": "OG001", "pooled_control_group_ids": [],
+             "evidence": [
+               {"path": "resultsSection.outcomeMeasuresModule.outcomeMeasures[1].groups[0].description", "quote": "Includes both periods of [INTERVENTION_1] in sequence A and B."},
+               {"path": "resultsSection.outcomeMeasuresModule.outcomeMeasures[1].groups[1].description", "quote": "Includes both periods of [INTERVENTION_2] in sequence A and B."}
+             ]},
+      "j3": {"comparison_type": "NON_INFERIORITY", "evidence": {"path": "resultsSection.outcomeMeasuresModule.outcomeMeasures[1].analyses[0].nonInferiorityType", "quote": "NON_INFERIORITY"}},
+      "j4": {"better": "LOWER", "favorable_category_index": null, "evidence": {"path": "resultsSection.outcomeMeasuresModule.outcomeMeasures[1].title", "quote": "Number of Adverse Events"}},
+      "j5": {"class_index": null, "evidence": null},
+      "j6": [{"analysis_index": 0, "one_sided": false, "evidence": null}],
+      "j7": {"outcome_type": "SAFETY", "evidence": {"path": "resultsSection.outcomeMeasuresModule.outcomeMeasures[1].title", "quote": "Number of Adverse Events"}}
+    }
+  ],
+  "notes": "J1: recruitment window ran out before completion = insufficient recruitment. Outcome 0: both crossover sequences receive [INTERVENTION_1], so no control and J3 NO_CONTROL despite NI-labelled within-sequence analyses."
+}

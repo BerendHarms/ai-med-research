@@ -1,0 +1,24 @@
+{
+  "nct_id": "NCT00283842",
+  "schema_version": "1.3",
+  "agent": "B",
+  "model": "claude-opus-5-5",
+  "j1": {"category": "BUSINESS_FUNDING", "subtype": "EXPLICIT_BUSINESS", "evidence": {"path": "protocolSection.statusModule.whyStopped", "quote": "business reasons"}},
+  "outcomes": [
+    {
+      "outcome_index": 0,
+      "j2": {"experimental_group_ids": ["OG000", "OG001", "OG002", "OG003"], "control_group_id": "OG004", "pooled_control_group_ids": [],
+             "evidence": [{"path": "resultsSection.outcomeMeasuresModule.outcomeMeasures[0].groups[0].title", "quote": "Desvenlafaxine Succinate Sustained-release ([INTERVENTION_1]) 50mg"},
+                          {"path": "resultsSection.outcomeMeasuresModule.outcomeMeasures[0].groups[4].title", "quote": "Placebo"}]},
+      "j3": {"comparison_type": "SUPERIORITY", "evidence": {"path": "resultsSection.outcomeMeasuresModule.outcomeMeasures[0].analyses[0].nonInferiorityType", "quote": "SUPERIORITY_OR_OTHER"}},
+      "j4": {"better": "LOWER", "favorable_category_index": null, "evidence": {"path": "resultsSection.outcomeMeasuresModule.outcomeMeasures[0].description", "quote": "Range: 0 (no pain) to 10 (worst possible pain)"}},
+      "j5": {"class_index": null, "evidence": null},
+      "j6": [{"analysis_index": 0, "one_sided": false, "evidence": null},
+             {"analysis_index": 1, "one_sided": false, "evidence": null},
+             {"analysis_index": 2, "one_sided": false, "evidence": null},
+             {"analysis_index": 3, "one_sided": false, "evidence": null}],
+      "j7": {"outcome_type": "EFFICACY", "evidence": {"path": "resultsSection.outcomeMeasuresModule.outcomeMeasures[0].title", "quote": "Change in Mean Pain Severity Score From Baseline to 13 Weeks"}}
+    }
+  ],
+  "notes": ""
+}

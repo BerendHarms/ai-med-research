@@ -1,0 +1,37 @@
+#judge_outcomes	[0]
+protocolSection.identificationModule.briefTitle	"[INTERVENTION_2] With or Without [INTERVENTION_1] in Treating Patients With Kidney Cancer That Is Metastatic or Cannot Be Removed by Surgery"
+protocolSection.statusModule.overallStatus	"TERMINATED"
+protocolSection.statusModule.whyStopped	"Due to loss of funding from the private foundation source"
+protocolSection.conditionsModule.conditions	["Clear Cell Renal Cell Carcinoma", "Metastatic Clear Cell Renal Cell Carcinoma", "Stage III Renal Cell Cancer AJCC v8", "Stage IV Renal Cell Cancer AJCC v7", "Unresectable Renal Cell Carcinoma"]
+protocolSection.designModule.phases	["PHASE2"]
+protocolSection.designModule.designInfo.allocation	"RANDOMIZED"
+protocolSection.designModule.designInfo.primaryPurpose	"TREATMENT"
+protocolSection.designModule.designInfo.maskingInfo.masking	"NONE"
+protocolSection.armsInterventionsModule.armGroups[0].label	"Arm A ([INTERVENTION_2], [INTERVENTION_1])"
+protocolSection.armsInterventionsModule.armGroups[0].type	"EXPERIMENTAL"
+protocolSection.armsInterventionsModule.armGroups[0].description	"Patients receive [INTERVENTION_2] PO QD on days 1-28 and [INTERVENTION_1] IV three times per week. Treatment repeats every 28 days for up to 10 cycles in the absence of disease progression or unacceptable toxicity."
+protocolSection.armsInterventionsModule.armGroups[0].interventionNames	["Drug: [INTERVENTION_1]", "Drug: [INTERVENTION_2]"]
+protocolSection.armsInterventionsModule.armGroups[1].label	"Arm B ([INTERVENTION_2])"
+protocolSection.armsInterventionsModule.armGroups[1].type	"ACTIVE_COMPARATOR"
+protocolSection.armsInterventionsModule.armGroups[1].description	"Patients receive [INTERVENTION_2] PO QD on days 1-28. Treatment repeats every 28 days for up to 10 cycles in the absence of disease progression or unacceptable toxicity."
+protocolSection.armsInterventionsModule.armGroups[1].interventionNames	["Drug: [INTERVENTION_2]"]
+protocolSection.armsInterventionsModule.interventions[0].type	"DRUG"
+protocolSection.armsInterventionsModule.interventions[0].name	"[INTERVENTION_1]"
+protocolSection.armsInterventionsModule.interventions[1].type	"DRUG"
+protocolSection.armsInterventionsModule.interventions[1].name	"[INTERVENTION_2]"
+resultsSection.outcomeMeasuresModule.outcomeMeasures[0].type	"PRIMARY"
+resultsSection.outcomeMeasuresModule.outcomeMeasures[0].title	"Treatment Failure-free Rate"
+resultsSection.outcomeMeasuresModule.outcomeMeasures[0].description	"Treatment failure is defined as any of the following: radiographic disease progression, off-protocol treatment due to adverse event, initiation of alternative therapy (except metastasectomy post clinical benefit (complete response \\[CR\\], partial response \\[PR\\], or stable disease \\[SD\\] per Response Evaluation Criteria in Solid Tumors \\[RECIST\\] 1.1 to treatment), and death due to any cause."
+resultsSection.outcomeMeasuresModule.outcomeMeasures[0].reportingStatus	"POSTED"
+resultsSection.outcomeMeasuresModule.outcomeMeasures[0].paramType	"COUNT_OF_PARTICIPANTS"
+resultsSection.outcomeMeasuresModule.outcomeMeasures[0].unitOfMeasure	"Participants"
+resultsSection.outcomeMeasuresModule.outcomeMeasures[0].timeFrame	"At 40 weeks"
+resultsSection.outcomeMeasuresModule.outcomeMeasures[0].groups[0].id	"OG000"
+resultsSection.outcomeMeasuresModule.outcomeMeasures[0].groups[0].title	"Arm A ([INTERVENTION_2], [INTERVENTION_1])"
+resultsSection.outcomeMeasuresModule.outcomeMeasures[0].groups[0].description	"Patients receive [INTERVENTION_2] PO QD on days 1-28 and [INTERVENTION_1] IV three times per week. Treatment repeats every 28 days for up to 10 cycles in the absence of disease progression or unacceptable toxicity."
+resultsSection.outcomeMeasuresModule.outcomeMeasures[0].groups[1].id	"OG001"
+resultsSection.outcomeMeasuresModule.outcomeMeasures[0].groups[1].title	"Arm B ([INTERVENTION_2])"
+resultsSection.outcomeMeasuresModule.outcomeMeasures[0].groups[1].description	"Patients receive [INTERVENTION_2] PO QD on days 1-28. Treatment repeats every 28 days for up to 10 cycles in the absence of disease progression or unacceptable toxicity."
+resultsSection.outcomeMeasuresModule.outcomeMeasures[0].analyses[0].groupIds	["OG000", "OG001"]
+resultsSection.outcomeMeasuresModule.outcomeMeasures[0].analyses[0].nonInferiorityType	"SUPERIORITY"
+resultsSection.outcomeMeasuresModule.outcomeMeasures[0].analyses[0].statisticalMethod	"Fisher Exact"

@@ -1,0 +1,25 @@
+#judge_outcomes	[]
+protocolSection.identificationModule.briefTitle	"[INTERVENTION_2] in Treating Patients With Stage I-IV Oral Cavity or Oropharynx Cancer Undergoing Definitive Treatment"
+protocolSection.statusModule.overallStatus	"TERMINATED"
+protocolSection.statusModule.whyStopped	"Low accrual combined with expiration of study drug"
+protocolSection.conditionsModule.conditions	["Oral Cavity Neoplasm", "Oropharyngeal Neoplasm", "Stage 0 Oral Cavity Squamous Cell Carcinoma American Joint Committee on Cancer (AJCC) v6 and v7", "Stage 0 Oropharyngeal Squamous Cell Carcinoma AJCC v6 and v7", "Stage I Oral Cavity Squamous Cell Carcinoma AJCC v6 and v7", "Stage I Oropharyngeal Squamous Cell Carcinoma AJCC v6 and v7", "Stage II Oral Cavity Squamous Cell Carcinoma AJCC v6 and v7", "Stage II Oropharyngeal Squamous Cell Carcinoma AJCC v6 and v7", "Stage III Oral Cavity Squamous Cell Carcinoma AJCC v6 and v7", "Stage III Oropharyngeal Squamous Cell Carcinoma AJCC v7", "Stage IVA Oral Cavity Squamous Cell Carcinoma AJCC v6 and v7", "Stage IVA Oropharyngeal Squamous Cell Carcinoma AJCC v7", "Stage IVB Oral Cavity Squamous Cell Carcinoma AJCC v6 and v7", "Stage IVB Oropharyngeal Squamous Cell Carcinoma AJCC v7"]
+protocolSection.designModule.phases	["PHASE2"]
+protocolSection.designModule.designInfo.allocation	"RANDOMIZED"
+protocolSection.designModule.designInfo.primaryPurpose	"PREVENTION"
+protocolSection.designModule.designInfo.maskingInfo.masking	"DOUBLE"
+protocolSection.armsInterventionsModule.armGroups[0].label	"Group I ([INTERVENTION_2])"
+protocolSection.armsInterventionsModule.armGroups[0].type	"EXPERIMENTAL"
+protocolSection.armsInterventionsModule.armGroups[0].description	"Patients receive [INTERVENTION_2] PO QD for 10-21 days in the absence of disease progression or unacceptable toxicity. Patients may continue [INTERVENTION_2] PO QD for a maximum of 25 days if end of treatment biopsy/surgical treatment is delayed beyond day 22."
+protocolSection.armsInterventionsModule.armGroups[0].interventionNames	["Other: [INTERVENTION_1]", "Drug: [INTERVENTION_2]", "Other: [INTERVENTION_3]"]
+protocolSection.armsInterventionsModule.armGroups[1].label	"Group II (placebo)"
+protocolSection.armsInterventionsModule.armGroups[1].type	"PLACEBO_COMPARATOR"
+protocolSection.armsInterventionsModule.armGroups[1].description	"Patients receive placebo PO QD daily for 10-21 days."
+protocolSection.armsInterventionsModule.armGroups[1].interventionNames	["Other: [INTERVENTION_1]", "Other: [INTERVENTION_3]", "Other: Placebo"]
+protocolSection.armsInterventionsModule.interventions[0].type	"OTHER"
+protocolSection.armsInterventionsModule.interventions[0].name	"[INTERVENTION_1]"
+protocolSection.armsInterventionsModule.interventions[1].type	"DRUG"
+protocolSection.armsInterventionsModule.interventions[1].name	"[INTERVENTION_2]"
+protocolSection.armsInterventionsModule.interventions[2].type	"OTHER"
+protocolSection.armsInterventionsModule.interventions[2].name	"[INTERVENTION_3]"
+protocolSection.armsInterventionsModule.interventions[3].type	"OTHER"
+protocolSection.armsInterventionsModule.interventions[3].name	"Placebo"

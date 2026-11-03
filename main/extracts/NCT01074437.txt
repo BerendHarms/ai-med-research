@@ -1,0 +1,23 @@
+#judge_outcomes	[]
+protocolSection.identificationModule.briefTitle	"[INTERVENTION_1] With Placebo Versus [INTERVENTION_1] With [INTERVENTION_2] Treatment of Infantile Hemangiomas (IH)"
+protocolSection.statusModule.overallStatus	"TERMINATED"
+protocolSection.statusModule.whyStopped	"Insufficient enrollment"
+protocolSection.conditionsModule.conditions	["Hemangioma"]
+protocolSection.designModule.phases	["PHASE2"]
+protocolSection.designModule.designInfo.allocation	"RANDOMIZED"
+protocolSection.designModule.designInfo.primaryPurpose	"TREATMENT"
+protocolSection.designModule.designInfo.maskingInfo.masking	"DOUBLE"
+protocolSection.armsInterventionsModule.armGroups[0].label	"Group A: [INTERVENTION_1] with Placebo"
+protocolSection.armsInterventionsModule.armGroups[0].type	"OTHER"
+protocolSection.armsInterventionsModule.armGroups[0].description	"Group A will receive oral, liquid [INTERVENTION_1], which is the standard [INTERVENTION_1] that we use here at Seattle Children's, and oral liquid placebo. The dose of [INTERVENTION_1] that Group A will receive will be 1-2mg/kg/day for 7 days and then the dose will be slowly reduced and then stopped after 3 weeks. This is a standard dose for IH treatment. Gastric prophylaxis (Zantac) will be given to help prevent any stomach problems associated with [INTERVENTION_1]. This treatment will be given for two months, as is our standard practice."
+protocolSection.armsInterventionsModule.armGroups[0].interventionNames	["Drug: [INTERVENTION_1]", "Drug: Placebo"]
+protocolSection.armsInterventionsModule.armGroups[1].label	"Group B: [INTERVENTION_1] with [INTERVENTION_2]"
+protocolSection.armsInterventionsModule.armGroups[1].type	"OTHER"
+protocolSection.armsInterventionsModule.armGroups[1].description	"Group B will receive oral liquid [INTERVENTION_1], and oral [INTERVENTION_2]. As in Group A, the dose of [INTERVENTION_1] will be 1-2mg/kg/day for 7 days and then the dose will be slowly reduced and then stopped after 3 weeks. Oral liquid [INTERVENTION_2] will be dosed at 2 mg/kg/day, following initiation in the Cardiology Clinic. Gastric prophylaxis (Zantac) will be given to help prevent any stomach problems associated with [INTERVENTION_1]."
+protocolSection.armsInterventionsModule.armGroups[1].interventionNames	["Drug: [INTERVENTION_1]", "Drug: [INTERVENTION_2]"]
+protocolSection.armsInterventionsModule.interventions[0].type	"DRUG"
+protocolSection.armsInterventionsModule.interventions[0].name	"[INTERVENTION_1]"
+protocolSection.armsInterventionsModule.interventions[1].type	"DRUG"
+protocolSection.armsInterventionsModule.interventions[1].name	"[INTERVENTION_2]"
+protocolSection.armsInterventionsModule.interventions[2].type	"DRUG"
+protocolSection.armsInterventionsModule.interventions[2].name	"Placebo"

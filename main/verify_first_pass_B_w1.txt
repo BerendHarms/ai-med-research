@@ -1,0 +1,2 @@
+NCT00187135: outcome[0].j4: favorable_category_index out of range
+verified 524 judgment files: 523 pass, 1 fail

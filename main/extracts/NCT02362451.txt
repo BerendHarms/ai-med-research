@@ -1,0 +1,25 @@
+#judge_outcomes	[]
+protocolSection.identificationModule.briefTitle	"[INTERVENTION_2] [INTERVENTION_2] Peptide Autologous Dendritic Cell Vaccination in Men With Stage D0 Prostate Cancer"
+protocolSection.statusModule.overallStatus	"TERMINATED"
+protocolSection.statusModule.whyStopped	"Slow accrual."
+protocolSection.conditionsModule.conditions	["Prostatic Neoplasms", "Prostate Cancer"]
+protocolSection.designModule.phases	["PHASE2"]
+protocolSection.designModule.designInfo.allocation	"RANDOMIZED"
+protocolSection.designModule.designInfo.primaryPurpose	"TREATMENT"
+protocolSection.designModule.designInfo.maskingInfo.masking	"SINGLE"
+protocolSection.armsInterventionsModule.armGroups[0].label	"1/Lead-in [INTERVENTION_2] [INTERVENTION_2] g [INTERVENTION_2] [INTERVENTION_2] [INTERVENTION_2] [INTERVENTION_2] Dendritic Cell (DC) Vaccine Treatment"
+protocolSection.armsInterventionsModule.armGroups[0].type	"EXPERIMENTAL"
+protocolSection.armsInterventionsModule.armGroups[0].description	"All patients to receive autologous [INTERVENTION_2] [INTERVENTION_2] [INTERVENTION_2] g [INTERVENTION_2] [INTERVENTION_2] [INTERVENTION_2] [INTERVENTION_2] ([INTERVENTION_2]) DC vaccine before randomization"
+protocolSection.armsInterventionsModule.armGroups[0].interventionNames	["Biological: [INTERVENTION_2]"]
+protocolSection.armsInterventionsModule.armGroups[1].label	"2/Active [INTERVENTION_2] [INTERVENTION_2] g [INTERVENTION_2] [INTERVENTION_2] [INTERVENTION_2] [INTERVENTION_2] Dendritic Cell (DC) Vaccine Treatment"
+protocolSection.armsInterventionsModule.armGroups[1].type	"EXPERIMENTAL"
+protocolSection.armsInterventionsModule.armGroups[1].description	"Autologous [INTERVENTION_2] [INTERVENTION_2] [INTERVENTION_2] g [INTERVENTION_2] [INTERVENTION_2] [INTERVENTION_2] [INTERVENTION_2] ([INTERVENTION_2]) DC vaccine after randomization"
+protocolSection.armsInterventionsModule.armGroups[1].interventionNames	["Biological: [INTERVENTION_2]"]
+protocolSection.armsInterventionsModule.armGroups[2].label	"3/Placebo"
+protocolSection.armsInterventionsModule.armGroups[2].type	"PLACEBO_COMPARATOR"
+protocolSection.armsInterventionsModule.armGroups[2].description	"Autologous [INTERVENTION_1] [INTERVENTION_1] vaccine placebo after randomization"
+protocolSection.armsInterventionsModule.armGroups[2].interventionNames	["Biological: [INTERVENTION_1] [INTERVENTION_1] [INTERVENTION_1] placebo vaccine"]
+protocolSection.armsInterventionsModule.interventions[0].type	"BIOLOGICAL"
+protocolSection.armsInterventionsModule.interventions[0].name	"[INTERVENTION_1] [INTERVENTION_1] [INTERVENTION_1] placebo vaccine"
+protocolSection.armsInterventionsModule.interventions[1].type	"BIOLOGICAL"
+protocolSection.armsInterventionsModule.interventions[1].name	"[INTERVENTION_2]"

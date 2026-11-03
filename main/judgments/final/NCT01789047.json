@@ -1,0 +1,61 @@
+{
+ "nct_id": "NCT01789047",
+ "schema_version": "1.3",
+ "agent": "ADJUDICATOR",
+ "model": "claude-opus-5-5",
+ "j1": {
+  "category": "BUSINESS_FUNDING",
+  "subtype": "FUNDING",
+  "evidence": {
+   "path": "protocolSection.statusModule.whyStopped",
+   "quote": "Sponsor withdrew support"
+  }
+ },
+ "outcomes": [
+  {
+   "outcome_index": 0,
+   "j2": {
+    "experimental_group_ids": [
+     "OG000"
+    ],
+    "control_group_id": "OG001",
+    "pooled_control_group_ids": [],
+    "evidence": [
+     {
+      "path": "resultsSection.outcomeMeasuresModule.outcomeMeasures[0].groups[0].description",
+      "quote": "[INTERVENTION_1] as adjunct to [INTERVENTION_3]."
+     },
+     {
+      "path": "resultsSection.outcomeMeasuresModule.outcomeMeasures[0].groups[1].description",
+      "quote": "Placebo: Placebo control"
+     }
+    ]
+   },
+   "j3": {
+    "comparison_type": "SUPERIORITY",
+    "evidence": null
+   },
+   "j4": {
+    "better": "LOWER",
+    "favorable_category_index": null,
+    "evidence": {
+     "path": "resultsSection.outcomeMeasuresModule.outcomeMeasures[0].description",
+     "quote": "higher scores representing more severe impairment"
+    }
+   },
+   "j5": {
+    "class_index": null,
+    "evidence": null
+   },
+   "j6": [],
+   "j7": {
+    "outcome_type": "EFFICACY",
+    "evidence": {
+     "path": "resultsSection.outcomeMeasuresModule.outcomeMeasures[0].title",
+     "quote": "The Unified Dyskinesia Rating Scale (UDysRS)"
+    }
+   }
+  }
+ ],
+ "notes": "J1 subtype: the text names what stopped the trial, withdrawal of the sponsor's support (a loss of funding), not just a bare 'sponsor decision'; so FUNDING."
+}

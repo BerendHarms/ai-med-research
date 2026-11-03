@@ -1,0 +1,33 @@
+#judge_outcomes	[]
+protocolSection.identificationModule.briefTitle	"Study on Functional Electrical Stimulation (FES) [INTERVENTION_1] Following [INTERVENTION_3] Cord Injury"
+protocolSection.statusModule.overallStatus	"TERMINATED"
+protocolSection.statusModule.whyStopped	"Lack of funding"
+protocolSection.conditionsModule.conditions	["[INTERVENTION_3] Cord Injury"]
+protocolSection.designModule.phases	["PHASE2", "PHASE3"]
+protocolSection.designModule.designInfo.allocation	"RANDOMIZED"
+protocolSection.designModule.designInfo.primaryPurpose	"TREATMENT"
+protocolSection.designModule.designInfo.maskingInfo.masking	"SINGLE"
+protocolSection.armsInterventionsModule.armGroups[0].label	"Group A"
+protocolSection.armsInterventionsModule.armGroups[0].type	"EXPERIMENTAL"
+protocolSection.armsInterventionsModule.armGroups[0].description	"For 3 weeks, you will need to come to the ICSCI one (1) time per week during which you will perform [INTERVENTION_1] for 1 hour each."
+protocolSection.armsInterventionsModule.armGroups[0].interventionNames	["Device: [INTERVENTION_1]", "Procedure: [INTERVENTION_3]", "Behavioral: [INTERVENTION_4]"]
+protocolSection.armsInterventionsModule.armGroups[1].label	"Group B"
+protocolSection.armsInterventionsModule.armGroups[1].type	"EXPERIMENTAL"
+protocolSection.armsInterventionsModule.armGroups[1].description	"For 3 weeks, you will need to come to the ICSCI three (3) times per week during which you will perform [INTERVENTION_1] for 1 hour each."
+protocolSection.armsInterventionsModule.armGroups[1].interventionNames	["Device: [INTERVENTION_1]", "Procedure: [INTERVENTION_3]", "Behavioral: [INTERVENTION_4]"]
+protocolSection.armsInterventionsModule.armGroups[2].label	"Group C"
+protocolSection.armsInterventionsModule.armGroups[2].type	"EXPERIMENTAL"
+protocolSection.armsInterventionsModule.armGroups[2].description	"For 3 weeks, you will need to come to the ICSCI five (5) times per week during which you will perform [INTERVENTION_1] for 1 hour each."
+protocolSection.armsInterventionsModule.armGroups[2].interventionNames	["Device: [INTERVENTION_1]", "Procedure: [INTERVENTION_3]", "Behavioral: [INTERVENTION_4]"]
+protocolSection.armsInterventionsModule.armGroups[3].label	"Group D"
+protocolSection.armsInterventionsModule.armGroups[3].type	"EXPERIMENTAL"
+protocolSection.armsInterventionsModule.armGroups[3].description	"For 3 weeks, you will need to come to the ICSCI three (3) times per week during which you will perform [INTERVENTION_2] for 1 hour each."
+protocolSection.armsInterventionsModule.armGroups[3].interventionNames	["Device: [INTERVENTION_2]", "Procedure: [INTERVENTION_3]", "Behavioral: [INTERVENTION_4]"]
+protocolSection.armsInterventionsModule.interventions[0].type	"DEVICE"
+protocolSection.armsInterventionsModule.interventions[0].name	"[INTERVENTION_1]"
+protocolSection.armsInterventionsModule.interventions[1].type	"DEVICE"
+protocolSection.armsInterventionsModule.interventions[1].name	"[INTERVENTION_2]"
+protocolSection.armsInterventionsModule.interventions[2].type	"PROCEDURE"
+protocolSection.armsInterventionsModule.interventions[2].name	"[INTERVENTION_3]"
+protocolSection.armsInterventionsModule.interventions[3].type	"BEHAVIORAL"
+protocolSection.armsInterventionsModule.interventions[3].name	"[INTERVENTION_4]"

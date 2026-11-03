@@ -1,0 +1,27 @@
+#judge_outcomes	[]
+protocolSection.identificationModule.briefTitle	"Clinical Impact and Utility of Digital Health Solutions in Participants Receiving Systemic Treatment in Clinical Practice"
+protocolSection.statusModule.overallStatus	"TERMINATED"
+protocolSection.statusModule.whyStopped	"Study terminated by sponsor."
+protocolSection.conditionsModule.conditions	["Cancer"]
+protocolSection.designModule.phases	["PHASE2", "PHASE3"]
+protocolSection.designModule.designInfo.allocation	"RANDOMIZED"
+protocolSection.designModule.designInfo.primaryPurpose	"TREATMENT"
+protocolSection.designModule.designInfo.maskingInfo.masking	"NONE"
+protocolSection.armsInterventionsModule.armGroups[0].label	"Cohort A - Arm 1"
+protocolSection.armsInterventionsModule.armGroups[0].type	"EXPERIMENTAL"
+protocolSection.armsInterventionsModule.armGroups[0].description	"Participants with metastatic non-small cell lung carcinoma (mNSCLC), extensive-stage small-cell lung carcinoma (ES-SCLC), and advanced or unresectable hepatocellular carcinoma (HCC) and who are prescribed an anticancer regimen including intravenous (IV) [INTERVENTION_2] will use the [INTERVENTION_1] Digital Patient Monitoring (DPM) [INTERVENTION_1] along with [INTERVENTION_3] standard of care (SOC) [INTERVENTION_3]."
+protocolSection.armsInterventionsModule.armGroups[0].interventionNames	["Device: [INTERVENTION_1]", "Other: [INTERVENTION_3]"]
+protocolSection.armsInterventionsModule.armGroups[1].label	"Cohort A - Arm 2"
+protocolSection.armsInterventionsModule.armGroups[1].type	"EXPERIMENTAL"
+protocolSection.armsInterventionsModule.armGroups[1].description	"Participants with mNSCLC, ES-SCLC, and HCC who are prescribed an anticancer regimen including IV [INTERVENTION_2] will receive [INTERVENTION_3]."
+protocolSection.armsInterventionsModule.armGroups[1].interventionNames	["Other: [INTERVENTION_3]"]
+protocolSection.armsInterventionsModule.armGroups[2].label	"Cohort B"
+protocolSection.armsInterventionsModule.armGroups[2].type	"EXPERIMENTAL"
+protocolSection.armsInterventionsModule.armGroups[2].description	"Participants with resected Stage IIB-IIIB NSCLC will use the [INTERVENTION_1] along with subcutaneous (SC) [INTERVENTION_2] in both the hospital and flexcare (home) setting."
+protocolSection.armsInterventionsModule.armGroups[2].interventionNames	["Device: [INTERVENTION_1]", "Drug: [INTERVENTION_2]"]
+protocolSection.armsInterventionsModule.interventions[0].type	"DEVICE"
+protocolSection.armsInterventionsModule.interventions[0].name	"[INTERVENTION_1]"
+protocolSection.armsInterventionsModule.interventions[1].type	"DRUG"
+protocolSection.armsInterventionsModule.interventions[1].name	"[INTERVENTION_2]"
+protocolSection.armsInterventionsModule.interventions[2].type	"OTHER"
+protocolSection.armsInterventionsModule.interventions[2].name	"[INTERVENTION_3]"

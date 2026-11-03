@@ -1,0 +1,33 @@
+#judge_outcomes	[3]
+protocolSection.identificationModule.briefTitle	"Combined Intrathecal and Intravenous [INTERVENTION_1] Therapy for Liver and Neurological Disease Associated With Niemann-Pick Disease, Type C1"
+protocolSection.statusModule.overallStatus	"TERMINATED"
+protocolSection.statusModule.whyStopped	"Enrollment was poor due to COVID-19 pandemic"
+protocolSection.conditionsModule.conditions	["Niemann-Pick Disease, Type C1"]
+protocolSection.designModule.phases	["PHASE1", "PHASE2"]
+protocolSection.designModule.designInfo.allocation	"RANDOMIZED"
+protocolSection.designModule.designInfo.primaryPurpose	"TREATMENT"
+protocolSection.designModule.designInfo.maskingInfo.masking	"NONE"
+protocolSection.armsInterventionsModule.armGroups[0].label	"[INTERVENTION_1] at 500 mg/kg"
+protocolSection.armsInterventionsModule.armGroups[0].type	"EXPERIMENTAL"
+protocolSection.armsInterventionsModule.armGroups[0].description	"Participant received dose of 500 mg/kg of intravenous [INTERVENTION_1] administered over 2 hours monthly for 12 months. Participant also received 900 mg intrathecal [INTERVENTION_1] therapy monthly for 18 months."
+protocolSection.armsInterventionsModule.armGroups[0].interventionNames	["Drug: [INTERVENTION_1]"]
+protocolSection.armsInterventionsModule.armGroups[1].label	"[INTERVENTION_1] at 1000 mg/kg"
+protocolSection.armsInterventionsModule.armGroups[1].type	"EXPERIMENTAL"
+protocolSection.armsInterventionsModule.armGroups[1].description	"Participant received 1000 mg/kg of intravenous [INTERVENTION_1] over 4 hours monthly for 12 months. Participant also received 900 mg intrathecal [INTERVENTION_1] therapy monthly for 18 months."
+protocolSection.armsInterventionsModule.armGroups[1].interventionNames	["Drug: [INTERVENTION_1]"]
+protocolSection.armsInterventionsModule.interventions[0].type	"DRUG"
+protocolSection.armsInterventionsModule.interventions[0].name	"[INTERVENTION_1]"
+resultsSection.outcomeMeasuresModule.outcomeMeasures[3].type	"PRIMARY"
+resultsSection.outcomeMeasuresModule.outcomeMeasures[3].title	"Participants With Reduction in C-Triol (6β-triol)"
+resultsSection.outcomeMeasuresModule.outcomeMeasures[3].description	"Efficacy of IV [INTERVENTION_1] in treating chronic liver disease associated with Niemann-Pick Disease, type C1 as measured by reduction in C-Triol (6β-triol), an NPC1-specific pharmacodynamic biomarker"
+resultsSection.outcomeMeasuresModule.outcomeMeasures[3].populationDescription	"All participants who completed the study"
+resultsSection.outcomeMeasuresModule.outcomeMeasures[3].reportingStatus	"POSTED"
+resultsSection.outcomeMeasuresModule.outcomeMeasures[3].paramType	"COUNT_OF_PARTICIPANTS"
+resultsSection.outcomeMeasuresModule.outcomeMeasures[3].unitOfMeasure	"Participants"
+resultsSection.outcomeMeasuresModule.outcomeMeasures[3].timeFrame	"Assessed at baseline and at 52 weeks"
+resultsSection.outcomeMeasuresModule.outcomeMeasures[3].groups[0].id	"OG000"
+resultsSection.outcomeMeasuresModule.outcomeMeasures[3].groups[0].title	"[INTERVENTION_1] at 500 mg/kg"
+resultsSection.outcomeMeasuresModule.outcomeMeasures[3].groups[0].description	"Participant received dose of 500 mg/kg of intravenous [INTERVENTION_1] administered over 2 hours monthly for 12 months. Participant also received 900 mg intrathecal [INTERVENTION_1] therapy monthly for 18 months."
+resultsSection.outcomeMeasuresModule.outcomeMeasures[3].groups[1].id	"OG001"
+resultsSection.outcomeMeasuresModule.outcomeMeasures[3].groups[1].title	"[INTERVENTION_1] at 1000 mg/kg"
+resultsSection.outcomeMeasuresModule.outcomeMeasures[3].groups[1].description	"Participant received 1000 mg/kg of intravenous [INTERVENTION_1] over 4 hours monthly for 12 months. Participant also received 900 mg intrathecal [INTERVENTION_1] therapy monthly for 18 months."

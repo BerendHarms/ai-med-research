@@ -1,0 +1,20 @@
+{
+  "nct_id": "NCT03018288",
+  "schema_version": "1.3",
+  "agent": "B",
+  "model": "claude-opus-5-5",
+  "j1": {"category": "ENROLLMENT", "subtype": null, "evidence": {"path": "protocolSection.statusModule.whyStopped", "quote": "Study closed early due to poor accrual."}},
+  "outcomes": [
+    {
+      "outcome_index": 0,
+      "j2": {"experimental_group_ids": ["OG000"], "control_group_id": "OG001", "pooled_control_group_ids": [],
+             "evidence": [{"path": "protocolSection.identificationModule.briefTitle", "quote": "With and Without [INTERVENTION_2]"}, {"path": "resultsSection.outcomeMeasuresModule.outcomeMeasures[0].groups[1].description", "quote": "Radiation therapy (RT)+[INTERVENTION_3] (TZ)+[INTERVENTION_1]+Placebo Vaccine."}]},
+      "j3": {"comparison_type": "SUPERIORITY", "evidence": null},
+      "j4": {"better": "HIGHER", "favorable_category_index": null, "evidence": {"path": "resultsSection.outcomeMeasuresModule.outcomeMeasures[0].title", "quote": "One-year Overall Survival (OS) Rate"}},
+      "j5": {"class_index": null, "evidence": null},
+      "j6": [],
+      "j7": {"outcome_type": "EFFICACY", "evidence": {"path": "resultsSection.outcomeMeasuresModule.outcomeMeasures[0].title", "quote": "One-year Overall Survival (OS) Rate"}}
+    }
+  ],
+  "notes": "J2: tested drug taken as the vaccine [INTERVENTION_2] (randomized vs placebo); OG002 ancillary non-randomized cohort left out, though it also lacks the vaccine."
+}

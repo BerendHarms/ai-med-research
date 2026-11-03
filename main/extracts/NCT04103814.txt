@@ -1,0 +1,21 @@
+#judge_outcomes	[]
+protocolSection.identificationModule.briefTitle	"Effect of Topical CBD Cream for Degenerative Hallux Disorders"
+protocolSection.statusModule.overallStatus	"TERMINATED"
+protocolSection.statusModule.whyStopped	"Lack of resources to continue enrollment"
+protocolSection.conditionsModule.conditions	["Hallux Valgus", "Hallux Rigidus"]
+protocolSection.designModule.phases	["PHASE2", "PHASE3"]
+protocolSection.designModule.designInfo.allocation	"RANDOMIZED"
+protocolSection.designModule.designInfo.primaryPurpose	"TREATMENT"
+protocolSection.designModule.designInfo.maskingInfo.masking	"QUADRUPLE"
+protocolSection.armsInterventionsModule.armGroups[0].label	"Mg-CBDa cream"
+protocolSection.armsInterventionsModule.armGroups[0].type	"ACTIVE_COMPARATOR"
+protocolSection.armsInterventionsModule.armGroups[0].description	"Subjects in this group will receive the active Mg-CBDa ([INTERVENTION_1] acid) for topical treatment of hallux valgus or hallux rigidus."
+protocolSection.armsInterventionsModule.armGroups[0].interventionNames	["Drug: [INTERVENTION_1]"]
+protocolSection.armsInterventionsModule.armGroups[1].label	"Placebo cream"
+protocolSection.armsInterventionsModule.armGroups[1].type	"PLACEBO_COMPARATOR"
+protocolSection.armsInterventionsModule.armGroups[1].description	"Subjects in this group will receive the inactive CBD cream for topical treatment of hallux valgus or hallux rigidus. The ingredients of the placebo cream are: butyrospermum parkii (shea butter), caprylic/capric triglycerides medium-chain triglycerides (MCT oil), and food coloring to match the CBD oil. There will be 345 grams of shea butter and 62ml MCT oil per batch."
+protocolSection.armsInterventionsModule.armGroups[1].interventionNames	["Drug: Placebo cream"]
+protocolSection.armsInterventionsModule.interventions[0].type	"DRUG"
+protocolSection.armsInterventionsModule.interventions[0].name	"[INTERVENTION_1]"
+protocolSection.armsInterventionsModule.interventions[1].type	"DRUG"
+protocolSection.armsInterventionsModule.interventions[1].name	"Placebo cream"

@@ -1,0 +1,32 @@
+#judge_outcomes	[1]
+protocolSection.identificationModule.briefTitle	"Safety of Rt-PA + [INTERVENTION_1] Emission of Low-Energy Lasers for Acute Stroke Recovery"
+protocolSection.statusModule.overallStatus	"TERMINATED"
+protocolSection.statusModule.whyStopped	"Device sponsor no longer in business."
+protocolSection.conditionsModule.conditions	["Ischemic Stroke"]
+protocolSection.designModule.phases	["PHASE2"]
+protocolSection.designModule.designInfo.allocation	"RANDOMIZED"
+protocolSection.designModule.designInfo.primaryPurpose	"TREATMENT"
+protocolSection.designModule.designInfo.maskingInfo.masking	"QUADRUPLE"
+protocolSection.armsInterventionsModule.armGroups[0].label	"IV tPA + Sham [INTERVENTION_1]"
+protocolSection.armsInterventionsModule.armGroups[0].type	"SHAM_COMPARATOR"
+protocolSection.armsInterventionsModule.armGroups[0].description	"Subjects in this treatment arm will receive IV tPA within 3 hours of stroke symptom onset followed by sham [INTERVENTION_1] no sooner than 12 hours after tPA and no greater than 24 hours from stroke onset."
+protocolSection.armsInterventionsModule.armGroups[0].interventionNames	["Device: [INTERVENTION_1]"]
+protocolSection.armsInterventionsModule.armGroups[1].label	"IV tPA +[INTERVENTION_1]"
+protocolSection.armsInterventionsModule.armGroups[1].type	"ACTIVE_COMPARATOR"
+protocolSection.armsInterventionsModule.armGroups[1].description	"Subjects in this treatment arm will receive IV tPA within 3 hours of stroke symptom onset followed by [INTERVENTION_1] no sooner than 12 hours after tPA and no greater than 24 hours from stroke onset."
+protocolSection.armsInterventionsModule.armGroups[1].interventionNames	["Device: [INTERVENTION_1]"]
+protocolSection.armsInterventionsModule.interventions[0].type	"DEVICE"
+protocolSection.armsInterventionsModule.interventions[0].name	"[INTERVENTION_1]"
+resultsSection.outcomeMeasuresModule.outcomeMeasures[1].type	"PRIMARY"
+resultsSection.outcomeMeasuresModule.outcomeMeasures[1].title	"Percentage of Participants With Modified Rankin Scale (0 - 1)"
+resultsSection.outcomeMeasuresModule.outcomeMeasures[1].description	"Measures the degree of disability or dependence in the daily activities. Minimum score = 0 (best outcome - No symptoms); Maximum Score = 6 (worse outcome - dead)"
+resultsSection.outcomeMeasuresModule.outcomeMeasures[1].reportingStatus	"POSTED"
+resultsSection.outcomeMeasuresModule.outcomeMeasures[1].paramType	"NUMBER"
+resultsSection.outcomeMeasuresModule.outcomeMeasures[1].unitOfMeasure	"percentage of participants"
+resultsSection.outcomeMeasuresModule.outcomeMeasures[1].timeFrame	"90 Days from Stroke Onset"
+resultsSection.outcomeMeasuresModule.outcomeMeasures[1].groups[0].id	"OG000"
+resultsSection.outcomeMeasuresModule.outcomeMeasures[1].groups[0].title	"Sham [INTERVENTION_1]"
+resultsSection.outcomeMeasuresModule.outcomeMeasures[1].groups[0].description	"Subjects in this treatment arm will receive IV tPA within 3 hours of stroke symptom onset followed by sham [INTERVENTION_1] no sooner than 12 hours after tPA and no greater than 24 hours from stroke onset.\n\n[INTERVENTION_1]: [INTERVENTION_1] is administered with the [INTERVENTION_1]® [INTERVENTION_1] [INTERVENTION_1] (NTS) in subjects diagnosed with acute ischemic stroke. A [INTERVENTION_1] [INTERVENTION_1] is a medical instrument that concentrates energy light on an area. [INTERVENTION_1] treatment has been used to deliver intense light energy to aid in the healing of tissues and wounds. The [INTERVENTION_1] [INTERVENTION_1] treatment procedure consists of applying the NTS [INTERVENTION_1] to twenty different sites on the skull for two minutes at each site."
+resultsSection.outcomeMeasuresModule.outcomeMeasures[1].groups[1].id	"OG001"
+resultsSection.outcomeMeasuresModule.outcomeMeasures[1].groups[1].title	"[INTERVENTION_1]"
+resultsSection.outcomeMeasuresModule.outcomeMeasures[1].groups[1].description	"Subjects in this treatment arm will receive IV tPA within 3 hours of stroke symptom onset followed by [INTERVENTION_1] no sooner than 12 hours after tPA and no greater than 24 hours from stroke onset.\n\n[INTERVENTION_1]: [INTERVENTION_1] is administered with the [INTERVENTION_1]® [INTERVENTION_1] [INTERVENTION_1] (NTS) in subjects diagnosed with acute ischemic stroke. A [INTERVENTION_1] [INTERVENTION_1] is a medical instrument that concentrates energy light on an area. [INTERVENTION_1] treatment has been used to deliver intense light energy to aid in the healing of tissues and wounds. The [INTERVENTION_1] [INTERVENTION_1] treatment procedure consists of applying the NTS [INTERVENTION_1] to twenty different sites on the skull for two minutes at each site."

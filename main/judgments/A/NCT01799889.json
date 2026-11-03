@@ -1,0 +1,19 @@
+{"nct_id":"NCT01799889","schema_version":"1.3","agent":"A","model":"claude-sonnet-5-5",
+"j1":{"category":"BUSINESS_FUNDING","subtype":"EXPLICIT_BUSINESS","evidence":{"path":"protocolSection.statusModule.whyStopped","quote":"Sponsor's decision to discontinue development of"}},
+"outcomes":[
+{"outcome_index":0,
+"j2":{"experimental_group_ids":["OG000","OG001","OG002","OG003","OG004","OG005"],"control_group_id":null,"pooled_control_group_ids":[],"evidence":[{"path":"resultsSection.outcomeMeasuresModule.outcomeMeasures[0].groups[0].title","quote":"DLBCL: [INTERVENTION_1]/SDD"}]},
+"j3":{"comparison_type":"NO_CONTROL","evidence":{"path":"resultsSection.outcomeMeasuresModule.outcomeMeasures[0].groups[0].title","quote":"DLBCL: [INTERVENTION_1]/SDD"}},
+"j4":{"better":"HIGHER","favorable_category_index":null,"evidence":{"path":"resultsSection.outcomeMeasuresModule.outcomeMeasures[0].description","quote":"percentage of participants not experiencing definitive progression or death"}},
+"j5":{"class_index":null,"evidence":null},
+"j6":[],
+"j7":{"outcome_type":"EFFICACY","evidence":{"path":"resultsSection.outcomeMeasuresModule.outcomeMeasures[0].title","quote":"Progression-Free Survival (PFS) Rate of Participants With CLL"}}},
+{"outcome_index":1,
+"j2":{"experimental_group_ids":["OG000","OG001","OG002","OG003","OG004","OG005"],"control_group_id":null,"pooled_control_group_ids":[],"evidence":[{"path":"resultsSection.outcomeMeasuresModule.outcomeMeasures[1].groups[0].title","quote":"CLL: [INTERVENTION_1]/SDD"}]},
+"j3":{"comparison_type":"NO_CONTROL","evidence":{"path":"resultsSection.outcomeMeasuresModule.outcomeMeasures[1].groups[0].title","quote":"CLL: [INTERVENTION_1]/SDD"}},
+"j4":{"better":"HIGHER","favorable_category_index":null,"evidence":{"path":"resultsSection.outcomeMeasuresModule.outcomeMeasures[1].description","quote":"percentage of participants not experiencing definitive progression or death"}},
+"j5":{"class_index":null,"evidence":null},
+"j6":[],
+"j7":{"outcome_type":"EFFICACY","evidence":{"path":"resultsSection.outcomeMeasuresModule.outcomeMeasures[1].title","quote":"PFS Rate of Participants With CLL"}}}
+],
+"notes":""}

@@ -1,0 +1,23 @@
+#judge_outcomes	[]
+protocolSection.identificationModule.briefTitle	"Effects of [INTERVENTION_1] in Adult and Adolescent Participants Who Had a Hematopoietic Stem Cell Transplantation and Who Are Infected With Respiratory Syncytial Virus (RSV)"
+protocolSection.statusModule.overallStatus	"TERMINATED"
+protocolSection.statusModule.whyStopped	"A strategic decision was made to discontinue the study. The decision was not based on a safety concern."
+protocolSection.conditionsModule.conditions	["Respiratory Syncytial Virus Infections"]
+protocolSection.designModule.phases	["PHASE2"]
+protocolSection.designModule.designInfo.allocation	"RANDOMIZED"
+protocolSection.designModule.designInfo.primaryPurpose	"TREATMENT"
+protocolSection.designModule.designInfo.maskingInfo.masking	"DOUBLE"
+protocolSection.armsInterventionsModule.armGroups[0].label	"Adult cohort: [INTERVENTION_1] or Placebo"
+protocolSection.armsInterventionsModule.armGroups[0].type	"EXPERIMENTAL"
+protocolSection.armsInterventionsModule.armGroups[0].description	"Participants greater than or equal to (\\>=) 18 to less than or equal to (\\<=) 75 years of age will receive 250 milligram (mg) [INTERVENTION_1] twice daily (bid) for 21 days (without coadministration with moderate or strong CYP3A4 inhibitors), or 125 mg [INTERVENTION_1] bid for 21 days (coadministered with moderate or strong CYP3A4 inhibitors with the exception of posaconazole), or 125 mg once daily (qd) for 21 days (when coadministered with posaconazole), or matching placebo for 21 days."
+protocolSection.armsInterventionsModule.armGroups[0].interventionNames	["Drug: [INTERVENTION_1]", "Drug: Placebo", "Drug: [INTERVENTION_3]"]
+protocolSection.armsInterventionsModule.armGroups[1].label	"Adolescent cohort: [INTERVENTION_1] or Placebo"
+protocolSection.armsInterventionsModule.armGroups[1].type	"EXPERIMENTAL"
+protocolSection.armsInterventionsModule.armGroups[1].description	"Participants \\>=13 to \\<18 years of age will receive 250 mg [INTERVENTION_1] bid for 21 days (without coadministration with moderate or strong CYP3A4 inhibitors), or 125 mg [INTERVENTION_1] bid for 21 days (coadministered with moderate or strong CYP3A4 inhibitors with the exception of posaconazole), or 125 mg qd for 21 days (when coadministered with posaconazole), or matching placebo for 21 days."
+protocolSection.armsInterventionsModule.armGroups[1].interventionNames	["Drug: [INTERVENTION_1]", "Drug: Placebo", "Drug: [INTERVENTION_3]"]
+protocolSection.armsInterventionsModule.interventions[0].type	"DRUG"
+protocolSection.armsInterventionsModule.interventions[0].name	"[INTERVENTION_1]"
+protocolSection.armsInterventionsModule.interventions[1].type	"DRUG"
+protocolSection.armsInterventionsModule.interventions[1].name	"Placebo"
+protocolSection.armsInterventionsModule.interventions[2].type	"DRUG"
+protocolSection.armsInterventionsModule.interventions[2].name	"[INTERVENTION_3]"

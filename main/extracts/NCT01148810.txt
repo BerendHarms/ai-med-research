@@ -1,0 +1,37 @@
+#judge_outcomes	[0]
+protocolSection.identificationModule.briefTitle	"Efficacy and Tolerability of [INTERVENTION_1] in Patients With Polymyositis and Dermatomyositis"
+protocolSection.statusModule.overallStatus	"TERMINATED"
+protocolSection.statusModule.whyStopped	"Trial was prematurely terminated due to enrollment challenges."
+protocolSection.conditionsModule.conditions	["Polymyositis", "Dermatomyositis"]
+protocolSection.designModule.phases	["PHASE2"]
+protocolSection.designModule.designInfo.allocation	"RANDOMIZED"
+protocolSection.designModule.designInfo.primaryPurpose	"TREATMENT"
+protocolSection.designModule.designInfo.maskingInfo.masking	"DOUBLE"
+protocolSection.armsInterventionsModule.armGroups[0].label	"Placebo"
+protocolSection.armsInterventionsModule.armGroups[0].type	"PLACEBO_COMPARATOR"
+protocolSection.armsInterventionsModule.armGroups[0].interventionNames	["Drug: Placebo"]
+protocolSection.armsInterventionsModule.armGroups[1].label	"[INTERVENTION_1]"
+protocolSection.armsInterventionsModule.armGroups[1].type	"EXPERIMENTAL"
+protocolSection.armsInterventionsModule.armGroups[1].interventionNames	["Drug: [INTERVENTION_1]"]
+protocolSection.armsInterventionsModule.interventions[0].type	"DRUG"
+protocolSection.armsInterventionsModule.interventions[0].name	"[INTERVENTION_1]"
+protocolSection.armsInterventionsModule.interventions[1].type	"DRUG"
+protocolSection.armsInterventionsModule.interventions[1].name	"Placebo"
+resultsSection.outcomeMeasuresModule.outcomeMeasures[0].type	"PRIMARY"
+resultsSection.outcomeMeasuresModule.outcomeMeasures[0].title	"Number of Participants Who Responded to [INTERVENTION_1]"
+resultsSection.outcomeMeasuresModule.outcomeMeasures[0].description	"Preliminary clinical efficacy of [INTERVENTION_1] in patients with Polymyositis and dermatomyositis (PM/DM) using the International Myositis Assessment and Clinical Studies Group (IMACS) core set measures (including manual muscle testing, Physician's Global Activity Assessment (on a horizontal 10 cm visual analogue scale), Patient Global Activity Assessment (on a horizontal 10 cm visual analogue scale), Physical Function (Health Assessment Questionnaire), Muscle-associated Enzymes (CK, LDH, AST, ALT, aldolase) and Extra-Muscular Activity Assessment (Extra-muscular portion of Myositis Disease Activity Assessment Tool)."
+resultsSection.outcomeMeasuresModule.outcomeMeasures[0].populationDescription	"All patients with evaluable (or complete) PD measurement and no major protocol deviations which impact on PD data were included in the PD analysis set."
+resultsSection.outcomeMeasuresModule.outcomeMeasures[0].reportingStatus	"POSTED"
+resultsSection.outcomeMeasuresModule.outcomeMeasures[0].paramType	"COUNT_OF_PARTICIPANTS"
+resultsSection.outcomeMeasuresModule.outcomeMeasures[0].unitOfMeasure	"Participants"
+resultsSection.outcomeMeasuresModule.outcomeMeasures[0].timeFrame	"12 weeks"
+resultsSection.outcomeMeasuresModule.outcomeMeasures[0].groups[0].id	"OG000"
+resultsSection.outcomeMeasuresModule.outcomeMeasures[0].groups[0].title	"[INTERVENTION_1]/[INTERVENTION_1]"
+resultsSection.outcomeMeasuresModule.outcomeMeasures[0].groups[0].description	"2 tablets each of [INTERVENTION_1] 5mg for oral administration in period 1 and 2 tablets each of [INTERVENTION_1] 5mg in period 2"
+resultsSection.outcomeMeasuresModule.outcomeMeasures[0].groups[1].id	"OG001"
+resultsSection.outcomeMeasuresModule.outcomeMeasures[0].groups[1].title	"Placebo/[INTERVENTION_1]"
+resultsSection.outcomeMeasuresModule.outcomeMeasures[0].groups[1].description	"2 tablets of Placebo for oral administration in period 1 and 2 tablets each of [INTERVENTION_1] 5mg in period 2"
+resultsSection.outcomeMeasuresModule.outcomeMeasures[0].analyses[0].groupIds	["OG000", "OG001"]
+resultsSection.outcomeMeasuresModule.outcomeMeasures[0].analyses[0].nonInferiorityType	"SUPERIORITY_OR_OTHER"
+resultsSection.outcomeMeasuresModule.outcomeMeasures[0].analyses[0].paramType	"Bayesian analysis"
+resultsSection.outcomeMeasuresModule.outcomeMeasures[0].analyses[0].otherAnalysisDescription	"Probability that the difference ([INTERVENTION_#]-Placebo) is greater than the threshold"

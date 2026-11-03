@@ -1,0 +1,31 @@
+#judge_outcomes	[]
+protocolSection.identificationModule.briefTitle	"A Study to Compare [INTERVENTION_3] Plus [INTERVENTION_1] Versus [INTERVENTION_2] Following [INTERVENTION_4] in Participants With Stage III Unresectable Non-Small Cell Lung Cancer"
+protocolSection.statusModule.overallStatus	"TERMINATED"
+protocolSection.statusModule.whyStopped	"This decision was conducted by the sponsor and not driven by safety concerns as no new safety signals have been observed in the [INTERVENTION_3] program."
+protocolSection.conditionsModule.conditions	["Non Small Cell Lung Cancer"]
+protocolSection.designModule.phases	["PHASE3"]
+protocolSection.designModule.designInfo.allocation	"RANDOMIZED"
+protocolSection.designModule.designInfo.primaryPurpose	"TREATMENT"
+protocolSection.designModule.designInfo.maskingInfo.masking	"NONE"
+protocolSection.armsInterventionsModule.armGroups[0].label	"[INTERVENTION_3] + [INTERVENTION_1] + [INTERVENTION_4]"
+protocolSection.armsInterventionsModule.armGroups[0].type	"EXPERIMENTAL"
+protocolSection.armsInterventionsModule.armGroups[0].description	"Participants enrolled under PA1 recieved two cycles of [INTERVENTION_3] combined with [INTERVENTION_1] and [INTERVENTION_4], followed by [INTERVENTION_3] combined with [INTERVENTION_1] up to 1 year after the [INTERVENTION_4] phase"
+protocolSection.armsInterventionsModule.armGroups[0].interventionNames	["Drug: [INTERVENTION_1]", "Drug: [INTERVENTION_3]", "Drug: [INTERVENTION_4]", "Radiation: [INTERVENTION_5]"]
+protocolSection.armsInterventionsModule.armGroups[1].label	"[INTERVENTION_1] + [INTERVENTION_4]"
+protocolSection.armsInterventionsModule.armGroups[1].type	"EXPERIMENTAL"
+protocolSection.armsInterventionsModule.armGroups[1].description	"Participants enrolled under PA1 recieved two cycles of [INTERVENTION_1] combined with [INTERVENTION_4], followed by [INTERVENTION_1] up to 1 year after the [INTERVENTION_4] phase"
+protocolSection.armsInterventionsModule.armGroups[1].interventionNames	["Drug: [INTERVENTION_1]", "Drug: [INTERVENTION_4]", "Radiation: [INTERVENTION_5]"]
+protocolSection.armsInterventionsModule.armGroups[2].label	"[INTERVENTION_4] followed by [INTERVENTION_2]"
+protocolSection.armsInterventionsModule.armGroups[2].type	"EXPERIMENTAL"
+protocolSection.armsInterventionsModule.armGroups[2].description	"Participants enrolled under PA1 recieved two cycles of [INTERVENTION_4], followed by [INTERVENTION_2] to 1 year after the [INTERVENTION_4] phase"
+protocolSection.armsInterventionsModule.armGroups[2].interventionNames	["Drug: [INTERVENTION_2]", "Drug: [INTERVENTION_4]", "Radiation: [INTERVENTION_5]"]
+protocolSection.armsInterventionsModule.interventions[0].type	"DRUG"
+protocolSection.armsInterventionsModule.interventions[0].name	"[INTERVENTION_1]"
+protocolSection.armsInterventionsModule.interventions[1].type	"DRUG"
+protocolSection.armsInterventionsModule.interventions[1].name	"[INTERVENTION_2]"
+protocolSection.armsInterventionsModule.interventions[2].type	"DRUG"
+protocolSection.armsInterventionsModule.interventions[2].name	"[INTERVENTION_3]"
+protocolSection.armsInterventionsModule.interventions[3].type	"DRUG"
+protocolSection.armsInterventionsModule.interventions[3].name	"[INTERVENTION_4]"
+protocolSection.armsInterventionsModule.interventions[4].type	"RADIATION"
+protocolSection.armsInterventionsModule.interventions[4].name	"[INTERVENTION_5]"

@@ -1,0 +1,21 @@
+#judge_outcomes	[]
+protocolSection.identificationModule.briefTitle	"A Trial to Evaluate the Correlation Between Spontaneous Catch-up [INTERVENTION_1], Clinical Response to [INTERVENTION_1] ([INTERVENTION_1] [INTERVENTION_1] [INTERVENTION_1] Hormone, [INTERVENTION_1]) and Gene Expression Profiling in Children Small for Gestational Age (SGA)"
+protocolSection.statusModule.overallStatus	"TERMINATED"
+protocolSection.statusModule.whyStopped	"This study was discontinued prematurely due to difficulty in participant recruitment."
+protocolSection.conditionsModule.conditions	["Infant, Small for Gestational Age"]
+protocolSection.designModule.phases	["PHASE3"]
+protocolSection.designModule.designInfo.allocation	"RANDOMIZED"
+protocolSection.designModule.designInfo.primaryPurpose	"TREATMENT"
+protocolSection.designModule.designInfo.maskingInfo.masking	"NONE"
+protocolSection.armsInterventionsModule.armGroups[0].label	"Group A (A1)"
+protocolSection.armsInterventionsModule.armGroups[0].type	"EXPERIMENTAL"
+protocolSection.armsInterventionsModule.armGroups[0].description	"Participants were allocated to Group A if were still third percentile for height (according to the Tanner reference table) at the age of 4-6 years. Group A would be then randomized to receive [INTERVENTION_1] at the daily dose of 0.035 milligram (mg)/kilogram (kg) (Group A1) or no treatment (Group A2) for two years."
+protocolSection.armsInterventionsModule.armGroups[0].interventionNames	["Drug: [INTERVENTION_1]"]
+protocolSection.armsInterventionsModule.armGroups[1].label	"Group A (A2)"
+protocolSection.armsInterventionsModule.armGroups[1].type	"NO_INTERVENTION"
+protocolSection.armsInterventionsModule.armGroups[1].description	"Participants were allocated to Group A if were still third percentile for height (according to the Tanner reference table) at the age of 4-6 years. Group A would be then randomized to receive no treatment (Group A2) for two years."
+protocolSection.armsInterventionsModule.armGroups[2].label	"Group B"
+protocolSection.armsInterventionsModule.armGroups[2].type	"NO_INTERVENTION"
+protocolSection.armsInterventionsModule.armGroups[2].description	"Participants were allocated to Group B being third percentile (thus showing a spontaneous catch-up [INTERVENTION_1])."
+protocolSection.armsInterventionsModule.interventions[0].type	"DRUG"
+protocolSection.armsInterventionsModule.interventions[0].name	"[INTERVENTION_1]"

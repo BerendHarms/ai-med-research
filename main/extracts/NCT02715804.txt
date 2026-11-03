@@ -1,0 +1,25 @@
+#judge_outcomes	[]
+protocolSection.identificationModule.briefTitle	"A Study of [INTERVENTION_1] [INTERVENTION_1] [INTERVENTION_1] [INTERVENTION_1] in Combination With [INTERVENTION_3] Plus [INTERVENTION_4] Compared With Placebo Plus [INTERVENTION_3] and [INTERVENTION_4] in Participants With Hyaluronan-High Stage IV Previously Untreated Pancreatic Ductal Adenocarcinoma"
+protocolSection.statusModule.overallStatus	"TERMINATED"
+protocolSection.statusModule.whyStopped	"Sponsor decision"
+protocolSection.conditionsModule.conditions	["Pancreatic Ductal Carcinoma"]
+protocolSection.designModule.phases	["PHASE3"]
+protocolSection.designModule.designInfo.allocation	"RANDOMIZED"
+protocolSection.designModule.designInfo.primaryPurpose	"TREATMENT"
+protocolSection.designModule.designInfo.maskingInfo.masking	"DOUBLE"
+protocolSection.armsInterventionsModule.armGroups[0].label	"PAG: [INTERVENTION_1] + [INTERVENTION_3] + [INTERVENTION_4]"
+protocolSection.armsInterventionsModule.armGroups[0].type	"EXPERIMENTAL"
+protocolSection.armsInterventionsModule.armGroups[0].description	"Participants will receive 3.0 micrograms/kilogram (μg/kg) [INTERVENTION_1] as an intravenous (IV) infusion, twice weekly for Weeks 1 to 3 of Cycle 1 (each cycle consisting of 4 weeks \\[Week 4 of every cycle will be a rest week with no treatment\\]), then once weekly for Weeks 1 to 3 of Cycle 2 and beyond in combination with 125 milligrams/square meter (mg/m\\^2) [INTERVENTION_3] as an IV infusion and 1000 mg/m\\^2 [INTERVENTION_4] as an IV infusion, once weekly for Weeks 1 to 3 of all treatment cycles. Treatment will continue until disease progression, unacceptable toxicity, death, or withdrawal of consent."
+protocolSection.armsInterventionsModule.armGroups[0].interventionNames	["Other: [INTERVENTION_1]", "Drug: [INTERVENTION_3]", "Drug: [INTERVENTION_4]"]
+protocolSection.armsInterventionsModule.armGroups[1].label	"AG: Placebo + [INTERVENTION_3] + [INTERVENTION_4]"
+protocolSection.armsInterventionsModule.armGroups[1].type	"PLACEBO_COMPARATOR"
+protocolSection.armsInterventionsModule.armGroups[1].description	"Participants will receive placebo matching to [INTERVENTION_1] as an IV infusion, twice weekly for Weeks 1 to 3 of Cycle 1 (each cycle consisting of 4 weeks \\[Week 4 of every cycle will be a rest week with no treatment\\]), then once weekly for Weeks 1 to 3 of Cycle 2 and beyond in combination with 125 mg/m\\^2 [INTERVENTION_3] as an IV infusion and 1000 mg/m\\^2 [INTERVENTION_4] as an IV infusion, once weekly for Weeks 1 to 3 of all treatment cycles. Treatment will continue until disease progression, unacceptable toxicity, death, or withdrawal of consent."
+protocolSection.armsInterventionsModule.armGroups[1].interventionNames	["Drug: Placebo", "Drug: [INTERVENTION_3]", "Drug: [INTERVENTION_4]"]
+protocolSection.armsInterventionsModule.interventions[0].type	"OTHER"
+protocolSection.armsInterventionsModule.interventions[0].name	"[INTERVENTION_1]"
+protocolSection.armsInterventionsModule.interventions[1].type	"DRUG"
+protocolSection.armsInterventionsModule.interventions[1].name	"Placebo"
+protocolSection.armsInterventionsModule.interventions[2].type	"DRUG"
+protocolSection.armsInterventionsModule.interventions[2].name	"[INTERVENTION_3]"
+protocolSection.armsInterventionsModule.interventions[3].type	"DRUG"
+protocolSection.armsInterventionsModule.interventions[3].name	"[INTERVENTION_4]"

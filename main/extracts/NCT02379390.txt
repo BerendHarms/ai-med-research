@@ -1,0 +1,25 @@
+#judge_outcomes	[]
+protocolSection.identificationModule.briefTitle	"[INTERVENTION_1] Versus the Switch to Alternative AR Targeted Therapy Enzalutamide or [INTERVENTION_3] in Metastatic Castration-Resistant Prostate Cancer (mCRPC) Primary Resistant Patients to [INTERVENTION_3] or Enzalutamide"
+protocolSection.statusModule.overallStatus	"TERMINATED"
+protocolSection.statusModule.whyStopped	"Unsatisfactory patient accrual"
+protocolSection.conditionsModule.conditions	["Prostate Cancer Metastatic"]
+protocolSection.designModule.phases	["PHASE2"]
+protocolSection.designModule.designInfo.allocation	"RANDOMIZED"
+protocolSection.designModule.designInfo.primaryPurpose	"TREATMENT"
+protocolSection.designModule.designInfo.maskingInfo.masking	"NONE"
+protocolSection.armsInterventionsModule.armGroups[0].label	"[INTERVENTION_1]"
+protocolSection.armsInterventionsModule.armGroups[0].type	"EXPERIMENTAL"
+protocolSection.armsInterventionsModule.armGroups[0].description	"Participants received [INTERVENTION_1] 25 mg/m\\^2, intravenously for 1 hour along with [INTERVENTION_4] 10 mg orally on Day 1 of every treatment cycle (each cycle was of 3 weeks) until disease progression, unacceptable toxicity, or participant's refusal of further study treatment."
+protocolSection.armsInterventionsModule.armGroups[0].interventionNames	["Drug: [INTERVENTION_1]", "Drug: [INTERVENTION_4]"]
+protocolSection.armsInterventionsModule.armGroups[1].label	"[INTERVENTION_3] or Enzalutamide"
+protocolSection.armsInterventionsModule.armGroups[1].type	"ACTIVE_COMPARATOR"
+protocolSection.armsInterventionsModule.armGroups[1].description	"Participants received [INTERVENTION_3] 1000 mg (4 tablets of 250 mg), orally once daily along with [INTERVENTION_4] 5 mg, orally twice daily from Day 1 to 21 in each treatment cycle (each cycle was of 3 weeks) or enzalutamide 160 mg, orally, until disease progression, unacceptable toxicity, or participant's refusal of further study treatment."
+protocolSection.armsInterventionsModule.armGroups[1].interventionNames	["Drug: [INTERVENTION_2]", "Drug: [INTERVENTION_3]", "Drug: [INTERVENTION_4]"]
+protocolSection.armsInterventionsModule.interventions[0].type	"DRUG"
+protocolSection.armsInterventionsModule.interventions[0].name	"[INTERVENTION_1]"
+protocolSection.armsInterventionsModule.interventions[1].type	"DRUG"
+protocolSection.armsInterventionsModule.interventions[1].name	"[INTERVENTION_2]"
+protocolSection.armsInterventionsModule.interventions[2].type	"DRUG"
+protocolSection.armsInterventionsModule.interventions[2].name	"[INTERVENTION_3]"
+protocolSection.armsInterventionsModule.interventions[3].type	"DRUG"
+protocolSection.armsInterventionsModule.interventions[3].name	"[INTERVENTION_4]"

@@ -1,0 +1,39 @@
+#judge_outcomes	[]
+protocolSection.identificationModule.briefTitle	"An Open-Label, Phase I/II Study of Two Different Schedules of [INTERVENTION_1] ([INTERVENTION_1]) and [INTERVENTION_2] ([INTERVENTION_2]) Used in Combination for Patients With Accelerated or Blastic Phase Chronic Myelogenous Leukemia (Protocol CA180357)"
+protocolSection.statusModule.overallStatus	"TERMINATED"
+protocolSection.statusModule.whyStopped	"The study was terminated early during the phase II portion of the study due to slow enrollment."
+protocolSection.conditionsModule.conditions	["Leukemia"]
+protocolSection.designModule.phases	["PHASE1", "PHASE2"]
+protocolSection.designModule.designInfo.allocation	"RANDOMIZED"
+protocolSection.designModule.designInfo.primaryPurpose	"TREATMENT"
+protocolSection.designModule.designInfo.maskingInfo.masking	"NONE"
+protocolSection.armsInterventionsModule.armGroups[0].label	"Phase I - [INTERVENTION_1] 100 mg + [INTERVENTION_2] 10 mg/m2"
+protocolSection.armsInterventionsModule.armGroups[0].type	"EXPERIMENTAL"
+protocolSection.armsInterventionsModule.armGroups[0].description	"Less Intensive, Schedule A1 [INTERVENTION_1] 100 mg daily by mouth ; [INTERVENTION_2] 10 mg/m\\^2 by vein over 1 hour daily for 10 days; 28 day cycle."
+protocolSection.armsInterventionsModule.armGroups[0].interventionNames	["Drug: [INTERVENTION_1]", "Drug: [INTERVENTION_2]"]
+protocolSection.armsInterventionsModule.armGroups[1].label	"Phase I - [INTERVENTION_1] 100 mg + [INTERVENTION_2] 20 mg/m2"
+protocolSection.armsInterventionsModule.armGroups[1].type	"EXPERIMENTAL"
+protocolSection.armsInterventionsModule.armGroups[1].description	"More Intensive, Schedule A2: [INTERVENTION_1] 100 mg daily by mouth ; [INTERVENTION_2] ose 20 mg/m\\^2 by vein over 1 hour daily for 10 days; 28 day cycle."
+protocolSection.armsInterventionsModule.armGroups[1].interventionNames	["Drug: [INTERVENTION_1]", "Drug: [INTERVENTION_2]"]
+protocolSection.armsInterventionsModule.armGroups[2].label	"Phase I - [INTERVENTION_1] 140 mg + [INTERVENTION_2] 10 mg/m2"
+protocolSection.armsInterventionsModule.armGroups[2].type	"EXPERIMENTAL"
+protocolSection.armsInterventionsModule.armGroups[2].description	"Less Intensive, Schedule B1 [INTERVENTION_1] 140 mg daily by mouth ; [INTERVENTION_2] 10 mg/m\\^2 by vein over 1 hour daily for 10 days; 28 day cycle."
+protocolSection.armsInterventionsModule.armGroups[2].interventionNames	["Drug: [INTERVENTION_1]", "Drug: [INTERVENTION_2]"]
+protocolSection.armsInterventionsModule.armGroups[3].label	"Phase I - [INTERVENTION_1] 140 mg + [INTERVENTION_2] 20 mg/m2"
+protocolSection.armsInterventionsModule.armGroups[3].type	"EXPERIMENTAL"
+protocolSection.armsInterventionsModule.armGroups[3].description	"More Intensive, Schedule B2 [INTERVENTION_1] 140 mg daily by mouth ; [INTERVENTION_2] 20 mg/m\\^2 by vein over 1 hour daily for 10 days; 28 day cycle."
+protocolSection.armsInterventionsModule.armGroups[3].interventionNames	["Drug: [INTERVENTION_1]", "Drug: [INTERVENTION_2]"]
+protocolSection.armsInterventionsModule.armGroups[4].label	"Phase II - [INTERVENTION_1] 140 mg + [INTERVENTION_2] 10 mg/m2"
+protocolSection.armsInterventionsModule.armGroups[4].type	"EXPERIMENTAL"
+protocolSection.armsInterventionsModule.armGroups[4].description	"Less Intensive, Schedule B1 [INTERVENTION_1] 140 mg daily by mouth; [INTERVENTION_2] e 10 mg/m\\^2 by vein over 1 hour daily for 10 days; 28 day cycle."
+protocolSection.armsInterventionsModule.armGroups[4].interventionNames	["Drug: [INTERVENTION_1]", "Drug: [INTERVENTION_2]"]
+protocolSection.armsInterventionsModule.armGroups[5].label	"Phase II - [INTERVENTION_1] 140 mg + [INTERVENTION_2] 20 mg/m2"
+protocolSection.armsInterventionsModule.armGroups[5].type	"EXPERIMENTAL"
+protocolSection.armsInterventionsModule.armGroups[5].description	"More Intensive, Schedule B2 [INTERVENTION_1]140 mg daily by mouth; [INTERVENTION_2] 20 mg/m\\^2 by vein over 1 hour daily for 10 days; 28 day cycle."
+protocolSection.armsInterventionsModule.armGroups[5].interventionNames	["Drug: [INTERVENTION_1]", "Drug: [INTERVENTION_2]"]
+protocolSection.armsInterventionsModule.interventions[0].type	"DRUG"
+protocolSection.armsInterventionsModule.interventions[0].name	"[INTERVENTION_1]"
+protocolSection.armsInterventionsModule.interventions[1].type	"DRUG"
+protocolSection.armsInterventionsModule.interventions[1].name	"[INTERVENTION_2]"
+protocolSection.armsInterventionsModule.interventions[2].type	"DRUG"
+protocolSection.armsInterventionsModule.interventions[2].name	"[INTERVENTION_2]"

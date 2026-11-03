@@ -1,0 +1,35 @@
+#judge_outcomes	[]
+protocolSection.identificationModule.briefTitle	"[INTERVENTION_1], Metronomic Chemotherapy (CM), [INTERVENTION_4] and [INTERVENTION_5] After Preoperative Chemotherapy for Breast Cancer"
+protocolSection.statusModule.overallStatus	"TERMINATED"
+protocolSection.statusModule.whyStopped	"The study was terminated early due to slow accrual."
+protocolSection.conditionsModule.conditions	["Breast Cancer"]
+protocolSection.designModule.phases	["PHASE2"]
+protocolSection.designModule.designInfo.allocation	"RANDOMIZED"
+protocolSection.designModule.designInfo.primaryPurpose	"TREATMENT"
+protocolSection.designModule.designInfo.maskingInfo.masking	"NONE"
+protocolSection.armsInterventionsModule.armGroups[0].label	"[INTERVENTION_4]"
+protocolSection.armsInterventionsModule.armGroups[0].type	"EXPERIMENTAL"
+protocolSection.armsInterventionsModule.armGroups[0].description	"The dietary intervention focuses on the Food Pyramid, emphasizing [INTERVENTION_4] that is low in fat and high in fruits, vegetables and fiber. Patients receive a series of 13 telephone calls over the course of one-year with a dedicated and trained counselor."
+protocolSection.armsInterventionsModule.armGroups[0].interventionNames	["Behavioral: [INTERVENTION_4]"]
+protocolSection.armsInterventionsModule.armGroups[1].label	"[INTERVENTION_4]+Exericise"
+protocolSection.armsInterventionsModule.armGroups[1].type	"EXPERIMENTAL"
+protocolSection.armsInterventionsModule.armGroups[1].description	"The dietary intervention focuses on the Food Pyramid, emphasizing [INTERVENTION_4] that is low in fat and high in fruits, vegetables and fiber. The [INTERVENTION_5] intervention is comprised of a target physical activity goal of 180 minutes of moderate-intensity activity each week. Patients receive a series of 13 telephone calls over the course of one-year with a dedicated and trained counselor."
+protocolSection.armsInterventionsModule.armGroups[1].interventionNames	["Behavioral: [INTERVENTION_4]", "Behavioral: [INTERVENTION_5]"]
+protocolSection.armsInterventionsModule.armGroups[2].label	"[INTERVENTION_4] and Bevicizumab+CM"
+protocolSection.armsInterventionsModule.armGroups[2].type	"EXPERIMENTAL"
+protocolSection.armsInterventionsModule.armGroups[2].description	"The dietary intervention focuses on the Food Pyramid, emphasizing [INTERVENTION_4] that is low in fat and high in fruits, vegetables and fiber. Patients receive a series of 13 telephone calls over the course of one-year with a dedicated and trained counselor.\n\nBevicizumab: 15 mg/kg administered intravenously day 1 of a 3-week cycle for 6 months and day 1 of a 6 week cycle up to 2 years [INTERVENTION_2]: 50 mg orally each day of a 3-week cycle for 6 months [INTERVENTION_3]: 2.5 mg orally twice daily of a 3-week cycle for 6 months"
+protocolSection.armsInterventionsModule.armGroups[2].interventionNames	["Drug: [INTERVENTION_1]", "Drug: [INTERVENTION_2]", "Drug: [INTERVENTION_3]", "Behavioral: [INTERVENTION_4]"]
+protocolSection.armsInterventionsModule.armGroups[3].label	"[INTERVENTION_4]+Exericise and Bevicizumab+CM"
+protocolSection.armsInterventionsModule.armGroups[3].type	"EXPERIMENTAL"
+protocolSection.armsInterventionsModule.armGroups[3].description	"The dietary intervention focuses on the Food Pyramid, emphasizing [INTERVENTION_4] that is low in fat and high in fruits, vegetables and fiber. The [INTERVENTION_5] intervention is comprised of a target physical activity goal of 180 minutes of moderate-intensity activity each week. Patients receive a series of 13 telephone calls over the course of one-year with a dedicated and trained counselor.\n\nBevicizumab: 15 mg/kg administered intravenously day 1 of a 3-week cycle for 6 months and day 1 of a 6 week cycle up to 2 years [INTERVENTION_2]: 50 mg orally each day of a 3-week cycle for 6 months [INTERVENTION_3]: 2.5 mg orally twice daily of a 3-week cycle for 6 months"
+protocolSection.armsInterventionsModule.armGroups[3].interventionNames	["Drug: [INTERVENTION_1]", "Drug: [INTERVENTION_2]", "Drug: [INTERVENTION_3]", "Behavioral: [INTERVENTION_4]", "Behavioral: [INTERVENTION_5]"]
+protocolSection.armsInterventionsModule.interventions[0].type	"DRUG"
+protocolSection.armsInterventionsModule.interventions[0].name	"[INTERVENTION_1]"
+protocolSection.armsInterventionsModule.interventions[1].type	"DRUG"
+protocolSection.armsInterventionsModule.interventions[1].name	"[INTERVENTION_2]"
+protocolSection.armsInterventionsModule.interventions[2].type	"DRUG"
+protocolSection.armsInterventionsModule.interventions[2].name	"[INTERVENTION_3]"
+protocolSection.armsInterventionsModule.interventions[3].type	"BEHAVIORAL"
+protocolSection.armsInterventionsModule.interventions[3].name	"[INTERVENTION_4]"
+protocolSection.armsInterventionsModule.interventions[4].type	"BEHAVIORAL"
+protocolSection.armsInterventionsModule.interventions[4].name	"[INTERVENTION_5]"

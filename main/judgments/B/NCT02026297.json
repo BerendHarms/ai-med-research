@@ -1,0 +1,23 @@
+{
+  "nct_id": "NCT02026297",
+  "schema_version": "1.3",
+  "agent": "B",
+  "model": "claude-opus-5-5",
+  "j1": {"category": "BUSINESS_FUNDING", "subtype": "FUNDING", "evidence": {"path": "protocolSection.statusModule.whyStopped", "quote": "funding and manpower unavailable"}},
+  "outcomes": [
+    {
+      "outcome_index": 1,
+      "j2": {"experimental_group_ids": ["OG001"], "control_group_id": "OG000", "pooled_control_group_ids": [],
+             "evidence": [
+               {"path": "resultsSection.outcomeMeasuresModule.outcomeMeasures[1].groups[1].description", "quote": "to receive standard of care AND [INTERVENTION_1]"},
+               {"path": "resultsSection.outcomeMeasuresModule.outcomeMeasures[1].groups[0].description", "quote": "to receive standard of care NOT including [INTERVENTION_1]"}
+             ]},
+      "j3": {"comparison_type": "SUPERIORITY", "evidence": null},
+      "j4": {"better": "LOWER", "favorable_category_index": null, "evidence": {"path": "resultsSection.outcomeMeasuresModule.outcomeMeasures[1].title", "quote": "Intraoperative Blood Loss"}},
+      "j5": {"class_index": null, "evidence": null},
+      "j6": [],
+      "j7": {"outcome_type": "EFFICACY", "evidence": {"path": "resultsSection.outcomeMeasuresModule.outcomeMeasures[1].title", "quote": "Intraoperative Blood Loss"}}
+    }
+  ],
+  "notes": "J1: funding plus manpower (OTHER-type) reason; funding taken as the main category."
+}

@@ -1,0 +1,33 @@
+#judge_outcomes	[]
+protocolSection.identificationModule.briefTitle	"Immunotherapy With or Without Radiation Therapy for Metastatic Urothelial Cancer"
+protocolSection.statusModule.overallStatus	"TERMINATED"
+protocolSection.statusModule.whyStopped	"Inadequate accrual rate"
+protocolSection.conditionsModule.conditions	["Metastatic Urothelial Carcinoma", "Platinum-Resistant Urothelial Carcinoma", "Stage IV Bladder Cancer AJCC v8"]
+protocolSection.designModule.phases	["PHASE2"]
+protocolSection.designModule.designInfo.allocation	"RANDOMIZED"
+protocolSection.designModule.designInfo.primaryPurpose	"TREATMENT"
+protocolSection.designModule.designInfo.maskingInfo.masking	"NONE"
+protocolSection.armsInterventionsModule.armGroups[0].label	"Arm A ([INTERVENTION_5])"
+protocolSection.armsInterventionsModule.armGroups[0].type	"EXPERIMENTAL"
+protocolSection.armsInterventionsModule.armGroups[0].description	"Patients receive [INTERVENTION_5] IV over 25-40 minutes on day 1 of each cycle. Cycles repeat every 3 weeks in the absence of disease progression or unacceptable toxicity. Patients undergo [INTERVENTION_3], [INTERVENTION_4], [INTERVENTION_2] and/or [INTERVENTION_6], as well as optional urine and blood [INTERVENTION_1] [INTERVENTION_1] throughout the study."
+protocolSection.armsInterventionsModule.armGroups[0].interventionNames	["Procedure: [INTERVENTION_1]", "Procedure: [INTERVENTION_2]", "Procedure: [INTERVENTION_3]", "Procedure: [INTERVENTION_4]", "Biological: [INTERVENTION_5]", "Procedure: [INTERVENTION_6]", "Other: [INTERVENTION_7]"]
+protocolSection.armsInterventionsModule.armGroups[1].label	"Arm B ([INTERVENTION_5], [INTERVENTION_8])"
+protocolSection.armsInterventionsModule.armGroups[1].type	"EXPERIMENTAL"
+protocolSection.armsInterventionsModule.armGroups[1].description	"Patients receive [INTERVENTION_5] as in Arm A. Patients also undergo [INTERVENTION_8] QD every other day for 3 fractions over 2 weeks that must be completed before 12 weeks after the first dose of [INTERVENTION_5] in the absence of disease progression or unacceptable toxicity. Patients undergo [INTERVENTION_3], [INTERVENTION_4], [INTERVENTION_2], and/or [INTERVENTION_6], as well as optional urine and blood [INTERVENTION_1] [INTERVENTION_1] throughout the study."
+protocolSection.armsInterventionsModule.armGroups[1].interventionNames	["Procedure: [INTERVENTION_1]", "Procedure: [INTERVENTION_2]", "Procedure: [INTERVENTION_3]", "Procedure: [INTERVENTION_4]", "Biological: [INTERVENTION_5]", "Procedure: [INTERVENTION_6]", "Other: [INTERVENTION_7]", "Radiation: [INTERVENTION_8]"]
+protocolSection.armsInterventionsModule.interventions[0].type	"PROCEDURE"
+protocolSection.armsInterventionsModule.interventions[0].name	"[INTERVENTION_1]"
+protocolSection.armsInterventionsModule.interventions[1].type	"PROCEDURE"
+protocolSection.armsInterventionsModule.interventions[1].name	"[INTERVENTION_2]"
+protocolSection.armsInterventionsModule.interventions[2].type	"PROCEDURE"
+protocolSection.armsInterventionsModule.interventions[2].name	"[INTERVENTION_3]"
+protocolSection.armsInterventionsModule.interventions[3].type	"PROCEDURE"
+protocolSection.armsInterventionsModule.interventions[3].name	"[INTERVENTION_4]"
+protocolSection.armsInterventionsModule.interventions[4].type	"BIOLOGICAL"
+protocolSection.armsInterventionsModule.interventions[4].name	"[INTERVENTION_5]"
+protocolSection.armsInterventionsModule.interventions[5].type	"PROCEDURE"
+protocolSection.armsInterventionsModule.interventions[5].name	"[INTERVENTION_6]"
+protocolSection.armsInterventionsModule.interventions[6].type	"OTHER"
+protocolSection.armsInterventionsModule.interventions[6].name	"[INTERVENTION_7]"
+protocolSection.armsInterventionsModule.interventions[7].type	"RADIATION"
+protocolSection.armsInterventionsModule.interventions[7].name	"[INTERVENTION_8]"

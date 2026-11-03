@@ -1,0 +1,31 @@
+#judge_outcomes	[0]
+protocolSection.identificationModule.briefTitle	"[INTERVENTION_1] [INTERVENTION_1] Acids Monotherapy in Children and Adolescents With Autism Spectrum Disorders"
+protocolSection.statusModule.overallStatus	"TERMINATED"
+protocolSection.statusModule.whyStopped	"Due to a change in the research priorities of the principal investigator in combination with low subject interest."
+protocolSection.conditionsModule.conditions	["Autism Spectrum Disorder (ASD)"]
+protocolSection.designModule.phases	["PHASE2"]
+protocolSection.designModule.designInfo.allocation	"RANDOMIZED"
+protocolSection.designModule.designInfo.primaryPurpose	"TREATMENT"
+protocolSection.designModule.designInfo.maskingInfo.masking	"TRIPLE"
+protocolSection.armsInterventionsModule.armGroups[0].label	"[INTERVENTION_1] Treatment"
+protocolSection.armsInterventionsModule.armGroups[0].type	"ACTIVE_COMPARATOR"
+protocolSection.armsInterventionsModule.armGroups[0].interventionNames	["Drug: [INTERVENTION_1]"]
+protocolSection.armsInterventionsModule.armGroups[1].label	"Placebo (Sugar Pill)"
+protocolSection.armsInterventionsModule.armGroups[1].type	"PLACEBO_COMPARATOR"
+protocolSection.armsInterventionsModule.armGroups[1].interventionNames	["Drug: [INTERVENTION_1]"]
+protocolSection.armsInterventionsModule.interventions[0].type	"DRUG"
+protocolSection.armsInterventionsModule.interventions[0].name	"[INTERVENTION_1]"
+resultsSection.outcomeMeasuresModule.outcomeMeasures[0].type	"PRIMARY"
+resultsSection.outcomeMeasuresModule.outcomeMeasures[0].title	"Change From Baseline in Social Responsiveness Scale (SRS) Total Raw Score"
+resultsSection.outcomeMeasuresModule.outcomeMeasures[0].description	"The SRS is a 65-item rating scale completed by the participants parent or guardian. The scale measures the severity of autism spectrum symptoms as the occur in natural social settings. The total raw score is calculated by summing the 65 items. Total scores range from 0 to 195, where higher scores indicate greater severity. The outcome reported reflects the change from baseline (pre-treatment) in SRS Total raw score. When examining change from baseline, negative scores represent improvement (i.e., decrease in severity from baseline)."
+resultsSection.outcomeMeasuresModule.outcomeMeasures[0].reportingStatus	"POSTED"
+resultsSection.outcomeMeasuresModule.outcomeMeasures[0].paramType	"MEAN"
+resultsSection.outcomeMeasuresModule.outcomeMeasures[0].dispersionType	"Standard Deviation"
+resultsSection.outcomeMeasuresModule.outcomeMeasures[0].unitOfMeasure	"score on a scale"
+resultsSection.outcomeMeasuresModule.outcomeMeasures[0].timeFrame	"Pre-treatment - 12 weeks"
+resultsSection.outcomeMeasuresModule.outcomeMeasures[0].groups[0].id	"OG000"
+resultsSection.outcomeMeasuresModule.outcomeMeasures[0].groups[0].title	"[INTERVENTION_1] Treatment"
+resultsSection.outcomeMeasuresModule.outcomeMeasures[0].groups[0].description	"[INTERVENTION_1]: Children with Autism Spectrum Disorders will be randomized to receive either 1500mg (3 capsules) [INTERVENTION_1] [INTERVENTION_1] acids or placebo. Each 500mg capsule contains 350mg EPA and 50mg DHA. [INTERVENTION_1] [INTERVENTION_1] acids dosing will be on a forced titration schedule to 3 capsules per day. All subjects will start with 1 capsule per day with an increase to 3 capsules per day by week 2. Subjects will be maintained at 3 capsules per day thereafter until the end of the trial (completion/discontinuation). During the 12 weeks of the study period, participants will be evaluated at weekly intervals during the first three weeks of the trial (baseline, weeks 1-3) and tri-weekly thereafter till the end of the trial (weeks 6, 9 and 12). At each visit, measures of safety and effectiveness will be administered and subjects will be evaluated for response and side effects to the treatment. Study medications will be prescribed under double blind conditions."
+resultsSection.outcomeMeasuresModule.outcomeMeasures[0].groups[1].id	"OG001"
+resultsSection.outcomeMeasuresModule.outcomeMeasures[0].groups[1].title	"Placebo (Sugar Pill)"
+resultsSection.outcomeMeasuresModule.outcomeMeasures[0].groups[1].description	"[INTERVENTION_1]: Children with Autism Spectrum Disorders will be randomized to receive either 1500mg (3 capsules) [INTERVENTION_1] [INTERVENTION_1] acids or placebo. Each 500mg capsule contains 350mg EPA and 50mg DHA. [INTERVENTION_1] [INTERVENTION_1] acids dosing will be on a forced titration schedule to 3 capsules per day. All subjects will start with 1 capsule per day with an increase to 3 capsules per day by week 2. Subjects will be maintained at 3 capsules per day thereafter until the end of the trial (completion/discontinuation). During the 12 weeks of the study period, participants will be evaluated at weekly intervals during the first three weeks of the trial (baseline, weeks 1-3) and tri-weekly thereafter till the end of the trial (weeks 6, 9 and 12). At each visit, measures of safety and effectiveness will be administered and subjects will be evaluated for response and side effects to the treatment. Study medications will be prescribed under double blind conditions."

@@ -1,0 +1,21 @@
+#judge_outcomes	[]
+protocolSection.identificationModule.briefTitle	"Sequencing [INTERVENTION_2] for Child Anxiety: [INTERVENTION_2] Plus [INTERVENTION_1] Versus Switch to [INTERVENTION_1]"
+protocolSection.statusModule.overallStatus	"TERMINATED"
+protocolSection.statusModule.whyStopped	"funding"
+protocolSection.conditionsModule.conditions	["Anxiety Disorder of Adolescence"]
+protocolSection.designModule.phases	["PHASE2"]
+protocolSection.designModule.designInfo.allocation	"RANDOMIZED"
+protocolSection.designModule.designInfo.primaryPurpose	"TREATMENT"
+protocolSection.designModule.designInfo.maskingInfo.masking	"NONE"
+protocolSection.armsInterventionsModule.armGroups[0].label	"[INTERVENTION_2] with SRT"
+protocolSection.armsInterventionsModule.armGroups[0].type	"EXPERIMENTAL"
+protocolSection.armsInterventionsModule.armGroups[0].description	"[INTERVENTION_2] ([INTERVENTION_2])+SRT ([INTERVENTION_1]) will be scheduled at weeks 9-12, 14, 16, 18, 20 with telephone visits at weeks 15, 17, and 19. The same therapist as in Phase I will deliver [INTERVENTION_2] in Phase II, which will occur in conjunction with the psychiatrist visits. Phase II [INTERVENTION_2] will emphasize continued therapist prescribed in-session and out-of-session exposure tasks (developed with patient) and continued patient [INTERVENTION_2]-affective processing of exposure sessions with therapist, with no instruction on new skills or therapeutic strategies. Therapists will be encouraged to discuss clinical status with patients, psychiatrists, and PIs to allow for treatment integration (e.g., psychiatrist could increase the dose of SRT, or not, depending on whether the patient Is making sufficient progress in [INTERVENTION_2])."
+protocolSection.armsInterventionsModule.armGroups[0].interventionNames	["Behavioral: [INTERVENTION_2]"]
+protocolSection.armsInterventionsModule.armGroups[1].label	"Switch to SRT alone"
+protocolSection.armsInterventionsModule.armGroups[1].type	"EXPERIMENTAL"
+protocolSection.armsInterventionsModule.armGroups[1].description	"[INTERVENTION_1] is a selective serotonin reuptake inhibitor. [INTERVENTION_1] is FDA approved for the treatment of major depressive disorder, obsessive compulsive disorder, posttraumatic stress disorder, panic disorder, social anxiety disorder, and premenstrual dysphoric disorder in adults. [INTERVENTION_1] is also approved for the treatment of obsessive compulsive disorder in children and adolescents. Pharmacotherapy visits will be scheduled at weeks 9-12, 14, 16, 18, 20 with phone visits at weeks 15, 17, and 19. The psychiatrist will meet for \\~30 min. with the youth and parents. Efforts will be made to use the most effective and tolerated SRT dose."
+protocolSection.armsInterventionsModule.armGroups[1].interventionNames	["Drug: [INTERVENTION_1]", "Behavioral: [INTERVENTION_2]"]
+protocolSection.armsInterventionsModule.interventions[0].type	"DRUG"
+protocolSection.armsInterventionsModule.interventions[0].name	"[INTERVENTION_1]"
+protocolSection.armsInterventionsModule.interventions[1].type	"BEHAVIORAL"
+protocolSection.armsInterventionsModule.interventions[1].name	"[INTERVENTION_2]"

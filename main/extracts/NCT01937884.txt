@@ -1,0 +1,37 @@
+#judge_outcomes	[0]
+protocolSection.identificationModule.briefTitle	"Supplemental [INTERVENTION_1] in Pediatric Respiratory Failure"
+protocolSection.statusModule.overallStatus	"TERMINATED"
+protocolSection.statusModule.whyStopped	"Unable to enroll patients"
+protocolSection.conditionsModule.conditions	["Acute Respiratory Failure With Hypoxia", "Malnutrition"]
+protocolSection.designModule.phases	["PHASE2"]
+protocolSection.designModule.designInfo.allocation	"RANDOMIZED"
+protocolSection.designModule.designInfo.primaryPurpose	"TREATMENT"
+protocolSection.designModule.designInfo.maskingInfo.masking	"SINGLE"
+protocolSection.armsInterventionsModule.armGroups[0].label	"Early [INTERVENTION_1]"
+protocolSection.armsInterventionsModule.armGroups[0].type	"EXPERIMENTAL"
+protocolSection.armsInterventionsModule.armGroups[0].description	"Patients receive supplemental [INTERVENTION_1] within 12 hours of enrollment. Titrated with enteral [INTERVENTION_1] to achieve target goal calories and protein."
+protocolSection.armsInterventionsModule.armGroups[0].interventionNames	["Drug: [INTERVENTION_1]"]
+protocolSection.armsInterventionsModule.armGroups[1].label	"Late [INTERVENTION_1]"
+protocolSection.armsInterventionsModule.armGroups[1].type	"ACTIVE_COMPARATOR"
+protocolSection.armsInterventionsModule.armGroups[1].description	"Patients receive supplemental [INTERVENTION_1] 96 hours after enrollment. Titrated with enteral [INTERVENTION_1] to achieve target goal calories and protein."
+protocolSection.armsInterventionsModule.armGroups[1].interventionNames	["Drug: [INTERVENTION_1]"]
+protocolSection.armsInterventionsModule.interventions[0].type	"DRUG"
+protocolSection.armsInterventionsModule.interventions[0].name	"[INTERVENTION_1]"
+resultsSection.outcomeMeasuresModule.outcomeMeasures[0].type	"PRIMARY"
+resultsSection.outcomeMeasuresModule.outcomeMeasures[0].title	"Modified Prognostic Inflammatory and Nutritional Index (PINI)"
+resultsSection.outcomeMeasuresModule.outcomeMeasures[0].description	"The change day 0 to day 5 of the modified Prognostic Inflammatory and Nutritional Index (PINI) is a quantitative method to monitor the relation between markers of [INTERVENTION_1] and acute phase proteins. It allows assessment of [INTERVENTION_1] markers in the context of acute inflammation and in response to early enteral [INTERVENTION_1]. A higher baseline PINI score indicates higher degree of inflammation. The modified PINI is calculated by the the ratio of (C-Reactive Protein(mg/dL) x Fibrinogen (mg/dL))/ (Transferrin (mg/dL) x Transthyretin (mg/dL)). The average change in the modified PINI from day 0 to day 5 critically ill children receiving early enteral [INTERVENTION_1] is a decrease by 5.3 +/- 3.2 (mean +/- standard error of the mean) (Briassoulis et.al. [INTERVENTION_1] 2001). A larger negative number for the change from day 0 to day 5 indicates a greater degree of inflammation resolution."
+resultsSection.outcomeMeasuresModule.outcomeMeasures[0].populationDescription	"Patients with central venous access and/or arterial access removed at study day 5 did not have blood drawn for PINI measurement. All patients with paired PINI values from day 0 and day 5 obtained are analyzed based on initial group assignment."
+resultsSection.outcomeMeasuresModule.outcomeMeasures[0].reportingStatus	"POSTED"
+resultsSection.outcomeMeasuresModule.outcomeMeasures[0].paramType	"MEAN"
+resultsSection.outcomeMeasuresModule.outcomeMeasures[0].dispersionType	"Standard Error"
+resultsSection.outcomeMeasuresModule.outcomeMeasures[0].unitOfMeasure	"score on a scale"
+resultsSection.outcomeMeasuresModule.outcomeMeasures[0].timeFrame	"Change in PINI from day 0 to day 5"
+resultsSection.outcomeMeasuresModule.outcomeMeasures[0].groups[0].id	"OG000"
+resultsSection.outcomeMeasuresModule.outcomeMeasures[0].groups[0].title	"Early [INTERVENTION_1]"
+resultsSection.outcomeMeasuresModule.outcomeMeasures[0].groups[0].description	"Patients receive supplemental [INTERVENTION_1] within 12 hours of enrollment. Titrated with enteral [INTERVENTION_1] to achieve target goal calories and protein.\n\n[INTERVENTION_1]"
+resultsSection.outcomeMeasuresModule.outcomeMeasures[0].groups[1].id	"OG001"
+resultsSection.outcomeMeasuresModule.outcomeMeasures[0].groups[1].title	"Late [INTERVENTION_1]"
+resultsSection.outcomeMeasuresModule.outcomeMeasures[0].groups[1].description	"Patients receive supplemental [INTERVENTION_1] 96 hours after enrollment. Titrated with enteral [INTERVENTION_1] to achieve target goal calories and protein.\n\n[INTERVENTION_1]"
+resultsSection.outcomeMeasuresModule.outcomeMeasures[0].analyses[0].groupIds	["OG000", "OG001"]
+resultsSection.outcomeMeasuresModule.outcomeMeasures[0].analyses[0].nonInferiorityType	"SUPERIORITY"
+resultsSection.outcomeMeasuresModule.outcomeMeasures[0].analyses[0].statisticalMethod	"Wilcoxon (Mann-Whitney)"

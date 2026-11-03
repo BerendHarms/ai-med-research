@@ -1,0 +1,21 @@
+#judge_outcomes	[]
+protocolSection.identificationModule.briefTitle	"A Study in Participants With Sarcoidosis-associated Pulmonary Hypertension (SAPH) to Assess the Efficacy and Safety of Oral [INTERVENTION_1]"
+protocolSection.statusModule.overallStatus	"TERMINATED"
+protocolSection.statusModule.whyStopped	"The sponsor decided to prematurely terminate the study due to the lower-than-expected recruitment rate"
+protocolSection.conditionsModule.conditions	["Sarcoidosis-associated Pulmonary Hypertension"]
+protocolSection.designModule.phases	["PHASE2"]
+protocolSection.designModule.designInfo.allocation	"RANDOMIZED"
+protocolSection.designModule.designInfo.primaryPurpose	"TREATMENT"
+protocolSection.designModule.designInfo.maskingInfo.masking	"QUADRUPLE"
+protocolSection.armsInterventionsModule.armGroups[0].label	"[INTERVENTION_1] 200 micro gram (μg)"
+protocolSection.armsInterventionsModule.armGroups[0].type	"EXPERIMENTAL"
+protocolSection.armsInterventionsModule.armGroups[0].description	"Study intervention will be up-titrated to allow each participant to reach their individual maximum tolerated dose (iMTD), in the range of 200 μg to1600 μg (ie, 1 to 8 tablets) twice daily/once daily. Dosing frequency will be twice daily, except for participants with moderate hepatic impairment (Child-Pugh Class B) or who are concomitantly taking (a) moderate CYP2C8 inhibitor(s), who receive study intervention once daily. The dose will be up-titrated by the investigator/delegate in 200 μg twice daily/once daily increments at weekly intervals during scheduled TCs until reaching the iMTD. If the dose regimen is not well tolerated or symptoms cannot be fully managed with symptomatic treatment, the duration of the titration step can be prolonged to 2 weeks. If needed, the dose can be reduced by 200 μg twice daily/once daily."
+protocolSection.armsInterventionsModule.armGroups[0].interventionNames	["Drug: [INTERVENTION_1]"]
+protocolSection.armsInterventionsModule.armGroups[1].label	"Placebo"
+protocolSection.armsInterventionsModule.armGroups[1].type	"PLACEBO_COMPARATOR"
+protocolSection.armsInterventionsModule.armGroups[1].description	"The comparator will be administered similarly to the experimental intervention."
+protocolSection.armsInterventionsModule.armGroups[1].interventionNames	["Drug: Placebo"]
+protocolSection.armsInterventionsModule.interventions[0].type	"DRUG"
+protocolSection.armsInterventionsModule.interventions[0].name	"[INTERVENTION_1]"
+protocolSection.armsInterventionsModule.interventions[1].type	"DRUG"
+protocolSection.armsInterventionsModule.interventions[1].name	"Placebo"

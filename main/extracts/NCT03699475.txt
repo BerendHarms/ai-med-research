@@ -1,0 +1,29 @@
+#judge_outcomes	[]
+protocolSection.identificationModule.briefTitle	"Study of [INTERVENTION_4] + [INTERVENTION_1] vs [INTERVENTION_4] + Post Transplant [INTERVENTION_3] in Patients With AML or MDS"
+protocolSection.statusModule.overallStatus	"TERMINATED"
+protocolSection.statusModule.whyStopped	"Funding, portfolio re-prioritization"
+protocolSection.conditionsModule.conditions	["Acute Myeloid Leukemia", "Myelodysplastic Syndromes"]
+protocolSection.designModule.phases	["PHASE2", "PHASE3"]
+protocolSection.designModule.designInfo.allocation	"RANDOMIZED"
+protocolSection.designModule.designInfo.primaryPurpose	"TREATMENT"
+protocolSection.designModule.designInfo.maskingInfo.masking	"NONE"
+protocolSection.armsInterventionsModule.armGroups[0].label	"single-arm Phase II: 3 x 10E6 [INTERVENTION_1] cell/kg"
+protocolSection.armsInterventionsModule.armGroups[0].type	"EXPERIMENTAL"
+protocolSection.armsInterventionsModule.armGroups[0].description	"Determining the safety of maximum allowable Dose for [INTERVENTION_1] starting at 3 x 10E6 [INTERVENTION_1]/kg\n\n[INTERVENTION_2] will be administered to inactivate [INTERVENTION_1] in the event of GVHD not responsive to standard of care treatment"
+protocolSection.armsInterventionsModule.armGroups[0].interventionNames	["Biological: [INTERVENTION_1]", "Drug: [INTERVENTION_2]", "Procedure: [INTERVENTION_4]"]
+protocolSection.armsInterventionsModule.armGroups[1].label	"phase 3 Arm A: Dose Determined in phase 2 group (never completed)"
+protocolSection.armsInterventionsModule.armGroups[1].type	"EXPERIMENTAL"
+protocolSection.armsInterventionsModule.armGroups[1].description	"αβ T cell and CD19+ B cell-depleted, related haploidentical hematopoietic stem cell transplantation ([INTERVENTION_4]) plus [INTERVENTION_1]"
+protocolSection.armsInterventionsModule.armGroups[1].interventionNames	["Biological: [INTERVENTION_1]", "Drug: [INTERVENTION_2]", "Procedure: [INTERVENTION_4]"]
+protocolSection.armsInterventionsModule.armGroups[2].label	"phase 3 Arm B: dose determined in the phase 2 group (never completed)"
+protocolSection.armsInterventionsModule.armGroups[2].type	"ACTIVE_COMPARATOR"
+protocolSection.armsInterventionsModule.armGroups[2].description	"[INTERVENTION_4] followed by post-transplant [INTERVENTION_3] (PTCy) in patients with acute myeloid leukemia (AML) or myelodysplastic syndrome (MDS)"
+protocolSection.armsInterventionsModule.armGroups[2].interventionNames	["Drug: [INTERVENTION_3]", "Procedure: [INTERVENTION_4]"]
+protocolSection.armsInterventionsModule.interventions[0].type	"BIOLOGICAL"
+protocolSection.armsInterventionsModule.interventions[0].name	"[INTERVENTION_1]"
+protocolSection.armsInterventionsModule.interventions[1].type	"DRUG"
+protocolSection.armsInterventionsModule.interventions[1].name	"[INTERVENTION_2]"
+protocolSection.armsInterventionsModule.interventions[2].type	"DRUG"
+protocolSection.armsInterventionsModule.interventions[2].name	"[INTERVENTION_3]"
+protocolSection.armsInterventionsModule.interventions[3].type	"PROCEDURE"
+protocolSection.armsInterventionsModule.interventions[3].name	"[INTERVENTION_4]"

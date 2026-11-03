@@ -1,0 +1,23 @@
+#judge_outcomes	[]
+protocolSection.identificationModule.briefTitle	"A Study of [INTERVENTION_2] and [INTERVENTION_1] With or Without [INTERVENTION_3] for Treatment of Participants With Colon or Rectum Cancer Who Got Worse After Their First Treatment With Oxaliplatin and Bevacizumab"
+protocolSection.statusModule.overallStatus	"TERMINATED"
+protocolSection.statusModule.whyStopped	"Study terminated early 22Feb2010 with only 4 participants due to business reasons."
+protocolSection.conditionsModule.conditions	["Colon Cancer", "Rectal Cancer"]
+protocolSection.designModule.phases	["PHASE2"]
+protocolSection.designModule.designInfo.allocation	"RANDOMIZED"
+protocolSection.designModule.designInfo.primaryPurpose	"TREATMENT"
+protocolSection.designModule.designInfo.maskingInfo.masking	"NONE"
+protocolSection.armsInterventionsModule.armGroups[0].label	"[INTERVENTION_1] + [INTERVENTION_2]"
+protocolSection.armsInterventionsModule.armGroups[0].type	"ACTIVE_COMPARATOR"
+protocolSection.armsInterventionsModule.armGroups[0].description	"Participants in Treatment Group 1 will receive intravenous infusions of [INTERVENTION_1] 500 milligrams per square meter (mg/m²) and [INTERVENTION_2] 180 mg/m²."
+protocolSection.armsInterventionsModule.armGroups[0].interventionNames	["Biological: [INTERVENTION_1]", "Drug: [INTERVENTION_2]"]
+protocolSection.armsInterventionsModule.armGroups[1].label	"[INTERVENTION_1] + [INTERVENTION_3] + [INTERVENTION_2]"
+protocolSection.armsInterventionsModule.armGroups[1].type	"EXPERIMENTAL"
+protocolSection.armsInterventionsModule.armGroups[1].description	"Participants in Treatment Group 2 will receive intravenous infusions of [INTERVENTION_1] 500 mg/m², [INTERVENTION_3] 10 milligrams/kilogram (mg/kg) and [INTERVENTION_2] 180 mg/m²."
+protocolSection.armsInterventionsModule.armGroups[1].interventionNames	["Biological: [INTERVENTION_1]", "Drug: [INTERVENTION_2]", "Biological: [INTERVENTION_3]"]
+protocolSection.armsInterventionsModule.interventions[0].type	"BIOLOGICAL"
+protocolSection.armsInterventionsModule.interventions[0].name	"[INTERVENTION_1]"
+protocolSection.armsInterventionsModule.interventions[1].type	"DRUG"
+protocolSection.armsInterventionsModule.interventions[1].name	"[INTERVENTION_2]"
+protocolSection.armsInterventionsModule.interventions[2].type	"BIOLOGICAL"
+protocolSection.armsInterventionsModule.interventions[2].name	"[INTERVENTION_3]"

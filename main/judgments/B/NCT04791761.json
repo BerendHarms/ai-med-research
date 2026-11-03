@@ -1,0 +1,21 @@
+{
+  "nct_id": "NCT04791761",
+  "schema_version": "1.3",
+  "agent": "B",
+  "model": "claude-opus-5-5",
+  "j1": {"category": "ENROLLMENT", "subtype": null, "evidence": {"path": "protocolSection.statusModule.whyStopped", "quote": "slow recruitment"}},
+  "outcomes": [
+    {
+      "outcome_index": 0,
+      "j2": {"experimental_group_ids": ["OG000"], "control_group_id": "OG001", "pooled_control_group_ids": [],
+             "evidence": [{"path": "resultsSection.outcomeMeasuresModule.outcomeMeasures[0].groups[0].description", "quote": "triple therapy for pain control with [INTERVENTION_1]"},
+                          {"path": "resultsSection.outcomeMeasuresModule.outcomeMeasures[0].groups[1].description", "quote": "with [INTERVENTION_3] and [INTERVENTION_2] only"}]},
+      "j3": {"comparison_type": "SUPERIORITY", "evidence": {"path": "resultsSection.outcomeMeasuresModule.outcomeMeasures[0].analyses[1].groupDescription", "quote": "Null hypothesis: No difference in average pain scores after medication"}},
+      "j4": {"better": "LOWER", "favorable_category_index": null, "evidence": {"path": "resultsSection.outcomeMeasuresModule.outcomeMeasures[0].description", "quote": "The scale is from 0 to 10 with 10 being worse outcome"}},
+      "j5": {"class_index": 1, "evidence": {"path": "resultsSection.outcomeMeasuresModule.outcomeMeasures[0].classes[1].title", "quote": "After Medications"}},
+      "j6": [{"analysis_index": 0, "one_sided": false, "evidence": null}, {"analysis_index": 1, "one_sided": false, "evidence": null}],
+      "j7": {"outcome_type": "EFFICACY", "evidence": {"path": "resultsSection.outcomeMeasuresModule.outcomeMeasures[0].title", "quote": "Average Pain Burden"}}
+    }
+  ],
+  "notes": "J5: classes Before/After Medications read as time points relative to each dose; chose After (index 1)."
+}

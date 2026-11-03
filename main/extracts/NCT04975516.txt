@@ -1,0 +1,29 @@
+#judge_outcomes	[]
+protocolSection.identificationModule.briefTitle	"Standard of Care [INTERVENTION_1] With or Without [INTERVENTION_2] for Oligometastatic Pancreatic [INTERVENTION_1]"
+protocolSection.statusModule.overallStatus	"TERMINATED"
+protocolSection.statusModule.whyStopped	"Low/slow accrual"
+protocolSection.conditionsModule.conditions	["Metastatic Pancreatic Adenocarcinoma", "Stage IV Pancreatic [INTERVENTION_1] AJCC v8", "Recurrent Pancreatic Adenocarcinoma", "Oligometastatic Pancreatic Ductal Adenocarcinoma"]
+protocolSection.designModule.phases	["PHASE2"]
+protocolSection.designModule.designInfo.allocation	"RANDOMIZED"
+protocolSection.designModule.designInfo.primaryPurpose	"TREATMENT"
+protocolSection.designModule.designInfo.maskingInfo.masking	"NONE"
+protocolSection.armsInterventionsModule.armGroups[0].label	"Group I ([INTERVENTION_2], [INTERVENTION_1])"
+protocolSection.armsInterventionsModule.armGroups[0].type	"EXPERIMENTAL"
+protocolSection.armsInterventionsModule.armGroups[0].description	"Patients undergo [INTERVENTION_2] QD or every other day for 5 fractions, and receive [INTERVENTION_1] per standard of care."
+protocolSection.armsInterventionsModule.armGroups[0].interventionNames	["Drug: [INTERVENTION_1]", "Radiation: [INTERVENTION_2]", "Procedure: [INTERVENTION_3]", "Procedure: [INTERVENTION_4]", "Procedure: [INTERVENTION_5]", "Other: [INTERVENTION_6]"]
+protocolSection.armsInterventionsModule.armGroups[1].label	"Group II ([INTERVENTION_1])"
+protocolSection.armsInterventionsModule.armGroups[1].type	"ACTIVE_COMPARATOR"
+protocolSection.armsInterventionsModule.armGroups[1].description	"Patients receive [INTERVENTION_1] per standard of care."
+protocolSection.armsInterventionsModule.armGroups[1].interventionNames	["Drug: [INTERVENTION_1]", "Procedure: [INTERVENTION_3]", "Procedure: [INTERVENTION_4]", "Procedure: [INTERVENTION_5]", "Other: [INTERVENTION_6]"]
+protocolSection.armsInterventionsModule.interventions[0].type	"DRUG"
+protocolSection.armsInterventionsModule.interventions[0].name	"[INTERVENTION_1]"
+protocolSection.armsInterventionsModule.interventions[1].type	"RADIATION"
+protocolSection.armsInterventionsModule.interventions[1].name	"[INTERVENTION_2]"
+protocolSection.armsInterventionsModule.interventions[2].type	"PROCEDURE"
+protocolSection.armsInterventionsModule.interventions[2].name	"[INTERVENTION_3]"
+protocolSection.armsInterventionsModule.interventions[3].type	"PROCEDURE"
+protocolSection.armsInterventionsModule.interventions[3].name	"[INTERVENTION_4]"
+protocolSection.armsInterventionsModule.interventions[4].type	"PROCEDURE"
+protocolSection.armsInterventionsModule.interventions[4].name	"[INTERVENTION_5]"
+protocolSection.armsInterventionsModule.interventions[5].type	"OTHER"
+protocolSection.armsInterventionsModule.interventions[5].name	"[INTERVENTION_6]"

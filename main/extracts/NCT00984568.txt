@@ -1,0 +1,25 @@
+#judge_outcomes	[]
+protocolSection.identificationModule.briefTitle	"Conventional Step-Up Versus [INTERVENTION_1] Monotherapy in Patients With Ulcerative Colitis (P05553)"
+protocolSection.statusModule.overallStatus	"TERMINATED"
+protocolSection.statusModule.whyStopped	"Due to slow recruitment the study was stopped prematurely."
+protocolSection.conditionsModule.conditions	["Colitis, Ulcerative"]
+protocolSection.designModule.phases	["PHASE3"]
+protocolSection.designModule.designInfo.allocation	"RANDOMIZED"
+protocolSection.designModule.designInfo.primaryPurpose	"TREATMENT"
+protocolSection.designModule.designInfo.maskingInfo.masking	"NONE"
+protocolSection.armsInterventionsModule.armGroups[0].label	"Top-Hold"
+protocolSection.armsInterventionsModule.armGroups[0].type	"EXPERIMENTAL"
+protocolSection.armsInterventionsModule.armGroups[0].description	"Level 1: [INTERVENTION_1] IV 5 mg/kg at Weeks 0, 2, and 6, and every 8 weeks thereafter. Level 2: [INTERVENTION_1] IV 5 mg/kg every 4 weeks. Level 3: [INTERVENTION_2] induction + [INTERVENTION_4] 2.0-2.5 mg/kg/day."
+protocolSection.armsInterventionsModule.armGroups[0].interventionNames	["Biological: [INTERVENTION_1]", "Drug: [INTERVENTION_2]", "Drug: [INTERVENTION_4]"]
+protocolSection.armsInterventionsModule.armGroups[1].label	"Step-Up"
+protocolSection.armsInterventionsModule.armGroups[1].type	"ACTIVE_COMPARATOR"
+protocolSection.armsInterventionsModule.armGroups[1].description	"Level 1: Oral [INTERVENTION_2] (40 mg/day or 1 mg/kg/day in the case of non-response) + oral [INTERVENTION_3] ([INTERVENTION_3]) 2 g/day. Level 2: Oral [INTERVENTION_2] (40 mg/day or 1 mg/kg/day in the case of non-response) + oral [INTERVENTION_4] ([INTERVENTION_4]) at a dose of 2.0-2.5 mg/kg/day. Level 3: [INTERVENTION_1] 5 mg/kg at Weeks 0, 2, and 6 and every 8 weeks thereafter."
+protocolSection.armsInterventionsModule.armGroups[1].interventionNames	["Biological: [INTERVENTION_1]", "Drug: [INTERVENTION_2]", "Drug: [INTERVENTION_3]", "Drug: [INTERVENTION_4]"]
+protocolSection.armsInterventionsModule.interventions[0].type	"BIOLOGICAL"
+protocolSection.armsInterventionsModule.interventions[0].name	"[INTERVENTION_1]"
+protocolSection.armsInterventionsModule.interventions[1].type	"DRUG"
+protocolSection.armsInterventionsModule.interventions[1].name	"[INTERVENTION_2]"
+protocolSection.armsInterventionsModule.interventions[2].type	"DRUG"
+protocolSection.armsInterventionsModule.interventions[2].name	"[INTERVENTION_3]"
+protocolSection.armsInterventionsModule.interventions[3].type	"DRUG"
+protocolSection.armsInterventionsModule.interventions[3].name	"[INTERVENTION_4]"

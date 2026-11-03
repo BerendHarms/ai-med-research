@@ -1,0 +1,25 @@
+{
+  "nct_id": "NCT04059484",
+  "schema_version": "1.3",
+  "agent": "B",
+  "model": "claude-opus-5-5",
+  "j1": {"category": "BUSINESS_FUNDING", "subtype": "UNSPECIFIED_SPONSOR_DECISION", "evidence": {"path": "protocolSection.statusModule.whyStopped", "quote": "Sponsor decision to prematurely stop the study"}},
+  "outcomes": [
+    {
+      "outcome_index": 25,
+      "j2": {"experimental_group_ids": ["OG001"], "control_group_id": "OG000", "pooled_control_group_ids": [],
+             "evidence": [
+               {"path": "resultsSection.outcomeMeasuresModule.outcomeMeasures[25].groups[1].title", "quote": "[INTERVENTION_1]- Main Cohort"},
+               {"path": "resultsSection.outcomeMeasuresModule.outcomeMeasures[25].groups[0].title", "quote": "Physician Choice Endocrine Monotherapy (PCEM)- Main Cohort"}
+             ]},
+      "j3": {"comparison_type": "SUPERIORITY", "evidence": {"path": "resultsSection.outcomeMeasuresModule.outcomeMeasures[25].analyses[0].nonInferiorityType", "quote": "SUPERIORITY"}},
+      "j4": {"better": "HIGHER", "favorable_category_index": null, "evidence": {"path": "resultsSection.outcomeMeasuresModule.outcomeMeasures[25].description", "quote": "to the date of first documented tumor progression"}},
+      "j5": {"class_index": null, "evidence": null},
+      "j6": [
+        {"analysis_index": 0, "one_sided": true, "evidence": {"path": "resultsSection.outcomeMeasuresModule.outcomeMeasures[25].analyses[0].pValueComment", "quote": "One-sided p-value based on Stratified log-rank test"}}
+      ],
+      "j7": {"outcome_type": "EFFICACY", "evidence": {"path": "resultsSection.outcomeMeasuresModule.outcomeMeasures[25].title", "quote": "Progression Free Survival (PFS)"}}
+    }
+  ],
+  "notes": ""
+}

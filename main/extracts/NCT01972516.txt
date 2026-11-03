@@ -1,0 +1,18 @@
+#judge_outcomes	[]
+protocolSection.identificationModule.briefTitle	"[INTERVENTION_1] As Maintenance Therapy In GYN"
+protocolSection.statusModule.overallStatus	"TERMINATED"
+protocolSection.statusModule.whyStopped	"due to slow accrual"
+protocolSection.conditionsModule.conditions	["Ovarian Cancer", "Fallopian Tube Cancer", "Primary Peritoneal Carcinoma"]
+protocolSection.designModule.phases	["PHASE2"]
+protocolSection.designModule.designInfo.allocation	"RANDOMIZED"
+protocolSection.designModule.designInfo.primaryPurpose	"TREATMENT"
+protocolSection.designModule.designInfo.maskingInfo.masking	"NONE"
+protocolSection.armsInterventionsModule.armGroups[0].label	"[INTERVENTION_1]"
+protocolSection.armsInterventionsModule.armGroups[0].type	"EXPERIMENTAL"
+protocolSection.armsInterventionsModule.armGroups[0].description	"[INTERVENTION_1] will be administered orally, at a dose of 1.5 mg/day, beginning on Day 1 of Cycle 1. Subjects will receive [INTERVENTION_1] once daily for 3 weeks followed by 1 week off treatment. One cycle is defined as 4 weeks. Cycles will be repeated every 4 weeks in the absence of disease progression or unacceptable toxicities."
+protocolSection.armsInterventionsModule.armGroups[0].interventionNames	["Drug: [INTERVENTION_1]"]
+protocolSection.armsInterventionsModule.armGroups[1].label	"Standard Care"
+protocolSection.armsInterventionsModule.armGroups[1].type	"NO_INTERVENTION"
+protocolSection.armsInterventionsModule.armGroups[1].description	"Participants in the non-interventional arm will not receive study treatment, and will receive standard clinical observation and study assessments. Patients will continue to be observed in the absence of disease progression or unacceptable toxicities."
+protocolSection.armsInterventionsModule.interventions[0].type	"DRUG"
+protocolSection.armsInterventionsModule.interventions[0].name	"[INTERVENTION_1]"

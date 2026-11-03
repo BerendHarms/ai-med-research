@@ -1,0 +1,40 @@
+{
+  "nct_id": "NCT06161116",
+  "schema_version": "1.3",
+  "agent": "B",
+  "model": "claude-opus-5-5",
+  "j1": {"category": "BUSINESS_FUNDING", "subtype": "EXPLICIT_BUSINESS", "evidence": {"path": "protocolSection.statusModule.whyStopped", "quote": "Business Reasons"}},
+  "outcomes": [
+    {
+      "outcome_index": 16,
+      "j2": {"experimental_group_ids": ["OG000", "OG001"], "control_group_id": "OG002", "pooled_control_group_ids": [],
+             "evidence": [{"path": "resultsSection.outcomeMeasuresModule.outcomeMeasures[16].groups[0].title", "quote": "[INTERVENTION_1] 3 mg Q2W"}, {"path": "resultsSection.outcomeMeasuresModule.outcomeMeasures[16].groups[1].title", "quote": "[INTERVENTION_1] 3 mg Q4W"}, {"path": "resultsSection.outcomeMeasuresModule.outcomeMeasures[16].groups[2].description", "quote": "Participants received SC placebo Q2W."}]},
+      "j3": {"comparison_type": "SUPERIORITY", "evidence": null},
+      "j4": {"better": "HIGHER", "favorable_category_index": null, "evidence": {"path": "resultsSection.outcomeMeasuresModule.outcomeMeasures[16].description", "quote": "composite index used to assess clinical improvement"}},
+      "j5": {"class_index": null, "evidence": null},
+      "j6": [],
+      "j7": {"outcome_type": "EFFICACY", "evidence": {"path": "resultsSection.outcomeMeasuresModule.outcomeMeasures[16].title", "quote": "Systemic Lupus Erythematosus Responder Index (SRI-4) Response at Week 28"}}
+    },
+    {
+      "outcome_index": 17,
+      "j2": {"experimental_group_ids": ["OG000", "OG001"], "control_group_id": "OG002", "pooled_control_group_ids": [],
+             "evidence": [{"path": "resultsSection.outcomeMeasuresModule.outcomeMeasures[17].groups[0].title", "quote": "[INTERVENTION_1] 3 mg Q2W"}, {"path": "resultsSection.outcomeMeasuresModule.outcomeMeasures[17].groups[1].title", "quote": "[INTERVENTION_1] 3 mg Q4W"}, {"path": "resultsSection.outcomeMeasuresModule.outcomeMeasures[17].groups[2].description", "quote": "Participants received SC placebo q2w."}]},
+      "j3": {"comparison_type": "SUPERIORITY", "evidence": null},
+      "j4": {"better": "LOWER", "favorable_category_index": null, "evidence": {"path": "resultsSection.outcomeMeasuresModule.outcomeMeasures[17].title", "quote": "Number of Participants Who Experienced an Adverse Event (AE)"}},
+      "j5": {"class_index": null, "evidence": null},
+      "j6": [],
+      "j7": {"outcome_type": "SAFETY", "evidence": {"path": "resultsSection.outcomeMeasuresModule.outcomeMeasures[17].title", "quote": "Number of Participants Who Experienced an Adverse Event (AE)"}}
+    },
+    {
+      "outcome_index": 18,
+      "j2": {"experimental_group_ids": ["OG000", "OG001"], "control_group_id": "OG002", "pooled_control_group_ids": [],
+             "evidence": [{"path": "resultsSection.outcomeMeasuresModule.outcomeMeasures[18].groups[0].title", "quote": "[INTERVENTION_1] 3 mg Q2W"}, {"path": "resultsSection.outcomeMeasuresModule.outcomeMeasures[18].groups[1].title", "quote": "[INTERVENTION_1] 3 mg Q4W"}, {"path": "resultsSection.outcomeMeasuresModule.outcomeMeasures[18].groups[2].description", "quote": "Participants received SC placebo q2w."}]},
+      "j3": {"comparison_type": "SUPERIORITY", "evidence": null},
+      "j4": {"better": "LOWER", "favorable_category_index": null, "evidence": {"path": "resultsSection.outcomeMeasuresModule.outcomeMeasures[18].title", "quote": "Number of Participants Who Discontinued Study Treatment Due to an AE"}},
+      "j5": {"class_index": null, "evidence": null},
+      "j6": [],
+      "j7": {"outcome_type": "SAFETY", "evidence": {"path": "resultsSection.outcomeMeasuresModule.outcomeMeasures[18].title", "quote": "Number of Participants Who Discontinued Study Treatment Due to an AE"}}
+    }
+  ],
+  "notes": "Outcomes 17-18: extension-period groups OG003-OG006 left out."
+}

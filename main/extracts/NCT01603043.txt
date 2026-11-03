@@ -1,0 +1,21 @@
+#judge_outcomes	[]
+protocolSection.identificationModule.briefTitle	"A Multicenter, Proof-Of-Concept Study Of Intravitreal [INTERVENTION_1] In Patients With Geographic Atrophy (GA) Associated With Age-Related Macular Degeneration (AMD)"
+protocolSection.statusModule.overallStatus	"TERMINATED"
+protocolSection.statusModule.whyStopped	"Management Decision"
+protocolSection.conditionsModule.conditions	["Geographic Atrophy"]
+protocolSection.designModule.phases	["PHASE2"]
+protocolSection.designModule.designInfo.allocation	"RANDOMIZED"
+protocolSection.designModule.designInfo.primaryPurpose	"TREATMENT"
+protocolSection.designModule.designInfo.maskingInfo.masking	"SINGLE"
+protocolSection.armsInterventionsModule.armGroups[0].label	"[INTERVENTION_1]"
+protocolSection.armsInterventionsModule.armGroups[0].type	"EXPERIMENTAL"
+protocolSection.armsInterventionsModule.armGroups[0].description	"1 intravitreal injection per month for up to 12 months"
+protocolSection.armsInterventionsModule.armGroups[0].interventionNames	["Drug: [INTERVENTION_1]"]
+protocolSection.armsInterventionsModule.armGroups[1].label	"Sham Injection"
+protocolSection.armsInterventionsModule.armGroups[1].type	"SHAM_COMPARATOR"
+protocolSection.armsInterventionsModule.armGroups[1].description	"1 mock injection per month for 12 months"
+protocolSection.armsInterventionsModule.armGroups[1].interventionNames	["Drug: Sham injection"]
+protocolSection.armsInterventionsModule.interventions[0].type	"DRUG"
+protocolSection.armsInterventionsModule.interventions[0].name	"[INTERVENTION_1]"
+protocolSection.armsInterventionsModule.interventions[1].type	"DRUG"
+protocolSection.armsInterventionsModule.interventions[1].name	"Sham injection"

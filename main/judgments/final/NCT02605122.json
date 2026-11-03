@@ -1,0 +1,67 @@
+{
+ "nct_id": "NCT02605122",
+ "schema_version": "1.3",
+ "agent": "A",
+ "model": "claude-sonnet-5-5",
+ "j1": {
+  "category": "BUSINESS_FUNDING",
+  "subtype": "EXPLICIT_BUSINESS",
+  "evidence": {
+   "path": "protocolSection.statusModule.whyStopped",
+   "quote": "Development not proceeding"
+  }
+ },
+ "outcomes": [
+  {
+   "outcome_index": 0,
+   "j2": {
+    "experimental_group_ids": [
+     "OG000"
+    ],
+    "control_group_id": "OG001",
+    "pooled_control_group_ids": [],
+    "evidence": [
+     {
+      "path": "resultsSection.outcomeMeasuresModule.outcomeMeasures[0].groups[0].description",
+      "quote": "was dosed for 5-7 days"
+     },
+     {
+      "path": "resultsSection.outcomeMeasuresModule.outcomeMeasures[0].groups[1].title",
+      "quote": "Standard of Care"
+     }
+    ]
+   },
+   "j3": {
+    "comparison_type": "SUPERIORITY",
+    "evidence": null
+   },
+   "j4": {
+    "better": "LOWER",
+    "favorable_category_index": null,
+    "evidence": {
+     "path": "resultsSection.outcomeMeasuresModule.outcomeMeasures[0].title",
+     "quote": "Overview of Adverse Events By Treatment Arm"
+    }
+   },
+   "j5": {
+    "class_index": null,
+    "evidence": null
+   },
+   "j6": [
+    {
+     "analysis_index": 0,
+     "one_sided": false,
+     "evidence": null
+    }
+   ],
+   "j7": {
+    "outcome_type": "SAFETY",
+    "evidence": {
+     "path": "resultsSection.outcomeMeasuresModule.outcomeMeasures[0].title",
+     "quote": "Overview of Adverse Events By Treatment Arm"
+    }
+   }
+  }
+ ],
+ "notes": ""
+}

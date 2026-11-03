@@ -1,0 +1,18 @@
+#judge_outcomes	[]
+protocolSection.identificationModule.briefTitle	"Study Comparing [INTERVENTION_1] Regimen With no Further Treatment in Patients With Diffuse Large B-cell Lymphoma."
+protocolSection.statusModule.overallStatus	"TERMINATED"
+protocolSection.statusModule.whyStopped	"due to low recruitment rate that would have led to a long study duration."
+protocolSection.conditionsModule.conditions	["Lymphoma, Large Cell, Diffuse"]
+protocolSection.designModule.phases	["PHASE3"]
+protocolSection.designModule.designInfo.allocation	"RANDOMIZED"
+protocolSection.designModule.designInfo.primaryPurpose	"TREATMENT"
+protocolSection.designModule.designInfo.maskingInfo.masking	"NONE"
+protocolSection.armsInterventionsModule.armGroups[0].label	"[INTERVENTION_1]"
+protocolSection.armsInterventionsModule.armGroups[0].type	"EXPERIMENTAL"
+protocolSection.armsInterventionsModule.armGroups[0].description	"Patients received [INTERVENTION_1].\n\n[INTERVENTION_1] Therapeutic Regimen:\n\nDay 1: Initial administration of 250 mg/m\\^2 rituximab, followed immediately by administration of 185 MBq of \\[111In\\]-[INTERVENTION_1] ,in centers where centers where biodistribution imaging or dosimetry had not been required, the first rituximab infusion was given alone.\n\n\\- Day 7-9: Rituximab 250 mg/m\\^2, followed immediately by \\[90Y\\]-[INTERVENTION_1] 14.8 MBq/kg given as a slow intravenous push over 10 minutes.\n\nTwo treatment days one week apart were followed by a 12-week safety period."
+protocolSection.armsInterventionsModule.armGroups[0].interventionNames	["Drug: [INTERVENTION_1]"]
+protocolSection.armsInterventionsModule.armGroups[1].label	"Observational"
+protocolSection.armsInterventionsModule.armGroups[1].type	"NO_INTERVENTION"
+protocolSection.armsInterventionsModule.armGroups[1].description	"Patients in this arm did not receive any reference therapy; they remained free of any anti-lymphoma therapy and were observed for relapse. This was non-interventional Stage consisting of a longterm follow-up period (until completion of a median observation period of 5 years)."
+protocolSection.armsInterventionsModule.interventions[0].type	"DRUG"
+protocolSection.armsInterventionsModule.interventions[0].name	"[INTERVENTION_1]"

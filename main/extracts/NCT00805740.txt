@@ -1,0 +1,41 @@
+#judge_outcomes	[0]
+protocolSection.identificationModule.briefTitle	"An Evaluation Of The Effectiveness And Safety Of [INTERVENTION_1] Compared To [INTERVENTION_2] For The Treatment Of Deep Tissue Infection Due To Candida"
+protocolSection.statusModule.overallStatus	"TERMINATED"
+protocolSection.statusModule.whyStopped	"The study was terminated prematurely on May 18, 2012 due to slow enrollment. The study was not terminated due to any safety issues or concerns."
+protocolSection.conditionsModule.conditions	["Candidiasis", "Fungemia"]
+protocolSection.designModule.phases	["PHASE3"]
+protocolSection.designModule.designInfo.allocation	"RANDOMIZED"
+protocolSection.designModule.designInfo.primaryPurpose	"TREATMENT"
+protocolSection.designModule.designInfo.maskingInfo.masking	"DOUBLE"
+protocolSection.armsInterventionsModule.armGroups[0].label	"[INTERVENTION_1] arm"
+protocolSection.armsInterventionsModule.armGroups[0].type	"EXPERIMENTAL"
+protocolSection.armsInterventionsModule.armGroups[0].interventionNames	["Drug: [INTERVENTION_1]"]
+protocolSection.armsInterventionsModule.armGroups[1].label	"[INTERVENTION_2] arm"
+protocolSection.armsInterventionsModule.armGroups[1].type	"EXPERIMENTAL"
+protocolSection.armsInterventionsModule.armGroups[1].interventionNames	["Drug: [INTERVENTION_2]"]
+protocolSection.armsInterventionsModule.interventions[0].type	"DRUG"
+protocolSection.armsInterventionsModule.interventions[0].name	"[INTERVENTION_1]"
+protocolSection.armsInterventionsModule.interventions[1].type	"DRUG"
+protocolSection.armsInterventionsModule.interventions[1].name	"[INTERVENTION_2]"
+resultsSection.outcomeMeasuresModule.outcomeMeasures[0].type	"PRIMARY"
+resultsSection.outcomeMeasuresModule.outcomeMeasures[0].title	"Percentage of Participants With Global Response at End of Treatment (Day 14 To Day 42)"
+resultsSection.outcomeMeasuresModule.outcomeMeasures[0].description	"Participants had successful global response if there was clinical response of cure/improvement,microbiological eradication/presumed eradication.Clinical cure:resolution of signs/symptoms (s/s) of Candida infection;no additional systemic/oral antifungal treatment needed.Clinical improvement:significant,but incomplete resolution of s/s of Candida infection;no additional systemic/oral antifungal treatment needed.Microbiological eradication/presumed eradication:baseline pathogen not isolated from original site culture,or culture data not available for participant with successful clinical outcome."
+resultsSection.outcomeMeasuresModule.outcomeMeasures[0].populationDescription	"Modified Intent-To-Treat (MITT) population included all participants who received at least 1 dose of study drug and had a positive culture for Candida species (sp.)."
+resultsSection.outcomeMeasuresModule.outcomeMeasures[0].reportingStatus	"POSTED"
+resultsSection.outcomeMeasuresModule.outcomeMeasures[0].paramType	"NUMBER"
+resultsSection.outcomeMeasuresModule.outcomeMeasures[0].dispersionType	"95% Confidence Interval"
+resultsSection.outcomeMeasuresModule.outcomeMeasures[0].unitOfMeasure	"percentage of participants"
+resultsSection.outcomeMeasuresModule.outcomeMeasures[0].timeFrame	"End of Treatment (Day 14 to Day 42)"
+resultsSection.outcomeMeasuresModule.outcomeMeasures[0].groups[0].id	"OG000"
+resultsSection.outcomeMeasuresModule.outcomeMeasures[0].groups[0].title	"[INTERVENTION_1]"
+resultsSection.outcomeMeasuresModule.outcomeMeasures[0].groups[0].description	"[INTERVENTION_1] at a loading dose 200 milligram (mg) as two 100 mg consecutive infusions intravenously over 1.5 hours each, administered prior to or following placebo matched to [INTERVENTION_2] 70 mg infusion intravenously over 1 hour on Day 1. [INTERVENTION_1] 100 mg infusion intravenously over 1.5 hours once daily, administered prior to or following placebo matched to [INTERVENTION_2] 50 mg infusion intravenously over 1 hour once daily starting from Day 2 to end of treatment (Day 14 to Day 42)."
+resultsSection.outcomeMeasuresModule.outcomeMeasures[0].groups[1].id	"OG001"
+resultsSection.outcomeMeasuresModule.outcomeMeasures[0].groups[1].title	"[INTERVENTION_2]"
+resultsSection.outcomeMeasuresModule.outcomeMeasures[0].groups[1].description	"[INTERVENTION_2] at a loading dose 70 mg infusion intravenously over 1 hour, administered prior to or following 2 placebo infusions, each matched to [INTERVENTION_1] 100 mg infusion, intravenously over 1.5 hours each on Day 1. [INTERVENTION_2] 50 mg infusion intravenously over 1 hour once daily, administered prior to or following placebo matched to [INTERVENTION_1] 100 mg infusion intravenously over 1.5 hours once daily starting from Day 2 to end of treatment (Day 14 to Day 42)."
+resultsSection.outcomeMeasuresModule.outcomeMeasures[0].analyses[0].groupIds	["OG000", "OG001"]
+resultsSection.outcomeMeasuresModule.outcomeMeasures[0].analyses[0].groupDescription	"The ## percent (%) confidence interval (CI) was calculated using method of exact unconditional confidence limits for the difference. Global response (rates of success) by using a #-sided ##% CI for the true difference in efficacy ([INTERVENTION_#] minus [INTERVENTION_#]) was calculated. Statistical testing was done at #.#% alpha."
+resultsSection.outcomeMeasuresModule.outcomeMeasures[0].analyses[0].nonInferiorityType	"SUPERIORITY_OR_OTHER"
+resultsSection.outcomeMeasuresModule.outcomeMeasures[0].analyses[0].testedNonInferiority	false
+resultsSection.outcomeMeasuresModule.outcomeMeasures[0].analyses[0].paramType	"Risk Difference (RD)"
+resultsSection.outcomeMeasuresModule.outcomeMeasures[0].analyses[0].ciPctValue	"95"
+resultsSection.outcomeMeasuresModule.outcomeMeasures[0].analyses[0].ciNumSides	"TWO_SIDED"

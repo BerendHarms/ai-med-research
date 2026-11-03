@@ -1,0 +1,21 @@
+#judge_outcomes	[]
+protocolSection.identificationModule.briefTitle	"Treatment of Breast Pain Using A Medication ([INTERVENTION_1]) Applied to the Skin"
+protocolSection.statusModule.overallStatus	"TERMINATED"
+protocolSection.statusModule.whyStopped	"Lack of funds; FDA approved a topical form of [INTERVENTION_1] during study, no need to continue study of pharmacy-compounded drug."
+protocolSection.conditionsModule.conditions	["Breast Pain", "Non-cyclical Mastalgia", "Surgical Scar-Related Breast Pain"]
+protocolSection.designModule.phases	["PHASE2", "PHASE3"]
+protocolSection.designModule.designInfo.allocation	"RANDOMIZED"
+protocolSection.designModule.designInfo.primaryPurpose	"TREATMENT"
+protocolSection.designModule.designInfo.maskingInfo.masking	"TRIPLE"
+protocolSection.armsInterventionsModule.armGroups[0].label	"Placebo First, then [INTERVENTION_1] (Arm A)"
+protocolSection.armsInterventionsModule.armGroups[0].type	"EXPERIMENTAL"
+protocolSection.armsInterventionsModule.armGroups[0].description	"Placebo for [INTERVENTION_1] in topical cream applied to the skin three times daily for 10 weeks, then compounded topical [INTERVENTION_1] cream applied to the skin three times daily for 10 weeks."
+protocolSection.armsInterventionsModule.armGroups[0].interventionNames	["Drug: [INTERVENTION_1]", "Drug: Placebo"]
+protocolSection.armsInterventionsModule.armGroups[1].label	"[INTERVENTION_1] First, then Placebo (Arm B)"
+protocolSection.armsInterventionsModule.armGroups[1].type	"EXPERIMENTAL"
+protocolSection.armsInterventionsModule.armGroups[1].description	"Compounded topical [INTERVENTION_1] cream applied to the skin three times daily for 10 weeks, then placebo for [INTERVENTION_1] in topical cream applied to the skin three times daily for 10 weeks."
+protocolSection.armsInterventionsModule.armGroups[1].interventionNames	["Drug: [INTERVENTION_1]", "Drug: Placebo"]
+protocolSection.armsInterventionsModule.interventions[0].type	"DRUG"
+protocolSection.armsInterventionsModule.interventions[0].name	"[INTERVENTION_1]"
+protocolSection.armsInterventionsModule.interventions[1].type	"DRUG"
+protocolSection.armsInterventionsModule.interventions[1].name	"Placebo"

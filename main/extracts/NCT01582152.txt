@@ -1,0 +1,21 @@
+#judge_outcomes	[]
+protocolSection.identificationModule.briefTitle	"Phase I/II [INTERVENTION_2] Versus [INTERVENTION_2] Plus TPI 287 for Recurrent Glioblastoma"
+protocolSection.statusModule.overallStatus	"TERMINATED"
+protocolSection.statusModule.whyStopped	"Phase 2 part of the trial will no longer continue since the protocol competes with another [INTERVENTION_1] protocol in outside institution supported by the sponsor."
+protocolSection.conditionsModule.conditions	["Brain Neoplasms", "Central Nervous System Neoplasms"]
+protocolSection.designModule.phases	["PHASE1", "PHASE2"]
+protocolSection.designModule.designInfo.allocation	"RANDOMIZED"
+protocolSection.designModule.designInfo.primaryPurpose	"TREATMENT"
+protocolSection.designModule.designInfo.maskingInfo.masking	"NONE"
+protocolSection.armsInterventionsModule.armGroups[0].label	"TPI 287 + [INTERVENTION_2]"
+protocolSection.armsInterventionsModule.armGroups[0].type	"EXPERIMENTAL"
+protocolSection.armsInterventionsModule.armGroups[0].description	"Part I: Patients assigned to receive 1 of 4 dose levels of TPI 287 based on when joining the study.\n\nPhase I Starting Dose of [INTERVENTION_1] 160 mg/m2 given by vein on Day 1 every three weeks of a 42 Day cycle. [INTERVENTION_2] given at 10 mg/kg by vein on Day 1 every 2 weeks of a 42 Day cycle.\n\nPhase II Starting Dose of [INTERVENTION_1]: Maximum Tolerated Dose (MTD) from Phase I."
+protocolSection.armsInterventionsModule.armGroups[0].interventionNames	["Drug: [INTERVENTION_1]", "Drug: [INTERVENTION_2]"]
+protocolSection.armsInterventionsModule.armGroups[1].label	"[INTERVENTION_2] Group"
+protocolSection.armsInterventionsModule.armGroups[1].type	"EXPERIMENTAL"
+protocolSection.armsInterventionsModule.armGroups[1].description	"Phase II: Participants randomized to Arm A ([INTERVENTION_2] alone at 10 mg/kg every 2 weeks) versus Arm B ([INTERVENTION_2] at 10 mg/kg every 2 weeks plus TPI 287.\n\nParticipant may enroll in Crossover Group to receive TPI 287 and [INTERVENTION_2] if disease gets worse at any time during treatment with [INTERVENTION_2] alone."
+protocolSection.armsInterventionsModule.armGroups[1].interventionNames	["Drug: [INTERVENTION_2]"]
+protocolSection.armsInterventionsModule.interventions[0].type	"DRUG"
+protocolSection.armsInterventionsModule.interventions[0].name	"[INTERVENTION_1]"
+protocolSection.armsInterventionsModule.interventions[1].type	"DRUG"
+protocolSection.armsInterventionsModule.interventions[1].name	"[INTERVENTION_2]"

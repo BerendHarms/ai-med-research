@@ -1,0 +1,23 @@
+{
+  "nct_id": "NCT03925324",
+  "schema_version": "1.3",
+  "agent": "B",
+  "model": "claude-opus-5-5",
+  "j1": {"category": "BUSINESS_FUNDING", "subtype": "FUNDING", "evidence": {"path": "protocolSection.statusModule.whyStopped", "quote": "Lack of funding/Covid-19"}},
+  "outcomes": [
+    {
+      "outcome_index": 2,
+      "j2": {"experimental_group_ids": ["OG000"], "control_group_id": "OG001", "pooled_control_group_ids": [],
+             "evidence": [
+               {"path": "resultsSection.outcomeMeasuresModule.outcomeMeasures[2].groups[0].description", "quote": "Three intravenous infusions of 1.5 million ([INTERVENTION_1]) per kg"},
+               {"path": "resultsSection.outcomeMeasuresModule.outcomeMeasures[2].groups[1].description", "quote": "Three intravenous infusions of 1.5 mL/kg Lactated Ringer's Solution"}
+             ]},
+      "j3": {"comparison_type": "SUPERIORITY", "evidence": null},
+      "j4": {"better": "LOWER", "favorable_category_index": null, "evidence": {"path": "resultsSection.outcomeMeasuresModule.outcomeMeasures[2].title", "quote": "All-cause Mortality"}},
+      "j5": {"class_index": null, "evidence": null},
+      "j6": [],
+      "j7": {"outcome_type": "EFFICACY", "evidence": {"path": "resultsSection.outcomeMeasuresModule.outcomeMeasures[2].title", "quote": "All-cause Mortality"}}
+    }
+  ],
+  "notes": "J1: lack of funding plus COVID-19 (OTHER); no combined category, coded FUNDING as the first-named reason."
+}

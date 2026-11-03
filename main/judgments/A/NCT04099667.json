@@ -1,0 +1,30 @@
+{
+  "nct_id": "NCT04099667",
+  "schema_version": "1.3",
+  "agent": "A",
+  "model": "claude-sonnet-5-5",
+  "j1": {"category": "BUSINESS_FUNDING", "subtype": "EXPLICIT_BUSINESS", "evidence": {"path": "protocolSection.statusModule.whyStopped", "quote": "Company/sponsor business decision"}},
+  "outcomes": [
+    {
+      "outcome_index": 0,
+      "j2": {"experimental_group_ids": ["OG000", "OG001"], "control_group_id": "OG002", "pooled_control_group_ids": [],
+             "evidence": [{"path": "resultsSection.outcomeMeasuresModule.outcomeMeasures[0].groups[0].title", "quote": "Phase 2 (DBP); High Dose"}, {"path": "resultsSection.outcomeMeasuresModule.outcomeMeasures[0].groups[2].title", "quote": "Phase 2 (DBP); Placebo"}]},
+      "j3": {"comparison_type": "SUPERIORITY", "evidence": null},
+      "j4": {"better": "LOWER", "favorable_category_index": null, "evidence": {"path": "resultsSection.outcomeMeasuresModule.outcomeMeasures[0].description", "quote": "represents a better outcome"}},
+      "j5": {"class_index": 2, "evidence": {"path": "resultsSection.outcomeMeasuresModule.outcomeMeasures[0].classes[2].title", "quote": "Week 4; change from baseline score"}},
+      "j6": [],
+      "j7": {"outcome_type": "EFFICACY", "evidence": {"path": "resultsSection.outcomeMeasuresModule.outcomeMeasures[0].title", "quote": "The Change From Baseline in the Modified Ashworth Scale (MAS) Score"}}
+    },
+    {
+      "outcome_index": 1,
+      "j2": {"experimental_group_ids": ["OG000", "OG001"], "control_group_id": "OG002", "pooled_control_group_ids": [],
+             "evidence": [{"path": "resultsSection.outcomeMeasuresModule.outcomeMeasures[1].groups[0].title", "quote": "Phase 2 (DBP); High Dose"}, {"path": "resultsSection.outcomeMeasuresModule.outcomeMeasures[1].groups[2].title", "quote": "Phase 2 (DBP); Placebo"}]},
+      "j3": {"comparison_type": "SUPERIORITY", "evidence": null},
+      "j4": {"better": "LOWER", "favorable_category_index": null, "evidence": {"path": "resultsSection.outcomeMeasuresModule.outcomeMeasures[1].description", "quote": "represents a better outcome"}},
+      "j5": {"class_index": null, "evidence": null},
+      "j6": [],
+      "j7": {"outcome_type": "EFFICACY", "evidence": {"path": "resultsSection.outcomeMeasuresModule.outcomeMeasures[1].title", "quote": "The Clinical Global Impression of Change (CGI-C) Score in Functional Ability"}}
+    }
+  ],
+  "notes": "Outcome 0 J5: classes mix baseline/Week 4 absolute and change; chose the Week 4 change class (index 2), could be null."
+}

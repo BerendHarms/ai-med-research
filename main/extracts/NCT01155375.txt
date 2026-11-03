@@ -1,0 +1,21 @@
+#judge_outcomes	[]
+protocolSection.identificationModule.briefTitle	"A Trial of [INTERVENTION_1] for the Treatment of [INTERVENTION_2] Deficiency Anemia in Pediatric Participants With Chronic Kidney Disease"
+protocolSection.statusModule.overallStatus	"TERMINATED"
+protocolSection.statusModule.whyStopped	"Several factors contributed to significant challenges in enrollment and led the Sponsor to discontinue the AMAG-FER-CKD-251 study as designed."
+protocolSection.conditionsModule.conditions	["[INTERVENTION_2] Deficiency Anemia"]
+protocolSection.designModule.phases	["PHASE3"]
+protocolSection.designModule.designInfo.allocation	"RANDOMIZED"
+protocolSection.designModule.designInfo.primaryPurpose	"TREATMENT"
+protocolSection.designModule.designInfo.maskingInfo.masking	"NONE"
+protocolSection.armsInterventionsModule.armGroups[0].label	"[INTERVENTION_1]"
+protocolSection.armsInterventionsModule.armGroups[0].type	"EXPERIMENTAL"
+protocolSection.armsInterventionsModule.armGroups[0].description	"Participants will receive 1 of the following 2 [INTERVENTION_1] dose regimens:\n\n* Four IV injections of [INTERVENTION_1] 3.5 mg Fe/kg (maximum of 255 mg/dose) administered on nonconsecutive days within a 14-day period as follows: Day 1 (dose 1), Days 3\\* through 10 (dose 2), Days 5 through 12 (dose 3), and Days 7 through 14 (dose 4). \\*Participants participating in PK sampling received the second dose on Day 4 after the 72-hour PK sample was collected.\n* Two IV injections of [INTERVENTION_1] 7.0 mg Fe/kg (maximum of 510 mg/dose), the first administered on Day 1 and the second on Days 3 through 9."
+protocolSection.armsInterventionsModule.armGroups[0].interventionNames	["Drug: [INTERVENTION_1]"]
+protocolSection.armsInterventionsModule.armGroups[1].label	"[INTERVENTION_2]"
+protocolSection.armsInterventionsModule.armGroups[1].type	"ACTIVE_COMPARATOR"
+protocolSection.armsInterventionsModule.armGroups[1].description	"Participants will receive [INTERVENTION_2] 2.5 mg Fe/kg twice daily (maximum of 100 mg/dose) on Days 1 through 35."
+protocolSection.armsInterventionsModule.armGroups[1].interventionNames	["Drug: [INTERVENTION_2]"]
+protocolSection.armsInterventionsModule.interventions[0].type	"DRUG"
+protocolSection.armsInterventionsModule.interventions[0].name	"[INTERVENTION_1]"
+protocolSection.armsInterventionsModule.interventions[1].type	"DRUG"
+protocolSection.armsInterventionsModule.interventions[1].name	"[INTERVENTION_2]"

@@ -1,0 +1,51 @@
+{
+  "nct_id": "NCT05574010",
+  "schema_version": "1.3",
+  "agent": "B",
+  "model": "claude-opus-5-5",
+  "j1": {"category": "BUSINESS_FUNDING", "subtype": "UNSPECIFIED_SPONSOR_DECISION", "evidence": {"path": "protocolSection.statusModule.whyStopped", "quote": "Sponsor decision"}},
+  "outcomes": [
+    {
+      "outcome_index": 0,
+      "j2": {"experimental_group_ids": ["OG000", "OG001"], "control_group_id": null, "pooled_control_group_ids": [],
+             "evidence": [
+               {"path": "resultsSection.outcomeMeasuresModule.outcomeMeasures[0].groups[0].title", "quote": "Part A, Cohort 1 1.2 mg/kg [INTERVENTION_1]"},
+               {"path": "resultsSection.outcomeMeasuresModule.outcomeMeasures[0].groups[1].title", "quote": "Part A, Cohort 2 3.0 mg/kg [INTERVENTION_1]"}
+             ]},
+      "j3": {"comparison_type": "NO_CONTROL", "evidence": {"path": "protocolSection.armsInterventionsModule.armGroups[0].description", "quote": "All eligible Part A participants will receive 3 intravenous (IV) infusions"}},
+      "j4": {"better": "LOWER", "favorable_category_index": null, "evidence": {"path": "resultsSection.outcomeMeasuresModule.outcomeMeasures[0].title", "quote": "Incidence and Severity of TEAEs"}},
+      "j5": {"class_index": null, "evidence": null},
+      "j6": [],
+      "j7": {"outcome_type": "SAFETY", "evidence": {"path": "resultsSection.outcomeMeasuresModule.outcomeMeasures[0].title", "quote": "Incidence and Severity of TEAEs"}}
+    },
+    {
+      "outcome_index": 1,
+      "j2": {"experimental_group_ids": ["OG000", "OG001", "OG002"], "control_group_id": "OG003", "pooled_control_group_ids": [],
+             "evidence": [
+               {"path": "resultsSection.outcomeMeasuresModule.outcomeMeasures[1].groups[0].title", "quote": "Part B 0.6 mg/kg [INTERVENTION_1]"},
+               {"path": "resultsSection.outcomeMeasuresModule.outcomeMeasures[1].groups[2].title", "quote": "Part B 3.0 mg/kg [INTERVENTION_1]"},
+               {"path": "resultsSection.outcomeMeasuresModule.outcomeMeasures[1].groups[3].title", "quote": "Part B Placebo"}
+             ]},
+      "j3": {"comparison_type": "SUPERIORITY", "evidence": null},
+      "j4": {"better": "LOWER", "favorable_category_index": null, "evidence": {"path": "resultsSection.outcomeMeasuresModule.outcomeMeasures[1].description", "quote": "CeD increases the circulating level of IL-2."}},
+      "j5": {"class_index": null, "evidence": null},
+      "j6": [],
+      "j7": {"outcome_type": "EFFICACY", "evidence": {"path": "resultsSection.outcomeMeasuresModule.outcomeMeasures[1].title", "quote": "Change in Pre- and Post-Gluten Challenge (GC) IL-2 Response"}}
+    },
+    {
+      "outcome_index": 2,
+      "j2": {"experimental_group_ids": ["OG000", "OG001", "OG002"], "control_group_id": "OG003", "pooled_control_group_ids": [],
+             "evidence": [
+               {"path": "resultsSection.outcomeMeasuresModule.outcomeMeasures[2].groups[0].title", "quote": "Part C 0.6 mg/kg [INTERVENTION_1]"},
+               {"path": "resultsSection.outcomeMeasuresModule.outcomeMeasures[2].groups[2].title", "quote": "Part C 3.0 mg/kg [INTERVENTION_1]"},
+               {"path": "resultsSection.outcomeMeasuresModule.outcomeMeasures[2].groups[3].title", "quote": "Part C Placebo"}
+             ]},
+      "j3": {"comparison_type": "SUPERIORITY", "evidence": null},
+      "j4": {"better": "LOWER", "favorable_category_index": null, "evidence": {"path": "resultsSection.outcomeMeasuresModule.outcomeMeasures[2].description", "quote": "CeD increases the circulating level of IL-2."}},
+      "j5": {"class_index": null, "evidence": null},
+      "j6": [],
+      "j7": {"outcome_type": "EFFICACY", "evidence": {"path": "resultsSection.outcomeMeasuresModule.outcomeMeasures[2].title", "quote": "Change in IL-2 Response From Day 15 Pre-GC"}}
+    }
+  ],
+  "notes": "Outcomes 1-2: gluten-challenge IL-2 response is a celiac disease activity marker in patients, judged EFFICACY; trial title calls it pharmacodynamics, so PHARMACOKINETIC is arguable."
+}

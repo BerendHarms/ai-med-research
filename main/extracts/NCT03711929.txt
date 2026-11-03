@@ -1,0 +1,33 @@
+#judge_outcomes	[]
+protocolSection.identificationModule.briefTitle	"LUMINA Phase III Study Assessing the Efficacy and Safety of [INTERVENTION_1] [INTERVENTION_1] of 440 ug [INTERVENTION_1] Sirolimus for the Treatment of Active, Non-Infectious Uveitis of the Posterior Segment of the Eye"
+protocolSection.statusModule.overallStatus	"TERMINATED"
+protocolSection.statusModule.whyStopped	"Business decision"
+protocolSection.conditionsModule.conditions	["Non Infectious Uveitis"]
+protocolSection.designModule.phases	["PHASE3"]
+protocolSection.designModule.designInfo.allocation	"RANDOMIZED"
+protocolSection.designModule.designInfo.primaryPurpose	"TREATMENT"
+protocolSection.designModule.designInfo.maskingInfo.masking	"QUADRUPLE"
+protocolSection.armsInterventionsModule.armGroups[0].label	"Test Arm: [INTERVENTION_1] Injectable Solution"
+protocolSection.armsInterventionsModule.armGroups[0].type	"EXPERIMENTAL"
+protocolSection.armsInterventionsModule.armGroups[0].description	"[INTERVENTION_1] injection of [INTERVENTION_1] 440 µg in the study eye(s) every 2 months (Day 1, Month 2, and Month 4)."
+protocolSection.armsInterventionsModule.armGroups[0].interventionNames	["Drug: [INTERVENTION_1]"]
+protocolSection.armsInterventionsModule.armGroups[1].label	"Control Arm: Sham Procedure"
+protocolSection.armsInterventionsModule.armGroups[1].type	"SHAM_COMPARATOR"
+protocolSection.armsInterventionsModule.armGroups[1].description	"Sham procedure administered to the study eye(s) every 2 months (Day 1, Month 2, and Month 4). The sham procedure mimics an [INTERVENTION_1] injection without penetrating the eye."
+protocolSection.armsInterventionsModule.armGroups[1].interventionNames	["Other: Sham Procedure"]
+protocolSection.armsInterventionsModule.armGroups[2].label	"Dummy Arm: [INTERVENTION_1] Injectable Solution"
+protocolSection.armsInterventionsModule.armGroups[2].type	"OTHER"
+protocolSection.armsInterventionsModule.armGroups[2].description	"Dummy Arm: [INTERVENTION_1] injection of [INTERVENTION_1] at an undisclosed, fixed dose (within the range of 44 µg to 880 µg) in the study eye(s) every 2 months (Day 1, Month 2, and Month 4)."
+protocolSection.armsInterventionsModule.armGroups[2].interventionNames	["Drug: [INTERVENTION_1]"]
+protocolSection.armsInterventionsModule.armGroups[3].label	"[INTERVENTION_4]-[INTERVENTION_4]:[INTERVENTION_1] Injectable Solution"
+protocolSection.armsInterventionsModule.armGroups[3].type	"EXPERIMENTAL"
+protocolSection.armsInterventionsModule.armGroups[3].description	"Subjects completing the Month 6 pre-dose evaluations (the final evaluations in the double-masked period) began the [INTERVENTION_4]-[INTERVENTION_4] period of the study, in which all subjects received [INTERVENTION_1] injection of [INTERVENTION_1] 440 μg in the study eye(s) every 2 months for an additional 6 months of dosing."
+protocolSection.armsInterventionsModule.armGroups[3].interventionNames	["Drug: [INTERVENTION_4]"]
+protocolSection.armsInterventionsModule.interventions[0].type	"DRUG"
+protocolSection.armsInterventionsModule.interventions[0].name	"[INTERVENTION_1]"
+protocolSection.armsInterventionsModule.interventions[1].type	"OTHER"
+protocolSection.armsInterventionsModule.interventions[1].name	"Sham Procedure"
+protocolSection.armsInterventionsModule.interventions[2].type	"DRUG"
+protocolSection.armsInterventionsModule.interventions[2].name	"[INTERVENTION_1]"
+protocolSection.armsInterventionsModule.interventions[3].type	"DRUG"
+protocolSection.armsInterventionsModule.interventions[3].name	"[INTERVENTION_4]"

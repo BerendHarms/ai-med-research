@@ -1,0 +1,8 @@
+NCT00187135: outcome[0].j4: favorable_category_index out of range
+NCT00506675: outcome[0].j4: favorable_category_index out of range
+NCT00506675: outcome[2].j4: favorable_category_index out of range
+NCT01602315: outcome[3].j4: favorable_category_index out of range
+NCT02285855: outcome[0].j4: favorable_category_index out of range
+NCT04372121: outcome[0].j7: quote not found at resultsSection.outcomeMeasuresModule.outcomeMeasures[0].title: 'Monthly Severity Data of dysmenorrhea (DYS)'
+NCT04727528: outcome[0].j4: favorable_category_index out of range
+verified 1021 judgment files: 1015 pass, 6 fail

@@ -1,0 +1,21 @@
+#judge_outcomes	[]
+protocolSection.identificationModule.briefTitle	"[INTERVENTION_1] [INTERVENTION_1] [INTERVENTION_1] ([INTERVENTION_1]) Versus [INTERVENTION_1] [INTERVENTION_1] [INTERVENTION_2] Therapy ([INTERVENTION_2])"
+protocolSection.statusModule.overallStatus	"TERMINATED"
+protocolSection.statusModule.whyStopped	"Low Accrual"
+protocolSection.conditionsModule.conditions	["Non-small-cell Lung Cancer"]
+protocolSection.designModule.phases	["PHASE2"]
+protocolSection.designModule.designInfo.allocation	"RANDOMIZED"
+protocolSection.designModule.designInfo.primaryPurpose	"TREATMENT"
+protocolSection.designModule.designInfo.maskingInfo.masking	"SINGLE"
+protocolSection.armsInterventionsModule.armGroups[0].label	"[INTERVENTION_1]"
+protocolSection.armsInterventionsModule.armGroups[0].type	"EXPERIMENTAL"
+protocolSection.armsInterventionsModule.armGroups[0].description	"50 Gy (RBE) in 4 daily treatments of [INTERVENTION_1] [INTERVENTION_1] [INTERVENTION_1] ([INTERVENTION_1]). Each treatment taking about 30-45 minutes per day."
+protocolSection.armsInterventionsModule.armGroups[0].interventionNames	["Radiation: [INTERVENTION_1]"]
+protocolSection.armsInterventionsModule.armGroups[1].label	"[INTERVENTION_2]"
+protocolSection.armsInterventionsModule.armGroups[1].type	"EXPERIMENTAL"
+protocolSection.armsInterventionsModule.armGroups[1].description	"50 Gy (RBE) in 4 daily treatments of [INTERVENTION_1] [INTERVENTION_1] [INTERVENTION_2] therapy ([INTERVENTION_2]). Each treatment taking about 30-45 minutes per day."
+protocolSection.armsInterventionsModule.armGroups[1].interventionNames	["Radiation: [INTERVENTION_2]"]
+protocolSection.armsInterventionsModule.interventions[0].type	"RADIATION"
+protocolSection.armsInterventionsModule.interventions[0].name	"[INTERVENTION_1]"
+protocolSection.armsInterventionsModule.interventions[1].type	"RADIATION"
+protocolSection.armsInterventionsModule.interventions[1].name	"[INTERVENTION_2]"

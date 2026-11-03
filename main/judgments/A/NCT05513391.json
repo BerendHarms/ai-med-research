@@ -1,0 +1,30 @@
+{
+  "nct_id": "NCT05513391",
+  "schema_version": "1.3",
+  "agent": "A",
+  "model": "claude-sonnet-5-5",
+  "j1": {"category": "BUSINESS_FUNDING", "subtype": "UNSPECIFIED_SPONSOR_DECISION", "evidence": {"path": "protocolSection.statusModule.whyStopped", "quote": "Sponsor decision to prematurely stop the study"}},
+  "outcomes": [
+    {
+      "outcome_index": 0,
+      "j2": {"experimental_group_ids": ["OG000"], "control_group_id": "OG001", "pooled_control_group_ids": [],
+             "evidence": [{"path": "protocolSection.armsInterventionsModule.armGroups[1].type", "quote": "ACTIVE_COMPARATOR"}]},
+      "j3": {"comparison_type": "NON_INFERIORITY", "evidence": {"path": "resultsSection.outcomeMeasuresModule.outcomeMeasures[0].analyses[0].nonInferiorityType", "quote": "NON_INFERIORITY"}},
+      "j4": {"better": "HIGHER", "favorable_category_index": null, "evidence": {"path": "resultsSection.outcomeMeasuresModule.outcomeMeasures[0].title", "quote": "Geometric Mean Titers (GMTs)"}},
+      "j5": {"class_index": null, "evidence": null},
+      "j6": [{"analysis_index": 0, "one_sided": false, "evidence": null}, {"analysis_index": 1, "one_sided": false, "evidence": null}, {"analysis_index": 2, "one_sided": false, "evidence": null}, {"analysis_index": 3, "one_sided": false, "evidence": null}],
+      "j7": {"outcome_type": "EFFICACY", "evidence": {"path": "resultsSection.outcomeMeasuresModule.outcomeMeasures[0].title", "quote": "Geometric Mean Titers (GMTs)"}}
+    },
+    {
+      "outcome_index": 1,
+      "j2": {"experimental_group_ids": ["OG000"], "control_group_id": "OG001", "pooled_control_group_ids": [],
+             "evidence": [{"path": "protocolSection.armsInterventionsModule.armGroups[1].type", "quote": "ACTIVE_COMPARATOR"}]},
+      "j3": {"comparison_type": "NON_INFERIORITY", "evidence": {"path": "resultsSection.outcomeMeasuresModule.outcomeMeasures[1].analyses[0].nonInferiorityType", "quote": "NON_INFERIORITY"}},
+      "j4": {"better": "HIGHER", "favorable_category_index": null, "evidence": {"path": "resultsSection.outcomeMeasuresModule.outcomeMeasures[1].title", "quote": "Percentage of Participants With Seroconversion"}},
+      "j5": {"class_index": null, "evidence": null},
+      "j6": [{"analysis_index": 0, "one_sided": false, "evidence": null}, {"analysis_index": 1, "one_sided": false, "evidence": null}, {"analysis_index": 2, "one_sided": false, "evidence": null}, {"analysis_index": 3, "one_sided": false, "evidence": null}],
+      "j7": {"outcome_type": "EFFICACY", "evidence": {"path": "resultsSection.outcomeMeasuresModule.outcomeMeasures[1].title", "quote": "Percentage of Participants With Seroconversion"}}
+    }
+  ],
+  "notes": ""
+}

@@ -1,0 +1,29 @@
+#judge_outcomes	[]
+protocolSection.identificationModule.briefTitle	"Aromatase Inhibitor Therapy With or Without [INTERVENTION_3] for the Treatment of HR Positive Metastatic Breast Cancer With an ERS1 Activating Mutation, the INTERACT Study"
+protocolSection.statusModule.overallStatus	"TERMINATED"
+protocolSection.statusModule.whyStopped	"Despite modifications, accrual was poor and the closed"
+protocolSection.conditionsModule.conditions	["Anatomic Stage IV Breast Cancer AJCC v8", "Metastatic Breast Carcinoma", "Prognostic Stage IV Breast Cancer AJCC v8"]
+protocolSection.designModule.phases	["PHASE2"]
+protocolSection.designModule.designInfo.allocation	"RANDOMIZED"
+protocolSection.designModule.designInfo.primaryPurpose	"TREATMENT"
+protocolSection.designModule.designInfo.maskingInfo.masking	"NONE"
+protocolSection.armsInterventionsModule.armGroups[0].label	"Arm I ([INTERVENTION_6], [INTERVENTION_5], [INTERVENTION_1], [INTERVENTION_3])"
+protocolSection.armsInterventionsModule.armGroups[0].type	"EXPERIMENTAL"
+protocolSection.armsInterventionsModule.armGroups[0].description	"Patients receive [INTERVENTION_6] PO QD, [INTERVENTION_5] PO QD on days 1-21, and/or [INTERVENTION_1] PO BID on days 1-28. Patients also receive [INTERVENTION_3] IM for 2 injections over 1-2 minutes each on days 1 and 15 of cycle 1 and day 2 of subsequent cycles. Cycles repeat every 28 days in the absence of disease progression or unacceptable toxicity."
+protocolSection.armsInterventionsModule.armGroups[0].interventionNames	["Drug: [INTERVENTION_1]", "Drug: [INTERVENTION_3]", "Drug: [INTERVENTION_5]", "Drug: [INTERVENTION_6]"]
+protocolSection.armsInterventionsModule.armGroups[1].label	"Arm II ([INTERVENTION_6], [INTERVENTION_5], [INTERVENTION_1], [INTERVENTION_4])"
+protocolSection.armsInterventionsModule.armGroups[1].type	"ACTIVE_COMPARATOR"
+protocolSection.armsInterventionsModule.armGroups[1].description	"Patients receive [INTERVENTION_6] orally PO QD, [INTERVENTION_5] PO QD on days 1-21, and/or [INTERVENTION_1] PO BID on days 1-28. Patients also receive [INTERVENTION_4] PO QD or [INTERVENTION_2] PO QD on days 1-28. Cycles repeat every 28 days in the absence of disease progression or unacceptable toxicity."
+protocolSection.armsInterventionsModule.armGroups[1].interventionNames	["Drug: [INTERVENTION_1]", "Drug: [INTERVENTION_2]", "Drug: [INTERVENTION_4]", "Drug: [INTERVENTION_5]", "Drug: [INTERVENTION_6]"]
+protocolSection.armsInterventionsModule.interventions[0].type	"DRUG"
+protocolSection.armsInterventionsModule.interventions[0].name	"[INTERVENTION_1]"
+protocolSection.armsInterventionsModule.interventions[1].type	"DRUG"
+protocolSection.armsInterventionsModule.interventions[1].name	"[INTERVENTION_2]"
+protocolSection.armsInterventionsModule.interventions[2].type	"DRUG"
+protocolSection.armsInterventionsModule.interventions[2].name	"[INTERVENTION_3]"
+protocolSection.armsInterventionsModule.interventions[3].type	"DRUG"
+protocolSection.armsInterventionsModule.interventions[3].name	"[INTERVENTION_4]"
+protocolSection.armsInterventionsModule.interventions[4].type	"DRUG"
+protocolSection.armsInterventionsModule.interventions[4].name	"[INTERVENTION_5]"
+protocolSection.armsInterventionsModule.interventions[5].type	"DRUG"
+protocolSection.armsInterventionsModule.interventions[5].name	"[INTERVENTION_6]"

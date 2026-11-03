@@ -1,0 +1,21 @@
+#judge_outcomes	[]
+protocolSection.identificationModule.briefTitle	"A Study of Acute Graft-Versus-Host Disease (GVHD) in Patients Undergoing Allogeneic Stem-Cell Transplantation"
+protocolSection.statusModule.overallStatus	"TERMINATED"
+protocolSection.statusModule.whyStopped	"Study terminated due to lack of enrolment.."
+protocolSection.conditionsModule.conditions	["Graft Vs Host Disease"]
+protocolSection.designModule.phases	["PHASE2"]
+protocolSection.designModule.designInfo.allocation	"RANDOMIZED"
+protocolSection.designModule.designInfo.primaryPurpose	"TREATMENT"
+protocolSection.designModule.designInfo.maskingInfo.masking	"QUADRUPLE"
+protocolSection.armsInterventionsModule.armGroups[0].label	"Placebo"
+protocolSection.armsInterventionsModule.armGroups[0].type	"PLACEBO_COMPARATOR"
+protocolSection.armsInterventionsModule.armGroups[0].description	"In this study, 60 subjects will be randomized to receive either [INTERVENTION_1] or placebo in a 1:1 ratio (i.e. 30 subjects per arm). [INTERVENTION_1] or placebo will be administered as a 350 mg subcutaneous injection.\n\nPlacebo will be administered -2/-3 days before the stem cell infusion, on the day of stem cell infusion (Day 0) and thereafter on days 7, 14, 21, 28, 42, 56, 70, 84 and 98 as per the study schedule of assessments.\n\nEach vial of the Placebo contains 5mM Histidine, 15 mM Glycine, 95 mM Sodium Chloride, 0.3% (w/v) Sorbitol, 0.005% (w/v) Polysorbate 20 at a pH of 5.5.\n\nEach 350 mg dose of placebo consist of 2 SC injections of placebo (5mM Histidine, 15 mM Glycine, 95 mM Sodium Chloride, 0.3% (w/v) Sorbitol, 0.005% (w/v) Polysorbate 20 at a pH of 5.5) of 2 X 1 mL/inj. on opposite sides of abdomen."
+protocolSection.armsInterventionsModule.armGroups[0].interventionNames	["Drug: Placebo"]
+protocolSection.armsInterventionsModule.armGroups[1].label	"350 mg [INTERVENTION_1]"
+protocolSection.armsInterventionsModule.armGroups[1].type	"EXPERIMENTAL"
+protocolSection.armsInterventionsModule.armGroups[1].description	"In this study, 60 subjects will be randomized to receive either [INTERVENTION_1] or placebo in a 1:1 ratio (i.e.,30 subjects per arm). [INTERVENTION_1] or placebo will be administered as a 350 mg subcutaneous injection.\n\n[INTERVENTION_1] will be administered -2/-3 days before the stem cell infusion, on the day of stem cell infusion (Day 0) and thereafter on days 7, 14, 21, 28, 42, 56, 70, 84 and 98 as per the study schedule of assessments.\n\nEach vial of the [INTERVENTION_1] product contains 1.4 mL [INTERVENTION_1] at 175 mg/ml in a buffer containing 5 mM L-histidine, 15.0 mM glycine, 95 mM sodium chloride, 0.3% (w/v) sorbitol, 0.005% (w/v) polysorbate 20 (Tween 20®), and sterile water for injection, at pH of 5.5.\n\nEach 350 mg dose of [INTERVENTION_1] will consist of 2 SC injections of [INTERVENTION_1] (2 X 1 mL/inj.) on opposite sides of abdomen."
+protocolSection.armsInterventionsModule.armGroups[1].interventionNames	["Drug: [INTERVENTION_1]"]
+protocolSection.armsInterventionsModule.interventions[0].type	"DRUG"
+protocolSection.armsInterventionsModule.interventions[0].name	"[INTERVENTION_1]"
+protocolSection.armsInterventionsModule.interventions[1].type	"DRUG"
+protocolSection.armsInterventionsModule.interventions[1].name	"Placebo"

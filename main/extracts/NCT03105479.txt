@@ -1,0 +1,43 @@
+#judge_outcomes	[]
+protocolSection.identificationModule.briefTitle	"Comparison of [INTERVENTION_1] Versus [INTERVENTION_2] in Children With Clostridium Difficile-associated Diarrhea (CDAD)"
+protocolSection.statusModule.overallStatus	"TERMINATED"
+protocolSection.statusModule.whyStopped	"Study suspended in October 2017 and terminated April 17, 2018 after decision to discontinue the study drug development"
+protocolSection.conditionsModule.conditions	["Clostridium Difficile Infection"]
+protocolSection.designModule.phases	["PHASE2", "PHASE3"]
+protocolSection.designModule.designInfo.allocation	"RANDOMIZED"
+protocolSection.designModule.designInfo.primaryPurpose	"TREATMENT"
+protocolSection.designModule.designInfo.maskingInfo.masking	"SINGLE"
+protocolSection.armsInterventionsModule.armGroups[0].label	"Part A / Cohort A"
+protocolSection.armsInterventionsModule.armGroups[0].type	"EXPERIMENTAL"
+protocolSection.armsInterventionsModule.armGroups[0].description	"Subjects from 12 years to 18 years old (exclusive) will receive [INTERVENTION_1] 500 mg per day for 10 days. The dose may be adjusted based on the pharmacokinetic (PK) and safety data reviewed for the first 3 subjects."
+protocolSection.armsInterventionsModule.armGroups[0].interventionNames	["Drug: [INTERVENTION_1]"]
+protocolSection.armsInterventionsModule.armGroups[1].label	"Part A / Cohort B"
+protocolSection.armsInterventionsModule.armGroups[1].type	"EXPERIMENTAL"
+protocolSection.armsInterventionsModule.armGroups[1].description	"Subjects from 6 years to 12 years old (exclusive) will receive [INTERVENTION_1] for 10 days. The dose will depend on the PK and safety data from cohort A reviewed by the Independent Data Monitoring Committee (IDMC)."
+protocolSection.armsInterventionsModule.armGroups[1].interventionNames	["Drug: [INTERVENTION_1]"]
+protocolSection.armsInterventionsModule.armGroups[2].label	"Part A / Cohort C"
+protocolSection.armsInterventionsModule.armGroups[2].type	"EXPERIMENTAL"
+protocolSection.armsInterventionsModule.armGroups[2].description	"Subjects from 2 years to 6 years old (exclusive) will receive [INTERVENTION_1] for 10 days. The dose will depend on the PK and safety data from cohort B reviewed by the IDMC."
+protocolSection.armsInterventionsModule.armGroups[2].interventionNames	["Drug: [INTERVENTION_1]"]
+protocolSection.armsInterventionsModule.armGroups[3].label	"Part A/ Cohort D"
+protocolSection.armsInterventionsModule.armGroups[3].type	"EXPERIMENTAL"
+protocolSection.armsInterventionsModule.armGroups[3].description	"Subjects from 3 months to 2 years old (exclusive) will receive [INTERVENTION_1] for 10 days. The dose will depend on the PK and safety data from cohort C reviewed by the IDMC."
+protocolSection.armsInterventionsModule.armGroups[3].interventionNames	["Drug: [INTERVENTION_1]"]
+protocolSection.armsInterventionsModule.armGroups[4].label	"Part A/ Cohort E"
+protocolSection.armsInterventionsModule.armGroups[4].type	"EXPERIMENTAL"
+protocolSection.armsInterventionsModule.armGroups[4].description	"Subjects from birth to 3 months old (exclusive) will receive [INTERVENTION_1] for 10 days. The dose will depend on the PK and safety data from cohort D reviewed by the IDMC."
+protocolSection.armsInterventionsModule.armGroups[4].interventionNames	["Drug: [INTERVENTION_1]"]
+protocolSection.armsInterventionsModule.armGroups[5].label	"Part B / [INTERVENTION_1]"
+protocolSection.armsInterventionsModule.armGroups[5].type	"EXPERIMENTAL"
+protocolSection.armsInterventionsModule.armGroups[5].description	"Subjects from birth to 18 years old (exclusive) will receive [INTERVENTION_1] for 10 days, at the dose defined in the corresponding age cohort in Part A."
+protocolSection.armsInterventionsModule.armGroups[5].interventionNames	["Drug: [INTERVENTION_1]"]
+protocolSection.armsInterventionsModule.armGroups[6].label	"Part B / [INTERVENTION_2]"
+protocolSection.armsInterventionsModule.armGroups[6].type	"ACTIVE_COMPARATOR"
+protocolSection.armsInterventionsModule.armGroups[6].description	"Subjects from birth to 18 years old (exclusive) will receive [INTERVENTION_2] (for subjects able to swallow) or [INTERVENTION_3] (for the others) during 10 days ."
+protocolSection.armsInterventionsModule.armGroups[6].interventionNames	["Drug: [INTERVENTION_2]", "Drug: [INTERVENTION_3]"]
+protocolSection.armsInterventionsModule.interventions[0].type	"DRUG"
+protocolSection.armsInterventionsModule.interventions[0].name	"[INTERVENTION_1]"
+protocolSection.armsInterventionsModule.interventions[1].type	"DRUG"
+protocolSection.armsInterventionsModule.interventions[1].name	"[INTERVENTION_2]"
+protocolSection.armsInterventionsModule.interventions[2].type	"DRUG"
+protocolSection.armsInterventionsModule.interventions[2].name	"[INTERVENTION_3]"

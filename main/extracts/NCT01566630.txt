@@ -1,0 +1,21 @@
+#judge_outcomes	[]
+protocolSection.identificationModule.briefTitle	"Safety and Efficacy of [INTERVENTION_2] in Pregnant Women With Pre- Eclampsia"
+protocolSection.statusModule.overallStatus	"TERMINATED"
+protocolSection.statusModule.whyStopped	"Novartis terminated this study due to internal, strategic decisions."
+protocolSection.conditionsModule.conditions	["Pre-eclampsia"]
+protocolSection.designModule.phases	["PHASE2"]
+protocolSection.designModule.designInfo.allocation	"RANDOMIZED"
+protocolSection.designModule.designInfo.primaryPurpose	"TREATMENT"
+protocolSection.designModule.designInfo.maskingInfo.masking	"DOUBLE"
+protocolSection.armsInterventionsModule.armGroups[0].label	"[INTERVENTION_2]"
+protocolSection.armsInterventionsModule.armGroups[0].type	"EXPERIMENTAL"
+protocolSection.armsInterventionsModule.armGroups[0].description	"In part 1, within each cohort, two (2) patients per cohort will be treated open label with [INTERVENTION_2] and two (2) patients will be treated double blind with [INTERVENTION_2] as intravenous infusion for 72 hours. There will be 3 cohorts in part 1 with different doses of [INTERVENTION_2].\n\nIn part 2, there is no open label treatment on [INTERVENTION_2]. In part 2, patients will be randomized in a double-blind fashion to this arm with the optimal dose of [INTERVENTION_2] as intravenous infusion for 72 hours as determined from part 1."
+protocolSection.armsInterventionsModule.armGroups[0].interventionNames	["Drug: [INTERVENTION_2]"]
+protocolSection.armsInterventionsModule.armGroups[1].label	"Placebo"
+protocolSection.armsInterventionsModule.armGroups[1].type	"PLACEBO_COMPARATOR"
+protocolSection.armsInterventionsModule.armGroups[1].description	"In part 1, equal number of subjects will be treated with matching placebo of [INTERVENTION_2] as intravenous infusion for 72 hours in 3 cohorts.\n\nIn part 2, patients will be treated with matching placebo of [INTERVENTION_2] as intravenous infusion for 72 hours"
+protocolSection.armsInterventionsModule.armGroups[1].interventionNames	["Drug: Placebo"]
+protocolSection.armsInterventionsModule.interventions[0].type	"DRUG"
+protocolSection.armsInterventionsModule.interventions[0].name	"Placebo"
+protocolSection.armsInterventionsModule.interventions[1].type	"DRUG"
+protocolSection.armsInterventionsModule.interventions[1].name	"[INTERVENTION_2]"

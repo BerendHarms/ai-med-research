@@ -1,0 +1,23 @@
+#judge_outcomes	[]
+protocolSection.identificationModule.briefTitle	"[INTERVENTION_2] Plus [INTERVENTION_1] Versus [INTERVENTION_1] in the Treatment of Stage II Melanoma Patients Who Are ctDNA-positive Following Resection"
+protocolSection.statusModule.overallStatus	"TERMINATED"
+protocolSection.statusModule.whyStopped	"Sponsor made decision to terminate study."
+protocolSection.conditionsModule.conditions	["Stage II Melanoma"]
+protocolSection.designModule.phases	["PHASE2"]
+protocolSection.designModule.designInfo.allocation	"RANDOMIZED"
+protocolSection.designModule.designInfo.primaryPurpose	"TREATMENT"
+protocolSection.designModule.designInfo.maskingInfo.masking	"NONE"
+protocolSection.armsInterventionsModule.armGroups[0].label	"Arm 1: [INTERVENTION_1] + [INTERVENTION_2]"
+protocolSection.armsInterventionsModule.armGroups[0].type	"EXPERIMENTAL"
+protocolSection.armsInterventionsModule.armGroups[0].description	"* [INTERVENTION_1] is given as an IV infusion every 4 weeks at a dose of 1680 mg over 60 minutes (+/- 15 minutes).\n* [INTERVENTION_2] is given as an IV infusion every 4 weeks at a dose of 840 mg over 60 minutes (+/- 15 minutes).\n* Treatment can continue for up to 13 cycles."
+protocolSection.armsInterventionsModule.armGroups[0].interventionNames	["Drug: [INTERVENTION_1]", "Drug: [INTERVENTION_2]", "Device: [INTERVENTION_3]"]
+protocolSection.armsInterventionsModule.armGroups[1].label	"Arm 2: [INTERVENTION_1]"
+protocolSection.armsInterventionsModule.armGroups[1].type	"ACTIVE_COMPARATOR"
+protocolSection.armsInterventionsModule.armGroups[1].description	"* [INTERVENTION_1] is given as an IV infusion every 4 weeks at a dose of 1680 mg over 60 minutes (+/- 15 minutes).\n* Treatment can continue for up to 13 cycles."
+protocolSection.armsInterventionsModule.armGroups[1].interventionNames	["Drug: [INTERVENTION_1]", "Device: [INTERVENTION_3]"]
+protocolSection.armsInterventionsModule.interventions[0].type	"DRUG"
+protocolSection.armsInterventionsModule.interventions[0].name	"[INTERVENTION_1]"
+protocolSection.armsInterventionsModule.interventions[1].type	"DRUG"
+protocolSection.armsInterventionsModule.interventions[1].name	"[INTERVENTION_2]"
+protocolSection.armsInterventionsModule.interventions[2].type	"DEVICE"
+protocolSection.armsInterventionsModule.interventions[2].name	"[INTERVENTION_3]"

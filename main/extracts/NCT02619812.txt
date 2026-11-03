@@ -1,0 +1,31 @@
+#judge_outcomes	[]
+protocolSection.identificationModule.briefTitle	"Manage Diarrhea in Patients With Multiple Myeloma While Receiving Conditioning Chemotherapy for Autologous SCT"
+protocolSection.statusModule.overallStatus	"TERMINATED"
+protocolSection.statusModule.whyStopped	"Difficulty recruiting; pill burden and nausea were barriers"
+protocolSection.conditionsModule.conditions	["Multiple Myeloma"]
+protocolSection.designModule.phases	["PHASE2"]
+protocolSection.designModule.designInfo.allocation	"RANDOMIZED"
+protocolSection.designModule.designInfo.primaryPurpose	"SUPPORTIVE_CARE"
+protocolSection.designModule.designInfo.maskingInfo.masking	"TRIPLE"
+protocolSection.armsInterventionsModule.armGroups[0].label	"Group A: SBI + Placebo"
+protocolSection.armsInterventionsModule.armGroups[0].type	"ACTIVE_COMPARATOR"
+protocolSection.armsInterventionsModule.armGroups[0].description	"[INTERVENTION_1] 10 grams + placebo twice per day"
+protocolSection.armsInterventionsModule.armGroups[0].interventionNames	["Other: [INTERVENTION_1]", "Other: [INTERVENTION_3] Placebo"]
+protocolSection.armsInterventionsModule.armGroups[1].label	"Group B: [INTERVENTION_2] + Placebo"
+protocolSection.armsInterventionsModule.armGroups[1].type	"ACTIVE_COMPARATOR"
+protocolSection.armsInterventionsModule.armGroups[1].description	"[INTERVENTION_2] 1.875 g + Placebo twice per day"
+protocolSection.armsInterventionsModule.armGroups[1].interventionNames	["Drug: [INTERVENTION_2]", "Other: [INTERVENTION_3] Placebo"]
+protocolSection.armsInterventionsModule.armGroups[2].label	"Group C: [INTERVENTION_2] + SBI"
+protocolSection.armsInterventionsModule.armGroups[2].type	"ACTIVE_COMPARATOR"
+protocolSection.armsInterventionsModule.armGroups[2].description	"[INTERVENTION_2] 1.875 g + [INTERVENTION_1] 10 grams twice per day"
+protocolSection.armsInterventionsModule.armGroups[2].interventionNames	["Other: [INTERVENTION_1]", "Drug: [INTERVENTION_2]"]
+protocolSection.armsInterventionsModule.armGroups[3].label	"Group D: [INTERVENTION_3] Placebo"
+protocolSection.armsInterventionsModule.armGroups[3].type	"PLACEBO_COMPARATOR"
+protocolSection.armsInterventionsModule.armGroups[3].description	"[INTERVENTION_3] placebo twice per day"
+protocolSection.armsInterventionsModule.armGroups[3].interventionNames	["Other: [INTERVENTION_3] Placebo"]
+protocolSection.armsInterventionsModule.interventions[0].type	"OTHER"
+protocolSection.armsInterventionsModule.interventions[0].name	"[INTERVENTION_1]"
+protocolSection.armsInterventionsModule.interventions[1].type	"DRUG"
+protocolSection.armsInterventionsModule.interventions[1].name	"[INTERVENTION_2]"
+protocolSection.armsInterventionsModule.interventions[2].type	"OTHER"
+protocolSection.armsInterventionsModule.interventions[2].name	"[INTERVENTION_3] Placebo"

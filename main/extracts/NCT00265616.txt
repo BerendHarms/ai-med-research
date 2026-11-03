@@ -1,0 +1,40 @@
+#judge_outcomes	[4]
+protocolSection.identificationModule.briefTitle	"Treatment of Refractory Status Epilepticus"
+protocolSection.statusModule.overallStatus	"TERMINATED"
+protocolSection.statusModule.whyStopped	"Insufficient recruitment"
+protocolSection.conditionsModule.conditions	["Status Epilepticus"]
+protocolSection.designModule.phases	["PHASE3"]
+protocolSection.designModule.designInfo.allocation	"RANDOMIZED"
+protocolSection.designModule.designInfo.primaryPurpose	"TREATMENT"
+protocolSection.designModule.designInfo.maskingInfo.masking	"NONE"
+protocolSection.armsInterventionsModule.armGroups[0].label	"1"
+protocolSection.armsInterventionsModule.armGroups[0].type	"ACTIVE_COMPARATOR"
+protocolSection.armsInterventionsModule.armGroups[0].description	"[INTERVENTION_1], 2mg/kg as bolus, then titrated up to EEG burst-suppression as a continuous infusion; no maximum doses defined"
+protocolSection.armsInterventionsModule.armGroups[0].interventionNames	["Drug: [INTERVENTION_1]"]
+protocolSection.armsInterventionsModule.armGroups[1].label	"2"
+protocolSection.armsInterventionsModule.armGroups[1].type	"ACTIVE_COMPARATOR"
+protocolSection.armsInterventionsModule.armGroups[1].description	"[INTERVENTION_2], 2mg/kg as bolus, then titrated up to EEG burst-suppression as a continuous infusion; no maximum doses defined"
+protocolSection.armsInterventionsModule.armGroups[1].interventionNames	["Drug: [INTERVENTION_2]"]
+protocolSection.armsInterventionsModule.interventions[0].type	"DRUG"
+protocolSection.armsInterventionsModule.interventions[0].name	"[INTERVENTION_1]"
+protocolSection.armsInterventionsModule.interventions[1].type	"DRUG"
+protocolSection.armsInterventionsModule.interventions[1].name	"[INTERVENTION_2]"
+resultsSection.outcomeMeasuresModule.outcomeMeasures[4].type	"PRIMARY"
+resultsSection.outcomeMeasuresModule.outcomeMeasures[4].title	"Refractory Status Epilepticus Controlled With First Course of Study Drug"
+resultsSection.outcomeMeasuresModule.outcomeMeasures[4].description	"Control of status epilepticus refractory to benzodiazepines and a first antiepileptic drug after administration of the study drug; dichotomous assessment (yes/no)"
+resultsSection.outcomeMeasuresModule.outcomeMeasures[4].populationDescription	"Number of patients fulfilling primary outcome criteria"
+resultsSection.outcomeMeasuresModule.outcomeMeasures[4].reportingStatus	"POSTED"
+resultsSection.outcomeMeasuresModule.outcomeMeasures[4].paramType	"NUMBER"
+resultsSection.outcomeMeasuresModule.outcomeMeasures[4].unitOfMeasure	"participants"
+resultsSection.outcomeMeasuresModule.outcomeMeasures[4].timeFrame	"after return of continuous EEG activity (typically after 36 hours - 5 days)"
+resultsSection.outcomeMeasuresModule.outcomeMeasures[4].groups[0].id	"OG000"
+resultsSection.outcomeMeasuresModule.outcomeMeasures[4].groups[0].title	"[INTERVENTION_1]"
+resultsSection.outcomeMeasuresModule.outcomeMeasures[4].groups[0].description	"titrated to electroencephalographic burst-suppression (intravenous load as per protocol, then following the EEG)"
+resultsSection.outcomeMeasuresModule.outcomeMeasures[4].groups[1].id	"OG001"
+resultsSection.outcomeMeasuresModule.outcomeMeasures[4].groups[1].title	"[INTERVENTION_2]"
+resultsSection.outcomeMeasuresModule.outcomeMeasures[4].groups[1].description	"titrated to electroencephalographic burst-suppression (intravenous load as per protocol, then following the EEG)"
+resultsSection.outcomeMeasuresModule.outcomeMeasures[4].analyses[0].groupIds	["OG000", "OG001"]
+resultsSection.outcomeMeasuresModule.outcomeMeasures[4].analyses[0].nonInferiorityType	"SUPERIORITY_OR_OTHER"
+resultsSection.outcomeMeasuresModule.outcomeMeasures[4].analyses[0].testedNonInferiority	false
+resultsSection.outcomeMeasuresModule.outcomeMeasures[4].analyses[0].statisticalMethod	"Fisher Exact"
+resultsSection.outcomeMeasuresModule.outcomeMeasures[4].analyses[0].ciPctValue	"95"

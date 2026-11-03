@@ -1,0 +1,31 @@
+#judge_outcomes	[]
+protocolSection.identificationModule.briefTitle	"A Clinical Study of [INTERVENTION_1] for Remodeling Scar Contractures"
+protocolSection.statusModule.overallStatus	"TERMINATED"
+protocolSection.statusModule.whyStopped	"Study Terminated due to lack of Funding"
+protocolSection.conditionsModule.conditions	["Restrictive Scar Contracture", "Restrictive Hypertrophic Scar", "Burn Scar Contractures", "Burn Scar"]
+protocolSection.designModule.phases	["PHASE1", "PHASE2"]
+protocolSection.designModule.designInfo.allocation	"RANDOMIZED"
+protocolSection.designModule.designInfo.primaryPurpose	"BASIC_SCIENCE"
+protocolSection.designModule.designInfo.maskingInfo.masking	"NONE"
+protocolSection.armsInterventionsModule.armGroups[0].label	"Safety Cohort"
+protocolSection.armsInterventionsModule.armGroups[0].type	"EXPERIMENTAL"
+protocolSection.armsInterventionsModule.armGroups[0].description	"Stable restrictive scar contractures resulting from abdominal surgical incision, not transversing a joint. The minimum scar length of 7 cm and a maximum scar area size of 80cm². The scar is divided into five injection areas with a minimum of 0.5 cm uninjected areas between the 5 sites.Drug Dosing for Cohort 1:\n\n1. Empty control no injection\n2. Vehicle only (0.5 ml of HypoThermosol solution)\n3. 5 million cells / cm² , single administration at Day 0\n4. 5 million cells/ cm² , single administration at week 4\n5. 5 million cells/cm² , single administration at Day 0 , repeat administration of this dose @ week 4 Subjects in Cohort 1 will undergo elective surgeries, at which time the treated scars will be removed, at week 6-8 post-treatment of the first dosed subject."
+protocolSection.armsInterventionsModule.armGroups[0].interventionNames	["Drug: [INTERVENTION_1]"]
+protocolSection.armsInterventionsModule.armGroups[1].label	"2.5M cells/cm2"
+protocolSection.armsInterventionsModule.armGroups[1].type	"ACTIVE_COMPARATOR"
+protocolSection.armsInterventionsModule.armGroups[1].description	"Participants receive intervention treatment of 2.5 million cells/ cm2, single administration injected into the scar."
+protocolSection.armsInterventionsModule.armGroups[1].interventionNames	["Drug: [INTERVENTION_1]"]
+protocolSection.armsInterventionsModule.armGroups[2].label	"5M cells/cm2"
+protocolSection.armsInterventionsModule.armGroups[2].type	"ACTIVE_COMPARATOR"
+protocolSection.armsInterventionsModule.armGroups[2].description	"Participants receive intervention treatment of 5 million cells /cm2, single administration"
+protocolSection.armsInterventionsModule.armGroups[2].interventionNames	["Drug: [INTERVENTION_1]"]
+protocolSection.armsInterventionsModule.armGroups[3].label	"2.5M cells/cm2 at 4 weeks"
+protocolSection.armsInterventionsModule.armGroups[3].type	"ACTIVE_COMPARATOR"
+protocolSection.armsInterventionsModule.armGroups[3].description	"Participants receive intervention treatment of 2.5 million cells/ cm2, repeat dose administration @ 4 weeks"
+protocolSection.armsInterventionsModule.armGroups[3].interventionNames	["Drug: [INTERVENTION_1]"]
+protocolSection.armsInterventionsModule.armGroups[4].label	"5M cells/cm2 at 4 weeks"
+protocolSection.armsInterventionsModule.armGroups[4].type	"ACTIVE_COMPARATOR"
+protocolSection.armsInterventionsModule.armGroups[4].description	"Participants receive intervention treatment of 5 million cells / cm2 repeat dose administration @ 4 weeks"
+protocolSection.armsInterventionsModule.armGroups[4].interventionNames	["Drug: [INTERVENTION_1]"]
+protocolSection.armsInterventionsModule.interventions[0].type	"DRUG"
+protocolSection.armsInterventionsModule.interventions[0].name	"[INTERVENTION_1]"

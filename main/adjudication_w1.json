@@ -1,0 +1,3701 @@
+{
+ "disagreements": {
+  "NCT00187135": [],
+  "NCT00382863": [
+   {
+    "field": "J1.category",
+    "A": "OTHER",
+    "B": "BUSINESS_FUNDING"
+   },
+   {
+    "field": "J1.subtype",
+    "A": null,
+    "B": "FUNDING"
+   }
+  ],
+  "NCT00415857": [
+   {
+    "field": "J2@0",
+    "A": [
+     "OG000",
+     [
+      "OG001"
+     ],
+     []
+    ],
+    "B": [
+     null,
+     [
+      "OG000",
+      "OG001"
+     ],
+     []
+    ]
+   },
+   {
+    "field": "J3@0",
+    "A": "SUPERIORITY",
+    "B": "NO_CONTROL"
+   }
+  ],
+  "NCT00423683": [
+   {
+    "field": "J2@0",
+    "A": [
+     "OG001",
+     [
+      "OG000"
+     ],
+     []
+    ],
+    "B": [
+     "OG000",
+     [
+      "OG001"
+     ],
+     []
+    ]
+   }
+  ],
+  "NCT00454246": [
+   {
+    "field": "J2@0",
+    "A": [
+     "OG001",
+     [
+      "OG000"
+     ],
+     []
+    ],
+    "B": [
+     "OG001",
+     [
+      "OG000"
+     ],
+     [
+      "OG002"
+     ]
+    ]
+   }
+  ],
+  "NCT00642694": [
+   {
+    "field": "J1.category",
+    "A": "UNCLEAR",
+    "B": "BUSINESS_FUNDING"
+   },
+   {
+    "field": "J1.subtype",
+    "A": null,
+    "B": "UNSPECIFIED_SPONSOR_DECISION"
+   }
+  ],
+  "NCT00682929": [
+   {
+    "field": "J2@0",
+    "A": [
+     "OG002",
+     [
+      "OG000",
+      "OG001"
+     ],
+     []
+    ],
+    "B": [
+     "OG002",
+     [
+      "OG000"
+     ],
+     []
+    ]
+   },
+   {
+    "field": "J2@7",
+    "A": [
+     "OG002",
+     [
+      "OG000",
+      "OG001"
+     ],
+     []
+    ],
+    "B": [
+     "OG002",
+     [
+      "OG000"
+     ],
+     []
+    ]
+   },
+   {
+    "field": "J2@8",
+    "A": [
+     "OG002",
+     [
+      "OG000",
+      "OG001"
+     ],
+     []
+    ],
+    "B": [
+     "OG002",
+     [
+      "OG000"
+     ],
+     []
+    ]
+   }
+  ],
+  "NCT00726232": [],
+  "NCT00732940": [],
+  "NCT00751101": [],
+  "NCT00760929": [
+   {
+    "field": "J4@0",
+    "A": [
+     "HIGHER",
+     0
+    ],
+    "B": [
+     "HIGHER",
+     null
+    ]
+   }
+  ],
+  "NCT00806351": [
+   {
+    "field": "J4@0",
+    "A": [
+     "HIGHER",
+     0
+    ],
+    "B": [
+     "HIGHER",
+     null
+    ]
+   }
+  ],
+  "NCT01111539": [
+   {
+    "field": "J2@0",
+    "A": [
+     "OG001",
+     [
+      "OG000",
+      "OG002"
+     ],
+     []
+    ],
+    "B": [
+     "OG001",
+     [
+      "OG000"
+     ],
+     []
+    ]
+   }
+  ],
+  "NCT01111552": [
+   {
+    "field": "J2@0",
+    "A": [
+     "OG000",
+     [
+      "OG001",
+      "OG002"
+     ],
+     []
+    ],
+    "B": [
+     "OG000",
+     [
+      "OG002"
+     ],
+     []
+    ]
+   }
+  ],
+  "NCT01206166": [
+   {
+    "field": "J7@0",
+    "A": "EFFICACY",
+    "B": "FEASIBILITY"
+   },
+   {
+    "field": "J7@11",
+    "A": "EFFICACY",
+    "B": "FEASIBILITY"
+   }
+  ],
+  "NCT01255163": [
+   {
+    "field": "J1.subtype",
+    "A": "UNSPECIFIED_SPONSOR_DECISION",
+    "B": "FUNDING"
+   }
+  ],
+  "NCT01497197": [
+   {
+    "field": "J2@0",
+    "A": [
+     "OG001",
+     [
+      "OG000"
+     ],
+     []
+    ],
+    "B": [
+     null,
+     [
+      "OG000",
+      "OG001"
+     ],
+     []
+    ]
+   },
+   {
+    "field": "J3@0",
+    "A": "SUPERIORITY",
+    "B": "NO_CONTROL"
+   }
+  ],
+  "NCT01505933": [
+   {
+    "field": "J7@0",
+    "A": "EFFICACY",
+    "B": "SAFETY"
+   }
+  ],
+  "NCT01676311": [
+   {
+    "field": "J1.category",
+    "A": "BUSINESS_FUNDING",
+    "B": "ENROLLMENT"
+   },
+   {
+    "field": "J1.subtype",
+    "A": "EXPLICIT_BUSINESS",
+    "B": null
+   },
+   {
+    "field": "J2@1",
+    "A": [
+     "OG001",
+     [
+      "OG000"
+     ],
+     []
+    ],
+    "B": "<missing>"
+   },
+   {
+    "field": "J3@1",
+    "A": "SUPERIORITY",
+    "B": "<missing>"
+   },
+   {
+    "field": "J4@0",
+    "A": [
+     "LOWER",
+     null
+    ],
+    "B": [
+     "HIGHER",
+     null
+    ]
+   },
+   {
+    "field": "J4@1",
+    "A": [
+     "LOWER",
+     null
+    ],
+    "B": "<missing>"
+   },
+   {
+    "field": "J5@0",
+    "A": null,
+    "B": 4
+   },
+   {
+    "field": "J5@1",
+    "A": null,
+    "B": "<missing>"
+   },
+   {
+    "field": "J6@0",
+    "A": [
+     [
+      0,
+      false
+     ]
+    ],
+    "B": [
+     [
+      0,
+      false
+     ],
+     [
+      1,
+      false
+     ],
+     [
+      2,
+      false
+     ]
+    ]
+   },
+   {
+    "field": "J6@1",
+    "A": [
+     [
+      0,
+      false
+     ],
+     [
+      1,
+      false
+     ]
+    ],
+    "B": "<missing>"
+   },
+   {
+    "field": "J7@1",
+    "A": "SAFETY",
+    "B": "<missing>"
+   }
+  ],
+  "NCT01678820": [
+   {
+    "field": "J1.category",
+    "A": "ENROLLMENT",
+    "B": "BUSINESS_FUNDING"
+   },
+   {
+    "field": "J1.subtype",
+    "A": null,
+    "B": "EXPLICIT_BUSINESS"
+   },
+   {
+    "field": "J2@1",
+    "A": "<missing>",
+    "B": [
+     "OG001",
+     [
+      "OG000"
+     ],
+     []
+    ]
+   },
+   {
+    "field": "J3@1",
+    "A": "<missing>",
+    "B": "SUPERIORITY"
+   },
+   {
+    "field": "J4@0",
+    "A": [
+     "HIGHER",
+     null
+    ],
+    "B": [
+     "LOWER",
+     null
+    ]
+   },
+   {
+    "field": "J4@1",
+    "A": "<missing>",
+    "B": [
+     "LOWER",
+     null
+    ]
+   },
+   {
+    "field": "J5@0",
+    "A": 14,
+    "B": null
+   },
+   {
+    "field": "J5@1",
+    "A": "<missing>",
+    "B": null
+   },
+   {
+    "field": "J6@0",
+    "A": [
+     [
+      0,
+      false
+     ],
+     [
+      1,
+      false
+     ],
+     [
+      2,
+      false
+     ]
+    ],
+    "B": [
+     [
+      0,
+      false
+     ]
+    ]
+   },
+   {
+    "field": "J6@1",
+    "A": "<missing>",
+    "B": [
+     [
+      0,
+      false
+     ],
+     [
+      1,
+      false
+     ]
+    ]
+   },
+   {
+    "field": "J7@1",
+    "A": "<missing>",
+    "B": "SAFETY"
+   }
+  ],
+  "NCT01703208": [
+   {
+    "field": "J7@2",
+    "A": "EFFICACY",
+    "B": "SAFETY"
+   }
+  ],
+  "NCT01751802": [
+   {
+    "field": "J2@0",
+    "A": [
+     "OG002",
+     [
+      "OG000",
+      "OG001"
+     ],
+     [
+      "OG003"
+     ]
+    ],
+    "B": [
+     null,
+     [
+      "OG000",
+      "OG001",
+      "OG002",
+      "OG003"
+     ],
+     []
+    ]
+   },
+   {
+    "field": "J3@0",
+    "A": "SUPERIORITY",
+    "B": "NO_CONTROL"
+   }
+  ],
+  "NCT01755702": [
+   {
+    "field": "J2@0",
+    "A": [
+     "OG003",
+     [
+      "OG000",
+      "OG001",
+      "OG002"
+     ],
+     []
+    ],
+    "B": [
+     "OG003",
+     [
+      "OG000"
+     ],
+     []
+    ]
+   }
+  ],
+  "NCT01833455": [
+   {
+    "field": "J2@0",
+    "A": [
+     "OG002",
+     [
+      "OG000",
+      "OG003"
+     ],
+     [
+      "OG001"
+     ]
+    ],
+    "B": [
+     "OG001",
+     [
+      "OG000",
+      "OG003"
+     ],
+     [
+      "OG002"
+     ]
+    ]
+   }
+  ],
+  "NCT01891890": [
+   {
+    "field": "J2@0",
+    "A": [
+     "OG000",
+     [
+      "OG001",
+      "OG002"
+     ],
+     []
+    ],
+    "B": [
+     null,
+     [
+      "OG000",
+      "OG001",
+      "OG002"
+     ],
+     []
+    ]
+   },
+   {
+    "field": "J3@0",
+    "A": "SUPERIORITY",
+    "B": "NO_CONTROL"
+   }
+  ],
+  "NCT01917006": [
+   {
+    "field": "J5@0",
+    "A": null,
+    "B": 1
+   }
+  ],
+  "NCT01928485": [
+   {
+    "field": "J4@2",
+    "A": [
+     "LOWER",
+     null
+    ],
+    "B": [
+     null,
+     null
+    ]
+   },
+   {
+    "field": "J7@2",
+    "A": "EFFICACY",
+    "B": "PHARMACOKINETIC"
+   }
+  ],
+  "NCT01987960": [
+   {
+    "field": "J1.category",
+    "A": "OTHER",
+    "B": "ENROLLMENT"
+   }
+  ],
+  "NCT02168816": [
+   {
+    "field": "J4@0",
+    "A": [
+     "HIGHER",
+     0
+    ],
+    "B": [
+     "LOWER",
+     0
+    ]
+   }
+  ],
+  "NCT02316548": [
+   {
+    "field": "J4@0",
+    "A": [
+     "HIGHER",
+     null
+    ],
+    "B": [
+     "LOWER",
+     null
+    ]
+   }
+  ],
+  "NCT02401542": [
+   {
+    "field": "J1.subtype",
+    "A": "EXPLICIT_BUSINESS",
+    "B": "UNSPECIFIED_SPONSOR_DECISION"
+   }
+  ],
+  "NCT02519738": [
+   {
+    "field": "J2@0",
+    "A": [
+     "OG002",
+     [
+      "OG000",
+      "OG001"
+     ],
+     []
+    ],
+    "B": [
+     "OG000",
+     [
+      "OG001",
+      "OG002"
+     ],
+     []
+    ]
+   }
+  ],
+  "NCT02620384": [
+   {
+    "field": "J1.category",
+    "A": "ENROLLMENT",
+    "B": "MIXED"
+   }
+  ],
+  "NCT02736890": [
+   {
+    "field": "J2@0",
+    "A": [
+     "OG001",
+     [
+      "OG000"
+     ],
+     []
+    ],
+    "B": [
+     null,
+     [
+      "OG000",
+      "OG001"
+     ],
+     []
+    ]
+   },
+   {
+    "field": "J3@0",
+    "A": "SUPERIORITY",
+    "B": "NO_CONTROL"
+   }
+  ],
+  "NCT02750514": [
+   {
+    "field": "J1.category",
+    "A": "OTHER",
+    "B": "ENROLLMENT"
+   }
+  ],
+  "NCT02931565": [
+   {
+    "field": "J5@1",
+    "A": null,
+    "B": 1
+   },
+   {
+    "field": "J5@2",
+    "A": null,
+    "B": 1
+   }
+  ],
+  "NCT03110107": [
+   {
+    "field": "J2@0",
+    "A": [
+     null,
+     [
+      "OG000",
+      "OG001",
+      "OG002",
+      "OG003",
+      "OG004",
+      "OG005",
+      "OG006",
+      "OG007",
+      "OG008",
+      "OG009",
+      "OG010",
+      "OG011",
+      "OG012",
+      "OG013",
+      "OG014",
+      "OG015",
+      "OG016",
+      "OG017",
+      "OG018",
+      "OG019",
+      "OG020",
+      "OG021",
+      "OG022",
+      "OG023",
+      "OG024",
+      "OG025"
+     ],
+     []
+    ],
+    "B": [
+     "OG017",
+     [
+      "OG000",
+      "OG001",
+      "OG002",
+      "OG003",
+      "OG004",
+      "OG005",
+      "OG006",
+      "OG007",
+      "OG008",
+      "OG009",
+      "OG010",
+      "OG011",
+      "OG012",
+      "OG013",
+      "OG014",
+      "OG015",
+      "OG016",
+      "OG018",
+      "OG019",
+      "OG020",
+      "OG021",
+      "OG022",
+      "OG023",
+      "OG024",
+      "OG025"
+     ],
+     []
+    ]
+   },
+   {
+    "field": "J2@1",
+    "A": [
+     null,
+     [
+      "OG000",
+      "OG001",
+      "OG002",
+      "OG003",
+      "OG004",
+      "OG005",
+      "OG006",
+      "OG007",
+      "OG008",
+      "OG009",
+      "OG010",
+      "OG011",
+      "OG012",
+      "OG013",
+      "OG014",
+      "OG015",
+      "OG016",
+      "OG017",
+      "OG018",
+      "OG019",
+      "OG020",
+      "OG021",
+      "OG022",
+      "OG023",
+      "OG024",
+      "OG025"
+     ],
+     []
+    ],
+    "B": [
+     "OG017",
+     [
+      "OG000",
+      "OG001",
+      "OG002",
+      "OG003",
+      "OG004",
+      "OG005",
+      "OG006",
+      "OG007",
+      "OG008",
+      "OG009",
+      "OG010",
+      "OG011",
+      "OG012",
+      "OG013",
+      "OG014",
+      "OG015",
+      "OG016",
+      "OG018",
+      "OG019",
+      "OG020",
+      "OG021",
+      "OG022",
+      "OG023",
+      "OG024",
+      "OG025"
+     ],
+     []
+    ]
+   },
+   {
+    "field": "J2@2",
+    "A": [
+     null,
+     [
+      "OG000",
+      "OG001",
+      "OG002",
+      "OG003",
+      "OG004",
+      "OG005",
+      "OG006",
+      "OG007",
+      "OG008",
+      "OG009",
+      "OG010",
+      "OG011",
+      "OG012",
+      "OG013",
+      "OG014",
+      "OG015",
+      "OG016",
+      "OG017",
+      "OG018",
+      "OG019",
+      "OG020",
+      "OG021",
+      "OG022",
+      "OG023",
+      "OG024",
+      "OG025"
+     ],
+     []
+    ],
+    "B": [
+     "OG017",
+     [
+      "OG000",
+      "OG001",
+      "OG002",
+      "OG003",
+      "OG004",
+      "OG005",
+      "OG006",
+      "OG007",
+      "OG008",
+      "OG009",
+      "OG010",
+      "OG011",
+      "OG012",
+      "OG013",
+      "OG014",
+      "OG015",
+      "OG016",
+      "OG018",
+      "OG019",
+      "OG020",
+      "OG021",
+      "OG022",
+      "OG023",
+      "OG024",
+      "OG025"
+     ],
+     []
+    ]
+   },
+   {
+    "field": "J3@0",
+    "A": "NO_CONTROL",
+    "B": "SUPERIORITY"
+   },
+   {
+    "field": "J3@1",
+    "A": "NO_CONTROL",
+    "B": "SUPERIORITY"
+   },
+   {
+    "field": "J3@2",
+    "A": "NO_CONTROL",
+    "B": "SUPERIORITY"
+   }
+  ],
+  "NCT03206788": [
+   {
+    "field": "J4@0",
+    "A": [
+     "HIGHER",
+     null
+    ],
+    "B": [
+     "LOWER",
+     null
+    ]
+   }
+  ],
+  "NCT03281369": [
+   {
+    "field": "J2@0",
+    "A": [
+     "OG001",
+     [
+      "OG002",
+      "OG003",
+      "OG004"
+     ],
+     []
+    ],
+    "B": [
+     "OG001",
+     [
+      "OG000",
+      "OG002",
+      "OG003",
+      "OG004",
+      "OG006",
+      "OG007"
+     ],
+     [
+      "OG005"
+     ]
+    ]
+   }
+  ],
+  "NCT03292731": [
+   {
+    "field": "J7@0",
+    "A": "EFFICACY",
+    "B": "PHARMACOKINETIC"
+   }
+  ],
+  "NCT03361189": [
+   {
+    "field": "J4@0",
+    "A": [
+     "LOWER",
+     null
+    ],
+    "B": [
+     "LOWER",
+     0
+    ]
+   }
+  ],
+  "NCT03420781": [
+   {
+    "field": "J5@0",
+    "A": null,
+    "B": 1
+   }
+  ],
+  "NCT03426345": [
+   {
+    "field": "J5@0",
+    "A": null,
+    "B": 1
+   }
+  ],
+  "NCT03430063": [
+   {
+    "field": "J2@0",
+    "A": [
+     "OG000",
+     [
+      "OG001",
+      "OG002"
+     ],
+     []
+    ],
+    "B": [
+     null,
+     [
+      "OG000",
+      "OG001",
+      "OG002"
+     ],
+     []
+    ]
+   },
+   {
+    "field": "J3@0",
+    "A": "SUPERIORITY",
+    "B": "NO_CONTROL"
+   }
+  ],
+  "NCT03555149": [
+   {
+    "field": "J4@0",
+    "A": [
+     "HIGHER",
+     0
+    ],
+    "B": [
+     "HIGHER",
+     null
+    ]
+   }
+  ],
+  "NCT03600805": [
+   {
+    "field": "J2@0",
+    "A": [
+     "OG001",
+     [
+      "OG002",
+      "OG003"
+     ],
+     [
+      "OG000"
+     ]
+    ],
+    "B": [
+     "OG001",
+     [
+      "OG002",
+      "OG003"
+     ],
+     []
+    ]
+   },
+   {
+    "field": "J2@1",
+    "A": [
+     "OG001",
+     [
+      "OG002",
+      "OG003"
+     ],
+     [
+      "OG000"
+     ]
+    ],
+    "B": [
+     "OG001",
+     [
+      "OG002",
+      "OG003"
+     ],
+     []
+    ]
+   }
+  ],
+  "NCT03696342": [
+   {
+    "field": "J4@0",
+    "A": [
+     "HIGHER",
+     0
+    ],
+    "B": [
+     "LOWER",
+     0
+    ]
+   },
+   {
+    "field": "J4@1",
+    "A": [
+     "HIGHER",
+     0
+    ],
+    "B": [
+     "LOWER",
+     0
+    ]
+   }
+  ],
+  "NCT03712618": [
+   {
+    "field": "J2@0",
+    "A": [
+     "OG000",
+     [
+      "OG001"
+     ],
+     []
+    ],
+    "B": [
+     "OG001",
+     [
+      "OG000"
+     ],
+     []
+    ]
+   }
+  ],
+  "NCT04035668": [
+   {
+    "field": "J2@0",
+    "A": [
+     "OG003",
+     [
+      "OG002"
+     ],
+     []
+    ],
+    "B": [
+     "OG003",
+     [
+      "OG000",
+      "OG001"
+     ],
+     []
+    ]
+   }
+  ],
+  "NCT04055012": [
+   {
+    "field": "J5@0",
+    "A": null,
+    "B": 0
+   },
+   {
+    "field": "J5@1",
+    "A": null,
+    "B": 0
+   }
+  ],
+  "NCT04187404": [
+   {
+    "field": "J2@0",
+    "A": [
+     "OG003",
+     [
+      "OG001",
+      "OG002"
+     ],
+     []
+    ],
+    "B": [
+     "OG003",
+     [
+      "OG000",
+      "OG001",
+      "OG002"
+     ],
+     []
+    ]
+   },
+   {
+    "field": "J2@1",
+    "A": [
+     "OG003",
+     [
+      "OG001",
+      "OG002"
+     ],
+     []
+    ],
+    "B": [
+     "OG003",
+     [
+      "OG000",
+      "OG001",
+      "OG002"
+     ],
+     []
+    ]
+   },
+   {
+    "field": "J2@2",
+    "A": [
+     "OG003",
+     [
+      "OG001",
+      "OG002"
+     ],
+     []
+    ],
+    "B": [
+     "OG003",
+     [
+      "OG000",
+      "OG001",
+      "OG002"
+     ],
+     []
+    ]
+   },
+   {
+    "field": "J7@2",
+    "A": "EFFICACY",
+    "B": "SAFETY"
+   }
+  ],
+  "NCT04203160": [
+   {
+    "field": "J2@0",
+    "A": [
+     "OG001",
+     [
+      "OG000",
+      "OG002",
+      "OG003",
+      "OG004",
+      "OG005"
+     ],
+     []
+    ],
+    "B": [
+     null,
+     [
+      "OG002",
+      "OG003",
+      "OG004",
+      "OG005"
+     ],
+     []
+    ]
+   },
+   {
+    "field": "J2@1",
+    "A": [
+     "OG001",
+     [
+      "OG000",
+      "OG002",
+      "OG003",
+      "OG004",
+      "OG005"
+     ],
+     []
+    ],
+    "B": [
+     "OG001",
+     [
+      "OG000"
+     ],
+     []
+    ]
+   },
+   {
+    "field": "J3@0",
+    "A": "SUPERIORITY",
+    "B": "NO_CONTROL"
+   }
+  ],
+  "NCT04388683": [
+   {
+    "field": "J6@0",
+    "A": [
+     [
+      0,
+      false
+     ]
+    ],
+    "B": []
+   }
+  ],
+  "NCT04410042": [
+   {
+    "field": "J5@0",
+    "A": null,
+    "B": 1
+   }
+  ],
+  "NCT04520607": [
+   {
+    "field": "J1.category",
+    "A": "OTHER",
+    "B": "BUSINESS_FUNDING"
+   },
+   {
+    "field": "J1.subtype",
+    "A": null,
+    "B": "UNSPECIFIED_SPONSOR_DECISION"
+   }
+  ],
+  "NCT04586244": [
+   {
+    "field": "J2@0",
+    "A": [
+     "OG001",
+     [
+      "OG000",
+      "OG002",
+      "OG003",
+      "OG004"
+     ],
+     []
+    ],
+    "B": [
+     null,
+     [
+      "OG000",
+      "OG001",
+      "OG002",
+      "OG003",
+      "OG004"
+     ],
+     []
+    ]
+   },
+   {
+    "field": "J3@0",
+    "A": "SUPERIORITY",
+    "B": "NO_CONTROL"
+   },
+   {
+    "field": "J4@0",
+    "A": [
+     "HIGHER",
+     null
+    ],
+    "B": [
+     null,
+     null
+    ]
+   }
+  ],
+  "NCT04614974": [
+   {
+    "field": "J4@2",
+    "A": [
+     "HIGHER",
+     1
+    ],
+    "B": [
+     "LOWER",
+     1
+    ]
+   }
+  ],
+  "NCT04623216": [
+   {
+    "field": "J2@1",
+    "A": [
+     null,
+     [
+      "OG000",
+      "OG001",
+      "OG002",
+      "OG003"
+     ],
+     []
+    ],
+    "B": [
+     null,
+     [
+      "OG000",
+      "OG001",
+      "OG002"
+     ],
+     []
+    ]
+   }
+  ],
+  "NCT04668209": [
+   {
+    "field": "J4@0",
+    "A": [
+     "HIGHER",
+     1
+    ],
+    "B": [
+     "LOWER",
+     1
+    ]
+   }
+  ],
+  "NCT04764448": [
+   {
+    "field": "J7@2",
+    "A": "EFFICACY",
+    "B": "SAFETY"
+   },
+   {
+    "field": "J7@3",
+    "A": "EFFICACY",
+    "B": "SAFETY"
+   }
+  ],
+  "NCT04781647": [
+   {
+    "field": "J2@0",
+    "A": [
+     "OG000",
+     [
+      "OG001"
+     ],
+     []
+    ],
+    "B": [
+     "OG002",
+     [
+      "OG000",
+      "OG001"
+     ],
+     []
+    ]
+   },
+   {
+    "field": "J2@1",
+    "A": [
+     "OG000",
+     [
+      "OG001"
+     ],
+     []
+    ],
+    "B": [
+     "OG002",
+     [
+      "OG000",
+      "OG001"
+     ],
+     []
+    ]
+   },
+   {
+    "field": "J2@2",
+    "A": [
+     "OG000",
+     [
+      "OG001"
+     ],
+     []
+    ],
+    "B": [
+     "OG002",
+     [
+      "OG000",
+      "OG001"
+     ],
+     []
+    ]
+   },
+   {
+    "field": "J7@1",
+    "A": "FEASIBILITY",
+    "B": "SAFETY"
+   }
+  ],
+  "NCT05065567": [
+   {
+    "field": "J2@0",
+    "A": [
+     "OG000",
+     [
+      "OG001",
+      "OG002"
+     ],
+     []
+    ],
+    "B": [
+     null,
+     [
+      "OG000",
+      "OG001",
+      "OG002"
+     ],
+     []
+    ]
+   },
+   {
+    "field": "J2@1",
+    "A": [
+     "OG000",
+     [
+      "OG001",
+      "OG002"
+     ],
+     []
+    ],
+    "B": [
+     null,
+     [
+      "OG000",
+      "OG001",
+      "OG002"
+     ],
+     []
+    ]
+   },
+   {
+    "field": "J2@3",
+    "A": [
+     "OG000",
+     [
+      "OG001",
+      "OG002"
+     ],
+     []
+    ],
+    "B": [
+     null,
+     [
+      "OG000",
+      "OG001",
+      "OG002"
+     ],
+     []
+    ]
+   },
+   {
+    "field": "J3@0",
+    "A": "SUPERIORITY",
+    "B": "NO_CONTROL"
+   },
+   {
+    "field": "J3@1",
+    "A": "SUPERIORITY",
+    "B": "NO_CONTROL"
+   },
+   {
+    "field": "J3@3",
+    "A": "SUPERIORITY",
+    "B": "NO_CONTROL"
+   }
+  ],
+  "NCT05178862": [
+   {
+    "field": "J4@0",
+    "A": [
+     "HIGHER",
+     0
+    ],
+    "B": [
+     "LOWER",
+     0
+    ]
+   }
+  ],
+  "NCT05327556": [
+   {
+    "field": "J2@0",
+    "A": [
+     "OG001",
+     [
+      "OG000"
+     ],
+     []
+    ],
+    "B": [
+     null,
+     [
+      "OG000",
+      "OG001"
+     ],
+     []
+    ]
+   },
+   {
+    "field": "J3@0",
+    "A": "SUPERIORITY",
+    "B": "NO_CONTROL"
+   }
+  ],
+  "NCT05366855": [
+   {
+    "field": "J1.category",
+    "A": "OTHER",
+    "B": "BUSINESS_FUNDING"
+   },
+   {
+    "field": "J1.subtype",
+    "A": null,
+    "B": "UNSPECIFIED_SPONSOR_DECISION"
+   }
+  ]
+ },
+ "tasks": {
+  "NCT00187135": {
+   "extract": "main/extracts/NCT00187135.txt",
+   "A": "/tmp/claude-0/-home-user-ai-med-research/528889b9-2b96-5cf9-a263-ad27c06ef43b/scratchpad/w1/A/NCT00187135.json",
+   "B": "/tmp/claude-0/-home-user-ai-med-research/528889b9-2b96-5cf9-a263-ad27c06ef43b/scratchpad/w1/B/NCT00187135.json",
+   "disagree": [],
+   "verification_errors_A": [
+    "outcome[0].j4: favorable_category_index out of range"
+   ],
+   "verification_errors_B": [
+    "outcome[0].j4: favorable_category_index out of range"
+   ]
+  },
+  "NCT00382863": {
+   "extract": "main/extracts/NCT00382863.txt",
+   "A": "/tmp/claude-0/-home-user-ai-med-research/528889b9-2b96-5cf9-a263-ad27c06ef43b/scratchpad/w1/A/NCT00382863.json",
+   "B": "/tmp/claude-0/-home-user-ai-med-research/528889b9-2b96-5cf9-a263-ad27c06ef43b/scratchpad/w1/B/NCT00382863.json",
+   "disagree": [
+    {
+     "field": "J1.category",
+     "A": "OTHER",
+     "B": "BUSINESS_FUNDING"
+    },
+    {
+     "field": "J1.subtype",
+     "A": null,
+     "B": "FUNDING"
+    }
+   ],
+   "verification_errors_A": [],
+   "verification_errors_B": []
+  },
+  "NCT00415857": {
+   "extract": "main/extracts/NCT00415857.txt",
+   "A": "/tmp/claude-0/-home-user-ai-med-research/528889b9-2b96-5cf9-a263-ad27c06ef43b/scratchpad/w1/A/NCT00415857.json",
+   "B": "/tmp/claude-0/-home-user-ai-med-research/528889b9-2b96-5cf9-a263-ad27c06ef43b/scratchpad/w1/B/NCT00415857.json",
+   "disagree": [
+    {
+     "field": "J2@0",
+     "A": [
+      "OG000",
+      [
+       "OG001"
+      ],
+      []
+     ],
+     "B": [
+      null,
+      [
+       "OG000",
+       "OG001"
+      ],
+      []
+     ]
+    },
+    {
+     "field": "J3@0",
+     "A": "SUPERIORITY",
+     "B": "NO_CONTROL"
+    }
+   ],
+   "verification_errors_A": [],
+   "verification_errors_B": []
+  },
+  "NCT00423683": {
+   "extract": "main/extracts/NCT00423683.txt",
+   "A": "/tmp/claude-0/-home-user-ai-med-research/528889b9-2b96-5cf9-a263-ad27c06ef43b/scratchpad/w1/A/NCT00423683.json",
+   "B": "/tmp/claude-0/-home-user-ai-med-research/528889b9-2b96-5cf9-a263-ad27c06ef43b/scratchpad/w1/B/NCT00423683.json",
+   "disagree": [
+    {
+     "field": "J2@0",
+     "A": [
+      "OG001",
+      [
+       "OG000"
+      ],
+      []
+     ],
+     "B": [
+      "OG000",
+      [
+       "OG001"
+      ],
+      []
+     ]
+    }
+   ],
+   "verification_errors_A": [],
+   "verification_errors_B": []
+  },
+  "NCT00454246": {
+   "extract": "main/extracts/NCT00454246.txt",
+   "A": "/tmp/claude-0/-home-user-ai-med-research/528889b9-2b96-5cf9-a263-ad27c06ef43b/scratchpad/w1/A/NCT00454246.json",
+   "B": "/tmp/claude-0/-home-user-ai-med-research/528889b9-2b96-5cf9-a263-ad27c06ef43b/scratchpad/w1/B/NCT00454246.json",
+   "disagree": [
+    {
+     "field": "J2@0",
+     "A": [
+      "OG001",
+      [
+       "OG000"
+      ],
+      []
+     ],
+     "B": [
+      "OG001",
+      [
+       "OG000"
+      ],
+      [
+       "OG002"
+      ]
+     ]
+    }
+   ],
+   "verification_errors_A": [],
+   "verification_errors_B": []
+  },
+  "NCT00642694": {
+   "extract": "main/extracts/NCT00642694.txt",
+   "A": "/tmp/claude-0/-home-user-ai-med-research/528889b9-2b96-5cf9-a263-ad27c06ef43b/scratchpad/w1/A/NCT00642694.json",
+   "B": "/tmp/claude-0/-home-user-ai-med-research/528889b9-2b96-5cf9-a263-ad27c06ef43b/scratchpad/w1/B/NCT00642694.json",
+   "disagree": [
+    {
+     "field": "J1.category",
+     "A": "UNCLEAR",
+     "B": "BUSINESS_FUNDING"
+    },
+    {
+     "field": "J1.subtype",
+     "A": null,
+     "B": "UNSPECIFIED_SPONSOR_DECISION"
+    }
+   ],
+   "verification_errors_A": [],
+   "verification_errors_B": []
+  },
+  "NCT00682929": {
+   "extract": "main/extracts/NCT00682929.txt",
+   "A": "/tmp/claude-0/-home-user-ai-med-research/528889b9-2b96-5cf9-a263-ad27c06ef43b/scratchpad/w1/A/NCT00682929.json",
+   "B": "/tmp/claude-0/-home-user-ai-med-research/528889b9-2b96-5cf9-a263-ad27c06ef43b/scratchpad/w1/B/NCT00682929.json",
+   "disagree": [
+    {
+     "field": "J2@0",
+     "A": [
+      "OG002",
+      [
+       "OG000",
+       "OG001"
+      ],
+      []
+     ],
+     "B": [
+      "OG002",
+      [
+       "OG000"
+      ],
+      []
+     ]
+    },
+    {
+     "field": "J2@7",
+     "A": [
+      "OG002",
+      [
+       "OG000",
+       "OG001"
+      ],
+      []
+     ],
+     "B": [
+      "OG002",
+      [
+       "OG000"
+      ],
+      []
+     ]
+    },
+    {
+     "field": "J2@8",
+     "A": [
+      "OG002",
+      [
+       "OG000",
+       "OG001"
+      ],
+      []
+     ],
+     "B": [
+      "OG002",
+      [
+       "OG000"
+      ],
+      []
+     ]
+    }
+   ],
+   "verification_errors_A": [],
+   "verification_errors_B": []
+  },
+  "NCT00726232": {
+   "extract": "main/extracts/NCT00726232.txt",
+   "A": "/tmp/claude-0/-home-user-ai-med-research/528889b9-2b96-5cf9-a263-ad27c06ef43b/scratchpad/w1/A/NCT00726232.json",
+   "B": "/tmp/claude-0/-home-user-ai-med-research/528889b9-2b96-5cf9-a263-ad27c06ef43b/scratchpad/w1/B/NCT00726232.json",
+   "disagree": [],
+   "verification_errors_A": [
+    "outcome[0].j3: evidence missing",
+    "outcome[2].j3: evidence missing"
+   ],
+   "verification_errors_B": []
+  },
+  "NCT00732940": {
+   "extract": "main/extracts/NCT00732940.txt",
+   "A": "/tmp/claude-0/-home-user-ai-med-research/528889b9-2b96-5cf9-a263-ad27c06ef43b/scratchpad/w1/A/NCT00732940.json",
+   "B": "/tmp/claude-0/-home-user-ai-med-research/528889b9-2b96-5cf9-a263-ad27c06ef43b/scratchpad/w1/B/NCT00732940.json",
+   "disagree": [],
+   "verification_errors_A": [
+    "outcome[0].j3: evidence missing",
+    "outcome[8].j3: evidence missing",
+    "outcome[10].j3: evidence missing"
+   ],
+   "verification_errors_B": []
+  },
+  "NCT00751101": {
+   "extract": "main/extracts/NCT00751101.txt",
+   "A": "/tmp/claude-0/-home-user-ai-med-research/528889b9-2b96-5cf9-a263-ad27c06ef43b/scratchpad/w1/A/NCT00751101.json",
+   "B": "/tmp/claude-0/-home-user-ai-med-research/528889b9-2b96-5cf9-a263-ad27c06ef43b/scratchpad/w1/B/NCT00751101.json",
+   "disagree": [],
+   "verification_errors_A": [
+    "outcome[0].j3: evidence missing"
+   ],
+   "verification_errors_B": []
+  },
+  "NCT00760929": {
+   "extract": "main/extracts/NCT00760929.txt",
+   "A": "/tmp/claude-0/-home-user-ai-med-research/528889b9-2b96-5cf9-a263-ad27c06ef43b/scratchpad/w1/A/NCT00760929.json",
+   "B": "/tmp/claude-0/-home-user-ai-med-research/528889b9-2b96-5cf9-a263-ad27c06ef43b/scratchpad/w1/B/NCT00760929.json",
+   "disagree": [
+    {
+     "field": "J4@0",
+     "A": [
+      "HIGHER",
+      0
+     ],
+     "B": [
+      "HIGHER",
+      null
+     ]
+    }
+   ],
+   "verification_errors_A": [],
+   "verification_errors_B": []
+  },
+  "NCT00806351": {
+   "extract": "main/extracts/NCT00806351.txt",
+   "A": "/tmp/claude-0/-home-user-ai-med-research/528889b9-2b96-5cf9-a263-ad27c06ef43b/scratchpad/w1/A/NCT00806351.json",
+   "B": "/tmp/claude-0/-home-user-ai-med-research/528889b9-2b96-5cf9-a263-ad27c06ef43b/scratchpad/w1/B/NCT00806351.json",
+   "disagree": [
+    {
+     "field": "J4@0",
+     "A": [
+      "HIGHER",
+      0
+     ],
+     "B": [
+      "HIGHER",
+      null
+     ]
+    }
+   ],
+   "verification_errors_A": [
+    "outcome[0].j2.evidence[0]: quote not found at protocolSection.identificationModule.briefTitle: 'Compared to [INTERVENTION_2]'"
+   ],
+   "verification_errors_B": []
+  },
+  "NCT01111539": {
+   "extract": "main/extracts/NCT01111539.txt",
+   "A": "/tmp/claude-0/-home-user-ai-med-research/528889b9-2b96-5cf9-a263-ad27c06ef43b/scratchpad/w1/A/NCT01111539.json",
+   "B": "/tmp/claude-0/-home-user-ai-med-research/528889b9-2b96-5cf9-a263-ad27c06ef43b/scratchpad/w1/B/NCT01111539.json",
+   "disagree": [
+    {
+     "field": "J2@0",
+     "A": [
+      "OG001",
+      [
+       "OG000",
+       "OG002"
+      ],
+      []
+     ],
+     "B": [
+      "OG001",
+      [
+       "OG000"
+      ],
+      []
+     ]
+    }
+   ],
+   "verification_errors_A": [],
+   "verification_errors_B": []
+  },
+  "NCT01111552": {
+   "extract": "main/extracts/NCT01111552.txt",
+   "A": "/tmp/claude-0/-home-user-ai-med-research/528889b9-2b96-5cf9-a263-ad27c06ef43b/scratchpad/w1/A/NCT01111552.json",
+   "B": "/tmp/claude-0/-home-user-ai-med-research/528889b9-2b96-5cf9-a263-ad27c06ef43b/scratchpad/w1/B/NCT01111552.json",
+   "disagree": [
+    {
+     "field": "J2@0",
+     "A": [
+      "OG000",
+      [
+       "OG001",
+       "OG002"
+      ],
+      []
+     ],
+     "B": [
+      "OG000",
+      [
+       "OG002"
+      ],
+      []
+     ]
+    }
+   ],
+   "verification_errors_A": [],
+   "verification_errors_B": []
+  },
+  "NCT01206166": {
+   "extract": "main/extracts/NCT01206166.txt",
+   "A": "/tmp/claude-0/-home-user-ai-med-research/528889b9-2b96-5cf9-a263-ad27c06ef43b/scratchpad/w1/A/NCT01206166.json",
+   "B": "/tmp/claude-0/-home-user-ai-med-research/528889b9-2b96-5cf9-a263-ad27c06ef43b/scratchpad/w1/B/NCT01206166.json",
+   "disagree": [
+    {
+     "field": "J7@0",
+     "A": "EFFICACY",
+     "B": "FEASIBILITY"
+    },
+    {
+     "field": "J7@11",
+     "A": "EFFICACY",
+     "B": "FEASIBILITY"
+    }
+   ],
+   "verification_errors_A": [],
+   "verification_errors_B": []
+  },
+  "NCT01255163": {
+   "extract": "main/extracts/NCT01255163.txt",
+   "A": "/tmp/claude-0/-home-user-ai-med-research/528889b9-2b96-5cf9-a263-ad27c06ef43b/scratchpad/w1/A/NCT01255163.json",
+   "B": "/tmp/claude-0/-home-user-ai-med-research/528889b9-2b96-5cf9-a263-ad27c06ef43b/scratchpad/w1/B/NCT01255163.json",
+   "disagree": [
+    {
+     "field": "J1.subtype",
+     "A": "UNSPECIFIED_SPONSOR_DECISION",
+     "B": "FUNDING"
+    }
+   ],
+   "verification_errors_A": [],
+   "verification_errors_B": []
+  },
+  "NCT01497197": {
+   "extract": "main/extracts/NCT01497197.txt",
+   "A": "/tmp/claude-0/-home-user-ai-med-research/528889b9-2b96-5cf9-a263-ad27c06ef43b/scratchpad/w1/A/NCT01497197.json",
+   "B": "/tmp/claude-0/-home-user-ai-med-research/528889b9-2b96-5cf9-a263-ad27c06ef43b/scratchpad/w1/B/NCT01497197.json",
+   "disagree": [
+    {
+     "field": "J2@0",
+     "A": [
+      "OG001",
+      [
+       "OG000"
+      ],
+      []
+     ],
+     "B": [
+      null,
+      [
+       "OG000",
+       "OG001"
+      ],
+      []
+     ]
+    },
+    {
+     "field": "J3@0",
+     "A": "SUPERIORITY",
+     "B": "NO_CONTROL"
+    }
+   ],
+   "verification_errors_A": [],
+   "verification_errors_B": []
+  },
+  "NCT01505933": {
+   "extract": "main/extracts/NCT01505933.txt",
+   "A": "/tmp/claude-0/-home-user-ai-med-research/528889b9-2b96-5cf9-a263-ad27c06ef43b/scratchpad/w1/A/NCT01505933.json",
+   "B": "/tmp/claude-0/-home-user-ai-med-research/528889b9-2b96-5cf9-a263-ad27c06ef43b/scratchpad/w1/B/NCT01505933.json",
+   "disagree": [
+    {
+     "field": "J7@0",
+     "A": "EFFICACY",
+     "B": "SAFETY"
+    }
+   ],
+   "verification_errors_A": [],
+   "verification_errors_B": []
+  },
+  "NCT01676311": {
+   "extract": "main/extracts/NCT01676311.txt",
+   "A": "/tmp/claude-0/-home-user-ai-med-research/528889b9-2b96-5cf9-a263-ad27c06ef43b/scratchpad/w1/A/NCT01676311.json",
+   "B": "/tmp/claude-0/-home-user-ai-med-research/528889b9-2b96-5cf9-a263-ad27c06ef43b/scratchpad/w1/B/NCT01676311.json",
+   "disagree": [
+    {
+     "field": "J1.category",
+     "A": "BUSINESS_FUNDING",
+     "B": "ENROLLMENT"
+    },
+    {
+     "field": "J1.subtype",
+     "A": "EXPLICIT_BUSINESS",
+     "B": null
+    },
+    {
+     "field": "J2@1",
+     "A": [
+      "OG001",
+      [
+       "OG000"
+      ],
+      []
+     ],
+     "B": "<missing>"
+    },
+    {
+     "field": "J3@1",
+     "A": "SUPERIORITY",
+     "B": "<missing>"
+    },
+    {
+     "field": "J4@0",
+     "A": [
+      "LOWER",
+      null
+     ],
+     "B": [
+      "HIGHER",
+      null
+     ]
+    },
+    {
+     "field": "J4@1",
+     "A": [
+      "LOWER",
+      null
+     ],
+     "B": "<missing>"
+    },
+    {
+     "field": "J5@0",
+     "A": null,
+     "B": 4
+    },
+    {
+     "field": "J5@1",
+     "A": null,
+     "B": "<missing>"
+    },
+    {
+     "field": "J6@0",
+     "A": [
+      [
+       0,
+       false
+      ]
+     ],
+     "B": [
+      [
+       0,
+       false
+      ],
+      [
+       1,
+       false
+      ],
+      [
+       2,
+       false
+      ]
+     ]
+    },
+    {
+     "field": "J6@1",
+     "A": [
+      [
+       0,
+       false
+      ],
+      [
+       1,
+       false
+      ]
+     ],
+     "B": "<missing>"
+    },
+    {
+     "field": "J7@1",
+     "A": "SAFETY",
+     "B": "<missing>"
+    }
+   ],
+   "verification_errors_A": [
+    "j1: quote not found at protocolSection.statusModule.whyStopped: 'Merck terminated the study for business reasons'",
+    "outcomes judged [0, 1] but the extract asks for [0]",
+    "outcome[0].j2.evidence[0]: quote not found at resultsSection.outcomeMeasuresModule.outcomeMeasures[0].groups[0].description: '100 mg/[INTERVENTION_1] 40 mg FDC plus placebo'",
+    "outcome[0].j2.evidence[1]: quote not found at resultsSection.outcomeMeasuresModule.outcomeMeasures[0].description: 'only includes results for [INTERVENTION_1] vs. [INTERVENTION'",
+    "outcome[0].j3: quote not found at resultsSection.outcomeMeasuresModule.outcomeMeasures[0].analyses[0].nonInferiorityType: 'SUPERIORITY_OR_OTHER'",
+    "outcome[0].j4: quote not found at resultsSection.outcomeMeasuresModule.outcomeMeasures[0].title: 'Change From Baseline in Hemoglobin A1C (A1C) at Week 16'",
+    "outcome[0].j7: quote not found at resultsSection.outcomeMeasuresModule.outcomeMeasures[0].title: 'Change From Baseline in Hemoglobin A1C (A1C) at Week 16'",
+    "outcome[1]: not a PRIMARY outcome index"
+   ],
+   "verification_errors_B": []
+  },
+  "NCT01678820": {
+   "extract": "main/extracts/NCT01678820.txt",
+   "A": "/tmp/claude-0/-home-user-ai-med-research/528889b9-2b96-5cf9-a263-ad27c06ef43b/scratchpad/w1/A/NCT01678820.json",
+   "B": "/tmp/claude-0/-home-user-ai-med-research/528889b9-2b96-5cf9-a263-ad27c06ef43b/scratchpad/w1/B/NCT01678820.json",
+   "disagree": [
+    {
+     "field": "J1.category",
+     "A": "ENROLLMENT",
+     "B": "BUSINESS_FUNDING"
+    },
+    {
+     "field": "J1.subtype",
+     "A": null,
+     "B": "EXPLICIT_BUSINESS"
+    },
+    {
+     "field": "J2@1",
+     "A": "<missing>",
+     "B": [
+      "OG001",
+      [
+       "OG000"
+      ],
+      []
+     ]
+    },
+    {
+     "field": "J3@1",
+     "A": "<missing>",
+     "B": "SUPERIORITY"
+    },
+    {
+     "field": "J4@0",
+     "A": [
+      "HIGHER",
+      null
+     ],
+     "B": [
+      "LOWER",
+      null
+     ]
+    },
+    {
+     "field": "J4@1",
+     "A": "<missing>",
+     "B": [
+      "LOWER",
+      null
+     ]
+    },
+    {
+     "field": "J5@0",
+     "A": 14,
+     "B": null
+    },
+    {
+     "field": "J5@1",
+     "A": "<missing>",
+     "B": null
+    },
+    {
+     "field": "J6@0",
+     "A": [
+      [
+       0,
+       false
+      ],
+      [
+       1,
+       false
+      ],
+      [
+       2,
+       false
+      ]
+     ],
+     "B": [
+      [
+       0,
+       false
+      ]
+     ]
+    },
+    {
+     "field": "J6@1",
+     "A": "<missing>",
+     "B": [
+      [
+       0,
+       false
+      ],
+      [
+       1,
+       false
+      ]
+     ]
+    },
+    {
+     "field": "J7@1",
+     "A": "<missing>",
+     "B": "SAFETY"
+    }
+   ],
+   "verification_errors_A": [
+    "j1: quote not found at protocolSection.statusModule.whyStopped: 'Insufficient accrual rate'",
+    "outcomes judged [0] but the extract asks for [0, 1]",
+    "outcome[0].j2.evidence[1]: quote not found at resultsSection.outcomeMeasuresModule.outcomeMeasures[0].groups[1].description: 'Placebo will be administered to patients at the same frequen'",
+    "outcome[0].j5: class_index out of range",
+    "outcome[0].j5: path not shown in the extract: resultsSection.outcomeMeasuresModule.outcomeMeasures[0].classes[14].title",
+    "outcome[0].j4: quote not found at resultsSection.outcomeMeasuresModule.outcomeMeasures[0].description: 'High scores are indicative of greater memory and learning'",
+    "outcome[0].j6[1]: analysis_index out of range",
+    "outcome[0].j6[2]: analysis_index out of range",
+    "outcome[0].j7: quote not found at resultsSection.outcomeMeasuresModule.outcomeMeasures[0].title: 'California Verbal Learning Test- 2nd Edition (CVLT-II): Lear'"
+   ],
+   "verification_errors_B": []
+  },
+  "NCT01703208": {
+   "extract": "main/extracts/NCT01703208.txt",
+   "A": "/tmp/claude-0/-home-user-ai-med-research/528889b9-2b96-5cf9-a263-ad27c06ef43b/scratchpad/w1/A/NCT01703208.json",
+   "B": "/tmp/claude-0/-home-user-ai-med-research/528889b9-2b96-5cf9-a263-ad27c06ef43b/scratchpad/w1/B/NCT01703208.json",
+   "disagree": [
+    {
+     "field": "J7@2",
+     "A": "EFFICACY",
+     "B": "SAFETY"
+    }
+   ],
+   "verification_errors_A": [],
+   "verification_errors_B": []
+  },
+  "NCT01751802": {
+   "extract": "main/extracts/NCT01751802.txt",
+   "A": "/tmp/claude-0/-home-user-ai-med-research/528889b9-2b96-5cf9-a263-ad27c06ef43b/scratchpad/w1/A/NCT01751802.json",
+   "B": "/tmp/claude-0/-home-user-ai-med-research/528889b9-2b96-5cf9-a263-ad27c06ef43b/scratchpad/w1/B/NCT01751802.json",
+   "disagree": [
+    {
+     "field": "J2@0",
+     "A": [
+      "OG002",
+      [
+       "OG000",
+       "OG001"
+      ],
+      [
+       "OG003"
+      ]
+     ],
+     "B": [
+      null,
+      [
+       "OG000",
+       "OG001",
+       "OG002",
+       "OG003"
+      ],
+      []
+     ]
+    },
+    {
+     "field": "J3@0",
+     "A": "SUPERIORITY",
+     "B": "NO_CONTROL"
+    }
+   ],
+   "verification_errors_A": [],
+   "verification_errors_B": []
+  },
+  "NCT01755702": {
+   "extract": "main/extracts/NCT01755702.txt",
+   "A": "/tmp/claude-0/-home-user-ai-med-research/528889b9-2b96-5cf9-a263-ad27c06ef43b/scratchpad/w1/A/NCT01755702.json",
+   "B": "/tmp/claude-0/-home-user-ai-med-research/528889b9-2b96-5cf9-a263-ad27c06ef43b/scratchpad/w1/B/NCT01755702.json",
+   "disagree": [
+    {
+     "field": "J2@0",
+     "A": [
+      "OG003",
+      [
+       "OG000",
+       "OG001",
+       "OG002"
+      ],
+      []
+     ],
+     "B": [
+      "OG003",
+      [
+       "OG000"
+      ],
+      []
+     ]
+    }
+   ],
+   "verification_errors_A": [],
+   "verification_errors_B": []
+  },
+  "NCT01833455": {
+   "extract": "main/extracts/NCT01833455.txt",
+   "A": "/tmp/claude-0/-home-user-ai-med-research/528889b9-2b96-5cf9-a263-ad27c06ef43b/scratchpad/w1/A/NCT01833455.json",
+   "B": "/tmp/claude-0/-home-user-ai-med-research/528889b9-2b96-5cf9-a263-ad27c06ef43b/scratchpad/w1/B/NCT01833455.json",
+   "disagree": [
+    {
+     "field": "J2@0",
+     "A": [
+      "OG002",
+      [
+       "OG000",
+       "OG003"
+      ],
+      [
+       "OG001"
+      ]
+     ],
+     "B": [
+      "OG001",
+      [
+       "OG000",
+       "OG003"
+      ],
+      [
+       "OG002"
+      ]
+     ]
+    }
+   ],
+   "verification_errors_A": [],
+   "verification_errors_B": []
+  },
+  "NCT01891890": {
+   "extract": "main/extracts/NCT01891890.txt",
+   "A": "/tmp/claude-0/-home-user-ai-med-research/528889b9-2b96-5cf9-a263-ad27c06ef43b/scratchpad/w1/A/NCT01891890.json",
+   "B": "/tmp/claude-0/-home-user-ai-med-research/528889b9-2b96-5cf9-a263-ad27c06ef43b/scratchpad/w1/B/NCT01891890.json",
+   "disagree": [
+    {
+     "field": "J2@0",
+     "A": [
+      "OG000",
+      [
+       "OG001",
+       "OG002"
+      ],
+      []
+     ],
+     "B": [
+      null,
+      [
+       "OG000",
+       "OG001",
+       "OG002"
+      ],
+      []
+     ]
+    },
+    {
+     "field": "J3@0",
+     "A": "SUPERIORITY",
+     "B": "NO_CONTROL"
+    }
+   ],
+   "verification_errors_A": [],
+   "verification_errors_B": []
+  },
+  "NCT01917006": {
+   "extract": "main/extracts/NCT01917006.txt",
+   "A": "/tmp/claude-0/-home-user-ai-med-research/528889b9-2b96-5cf9-a263-ad27c06ef43b/scratchpad/w1/A/NCT01917006.json",
+   "B": "/tmp/claude-0/-home-user-ai-med-research/528889b9-2b96-5cf9-a263-ad27c06ef43b/scratchpad/w1/B/NCT01917006.json",
+   "disagree": [
+    {
+     "field": "J5@0",
+     "A": null,
+     "B": 1
+    }
+   ],
+   "verification_errors_A": [],
+   "verification_errors_B": []
+  },
+  "NCT01928485": {
+   "extract": "main/extracts/NCT01928485.txt",
+   "A": "/tmp/claude-0/-home-user-ai-med-research/528889b9-2b96-5cf9-a263-ad27c06ef43b/scratchpad/w1/A/NCT01928485.json",
+   "B": "/tmp/claude-0/-home-user-ai-med-research/528889b9-2b96-5cf9-a263-ad27c06ef43b/scratchpad/w1/B/NCT01928485.json",
+   "disagree": [
+    {
+     "field": "J4@2",
+     "A": [
+      "LOWER",
+      null
+     ],
+     "B": [
+      null,
+      null
+     ]
+    },
+    {
+     "field": "J7@2",
+     "A": "EFFICACY",
+     "B": "PHARMACOKINETIC"
+    }
+   ],
+   "verification_errors_A": [],
+   "verification_errors_B": []
+  },
+  "NCT01987960": {
+   "extract": "main/extracts/NCT01987960.txt",
+   "A": "/tmp/claude-0/-home-user-ai-med-research/528889b9-2b96-5cf9-a263-ad27c06ef43b/scratchpad/w1/A/NCT01987960.json",
+   "B": "/tmp/claude-0/-home-user-ai-med-research/528889b9-2b96-5cf9-a263-ad27c06ef43b/scratchpad/w1/B/NCT01987960.json",
+   "disagree": [
+    {
+     "field": "J1.category",
+     "A": "OTHER",
+     "B": "ENROLLMENT"
+    }
+   ],
+   "verification_errors_A": [],
+   "verification_errors_B": []
+  },
+  "NCT02168816": {
+   "extract": "main/extracts/NCT02168816.txt",
+   "A": "/tmp/claude-0/-home-user-ai-med-research/528889b9-2b96-5cf9-a263-ad27c06ef43b/scratchpad/w1/A/NCT02168816.json",
+   "B": "/tmp/claude-0/-home-user-ai-med-research/528889b9-2b96-5cf9-a263-ad27c06ef43b/scratchpad/w1/B/NCT02168816.json",
+   "disagree": [
+    {
+     "field": "J4@0",
+     "A": [
+      "HIGHER",
+      0
+     ],
+     "B": [
+      "LOWER",
+      0
+     ]
+    }
+   ],
+   "verification_errors_A": [],
+   "verification_errors_B": []
+  },
+  "NCT02316548": {
+   "extract": "main/extracts/NCT02316548.txt",
+   "A": "/tmp/claude-0/-home-user-ai-med-research/528889b9-2b96-5cf9-a263-ad27c06ef43b/scratchpad/w1/A/NCT02316548.json",
+   "B": "/tmp/claude-0/-home-user-ai-med-research/528889b9-2b96-5cf9-a263-ad27c06ef43b/scratchpad/w1/B/NCT02316548.json",
+   "disagree": [
+    {
+     "field": "J4@0",
+     "A": [
+      "HIGHER",
+      null
+     ],
+     "B": [
+      "LOWER",
+      null
+     ]
+    }
+   ],
+   "verification_errors_A": [],
+   "verification_errors_B": []
+  },
+  "NCT02401542": {
+   "extract": "main/extracts/NCT02401542.txt",
+   "A": "/tmp/claude-0/-home-user-ai-med-research/528889b9-2b96-5cf9-a263-ad27c06ef43b/scratchpad/w1/A/NCT02401542.json",
+   "B": "/tmp/claude-0/-home-user-ai-med-research/528889b9-2b96-5cf9-a263-ad27c06ef43b/scratchpad/w1/B/NCT02401542.json",
+   "disagree": [
+    {
+     "field": "J1.subtype",
+     "A": "EXPLICIT_BUSINESS",
+     "B": "UNSPECIFIED_SPONSOR_DECISION"
+    }
+   ],
+   "verification_errors_A": [],
+   "verification_errors_B": []
+  },
+  "NCT02519738": {
+   "extract": "main/extracts/NCT02519738.txt",
+   "A": "/tmp/claude-0/-home-user-ai-med-research/528889b9-2b96-5cf9-a263-ad27c06ef43b/scratchpad/w1/A/NCT02519738.json",
+   "B": "/tmp/claude-0/-home-user-ai-med-research/528889b9-2b96-5cf9-a263-ad27c06ef43b/scratchpad/w1/B/NCT02519738.json",
+   "disagree": [
+    {
+     "field": "J2@0",
+     "A": [
+      "OG002",
+      [
+       "OG000",
+       "OG001"
+      ],
+      []
+     ],
+     "B": [
+      "OG000",
+      [
+       "OG001",
+       "OG002"
+      ],
+      []
+     ]
+    }
+   ],
+   "verification_errors_A": [],
+   "verification_errors_B": []
+  },
+  "NCT02620384": {
+   "extract": "main/extracts/NCT02620384.txt",
+   "A": "/tmp/claude-0/-home-user-ai-med-research/528889b9-2b96-5cf9-a263-ad27c06ef43b/scratchpad/w1/A/NCT02620384.json",
+   "B": "/tmp/claude-0/-home-user-ai-med-research/528889b9-2b96-5cf9-a263-ad27c06ef43b/scratchpad/w1/B/NCT02620384.json",
+   "disagree": [
+    {
+     "field": "J1.category",
+     "A": "ENROLLMENT",
+     "B": "MIXED"
+    }
+   ],
+   "verification_errors_A": [],
+   "verification_errors_B": []
+  },
+  "NCT02736890": {
+   "extract": "main/extracts/NCT02736890.txt",
+   "A": "/tmp/claude-0/-home-user-ai-med-research/528889b9-2b96-5cf9-a263-ad27c06ef43b/scratchpad/w1/A/NCT02736890.json",
+   "B": "/tmp/claude-0/-home-user-ai-med-research/528889b9-2b96-5cf9-a263-ad27c06ef43b/scratchpad/w1/B/NCT02736890.json",
+   "disagree": [
+    {
+     "field": "J2@0",
+     "A": [
+      "OG001",
+      [
+       "OG000"
+      ],
+      []
+     ],
+     "B": [
+      null,
+      [
+       "OG000",
+       "OG001"
+      ],
+      []
+     ]
+    },
+    {
+     "field": "J3@0",
+     "A": "SUPERIORITY",
+     "B": "NO_CONTROL"
+    }
+   ],
+   "verification_errors_A": [],
+   "verification_errors_B": []
+  },
+  "NCT02750514": {
+   "extract": "main/extracts/NCT02750514.txt",
+   "A": "/tmp/claude-0/-home-user-ai-med-research/528889b9-2b96-5cf9-a263-ad27c06ef43b/scratchpad/w1/A/NCT02750514.json",
+   "B": "/tmp/claude-0/-home-user-ai-med-research/528889b9-2b96-5cf9-a263-ad27c06ef43b/scratchpad/w1/B/NCT02750514.json",
+   "disagree": [
+    {
+     "field": "J1.category",
+     "A": "OTHER",
+     "B": "ENROLLMENT"
+    }
+   ],
+   "verification_errors_A": [],
+   "verification_errors_B": []
+  },
+  "NCT02931565": {
+   "extract": "main/extracts/NCT02931565.txt",
+   "A": "/tmp/claude-0/-home-user-ai-med-research/528889b9-2b96-5cf9-a263-ad27c06ef43b/scratchpad/w1/A/NCT02931565.json",
+   "B": "/tmp/claude-0/-home-user-ai-med-research/528889b9-2b96-5cf9-a263-ad27c06ef43b/scratchpad/w1/B/NCT02931565.json",
+   "disagree": [
+    {
+     "field": "J5@1",
+     "A": null,
+     "B": 1
+    },
+    {
+     "field": "J5@2",
+     "A": null,
+     "B": 1
+    }
+   ],
+   "verification_errors_A": [],
+   "verification_errors_B": []
+  },
+  "NCT03110107": {
+   "extract": "main/extracts/NCT03110107.txt",
+   "A": "/tmp/claude-0/-home-user-ai-med-research/528889b9-2b96-5cf9-a263-ad27c06ef43b/scratchpad/w1/A/NCT03110107.json",
+   "B": "/tmp/claude-0/-home-user-ai-med-research/528889b9-2b96-5cf9-a263-ad27c06ef43b/scratchpad/w1/B/NCT03110107.json",
+   "disagree": [
+    {
+     "field": "J2@0",
+     "A": [
+      null,
+      [
+       "OG000",
+       "OG001",
+       "OG002",
+       "OG003",
+       "OG004",
+       "OG005",
+       "OG006",
+       "OG007",
+       "OG008",
+       "OG009",
+       "OG010",
+       "OG011",
+       "OG012",
+       "OG013",
+       "OG014",
+       "OG015",
+       "OG016",
+       "OG017",
+       "OG018",
+       "OG019",
+       "OG020",
+       "OG021",
+       "OG022",
+       "OG023",
+       "OG024",
+       "OG025"
+      ],
+      []
+     ],
+     "B": [
+      "OG017",
+      [
+       "OG000",
+       "OG001",
+       "OG002",
+       "OG003",
+       "OG004",
+       "OG005",
+       "OG006",
+       "OG007",
+       "OG008",
+       "OG009",
+       "OG010",
+       "OG011",
+       "OG012",
+       "OG013",
+       "OG014",
+       "OG015",
+       "OG016",
+       "OG018",
+       "OG019",
+       "OG020",
+       "OG021",
+       "OG022",
+       "OG023",
+       "OG024",
+       "OG025"
+      ],
+      []
+     ]
+    },
+    {
+     "field": "J2@1",
+     "A": [
+      null,
+      [
+       "OG000",
+       "OG001",
+       "OG002",
+       "OG003",
+       "OG004",
+       "OG005",
+       "OG006",
+       "OG007",
+       "OG008",
+       "OG009",
+       "OG010",
+       "OG011",
+       "OG012",
+       "OG013",
+       "OG014",
+       "OG015",
+       "OG016",
+       "OG017",
+       "OG018",
+       "OG019",
+       "OG020",
+       "OG021",
+       "OG022",
+       "OG023",
+       "OG024",
+       "OG025"
+      ],
+      []
+     ],
+     "B": [
+      "OG017",
+      [
+       "OG000",
+       "OG001",
+       "OG002",
+       "OG003",
+       "OG004",
+       "OG005",
+       "OG006",
+       "OG007",
+       "OG008",
+       "OG009",
+       "OG010",
+       "OG011",
+       "OG012",
+       "OG013",
+       "OG014",
+       "OG015",
+       "OG016",
+       "OG018",
+       "OG019",
+       "OG020",
+       "OG021",
+       "OG022",
+       "OG023",
+       "OG024",
+       "OG025"
+      ],
+      []
+     ]
+    },
+    {
+     "field": "J2@2",
+     "A": [
+      null,
+      [
+       "OG000",
+       "OG001",
+       "OG002",
+       "OG003",
+       "OG004",
+       "OG005",
+       "OG006",
+       "OG007",
+       "OG008",
+       "OG009",
+       "OG010",
+       "OG011",
+       "OG012",
+       "OG013",
+       "OG014",
+       "OG015",
+       "OG016",
+       "OG017",
+       "OG018",
+       "OG019",
+       "OG020",
+       "OG021",
+       "OG022",
+       "OG023",
+       "OG024",
+       "OG025"
+      ],
+      []
+     ],
+     "B": [
+      "OG017",
+      [
+       "OG000",
+       "OG001",
+       "OG002",
+       "OG003",
+       "OG004",
+       "OG005",
+       "OG006",
+       "OG007",
+       "OG008",
+       "OG009",
+       "OG010",
+       "OG011",
+       "OG012",
+       "OG013",
+       "OG014",
+       "OG015",
+       "OG016",
+       "OG018",
+       "OG019",
+       "OG020",
+       "OG021",
+       "OG022",
+       "OG023",
+       "OG024",
+       "OG025"
+      ],
+      []
+     ]
+    },
+    {
+     "field": "J3@0",
+     "A": "NO_CONTROL",
+     "B": "SUPERIORITY"
+    },
+    {
+     "field": "J3@1",
+     "A": "NO_CONTROL",
+     "B": "SUPERIORITY"
+    },
+    {
+     "field": "J3@2",
+     "A": "NO_CONTROL",
+     "B": "SUPERIORITY"
+    }
+   ],
+   "verification_errors_A": [],
+   "verification_errors_B": []
+  },
+  "NCT03206788": {
+   "extract": "main/extracts/NCT03206788.txt",
+   "A": "/tmp/claude-0/-home-user-ai-med-research/528889b9-2b96-5cf9-a263-ad27c06ef43b/scratchpad/w1/A/NCT03206788.json",
+   "B": "/tmp/claude-0/-home-user-ai-med-research/528889b9-2b96-5cf9-a263-ad27c06ef43b/scratchpad/w1/B/NCT03206788.json",
+   "disagree": [
+    {
+     "field": "J4@0",
+     "A": [
+      "HIGHER",
+      null
+     ],
+     "B": [
+      "LOWER",
+      null
+     ]
+    }
+   ],
+   "verification_errors_A": [],
+   "verification_errors_B": []
+  },
+  "NCT03281369": {
+   "extract": "main/extracts/NCT03281369.txt",
+   "A": "/tmp/claude-0/-home-user-ai-med-research/528889b9-2b96-5cf9-a263-ad27c06ef43b/scratchpad/w1/A/NCT03281369.json",
+   "B": "/tmp/claude-0/-home-user-ai-med-research/528889b9-2b96-5cf9-a263-ad27c06ef43b/scratchpad/w1/B/NCT03281369.json",
+   "disagree": [
+    {
+     "field": "J2@0",
+     "A": [
+      "OG001",
+      [
+       "OG002",
+       "OG003",
+       "OG004"
+      ],
+      []
+     ],
+     "B": [
+      "OG001",
+      [
+       "OG000",
+       "OG002",
+       "OG003",
+       "OG004",
+       "OG006",
+       "OG007"
+      ],
+      [
+       "OG005"
+      ]
+     ]
+    }
+   ],
+   "verification_errors_A": [],
+   "verification_errors_B": []
+  },
+  "NCT03292731": {
+   "extract": "main/extracts/NCT03292731.txt",
+   "A": "/tmp/claude-0/-home-user-ai-med-research/528889b9-2b96-5cf9-a263-ad27c06ef43b/scratchpad/w1/A/NCT03292731.json",
+   "B": "/tmp/claude-0/-home-user-ai-med-research/528889b9-2b96-5cf9-a263-ad27c06ef43b/scratchpad/w1/B/NCT03292731.json",
+   "disagree": [
+    {
+     "field": "J7@0",
+     "A": "EFFICACY",
+     "B": "PHARMACOKINETIC"
+    }
+   ],
+   "verification_errors_A": [],
+   "verification_errors_B": []
+  },
+  "NCT03361189": {
+   "extract": "main/extracts/NCT03361189.txt",
+   "A": "/tmp/claude-0/-home-user-ai-med-research/528889b9-2b96-5cf9-a263-ad27c06ef43b/scratchpad/w1/A/NCT03361189.json",
+   "B": "/tmp/claude-0/-home-user-ai-med-research/528889b9-2b96-5cf9-a263-ad27c06ef43b/scratchpad/w1/B/NCT03361189.json",
+   "disagree": [
+    {
+     "field": "J4@0",
+     "A": [
+      "LOWER",
+      null
+     ],
+     "B": [
+      "LOWER",
+      0
+     ]
+    }
+   ],
+   "verification_errors_A": [],
+   "verification_errors_B": []
+  },
+  "NCT03420781": {
+   "extract": "main/extracts/NCT03420781.txt",
+   "A": "/tmp/claude-0/-home-user-ai-med-research/528889b9-2b96-5cf9-a263-ad27c06ef43b/scratchpad/w1/A/NCT03420781.json",
+   "B": "/tmp/claude-0/-home-user-ai-med-research/528889b9-2b96-5cf9-a263-ad27c06ef43b/scratchpad/w1/B/NCT03420781.json",
+   "disagree": [
+    {
+     "field": "J5@0",
+     "A": null,
+     "B": 1
+    }
+   ],
+   "verification_errors_A": [],
+   "verification_errors_B": []
+  },
+  "NCT03426345": {
+   "extract": "main/extracts/NCT03426345.txt",
+   "A": "/tmp/claude-0/-home-user-ai-med-research/528889b9-2b96-5cf9-a263-ad27c06ef43b/scratchpad/w1/A/NCT03426345.json",
+   "B": "/tmp/claude-0/-home-user-ai-med-research/528889b9-2b96-5cf9-a263-ad27c06ef43b/scratchpad/w1/B/NCT03426345.json",
+   "disagree": [
+    {
+     "field": "J5@0",
+     "A": null,
+     "B": 1
+    }
+   ],
+   "verification_errors_A": [],
+   "verification_errors_B": []
+  },
+  "NCT03430063": {
+   "extract": "main/extracts/NCT03430063.txt",
+   "A": "/tmp/claude-0/-home-user-ai-med-research/528889b9-2b96-5cf9-a263-ad27c06ef43b/scratchpad/w1/A/NCT03430063.json",
+   "B": "/tmp/claude-0/-home-user-ai-med-research/528889b9-2b96-5cf9-a263-ad27c06ef43b/scratchpad/w1/B/NCT03430063.json",
+   "disagree": [
+    {
+     "field": "J2@0",
+     "A": [
+      "OG000",
+      [
+       "OG001",
+       "OG002"
+      ],
+      []
+     ],
+     "B": [
+      null,
+      [
+       "OG000",
+       "OG001",
+       "OG002"
+      ],
+      []
+     ]
+    },
+    {
+     "field": "J3@0",
+     "A": "SUPERIORITY",
+     "B": "NO_CONTROL"
+    }
+   ],
+   "verification_errors_A": [],
+   "verification_errors_B": []
+  },
+  "NCT03555149": {
+   "extract": "main/extracts/NCT03555149.txt",
+   "A": "/tmp/claude-0/-home-user-ai-med-research/528889b9-2b96-5cf9-a263-ad27c06ef43b/scratchpad/w1/A/NCT03555149.json",
+   "B": "/tmp/claude-0/-home-user-ai-med-research/528889b9-2b96-5cf9-a263-ad27c06ef43b/scratchpad/w1/B/NCT03555149.json",
+   "disagree": [
+    {
+     "field": "J4@0",
+     "A": [
+      "HIGHER",
+      0
+     ],
+     "B": [
+      "HIGHER",
+      null
+     ]
+    }
+   ],
+   "verification_errors_A": [],
+   "verification_errors_B": []
+  },
+  "NCT03600805": {
+   "extract": "main/extracts/NCT03600805.txt",
+   "A": "/tmp/claude-0/-home-user-ai-med-research/528889b9-2b96-5cf9-a263-ad27c06ef43b/scratchpad/w1/A/NCT03600805.json",
+   "B": "/tmp/claude-0/-home-user-ai-med-research/528889b9-2b96-5cf9-a263-ad27c06ef43b/scratchpad/w1/B/NCT03600805.json",
+   "disagree": [
+    {
+     "field": "J2@0",
+     "A": [
+      "OG001",
+      [
+       "OG002",
+       "OG003"
+      ],
+      [
+       "OG000"
+      ]
+     ],
+     "B": [
+      "OG001",
+      [
+       "OG002",
+       "OG003"
+      ],
+      []
+     ]
+    },
+    {
+     "field": "J2@1",
+     "A": [
+      "OG001",
+      [
+       "OG002",
+       "OG003"
+      ],
+      [
+       "OG000"
+      ]
+     ],
+     "B": [
+      "OG001",
+      [
+       "OG002",
+       "OG003"
+      ],
+      []
+     ]
+    }
+   ],
+   "verification_errors_A": [],
+   "verification_errors_B": []
+  },
+  "NCT03696342": {
+   "extract": "main/extracts/NCT03696342.txt",
+   "A": "/tmp/claude-0/-home-user-ai-med-research/528889b9-2b96-5cf9-a263-ad27c06ef43b/scratchpad/w1/A/NCT03696342.json",
+   "B": "/tmp/claude-0/-home-user-ai-med-research/528889b9-2b96-5cf9-a263-ad27c06ef43b/scratchpad/w1/B/NCT03696342.json",
+   "disagree": [
+    {
+     "field": "J4@0",
+     "A": [
+      "HIGHER",
+      0
+     ],
+     "B": [
+      "LOWER",
+      0
+     ]
+    },
+    {
+     "field": "J4@1",
+     "A": [
+      "HIGHER",
+      0
+     ],
+     "B": [
+      "LOWER",
+      0
+     ]
+    }
+   ],
+   "verification_errors_A": [],
+   "verification_errors_B": []
+  },
+  "NCT03712618": {
+   "extract": "main/extracts/NCT03712618.txt",
+   "A": "/tmp/claude-0/-home-user-ai-med-research/528889b9-2b96-5cf9-a263-ad27c06ef43b/scratchpad/w1/A/NCT03712618.json",
+   "B": "/tmp/claude-0/-home-user-ai-med-research/528889b9-2b96-5cf9-a263-ad27c06ef43b/scratchpad/w1/B/NCT03712618.json",
+   "disagree": [
+    {
+     "field": "J2@0",
+     "A": [
+      "OG000",
+      [
+       "OG001"
+      ],
+      []
+     ],
+     "B": [
+      "OG001",
+      [
+       "OG000"
+      ],
+      []
+     ]
+    }
+   ],
+   "verification_errors_A": [],
+   "verification_errors_B": []
+  },
+  "NCT04035668": {
+   "extract": "main/extracts/NCT04035668.txt",
+   "A": "/tmp/claude-0/-home-user-ai-med-research/528889b9-2b96-5cf9-a263-ad27c06ef43b/scratchpad/w1/A/NCT04035668.json",
+   "B": "/tmp/claude-0/-home-user-ai-med-research/528889b9-2b96-5cf9-a263-ad27c06ef43b/scratchpad/w1/B/NCT04035668.json",
+   "disagree": [
+    {
+     "field": "J2@0",
+     "A": [
+      "OG003",
+      [
+       "OG002"
+      ],
+      []
+     ],
+     "B": [
+      "OG003",
+      [
+       "OG000",
+       "OG001"
+      ],
+      []
+     ]
+    }
+   ],
+   "verification_errors_A": [],
+   "verification_errors_B": []
+  },
+  "NCT04055012": {
+   "extract": "main/extracts/NCT04055012.txt",
+   "A": "/tmp/claude-0/-home-user-ai-med-research/528889b9-2b96-5cf9-a263-ad27c06ef43b/scratchpad/w1/A/NCT04055012.json",
+   "B": "/tmp/claude-0/-home-user-ai-med-research/528889b9-2b96-5cf9-a263-ad27c06ef43b/scratchpad/w1/B/NCT04055012.json",
+   "disagree": [
+    {
+     "field": "J5@0",
+     "A": null,
+     "B": 0
+    },
+    {
+     "field": "J5@1",
+     "A": null,
+     "B": 0
+    }
+   ],
+   "verification_errors_A": [],
+   "verification_errors_B": []
+  },
+  "NCT04187404": {
+   "extract": "main/extracts/NCT04187404.txt",
+   "A": "/tmp/claude-0/-home-user-ai-med-research/528889b9-2b96-5cf9-a263-ad27c06ef43b/scratchpad/w1/A/NCT04187404.json",
+   "B": "/tmp/claude-0/-home-user-ai-med-research/528889b9-2b96-5cf9-a263-ad27c06ef43b/scratchpad/w1/B/NCT04187404.json",
+   "disagree": [
+    {
+     "field": "J2@0",
+     "A": [
+      "OG003",
+      [
+       "OG001",
+       "OG002"
+      ],
+      []
+     ],
+     "B": [
+      "OG003",
+      [
+       "OG000",
+       "OG001",
+       "OG002"
+      ],
+      []
+     ]
+    },
+    {
+     "field": "J2@1",
+     "A": [
+      "OG003",
+      [
+       "OG001",
+       "OG002"
+      ],
+      []
+     ],
+     "B": [
+      "OG003",
+      [
+       "OG000",
+       "OG001",
+       "OG002"
+      ],
+      []
+     ]
+    },
+    {
+     "field": "J2@2",
+     "A": [
+      "OG003",
+      [
+       "OG001",
+       "OG002"
+      ],
+      []
+     ],
+     "B": [
+      "OG003",
+      [
+       "OG000",
+       "OG001",
+       "OG002"
+      ],
+      []
+     ]
+    },
+    {
+     "field": "J7@2",
+     "A": "EFFICACY",
+     "B": "SAFETY"
+    }
+   ],
+   "verification_errors_A": [],
+   "verification_errors_B": []
+  },
+  "NCT04203160": {
+   "extract": "main/extracts/NCT04203160.txt",
+   "A": "/tmp/claude-0/-home-user-ai-med-research/528889b9-2b96-5cf9-a263-ad27c06ef43b/scratchpad/w1/A/NCT04203160.json",
+   "B": "/tmp/claude-0/-home-user-ai-med-research/528889b9-2b96-5cf9-a263-ad27c06ef43b/scratchpad/w1/B/NCT04203160.json",
+   "disagree": [
+    {
+     "field": "J2@0",
+     "A": [
+      "OG001",
+      [
+       "OG000",
+       "OG002",
+       "OG003",
+       "OG004",
+       "OG005"
+      ],
+      []
+     ],
+     "B": [
+      null,
+      [
+       "OG002",
+       "OG003",
+       "OG004",
+       "OG005"
+      ],
+      []
+     ]
+    },
+    {
+     "field": "J2@1",
+     "A": [
+      "OG001",
+      [
+       "OG000",
+       "OG002",
+       "OG003",
+       "OG004",
+       "OG005"
+      ],
+      []
+     ],
+     "B": [
+      "OG001",
+      [
+       "OG000"
+      ],
+      []
+     ]
+    },
+    {
+     "field": "J3@0",
+     "A": "SUPERIORITY",
+     "B": "NO_CONTROL"
+    }
+   ],
+   "verification_errors_A": [],
+   "verification_errors_B": []
+  },
+  "NCT04388683": {
+   "extract": "main/extracts/NCT04388683.txt",
+   "A": "/tmp/claude-0/-home-user-ai-med-research/528889b9-2b96-5cf9-a263-ad27c06ef43b/scratchpad/w1/A/NCT04388683.json",
+   "B": "/tmp/claude-0/-home-user-ai-med-research/528889b9-2b96-5cf9-a263-ad27c06ef43b/scratchpad/w1/B/NCT04388683.json",
+   "disagree": [
+    {
+     "field": "J6@0",
+     "A": [
+      [
+       0,
+       false
+      ]
+     ],
+     "B": []
+    }
+   ],
+   "verification_errors_A": [
+    "outcome[0].j6[0]: analysis_index out of range"
+   ],
+   "verification_errors_B": []
+  },
+  "NCT04410042": {
+   "extract": "main/extracts/NCT04410042.txt",
+   "A": "/tmp/claude-0/-home-user-ai-med-research/528889b9-2b96-5cf9-a263-ad27c06ef43b/scratchpad/w1/A/NCT04410042.json",
+   "B": "/tmp/claude-0/-home-user-ai-med-research/528889b9-2b96-5cf9-a263-ad27c06ef43b/scratchpad/w1/B/NCT04410042.json",
+   "disagree": [
+    {
+     "field": "J5@0",
+     "A": null,
+     "B": 1
+    }
+   ],
+   "verification_errors_A": [],
+   "verification_errors_B": []
+  },
+  "NCT04520607": {
+   "extract": "main/extracts/NCT04520607.txt",
+   "A": "/tmp/claude-0/-home-user-ai-med-research/528889b9-2b96-5cf9-a263-ad27c06ef43b/scratchpad/w1/A/NCT04520607.json",
+   "B": "/tmp/claude-0/-home-user-ai-med-research/528889b9-2b96-5cf9-a263-ad27c06ef43b/scratchpad/w1/B/NCT04520607.json",
+   "disagree": [
+    {
+     "field": "J1.category",
+     "A": "OTHER",
+     "B": "BUSINESS_FUNDING"
+    },
+    {
+     "field": "J1.subtype",
+     "A": null,
+     "B": "UNSPECIFIED_SPONSOR_DECISION"
+    }
+   ],
+   "verification_errors_A": [],
+   "verification_errors_B": []
+  },
+  "NCT04586244": {
+   "extract": "main/extracts/NCT04586244.txt",
+   "A": "/tmp/claude-0/-home-user-ai-med-research/528889b9-2b96-5cf9-a263-ad27c06ef43b/scratchpad/w1/A/NCT04586244.json",
+   "B": "/tmp/claude-0/-home-user-ai-med-research/528889b9-2b96-5cf9-a263-ad27c06ef43b/scratchpad/w1/B/NCT04586244.json",
+   "disagree": [
+    {
+     "field": "J2@0",
+     "A": [
+      "OG001",
+      [
+       "OG000",
+       "OG002",
+       "OG003",
+       "OG004"
+      ],
+      []
+     ],
+     "B": [
+      null,
+      [
+       "OG000",
+       "OG001",
+       "OG002",
+       "OG003",
+       "OG004"
+      ],
+      []
+     ]
+    },
+    {
+     "field": "J3@0",
+     "A": "SUPERIORITY",
+     "B": "NO_CONTROL"
+    },
+    {
+     "field": "J4@0",
+     "A": [
+      "HIGHER",
+      null
+     ],
+     "B": [
+      null,
+      null
+     ]
+    }
+   ],
+   "verification_errors_A": [],
+   "verification_errors_B": []
+  },
+  "NCT04614974": {
+   "extract": "main/extracts/NCT04614974.txt",
+   "A": "/tmp/claude-0/-home-user-ai-med-research/528889b9-2b96-5cf9-a263-ad27c06ef43b/scratchpad/w1/A/NCT04614974.json",
+   "B": "/tmp/claude-0/-home-user-ai-med-research/528889b9-2b96-5cf9-a263-ad27c06ef43b/scratchpad/w1/B/NCT04614974.json",
+   "disagree": [
+    {
+     "field": "J4@2",
+     "A": [
+      "HIGHER",
+      1
+     ],
+     "B": [
+      "LOWER",
+      1
+     ]
+    }
+   ],
+   "verification_errors_A": [],
+   "verification_errors_B": []
+  },
+  "NCT04623216": {
+   "extract": "main/extracts/NCT04623216.txt",
+   "A": "/tmp/claude-0/-home-user-ai-med-research/528889b9-2b96-5cf9-a263-ad27c06ef43b/scratchpad/w1/A/NCT04623216.json",
+   "B": "/tmp/claude-0/-home-user-ai-med-research/528889b9-2b96-5cf9-a263-ad27c06ef43b/scratchpad/w1/B/NCT04623216.json",
+   "disagree": [
+    {
+     "field": "J2@1",
+     "A": [
+      null,
+      [
+       "OG000",
+       "OG001",
+       "OG002",
+       "OG003"
+      ],
+      []
+     ],
+     "B": [
+      null,
+      [
+       "OG000",
+       "OG001",
+       "OG002"
+      ],
+      []
+     ]
+    }
+   ],
+   "verification_errors_A": [],
+   "verification_errors_B": []
+  },
+  "NCT04668209": {
+   "extract": "main/extracts/NCT04668209.txt",
+   "A": "/tmp/claude-0/-home-user-ai-med-research/528889b9-2b96-5cf9-a263-ad27c06ef43b/scratchpad/w1/A/NCT04668209.json",
+   "B": "/tmp/claude-0/-home-user-ai-med-research/528889b9-2b96-5cf9-a263-ad27c06ef43b/scratchpad/w1/B/NCT04668209.json",
+   "disagree": [
+    {
+     "field": "J4@0",
+     "A": [
+      "HIGHER",
+      1
+     ],
+     "B": [
+      "LOWER",
+      1
+     ]
+    }
+   ],
+   "verification_errors_A": [],
+   "verification_errors_B": []
+  },
+  "NCT04764448": {
+   "extract": "main/extracts/NCT04764448.txt",
+   "A": "/tmp/claude-0/-home-user-ai-med-research/528889b9-2b96-5cf9-a263-ad27c06ef43b/scratchpad/w1/A/NCT04764448.json",
+   "B": "/tmp/claude-0/-home-user-ai-med-research/528889b9-2b96-5cf9-a263-ad27c06ef43b/scratchpad/w1/B/NCT04764448.json",
+   "disagree": [
+    {
+     "field": "J7@2",
+     "A": "EFFICACY",
+     "B": "SAFETY"
+    },
+    {
+     "field": "J7@3",
+     "A": "EFFICACY",
+     "B": "SAFETY"
+    }
+   ],
+   "verification_errors_A": [],
+   "verification_errors_B": []
+  },
+  "NCT04781647": {
+   "extract": "main/extracts/NCT04781647.txt",
+   "A": "/tmp/claude-0/-home-user-ai-med-research/528889b9-2b96-5cf9-a263-ad27c06ef43b/scratchpad/w1/A/NCT04781647.json",
+   "B": "/tmp/claude-0/-home-user-ai-med-research/528889b9-2b96-5cf9-a263-ad27c06ef43b/scratchpad/w1/B/NCT04781647.json",
+   "disagree": [
+    {
+     "field": "J2@0",
+     "A": [
+      "OG000",
+      [
+       "OG001"
+      ],
+      []
+     ],
+     "B": [
+      "OG002",
+      [
+       "OG000",
+       "OG001"
+      ],
+      []
+     ]
+    },
+    {
+     "field": "J2@1",
+     "A": [
+      "OG000",
+      [
+       "OG001"
+      ],
+      []
+     ],
+     "B": [
+      "OG002",
+      [
+       "OG000",
+       "OG001"
+      ],
+      []
+     ]
+    },
+    {
+     "field": "J2@2",
+     "A": [
+      "OG000",
+      [
+       "OG001"
+      ],
+      []
+     ],
+     "B": [
+      "OG002",
+      [
+       "OG000",
+       "OG001"
+      ],
+      []
+     ]
+    },
+    {
+     "field": "J7@1",
+     "A": "FEASIBILITY",
+     "B": "SAFETY"
+    }
+   ],
+   "verification_errors_A": [],
+   "verification_errors_B": []
+  },
+  "NCT05065567": {
+   "extract": "main/extracts/NCT05065567.txt",
+   "A": "/tmp/claude-0/-home-user-ai-med-research/528889b9-2b96-5cf9-a263-ad27c06ef43b/scratchpad/w1/A/NCT05065567.json",
+   "B": "/tmp/claude-0/-home-user-ai-med-research/528889b9-2b96-5cf9-a263-ad27c06ef43b/scratchpad/w1/B/NCT05065567.json",
+   "disagree": [
+    {
+     "field": "J2@0",
+     "A": [
+      "OG000",
+      [
+       "OG001",
+       "OG002"
+      ],
+      []
+     ],
+     "B": [
+      null,
+      [
+       "OG000",
+       "OG001",
+       "OG002"
+      ],
+      []
+     ]
+    },
+    {
+     "field": "J2@1",
+     "A": [
+      "OG000",
+      [
+       "OG001",
+       "OG002"
+      ],
+      []
+     ],
+     "B": [
+      null,
+      [
+       "OG000",
+       "OG001",
+       "OG002"
+      ],
+      []
+     ]
+    },
+    {
+     "field": "J2@3",
+     "A": [
+      "OG000",
+      [
+       "OG001",
+       "OG002"
+      ],
+      []
+     ],
+     "B": [
+      null,
+      [
+       "OG000",
+       "OG001",
+       "OG002"
+      ],
+      []
+     ]
+    },
+    {
+     "field": "J3@0",
+     "A": "SUPERIORITY",
+     "B": "NO_CONTROL"
+    },
+    {
+     "field": "J3@1",
+     "A": "SUPERIORITY",
+     "B": "NO_CONTROL"
+    },
+    {
+     "field": "J3@3",
+     "A": "SUPERIORITY",
+     "B": "NO_CONTROL"
+    }
+   ],
+   "verification_errors_A": [],
+   "verification_errors_B": []
+  },
+  "NCT05178862": {
+   "extract": "main/extracts/NCT05178862.txt",
+   "A": "/tmp/claude-0/-home-user-ai-med-research/528889b9-2b96-5cf9-a263-ad27c06ef43b/scratchpad/w1/A/NCT05178862.json",
+   "B": "/tmp/claude-0/-home-user-ai-med-research/528889b9-2b96-5cf9-a263-ad27c06ef43b/scratchpad/w1/B/NCT05178862.json",
+   "disagree": [
+    {
+     "field": "J4@0",
+     "A": [
+      "HIGHER",
+      0
+     ],
+     "B": [
+      "LOWER",
+      0
+     ]
+    }
+   ],
+   "verification_errors_A": [],
+   "verification_errors_B": []
+  },
+  "NCT05327556": {
+   "extract": "main/extracts/NCT05327556.txt",
+   "A": "/tmp/claude-0/-home-user-ai-med-research/528889b9-2b96-5cf9-a263-ad27c06ef43b/scratchpad/w1/A/NCT05327556.json",
+   "B": "/tmp/claude-0/-home-user-ai-med-research/528889b9-2b96-5cf9-a263-ad27c06ef43b/scratchpad/w1/B/NCT05327556.json",
+   "disagree": [
+    {
+     "field": "J2@0",
+     "A": [
+      "OG001",
+      [
+       "OG000"
+      ],
+      []
+     ],
+     "B": [
+      null,
+      [
+       "OG000",
+       "OG001"
+      ],
+      []
+     ]
+    },
+    {
+     "field": "J3@0",
+     "A": "SUPERIORITY",
+     "B": "NO_CONTROL"
+    }
+   ],
+   "verification_errors_A": [],
+   "verification_errors_B": []
+  },
+  "NCT05366855": {
+   "extract": "main/extracts/NCT05366855.txt",
+   "A": "/tmp/claude-0/-home-user-ai-med-research/528889b9-2b96-5cf9-a263-ad27c06ef43b/scratchpad/w1/A/NCT05366855.json",
+   "B": "/tmp/claude-0/-home-user-ai-med-research/528889b9-2b96-5cf9-a263-ad27c06ef43b/scratchpad/w1/B/NCT05366855.json",
+   "disagree": [
+    {
+     "field": "J1.category",
+     "A": "OTHER",
+     "B": "BUSINESS_FUNDING"
+    },
+    {
+     "field": "J1.subtype",
+     "A": null,
+     "B": "UNSPECIFIED_SPONSOR_DECISION"
+    }
+   ],
+   "verification_errors_A": [],
+   "verification_errors_B": []
+  }
+ }
+}

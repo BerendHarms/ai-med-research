@@ -1,5 +1,33 @@
 {
+ "NCT00002525": {
+  "registry_name_hits": [],
+  "drug_suffix_flags": []
+ },
+ "NCT00004500": {
+  "registry_name_hits": [],
+  "drug_suffix_flags": []
+ },
  "NCT00024167": {
+  "registry_name_hits": [],
+  "drug_suffix_flags": []
+ },
+ "NCT00031551": {
+  "registry_name_hits": [],
+  "drug_suffix_flags": []
+ },
+ "NCT00038142": {
+  "registry_name_hits": [],
+  "drug_suffix_flags": []
+ },
+ "NCT00044083": {
+  "registry_name_hits": [],
+  "drug_suffix_flags": []
+ },
+ "NCT00063258": {
+  "registry_name_hits": [],
+  "drug_suffix_flags": []
+ },
+ "NCT00063362": {
   "registry_name_hits": [],
   "drug_suffix_flags": []
  },
@@ -7,7 +35,19 @@
   "registry_name_hits": [],
   "drug_suffix_flags": []
  },
+ "NCT00078806": {
+  "registry_name_hits": [],
+  "drug_suffix_flags": []
+ },
+ "NCT00084864": {
+  "registry_name_hits": [],
+  "drug_suffix_flags": []
+ },
  "NCT00085631": {
+  "registry_name_hits": [],
+  "drug_suffix_flags": []
+ },
+ "NCT00088972": {
   "registry_name_hits": [],
   "drug_suffix_flags": []
  },
@@ -16,6 +56,10 @@
   "drug_suffix_flags": []
  },
  "NCT00108485": {
+  "registry_name_hits": [],
+  "drug_suffix_flags": []
+ },
+ "NCT00109577": {
   "registry_name_hits": [],
   "drug_suffix_flags": []
  },
@@ -28,6 +72,10 @@
   "drug_suffix_flags": []
  },
  "NCT00113386": {
+  "registry_name_hits": [],
+  "drug_suffix_flags": []
+ },
+ "NCT00113399": {
   "registry_name_hits": [],
   "drug_suffix_flags": []
  },
@@ -55,7 +103,25 @@
   "registry_name_hits": [],
   "drug_suffix_flags": []
  },
+ "NCT00206440": {
+  "registry_name_hits": [],
+  "drug_suffix_flags": [
+   "anthracycline"
+  ]
+ },
  "NCT00208949": {
+  "registry_name_hits": [],
+  "drug_suffix_flags": []
+ },
+ "NCT00215553": {
+  "registry_name_hits": [],
+  "drug_suffix_flags": []
+ },
+ "NCT00215943": {
+  "registry_name_hits": [],
+  "drug_suffix_flags": []
+ },
+ "NCT00216060": {
   "registry_name_hits": [],
   "drug_suffix_flags": []
  },
@@ -71,7 +137,41 @@
   "registry_name_hits": [],
   "drug_suffix_flags": []
  },
+ "NCT00252239": {
+  "registry_name_hits": [],
+  "drug_suffix_flags": []
+ },
  "NCT00257894": {
+  "registry_name_hits": [],
+  "drug_suffix_flags": []
+ },
+ "NCT00263562": {
+  "registry_name_hits": [],
+  "drug_suffix_flags": []
+ },
+ "NCT00265616": {
+  "registry_name_hits": [],
+  "drug_suffix_flags": []
+ },
+ "NCT00276419": {
+  "registry_name_hits": [],
+  "drug_suffix_flags": []
+ },
+ "NCT00279409": {
+  "registry_name_hits": [
+   "pill"
+  ],
+  "drug_suffix_flags": []
+ },
+ "NCT00281671": {
+  "registry_name_hits": [],
+  "drug_suffix_flags": []
+ },
+ "NCT00282971": {
+  "registry_name_hits": [],
+  "drug_suffix_flags": []
+ },
+ "NCT00283842": {
   "registry_name_hits": [],
   "drug_suffix_flags": []
  },
@@ -80,6 +180,18 @@
   "drug_suffix_flags": []
  },
  "NCT00288353": {
+  "registry_name_hits": [],
+  "drug_suffix_flags": []
+ },
+ "NCT00294723": {
+  "registry_name_hits": [],
+  "drug_suffix_flags": []
+ },
+ "NCT00295490": {
+  "registry_name_hits": [],
+  "drug_suffix_flags": []
+ },
+ "NCT00298272": {
   "registry_name_hits": [],
   "drug_suffix_flags": []
  },
@@ -95,6 +207,30 @@
   "registry_name_hits": [],
   "drug_suffix_flags": []
  },
+ "NCT00302211": {
+  "registry_name_hits": [],
+  "drug_suffix_flags": []
+ },
+ "NCT00302952": {
+  "registry_name_hits": [],
+  "drug_suffix_flags": []
+ },
+ "NCT00303628": {
+  "registry_name_hits": [],
+  "drug_suffix_flags": []
+ },
+ "NCT00305643": {
+  "registry_name_hits": [],
+  "drug_suffix_flags": []
+ },
+ "NCT00306670": {
+  "registry_name_hits": [],
+  "drug_suffix_flags": []
+ },
+ "NCT00308087": {
+  "registry_name_hits": [],
+  "drug_suffix_flags": []
+ },
  "NCT00311766": {
   "registry_name_hits": [],
   "drug_suffix_flags": []
@@ -102,6 +238,12 @@
  "NCT00320190": {
   "registry_name_hits": [],
   "drug_suffix_flags": []
+ },
+ "NCT00322218": {
+  "registry_name_hits": [],
+  "drug_suffix_flags": [
+   "rituximab"
+  ]
  },
  "NCT00323063": {
   "registry_name_hits": [],
@@ -119,7 +261,19 @@
   "registry_name_hits": [],
   "drug_suffix_flags": []
  },
+ "NCT00361972": {
+  "registry_name_hits": [],
+  "drug_suffix_flags": []
+ },
  "NCT00362466": {
+  "registry_name_hits": [],
+  "drug_suffix_flags": []
+ },
+ "NCT00364533": {
+  "registry_name_hits": [],
+  "drug_suffix_flags": []
+ },
+ "NCT00364689": {
   "registry_name_hits": [],
   "drug_suffix_flags": []
  },
@@ -127,7 +281,15 @@
   "registry_name_hits": [],
   "drug_suffix_flags": []
  },
+ "NCT00368641": {
+  "registry_name_hits": [],
+  "drug_suffix_flags": []
+ },
  "NCT00372996": {
+  "registry_name_hits": [],
+  "drug_suffix_flags": []
+ },
+ "NCT00377455": {
   "registry_name_hits": [],
   "drug_suffix_flags": []
  },
@@ -139,11 +301,19 @@
   "registry_name_hits": [],
   "drug_suffix_flags": []
  },
+ "NCT00384111": {
+  "registry_name_hits": [],
+  "drug_suffix_flags": []
+ },
  "NCT00386152": {
   "registry_name_hits": [],
   "drug_suffix_flags": []
  },
  "NCT00387036": {
+  "registry_name_hits": [],
+  "drug_suffix_flags": []
+ },
+ "NCT00388804": {
   "registry_name_hits": [],
   "drug_suffix_flags": []
  },
@@ -159,6 +329,10 @@
   "registry_name_hits": [],
   "drug_suffix_flags": []
  },
+ "NCT00395057": {
+  "registry_name_hits": [],
+  "drug_suffix_flags": []
+ },
  "NCT00401882": {
   "registry_name_hits": [],
   "drug_suffix_flags": []
@@ -168,6 +342,10 @@
   "drug_suffix_flags": []
  },
  "NCT00412217": {
+  "registry_name_hits": [],
+  "drug_suffix_flags": []
+ },
+ "NCT00414076": {
   "registry_name_hits": [],
   "drug_suffix_flags": []
  },
@@ -209,7 +387,29 @@
   "registry_name_hits": [],
   "drug_suffix_flags": []
  },
+ "NCT00429026": {
+  "registry_name_hits": [
+   "transplant"
+  ],
+  "drug_suffix_flags": []
+ },
+ "NCT00429403": {
+  "registry_name_hits": [],
+  "drug_suffix_flags": []
+ },
+ "NCT00430573": {
+  "registry_name_hits": [],
+  "drug_suffix_flags": []
+ },
  "NCT00436345": {
+  "registry_name_hits": [],
+  "drug_suffix_flags": []
+ },
+ "NCT00440180": {
+  "registry_name_hits": [],
+  "drug_suffix_flags": []
+ },
+ "NCT00441766": {
   "registry_name_hits": [],
   "drug_suffix_flags": []
  },
@@ -217,11 +417,39 @@
   "registry_name_hits": [],
   "drug_suffix_flags": []
  },
+ "NCT00443040": {
+  "registry_name_hits": [],
+  "drug_suffix_flags": []
+ },
+ "NCT00445211": {
+  "registry_name_hits": [],
+  "drug_suffix_flags": []
+ },
+ "NCT00445705": {
+  "registry_name_hits": [],
+  "drug_suffix_flags": []
+ },
  "NCT00447603": {
   "registry_name_hits": [],
   "drug_suffix_flags": []
  },
+ "NCT00450242": {
+  "registry_name_hits": [],
+  "drug_suffix_flags": []
+ },
+ "NCT00450333": {
+  "registry_name_hits": [],
+  "drug_suffix_flags": []
+ },
  "NCT00454246": {
+  "registry_name_hits": [],
+  "drug_suffix_flags": []
+ },
+ "NCT00454324": {
+  "registry_name_hits": [],
+  "drug_suffix_flags": []
+ },
+ "NCT00461773": {
   "registry_name_hits": [],
   "drug_suffix_flags": []
  },
@@ -230,6 +458,10 @@
   "drug_suffix_flags": []
  },
  "NCT00477230": {
+  "registry_name_hits": [],
+  "drug_suffix_flags": []
+ },
+ "NCT00479089": {
   "registry_name_hits": [],
   "drug_suffix_flags": []
  },
@@ -242,6 +474,10 @@
   "drug_suffix_flags": []
  },
  "NCT00495521": {
+  "registry_name_hits": [],
+  "drug_suffix_flags": []
+ },
+ "NCT00496964": {
   "registry_name_hits": [],
   "drug_suffix_flags": []
  },
@@ -259,6 +495,36 @@
   ],
   "drug_suffix_flags": []
  },
+ "NCT00506675": {
+  "registry_name_hits": [],
+  "drug_suffix_flags": []
+ },
+ "NCT00506779": {
+  "registry_name_hits": [],
+  "drug_suffix_flags": [
+   "pacliataxel"
+  ]
+ },
+ "NCT00507429": {
+  "registry_name_hits": [],
+  "drug_suffix_flags": []
+ },
+ "NCT00508651": {
+  "registry_name_hits": [],
+  "drug_suffix_flags": []
+ },
+ "NCT00513305": {
+  "registry_name_hits": [],
+  "drug_suffix_flags": []
+ },
+ "NCT00513747": {
+  "registry_name_hits": [],
+  "drug_suffix_flags": []
+ },
+ "NCT00514917": {
+  "registry_name_hits": [],
+  "drug_suffix_flags": []
+ },
  "NCT00515112": {
   "registry_name_hits": [],
   "drug_suffix_flags": []
@@ -271,11 +537,19 @@
   "registry_name_hits": [],
   "drug_suffix_flags": []
  },
+ "NCT00518284": {
+  "registry_name_hits": [],
+  "drug_suffix_flags": []
+ },
  "NCT00519090": {
   "registry_name_hits": [],
   "drug_suffix_flags": []
  },
  "NCT00520975": {
+  "registry_name_hits": [],
+  "drug_suffix_flags": []
+ },
+ "NCT00522392": {
   "registry_name_hits": [],
   "drug_suffix_flags": []
  },
@@ -287,11 +561,31 @@
   "registry_name_hits": [],
   "drug_suffix_flags": []
  },
+ "NCT00527878": {
+  "registry_name_hits": [],
+  "drug_suffix_flags": []
+ },
+ "NCT00527982": {
+  "registry_name_hits": [],
+  "drug_suffix_flags": []
+ },
+ "NCT00528580": {
+  "registry_name_hits": [],
+  "drug_suffix_flags": []
+ },
  "NCT00529464": {
   "registry_name_hits": [],
   "drug_suffix_flags": []
  },
  "NCT00529633": {
+  "registry_name_hits": [],
+  "drug_suffix_flags": []
+ },
+ "NCT00530270": {
+  "registry_name_hits": [],
+  "drug_suffix_flags": []
+ },
+ "NCT00532883": {
   "registry_name_hits": [],
   "drug_suffix_flags": []
  },
@@ -311,6 +605,24 @@
   "registry_name_hits": [],
   "drug_suffix_flags": []
  },
+ "NCT00539942": {
+  "registry_name_hits": [],
+  "drug_suffix_flags": []
+ },
+ "NCT00540969": {
+  "registry_name_hits": [],
+  "drug_suffix_flags": []
+ },
+ "NCT00543127": {
+  "registry_name_hits": [],
+  "drug_suffix_flags": []
+ },
+ "NCT00544076": {
+  "registry_name_hits": [
+   "assessment"
+  ],
+  "drug_suffix_flags": []
+ },
  "NCT00546364": {
   "registry_name_hits": [],
   "drug_suffix_flags": []
@@ -319,11 +631,38 @@
   "registry_name_hits": [],
   "drug_suffix_flags": []
  },
+ "NCT00553514": {
+  "registry_name_hits": [
+   "follicle",
+   "unit"
+  ],
+  "drug_suffix_flags": []
+ },
+ "NCT00555399": {
+  "registry_name_hits": [],
+  "drug_suffix_flags": []
+ },
  "NCT00556400": {
   "registry_name_hits": [],
   "drug_suffix_flags": []
  },
+ "NCT00557622": {
+  "registry_name_hits": [],
+  "drug_suffix_flags": []
+ },
+ "NCT00557830": {
+  "registry_name_hits": [],
+  "drug_suffix_flags": []
+ },
  "NCT00558870": {
+  "registry_name_hits": [],
+  "drug_suffix_flags": []
+ },
+ "NCT00571519": {
+  "registry_name_hits": [],
+  "drug_suffix_flags": []
+ },
+ "NCT00572156": {
   "registry_name_hits": [],
   "drug_suffix_flags": []
  },
@@ -341,8 +680,28 @@
   ],
   "drug_suffix_flags": []
  },
+ "NCT00575016": {
+  "registry_name_hits": [
+   "type"
+  ],
+  "drug_suffix_flags": []
+ },
+ "NCT00581113": {
+  "registry_name_hits": [],
+  "drug_suffix_flags": []
+ },
  "NCT00586209": {
   "registry_name_hits": [],
+  "drug_suffix_flags": []
+ },
+ "NCT00587223": {
+  "registry_name_hits": [],
+  "drug_suffix_flags": []
+ },
+ "NCT00587990": {
+  "registry_name_hits": [
+   "cell"
+  ],
   "drug_suffix_flags": []
  },
  "NCT00589303": {
@@ -353,7 +712,15 @@
   "registry_name_hits": [],
   "drug_suffix_flags": []
  },
+ "NCT00592319": {
+  "registry_name_hits": [],
+  "drug_suffix_flags": []
+ },
  "NCT00593554": {
+  "registry_name_hits": [],
+  "drug_suffix_flags": []
+ },
+ "NCT00594620": {
   "registry_name_hits": [],
   "drug_suffix_flags": []
  },
@@ -362,6 +729,12 @@
   "drug_suffix_flags": [
    "esomeprazole"
   ]
+ },
+ "NCT00598871": {
+  "registry_name_hits": [
+   "drops"
+  ],
+  "drug_suffix_flags": []
  },
  "NCT00603525": {
   "registry_name_hits": [],
@@ -379,11 +752,30 @@
   "registry_name_hits": [],
   "drug_suffix_flags": []
  },
+ "NCT00616902": {
+  "registry_name_hits": [],
+  "drug_suffix_flags": []
+ },
  "NCT00617890": {
   "registry_name_hits": [],
   "drug_suffix_flags": [
    "doxorubicin"
   ]
+ },
+ "NCT00623974": {
+  "registry_name_hits": [],
+  "drug_suffix_flags": []
+ },
+ "NCT00624520": {
+  "registry_name_hits": [
+   "education",
+   "patient"
+  ],
+  "drug_suffix_flags": []
+ },
+ "NCT00633477": {
+  "registry_name_hits": [],
+  "drug_suffix_flags": []
  },
  "NCT00634322": {
   "registry_name_hits": [],
@@ -393,12 +785,30 @@
   "registry_name_hits": [],
   "drug_suffix_flags": []
  },
+ "NCT00638963": {
+  "registry_name_hits": [],
+  "drug_suffix_flags": []
+ },
+ "NCT00640016": {
+  "registry_name_hits": [],
+  "drug_suffix_flags": []
+ },
  "NCT00642694": {
   "registry_name_hits": [],
   "drug_suffix_flags": []
  },
  "NCT00657553": {
   "registry_name_hits": [],
+  "drug_suffix_flags": []
+ },
+ "NCT00660595": {
+  "registry_name_hits": [],
+  "drug_suffix_flags": []
+ },
+ "NCT00661466": {
+  "registry_name_hits": [
+   "sponge"
+  ],
   "drug_suffix_flags": []
  },
  "NCT00664209": {
@@ -421,6 +831,27 @@
   ],
   "drug_suffix_flags": []
  },
+ "NCT00670956": {
+  "registry_name_hits": [],
+  "drug_suffix_flags": []
+ },
+ "NCT00672451": {
+  "registry_name_hits": [],
+  "drug_suffix_flags": []
+ },
+ "NCT00677924": {
+  "registry_name_hits": [],
+  "drug_suffix_flags": [
+   "cetuximab",
+   "zalatumumab"
+  ]
+ },
+ "NCT00678145": {
+  "registry_name_hits": [
+   "insulin"
+  ],
+  "drug_suffix_flags": []
+ },
  "NCT00678587": {
   "registry_name_hits": [],
   "drug_suffix_flags": []
@@ -429,11 +860,35 @@
   "registry_name_hits": [],
   "drug_suffix_flags": []
  },
+ "NCT00683787": {
+  "registry_name_hits": [],
+  "drug_suffix_flags": []
+ },
  "NCT00684957": {
   "registry_name_hits": [],
   "drug_suffix_flags": []
  },
+ "NCT00686036": {
+  "registry_name_hits": [],
+  "drug_suffix_flags": []
+ },
+ "NCT00686699": {
+  "registry_name_hits": [],
+  "drug_suffix_flags": []
+ },
  "NCT00686881": {
+  "registry_name_hits": [],
+  "drug_suffix_flags": []
+ },
+ "NCT00692003": {
+  "registry_name_hits": [],
+  "drug_suffix_flags": []
+ },
+ "NCT00693017": {
+  "registry_name_hits": [],
+  "drug_suffix_flags": []
+ },
+ "NCT00695396": {
   "registry_name_hits": [],
   "drug_suffix_flags": []
  },
@@ -445,11 +900,19 @@
   "registry_name_hits": [],
   "drug_suffix_flags": []
  },
+ "NCT00700622": {
+  "registry_name_hits": [],
+  "drug_suffix_flags": []
+ },
  "NCT00701935": {
   "registry_name_hits": [],
   "drug_suffix_flags": []
  },
  "NCT00706992": {
+  "registry_name_hits": [],
+  "drug_suffix_flags": []
+ },
+ "NCT00708942": {
   "registry_name_hits": [],
   "drug_suffix_flags": []
  },
@@ -475,7 +938,19 @@
   "registry_name_hits": [],
   "drug_suffix_flags": []
  },
+ "NCT00730522": {
+  "registry_name_hits": [],
+  "drug_suffix_flags": []
+ },
  "NCT00732940": {
+  "registry_name_hits": [],
+  "drug_suffix_flags": []
+ },
+ "NCT00737594": {
+  "registry_name_hits": [],
+  "drug_suffix_flags": []
+ },
+ "NCT00738881": {
   "registry_name_hits": [],
   "drug_suffix_flags": []
  },
@@ -507,6 +982,10 @@
   ],
   "drug_suffix_flags": []
  },
+ "NCT00751933": {
+  "registry_name_hits": [],
+  "drug_suffix_flags": []
+ },
  "NCT00760929": {
   "registry_name_hits": [],
   "drug_suffix_flags": []
@@ -515,11 +994,47 @@
   "registry_name_hits": [],
   "drug_suffix_flags": []
  },
+ "NCT00765570": {
+  "registry_name_hits": [],
+  "drug_suffix_flags": []
+ },
+ "NCT00766636": {
+  "registry_name_hits": [],
+  "drug_suffix_flags": []
+ },
+ "NCT00768040": {
+  "registry_name_hits": [],
+  "drug_suffix_flags": []
+ },
+ "NCT00771316": {
+  "registry_name_hits": [],
+  "drug_suffix_flags": []
+ },
  "NCT00771602": {
   "registry_name_hits": [],
   "drug_suffix_flags": []
  },
+ "NCT00776100": {
+  "registry_name_hits": [],
+  "drug_suffix_flags": []
+ },
+ "NCT00777335": {
+  "registry_name_hits": [],
+  "drug_suffix_flags": []
+ },
+ "NCT00783614": {
+  "registry_name_hits": [],
+  "drug_suffix_flags": []
+ },
  "NCT00790452": {
+  "registry_name_hits": [],
+  "drug_suffix_flags": []
+ },
+ "NCT00796887": {
+  "registry_name_hits": [],
+  "drug_suffix_flags": []
+ },
+ "NCT00798304": {
   "registry_name_hits": [],
   "drug_suffix_flags": []
  },
@@ -533,7 +1048,15 @@
   "registry_name_hits": [],
   "drug_suffix_flags": []
  },
+ "NCT00802893": {
+  "registry_name_hits": [],
+  "drug_suffix_flags": []
+ },
  "NCT00805493": {
+  "registry_name_hits": [],
+  "drug_suffix_flags": []
+ },
+ "NCT00805740": {
   "registry_name_hits": [],
   "drug_suffix_flags": []
  },
@@ -544,6 +1067,18 @@
    "voriconazole"
   ]
  },
+ "NCT00807209": {
+  "registry_name_hits": [],
+  "drug_suffix_flags": []
+ },
+ "NCT00811434": {
+  "registry_name_hits": [],
+  "drug_suffix_flags": []
+ },
+ "NCT00813111": {
+  "registry_name_hits": [],
+  "drug_suffix_flags": []
+ },
  "NCT00815516": {
   "registry_name_hits": [],
   "drug_suffix_flags": []
@@ -553,6 +1088,10 @@
   "drug_suffix_flags": []
  },
  "NCT00816777": {
+  "registry_name_hits": [],
+  "drug_suffix_flags": []
+ },
+ "NCT00816829": {
   "registry_name_hits": [],
   "drug_suffix_flags": []
  },
@@ -576,7 +1115,40 @@
   "registry_name_hits": [],
   "drug_suffix_flags": []
  },
+ "NCT00843986": {
+  "registry_name_hits": [],
+  "drug_suffix_flags": []
+ },
  "NCT00844480": {
+  "registry_name_hits": [],
+  "drug_suffix_flags": []
+ },
+ "NCT00845039": {
+  "registry_name_hits": [],
+  "drug_suffix_flags": [
+   "bevacizumab",
+   "oxaliplatin"
+  ]
+ },
+ "NCT00845832": {
+  "registry_name_hits": [],
+  "drug_suffix_flags": [
+   "ocrelizumab"
+  ]
+ },
+ "NCT00845845": {
+  "registry_name_hits": [],
+  "drug_suffix_flags": []
+ },
+ "NCT00846391": {
+  "registry_name_hits": [],
+  "drug_suffix_flags": []
+ },
+ "NCT00848783": {
+  "registry_name_hits": [],
+  "drug_suffix_flags": []
+ },
+ "NCT00852124": {
   "registry_name_hits": [],
   "drug_suffix_flags": []
  },
@@ -612,11 +1184,31 @@
   "registry_name_hits": [],
   "drug_suffix_flags": []
  },
+ "NCT00878605": {
+  "registry_name_hits": [],
+  "drug_suffix_flags": []
+ },
+ "NCT00878969": {
+  "registry_name_hits": [],
+  "drug_suffix_flags": []
+ },
  "NCT00893516": {
   "registry_name_hits": [],
   "drug_suffix_flags": []
  },
+ "NCT00893789": {
+  "registry_name_hits": [],
+  "drug_suffix_flags": []
+ },
  "NCT00903006": {
+  "registry_name_hits": [],
+  "drug_suffix_flags": []
+ },
+ "NCT00903396": {
+  "registry_name_hits": [],
+  "drug_suffix_flags": []
+ },
+ "NCT00905437": {
   "registry_name_hits": [],
   "drug_suffix_flags": []
  },
@@ -626,7 +1218,28 @@
   ],
   "drug_suffix_flags": []
  },
+ "NCT00919126": {
+  "registry_name_hits": [],
+  "drug_suffix_flags": []
+ },
  "NCT00920582": {
+  "registry_name_hits": [],
+  "drug_suffix_flags": []
+ },
+ "NCT00925652": {
+  "registry_name_hits": [
+   "diet"
+  ],
+  "drug_suffix_flags": [
+   "bevicizumab",
+   "nbevicizumab"
+  ]
+ },
+ "NCT00927784": {
+  "registry_name_hits": [],
+  "drug_suffix_flags": []
+ },
+ "NCT00931606": {
   "registry_name_hits": [],
   "drug_suffix_flags": []
  },
@@ -652,7 +1265,23 @@
   "registry_name_hits": [],
   "drug_suffix_flags": []
  },
+ "NCT00955305": {
+  "registry_name_hits": [],
+  "drug_suffix_flags": []
+ },
  "NCT00957034": {
+  "registry_name_hits": [],
+  "drug_suffix_flags": []
+ },
+ "NCT00958633": {
+  "registry_name_hits": [],
+  "drug_suffix_flags": []
+ },
+ "NCT00965055": {
+  "registry_name_hits": [],
+  "drug_suffix_flags": []
+ },
+ "NCT00965458": {
   "registry_name_hits": [],
   "drug_suffix_flags": []
  },
@@ -660,7 +1289,19 @@
   "registry_name_hits": [],
   "drug_suffix_flags": []
  },
+ "NCT00967798": {
+  "registry_name_hits": [],
+  "drug_suffix_flags": []
+ },
+ "NCT00974818": {
+  "registry_name_hits": [],
+  "drug_suffix_flags": []
+ },
  "NCT00979550": {
+  "registry_name_hits": [],
+  "drug_suffix_flags": []
+ },
+ "NCT00984568": {
   "registry_name_hits": [],
   "drug_suffix_flags": []
  },
@@ -675,6 +1316,12 @@
   "registry_name_hits": [],
   "drug_suffix_flags": []
  },
+ "NCT00988442": {
+  "registry_name_hits": [
+   "support"
+  ],
+  "drug_suffix_flags": []
+ },
  "NCT00990509": {
   "registry_name_hits": [],
   "drug_suffix_flags": []
@@ -683,8 +1330,21 @@
   "registry_name_hits": [],
   "drug_suffix_flags": []
  },
+ "NCT00993928": {
+  "registry_name_hits": [
+   "intervention",
+   "sleep"
+  ],
+  "drug_suffix_flags": []
+ },
  "NCT00995449": {
   "registry_name_hits": [],
+  "drug_suffix_flags": []
+ },
+ "NCT00995722": {
+  "registry_name_hits": [
+   "steroid"
+  ],
   "drug_suffix_flags": []
  },
  "NCT00996944": {
@@ -692,6 +1352,10 @@
   "drug_suffix_flags": []
  },
  "NCT00998738": {
+  "registry_name_hits": [],
+  "drug_suffix_flags": []
+ },
+ "NCT01000064": {
   "registry_name_hits": [],
   "drug_suffix_flags": []
  },
@@ -723,7 +1387,27 @@
   "registry_name_hits": [],
   "drug_suffix_flags": []
  },
+ "NCT01031628": {
+  "registry_name_hits": [],
+  "drug_suffix_flags": []
+ },
+ "NCT01033227": {
+  "registry_name_hits": [],
+  "drug_suffix_flags": []
+ },
  "NCT01039376": {
+  "registry_name_hits": [],
+  "drug_suffix_flags": []
+ },
+ "NCT01040208": {
+  "registry_name_hits": [],
+  "drug_suffix_flags": []
+ },
+ "NCT01042366": {
+  "registry_name_hits": [],
+  "drug_suffix_flags": []
+ },
+ "NCT01045798": {
   "registry_name_hits": [],
   "drug_suffix_flags": []
  },
@@ -731,7 +1415,27 @@
   "registry_name_hits": [],
   "drug_suffix_flags": []
  },
+ "NCT01056315": {
+  "registry_name_hits": [],
+  "drug_suffix_flags": []
+ },
+ "NCT01056380": {
+  "registry_name_hits": [],
+  "drug_suffix_flags": []
+ },
  "NCT01059682": {
+  "registry_name_hits": [],
+  "drug_suffix_flags": []
+ },
+ "NCT01062893": {
+  "registry_name_hits": [],
+  "drug_suffix_flags": []
+ },
+ "NCT01063868": {
+  "registry_name_hits": [],
+  "drug_suffix_flags": []
+ },
+ "NCT01065454": {
   "registry_name_hits": [],
   "drug_suffix_flags": []
  },
@@ -739,7 +1443,19 @@
   "registry_name_hits": [],
   "drug_suffix_flags": []
  },
+ "NCT01067326": {
+  "registry_name_hits": [],
+  "drug_suffix_flags": []
+ },
+ "NCT01067352": {
+  "registry_name_hits": [],
+  "drug_suffix_flags": []
+ },
  "NCT01068782": {
+  "registry_name_hits": [],
+  "drug_suffix_flags": []
+ },
+ "NCT01074437": {
   "registry_name_hits": [],
   "drug_suffix_flags": []
  },
@@ -751,11 +1467,33 @@
   "registry_name_hits": [],
   "drug_suffix_flags": []
  },
+ "NCT01096771": {
+  "registry_name_hits": [],
+  "drug_suffix_flags": []
+ },
+ "NCT01110382": {
+  "registry_name_hits": [],
+  "drug_suffix_flags": []
+ },
+ "NCT01110408": {
+  "registry_name_hits": [],
+  "drug_suffix_flags": [
+   "ciprofloxacin"
+  ]
+ },
  "NCT01110421": {
   "registry_name_hits": [],
   "drug_suffix_flags": [
    "ciprofloxacin"
   ]
+ },
+ "NCT01111058": {
+  "registry_name_hits": [],
+  "drug_suffix_flags": []
+ },
+ "NCT01111292": {
+  "registry_name_hits": [],
+  "drug_suffix_flags": []
  },
  "NCT01111539": {
   "registry_name_hits": [],
@@ -765,7 +1503,23 @@
   "registry_name_hits": [],
   "drug_suffix_flags": []
  },
+ "NCT01111565": {
+  "registry_name_hits": [],
+  "drug_suffix_flags": []
+ },
+ "NCT01117051": {
+  "registry_name_hits": [],
+  "drug_suffix_flags": []
+ },
  "NCT01122381": {
+  "registry_name_hits": [],
+  "drug_suffix_flags": []
+ },
+ "NCT01126749": {
+  "registry_name_hits": [],
+  "drug_suffix_flags": []
+ },
+ "NCT01126801": {
   "registry_name_hits": [],
   "drug_suffix_flags": []
  },
@@ -781,6 +1535,26 @@
   "registry_name_hits": [],
   "drug_suffix_flags": []
  },
+ "NCT01136746": {
+  "registry_name_hits": [],
+  "drug_suffix_flags": []
+ },
+ "NCT01145508": {
+  "registry_name_hits": [],
+  "drug_suffix_flags": []
+ },
+ "NCT01148810": {
+  "registry_name_hits": [],
+  "drug_suffix_flags": []
+ },
+ "NCT01155336": {
+  "registry_name_hits": [],
+  "drug_suffix_flags": []
+ },
+ "NCT01155375": {
+  "registry_name_hits": [],
+  "drug_suffix_flags": []
+ },
  "NCT01155388": {
   "registry_name_hits": [],
   "drug_suffix_flags": []
@@ -793,10 +1567,24 @@
   "registry_name_hits": [],
   "drug_suffix_flags": []
  },
+ "NCT01166724": {
+  "registry_name_hits": [],
+  "drug_suffix_flags": []
+ },
  "NCT01174082": {
   "registry_name_hits": [
    "donor"
   ],
+  "drug_suffix_flags": []
+ },
+ "NCT01187446": {
+  "registry_name_hits": [
+   "skin"
+  ],
+  "drug_suffix_flags": []
+ },
+ "NCT01189227": {
+  "registry_name_hits": [],
   "drug_suffix_flags": []
  },
  "NCT01190306": {
@@ -827,7 +1615,25 @@
   "registry_name_hits": [],
   "drug_suffix_flags": []
  },
+ "NCT01204788": {
+  "registry_name_hits": [
+   "transfusion"
+  ],
+  "drug_suffix_flags": []
+ },
+ "NCT01206101": {
+  "registry_name_hits": [],
+  "drug_suffix_flags": []
+ },
  "NCT01206166": {
+  "registry_name_hits": [],
+  "drug_suffix_flags": []
+ },
+ "NCT01207726": {
+  "registry_name_hits": [],
+  "drug_suffix_flags": []
+ },
+ "NCT01208402": {
   "registry_name_hits": [],
   "drug_suffix_flags": []
  },
@@ -835,8 +1641,32 @@
   "registry_name_hits": [],
   "drug_suffix_flags": []
  },
+ "NCT01215136": {
+  "registry_name_hits": [],
+  "drug_suffix_flags": [
+   "cisplatin"
+  ]
+ },
+ "NCT01216631": {
+  "registry_name_hits": [],
+  "drug_suffix_flags": []
+ },
+ "NCT01217047": {
+  "registry_name_hits": [],
+  "drug_suffix_flags": []
+ },
+ "NCT01217814": {
+  "registry_name_hits": [],
+  "drug_suffix_flags": []
+ },
  "NCT01219673": {
   "registry_name_hits": [],
+  "drug_suffix_flags": []
+ },
+ "NCT01220739": {
+  "registry_name_hits": [
+   "laser"
+  ],
   "drug_suffix_flags": []
  },
  "NCT01223001": {
@@ -857,11 +1687,39 @@
   "registry_name_hits": [],
   "drug_suffix_flags": []
  },
+ "NCT01231750": {
+  "registry_name_hits": [],
+  "drug_suffix_flags": []
+ },
+ "NCT01248130": {
+  "registry_name_hits": [],
+  "drug_suffix_flags": []
+ },
+ "NCT01252355": {
+  "registry_name_hits": [],
+  "drug_suffix_flags": []
+ },
  "NCT01255163": {
   "registry_name_hits": [],
   "drug_suffix_flags": []
  },
+ "NCT01259284": {
+  "registry_name_hits": [],
+  "drug_suffix_flags": []
+ },
+ "NCT01262547": {
+  "registry_name_hits": [],
+  "drug_suffix_flags": []
+ },
  "NCT01264770": {
+  "registry_name_hits": [],
+  "drug_suffix_flags": []
+ },
+ "NCT01267266": {
+  "registry_name_hits": [],
+  "drug_suffix_flags": []
+ },
+ "NCT01271907": {
   "registry_name_hits": [],
   "drug_suffix_flags": []
  },
@@ -873,6 +1731,22 @@
   "registry_name_hits": [],
   "drug_suffix_flags": []
  },
+ "NCT01283321": {
+  "registry_name_hits": [],
+  "drug_suffix_flags": []
+ },
+ "NCT01284348": {
+  "registry_name_hits": [],
+  "drug_suffix_flags": []
+ },
+ "NCT01285557": {
+  "registry_name_hits": [],
+  "drug_suffix_flags": []
+ },
+ "NCT01288937": {
+  "registry_name_hits": [],
+  "drug_suffix_flags": []
+ },
  "NCT01301963": {
   "registry_name_hits": [],
   "drug_suffix_flags": []
@@ -881,8 +1755,18 @@
   "registry_name_hits": [],
   "drug_suffix_flags": []
  },
+ "NCT01313273": {
+  "registry_name_hits": [],
+  "drug_suffix_flags": []
+ },
  "NCT01313559": {
   "registry_name_hits": [],
+  "drug_suffix_flags": []
+ },
+ "NCT01316770": {
+  "registry_name_hits": [
+   "irrigation"
+  ],
   "drug_suffix_flags": []
  },
  "NCT01330355": {
@@ -899,11 +1783,19 @@
   "registry_name_hits": [],
   "drug_suffix_flags": []
  },
+ "NCT01349491": {
+  "registry_name_hits": [],
+  "drug_suffix_flags": []
+ },
  "NCT01349595": {
   "registry_name_hits": [],
   "drug_suffix_flags": []
  },
  "NCT01351753": {
+  "registry_name_hits": [],
+  "drug_suffix_flags": []
+ },
+ "NCT01352416": {
   "registry_name_hits": [],
   "drug_suffix_flags": []
  },
@@ -919,6 +1811,14 @@
   "registry_name_hits": [],
   "drug_suffix_flags": []
  },
+ "NCT01371110": {
+  "registry_name_hits": [],
+  "drug_suffix_flags": []
+ },
+ "NCT01374087": {
+  "registry_name_hits": [],
+  "drug_suffix_flags": []
+ },
  "NCT01379521": {
   "registry_name_hits": [],
   "drug_suffix_flags": []
@@ -927,11 +1827,27 @@
   "registry_name_hits": [],
   "drug_suffix_flags": []
  },
+ "NCT01387932": {
+  "registry_name_hits": [],
+  "drug_suffix_flags": []
+ },
+ "NCT01388920": {
+  "registry_name_hits": [],
+  "drug_suffix_flags": []
+ },
  "NCT01395797": {
   "registry_name_hits": [],
   "drug_suffix_flags": []
  },
  "NCT01400958": {
+  "registry_name_hits": [],
+  "drug_suffix_flags": []
+ },
+ "NCT01409031": {
+  "registry_name_hits": [],
+  "drug_suffix_flags": []
+ },
+ "NCT01410565": {
   "registry_name_hits": [],
   "drug_suffix_flags": []
  },
@@ -951,11 +1867,43 @@
   "registry_name_hits": [],
   "drug_suffix_flags": []
  },
+ "NCT01433978": {
+  "registry_name_hits": [
+   "e5501"
+  ],
+  "drug_suffix_flags": []
+ },
+ "NCT01433991": {
+  "registry_name_hits": [],
+  "drug_suffix_flags": [
+   "bevacizumab"
+  ]
+ },
  "NCT01436266": {
   "registry_name_hits": [],
   "drug_suffix_flags": []
  },
  "NCT01437878": {
+  "registry_name_hits": [],
+  "drug_suffix_flags": []
+ },
+ "NCT01439347": {
+  "registry_name_hits": [],
+  "drug_suffix_flags": []
+ },
+ "NCT01444911": {
+  "registry_name_hits": [],
+  "drug_suffix_flags": []
+ },
+ "NCT01451411": {
+  "registry_name_hits": [],
+  "drug_suffix_flags": []
+ },
+ "NCT01453088": {
+  "registry_name_hits": [],
+  "drug_suffix_flags": []
+ },
+ "NCT01458405": {
   "registry_name_hits": [],
   "drug_suffix_flags": []
  },
@@ -967,7 +1915,15 @@
   "registry_name_hits": [],
   "drug_suffix_flags": []
  },
+ "NCT01467700": {
+  "registry_name_hits": [],
+  "drug_suffix_flags": []
+ },
  "NCT01467713": {
+  "registry_name_hits": [],
+  "drug_suffix_flags": []
+ },
+ "NCT01469221": {
   "registry_name_hits": [],
   "drug_suffix_flags": []
  },
@@ -983,7 +1939,23 @@
   "registry_name_hits": [],
   "drug_suffix_flags": []
  },
+ "NCT01473758": {
+  "registry_name_hits": [],
+  "drug_suffix_flags": []
+ },
  "NCT01474122": {
+  "registry_name_hits": [],
+  "drug_suffix_flags": []
+ },
+ "NCT01477853": {
+  "registry_name_hits": [],
+  "drug_suffix_flags": []
+ },
+ "NCT01483872": {
+  "registry_name_hits": [],
+  "drug_suffix_flags": []
+ },
+ "NCT01491490": {
   "registry_name_hits": [],
   "drug_suffix_flags": []
  },
@@ -992,6 +1964,10 @@
   "drug_suffix_flags": []
  },
  "NCT01497197": {
+  "registry_name_hits": [],
+  "drug_suffix_flags": []
+ },
+ "NCT01498445": {
   "registry_name_hits": [],
   "drug_suffix_flags": []
  },
@@ -1011,7 +1987,15 @@
   "registry_name_hits": [],
   "drug_suffix_flags": []
  },
+ "NCT01511081": {
+  "registry_name_hits": [],
+  "drug_suffix_flags": []
+ },
  "NCT01512446": {
+  "registry_name_hits": [],
+  "drug_suffix_flags": []
+ },
+ "NCT01514149": {
   "registry_name_hits": [],
   "drug_suffix_flags": []
  },
@@ -1019,11 +2003,31 @@
   "registry_name_hits": [],
   "drug_suffix_flags": []
  },
+ "NCT01516957": {
+  "registry_name_hits": [],
+  "drug_suffix_flags": []
+ },
+ "NCT01521143": {
+  "registry_name_hits": [],
+  "drug_suffix_flags": []
+ },
+ "NCT01525745": {
+  "registry_name_hits": [],
+  "drug_suffix_flags": []
+ },
  "NCT01526408": {
   "registry_name_hits": [],
   "drug_suffix_flags": []
  },
+ "NCT01528345": {
+  "registry_name_hits": [],
+  "drug_suffix_flags": []
+ },
  "NCT01531387": {
+  "registry_name_hits": [],
+  "drug_suffix_flags": []
+ },
+ "NCT01533753": {
   "registry_name_hits": [],
   "drug_suffix_flags": []
  },
@@ -1045,11 +2049,23 @@
   "registry_name_hits": [],
   "drug_suffix_flags": []
  },
+ "NCT01549886": {
+  "registry_name_hits": [],
+  "drug_suffix_flags": []
+ },
  "NCT01549977": {
   "registry_name_hits": [],
   "drug_suffix_flags": []
  },
+ "NCT01550510": {
+  "registry_name_hits": [],
+  "drug_suffix_flags": []
+ },
  "NCT01554176": {
+  "registry_name_hits": [],
+  "drug_suffix_flags": []
+ },
+ "NCT01562132": {
   "registry_name_hits": [],
   "drug_suffix_flags": []
  },
@@ -1059,7 +2075,27 @@
   ],
   "drug_suffix_flags": []
  },
+ "NCT01564407": {
+  "registry_name_hits": [],
+  "drug_suffix_flags": []
+ },
  "NCT01566370": {
+  "registry_name_hits": [],
+  "drug_suffix_flags": []
+ },
+ "NCT01566630": {
+  "registry_name_hits": [],
+  "drug_suffix_flags": []
+ },
+ "NCT01569074": {
+  "registry_name_hits": [],
+  "drug_suffix_flags": []
+ },
+ "NCT01570192": {
+  "registry_name_hits": [],
+  "drug_suffix_flags": []
+ },
+ "NCT01573169": {
   "registry_name_hits": [],
   "drug_suffix_flags": []
  },
@@ -1068,6 +2104,40 @@
   "drug_suffix_flags": []
  },
  "NCT01579578": {
+  "registry_name_hits": [],
+  "drug_suffix_flags": []
+ },
+ "NCT01580618": {
+  "registry_name_hits": [],
+  "drug_suffix_flags": []
+ },
+ "NCT01582152": {
+  "registry_name_hits": [],
+  "drug_suffix_flags": []
+ },
+ "NCT01585441": {
+  "registry_name_hits": [],
+  "drug_suffix_flags": []
+ },
+ "NCT01597440": {
+  "registry_name_hits": [],
+  "drug_suffix_flags": []
+ },
+ "NCT01598896": {
+  "registry_name_hits": [],
+  "drug_suffix_flags": []
+ },
+ "NCT01602315": {
+  "registry_name_hits": [],
+  "drug_suffix_flags": []
+ },
+ "NCT01603043": {
+  "registry_name_hits": [],
+  "drug_suffix_flags": [
+   "concept"
+  ]
+ },
+ "NCT01603121": {
   "registry_name_hits": [],
   "drug_suffix_flags": []
  },
@@ -1087,11 +2157,27 @@
   "registry_name_hits": [],
   "drug_suffix_flags": []
  },
+ "NCT01641926": {
+  "registry_name_hits": [],
+  "drug_suffix_flags": []
+ },
  "NCT01645709": {
   "registry_name_hits": [],
   "drug_suffix_flags": []
  },
+ "NCT01648101": {
+  "registry_name_hits": [],
+  "drug_suffix_flags": []
+ },
+ "NCT01652534": {
+  "registry_name_hits": [],
+  "drug_suffix_flags": []
+ },
  "NCT01656434": {
+  "registry_name_hits": [],
+  "drug_suffix_flags": []
+ },
+ "NCT01659658": {
   "registry_name_hits": [],
   "drug_suffix_flags": []
  },
@@ -1115,7 +2201,15 @@
   "registry_name_hits": [],
   "drug_suffix_flags": []
  },
+ "NCT01674010": {
+  "registry_name_hits": [],
+  "drug_suffix_flags": []
+ },
  "NCT01675050": {
+  "registry_name_hits": [],
+  "drug_suffix_flags": []
+ },
+ "NCT01675960": {
   "registry_name_hits": [],
   "drug_suffix_flags": []
  },
@@ -1124,6 +2218,14 @@
   "drug_suffix_flags": []
  },
  "NCT01678820": {
+  "registry_name_hits": [],
+  "drug_suffix_flags": []
+ },
+ "NCT01680172": {
+  "registry_name_hits": [],
+  "drug_suffix_flags": []
+ },
+ "NCT01681433": {
   "registry_name_hits": [],
   "drug_suffix_flags": []
  },
@@ -1147,6 +2249,10 @@
   "registry_name_hits": [],
   "drug_suffix_flags": []
  },
+ "NCT01689337": {
+  "registry_name_hits": [],
+  "drug_suffix_flags": []
+ },
  "NCT01703208": {
   "registry_name_hits": [],
   "drug_suffix_flags": []
@@ -1155,7 +2261,15 @@
   "registry_name_hits": [],
   "drug_suffix_flags": []
  },
+ "NCT01708590": {
+  "registry_name_hits": [],
+  "drug_suffix_flags": []
+ },
  "NCT01708603": {
+  "registry_name_hits": [],
+  "drug_suffix_flags": []
+ },
+ "NCT01708629": {
   "registry_name_hits": [],
   "drug_suffix_flags": []
  },
@@ -1163,11 +2277,42 @@
   "registry_name_hits": [],
   "drug_suffix_flags": []
  },
+ "NCT01709474": {
+  "registry_name_hits": [],
+  "drug_suffix_flags": []
+ },
+ "NCT01716039": {
+  "registry_name_hits": [],
+  "drug_suffix_flags": []
+ },
+ "NCT01722292": {
+  "registry_name_hits": [],
+  "drug_suffix_flags": []
+ },
+ "NCT01732549": {
+  "registry_name_hits": [],
+  "drug_suffix_flags": [
+   "concept",
+   "docetaxel"
+  ]
+ },
+ "NCT01738698": {
+  "registry_name_hits": [],
+  "drug_suffix_flags": []
+ },
  "NCT01740388": {
   "registry_name_hits": [],
   "drug_suffix_flags": []
  },
+ "NCT01745367": {
+  "registry_name_hits": [],
+  "drug_suffix_flags": []
+ },
  "NCT01745913": {
+  "registry_name_hits": [],
+  "drug_suffix_flags": []
+ },
+ "NCT01750684": {
   "registry_name_hits": [],
   "drug_suffix_flags": []
  },
@@ -1195,6 +2340,10 @@
   "registry_name_hits": [],
   "drug_suffix_flags": []
  },
+ "NCT01758588": {
+  "registry_name_hits": [],
+  "drug_suffix_flags": []
+ },
  "NCT01760889": {
   "registry_name_hits": [
    "range"
@@ -1205,11 +2354,35 @@
   "registry_name_hits": [],
   "drug_suffix_flags": []
  },
+ "NCT01764997": {
+  "registry_name_hits": [],
+  "drug_suffix_flags": []
+ },
+ "NCT01767987": {
+  "registry_name_hits": [],
+  "drug_suffix_flags": []
+ },
  "NCT01769443": {
   "registry_name_hits": [],
   "drug_suffix_flags": []
  },
  "NCT01779050": {
+  "registry_name_hits": [],
+  "drug_suffix_flags": []
+ },
+ "NCT01784666": {
+  "registry_name_hits": [],
+  "drug_suffix_flags": []
+ },
+ "NCT01785459": {
+  "registry_name_hits": [],
+  "drug_suffix_flags": []
+ },
+ "NCT01789047": {
+  "registry_name_hits": [],
+  "drug_suffix_flags": []
+ },
+ "NCT01799889": {
   "registry_name_hits": [],
   "drug_suffix_flags": []
  },
@@ -1222,6 +2395,20 @@
   "drug_suffix_flags": []
  },
  "NCT01821898": {
+  "registry_name_hits": [],
+  "drug_suffix_flags": []
+ },
+ "NCT01824303": {
+  "registry_name_hits": [],
+  "drug_suffix_flags": []
+ },
+ "NCT01824394": {
+  "registry_name_hits": [
+   "navigation"
+  ],
+  "drug_suffix_flags": []
+ },
+ "NCT01824602": {
   "registry_name_hits": [],
   "drug_suffix_flags": []
  },
@@ -1241,7 +2428,27 @@
   "registry_name_hits": [],
   "drug_suffix_flags": []
  },
+ "NCT01837797": {
+  "registry_name_hits": [],
+  "drug_suffix_flags": []
+ },
+ "NCT01844726": {
+  "registry_name_hits": [],
+  "drug_suffix_flags": []
+ },
+ "NCT01846182": {
+  "registry_name_hits": [],
+  "drug_suffix_flags": []
+ },
  "NCT01851720": {
+  "registry_name_hits": [],
+  "drug_suffix_flags": []
+ },
+ "NCT01853982": {
+  "registry_name_hits": [],
+  "drug_suffix_flags": []
+ },
+ "NCT01855607": {
   "registry_name_hits": [],
   "drug_suffix_flags": []
  },
@@ -1253,7 +2460,15 @@
   "registry_name_hits": [],
   "drug_suffix_flags": []
  },
+ "NCT01858753": {
+  "registry_name_hits": [],
+  "drug_suffix_flags": []
+ },
  "NCT01868243": {
+  "registry_name_hits": [],
+  "drug_suffix_flags": []
+ },
+ "NCT01869478": {
   "registry_name_hits": [],
   "drug_suffix_flags": []
  },
@@ -1305,6 +2520,10 @@
   ],
   "drug_suffix_flags": []
  },
+ "NCT01901302": {
+  "registry_name_hits": [],
+  "drug_suffix_flags": []
+ },
  "NCT01901328": {
   "registry_name_hits": [],
   "drug_suffix_flags": []
@@ -1319,17 +2538,47 @@
    "concept"
   ]
  },
+ "NCT01910389": {
+  "registry_name_hits": [],
+  "drug_suffix_flags": []
+ },
+ "NCT01913535": {
+  "registry_name_hits": [],
+  "drug_suffix_flags": [
+   "concept"
+  ]
+ },
  "NCT01917006": {
   "registry_name_hits": [
    "type"
   ],
   "drug_suffix_flags": []
  },
+ "NCT01917318": {
+  "registry_name_hits": [],
+  "drug_suffix_flags": []
+ },
  "NCT01919229": {
   "registry_name_hits": [],
   "drug_suffix_flags": []
  },
+ "NCT01920477": {
+  "registry_name_hits": [],
+  "drug_suffix_flags": []
+ },
+ "NCT01921751": {
+  "registry_name_hits": [],
+  "drug_suffix_flags": []
+ },
  "NCT01925274": {
+  "registry_name_hits": [],
+  "drug_suffix_flags": []
+ },
+ "NCT01925612": {
+  "registry_name_hits": [],
+  "drug_suffix_flags": []
+ },
+ "NCT01925950": {
   "registry_name_hits": [],
   "drug_suffix_flags": []
  },
@@ -1355,6 +2604,16 @@
   "registry_name_hits": [],
   "drug_suffix_flags": []
  },
+ "NCT01937715": {
+  "registry_name_hits": [],
+  "drug_suffix_flags": []
+ },
+ "NCT01937884": {
+  "registry_name_hits": [
+   "nutrition"
+  ],
+  "drug_suffix_flags": []
+ },
  "NCT01945281": {
   "registry_name_hits": [],
   "drug_suffix_flags": []
@@ -1371,6 +2630,10 @@
   "registry_name_hits": [],
   "drug_suffix_flags": []
  },
+ "NCT01953354": {
+  "registry_name_hits": [],
+  "drug_suffix_flags": []
+ },
  "NCT01958593": {
   "registry_name_hits": [],
   "drug_suffix_flags": []
@@ -1383,11 +2646,31 @@
   "registry_name_hits": [],
   "drug_suffix_flags": []
  },
+ "NCT01972516": {
+  "registry_name_hits": [],
+  "drug_suffix_flags": []
+ },
  "NCT01973608": {
   "registry_name_hits": [],
   "drug_suffix_flags": []
  },
+ "NCT01977417": {
+  "registry_name_hits": [],
+  "drug_suffix_flags": []
+ },
+ "NCT01977729": {
+  "registry_name_hits": [],
+  "drug_suffix_flags": []
+ },
  "NCT01977820": {
+  "registry_name_hits": [],
+  "drug_suffix_flags": []
+ },
+ "NCT01978236": {
+  "registry_name_hits": [],
+  "drug_suffix_flags": []
+ },
+ "NCT01978535": {
   "registry_name_hits": [],
   "drug_suffix_flags": []
  },
@@ -1399,13 +2682,41 @@
   "registry_name_hits": [],
   "drug_suffix_flags": []
  },
+ "NCT01986751": {
+  "registry_name_hits": [],
+  "drug_suffix_flags": []
+ },
+ "NCT01986946": {
+  "registry_name_hits": [],
+  "drug_suffix_flags": []
+ },
  "NCT01987960": {
   "registry_name_hits": [],
   "drug_suffix_flags": [
    "paroxetine"
   ]
  },
+ "NCT01995058": {
+  "registry_name_hits": [],
+  "drug_suffix_flags": []
+ },
+ "NCT01998399": {
+  "registry_name_hits": [],
+  "drug_suffix_flags": []
+ },
+ "NCT02001051": {
+  "registry_name_hits": [],
+  "drug_suffix_flags": []
+ },
+ "NCT02010203": {
+  "registry_name_hits": [],
+  "drug_suffix_flags": []
+ },
  "NCT02012608": {
+  "registry_name_hits": [],
+  "drug_suffix_flags": []
+ },
+ "NCT02012959": {
   "registry_name_hits": [],
   "drug_suffix_flags": []
  },
@@ -1425,8 +2736,51 @@
   "registry_name_hits": [],
   "drug_suffix_flags": []
  },
+ "NCT02038049": {
+  "registry_name_hits": [],
+  "drug_suffix_flags": []
+ },
+ "NCT02044848": {
+  "registry_name_hits": [],
+  "drug_suffix_flags": []
+ },
+ "NCT02049151": {
+  "registry_name_hits": [],
+  "drug_suffix_flags": []
+ },
  "NCT02050048": {
   "registry_name_hits": [],
+  "drug_suffix_flags": []
+ },
+ "NCT02055963": {
+  "registry_name_hits": [],
+  "drug_suffix_flags": []
+ },
+ "NCT02057666": {
+  "registry_name_hits": [],
+  "drug_suffix_flags": []
+ },
+ "NCT02062632": {
+  "registry_name_hits": [],
+  "drug_suffix_flags": []
+ },
+ "NCT02065336": {
+  "registry_name_hits": [],
+  "drug_suffix_flags": []
+ },
+ "NCT02067104": {
+  "registry_name_hits": [],
+  "drug_suffix_flags": []
+ },
+ "NCT02072226": {
+  "registry_name_hits": [],
+  "drug_suffix_flags": []
+ },
+ "NCT02074436": {
+  "registry_name_hits": [
+   "platelet",
+   "transfusion"
+  ],
   "drug_suffix_flags": []
  },
  "NCT02074995": {
@@ -1445,7 +2799,21 @@
   "registry_name_hits": [],
   "drug_suffix_flags": []
  },
+ "NCT02087176": {
+  "registry_name_hits": [],
+  "drug_suffix_flags": [
+   "docetaxel"
+  ]
+ },
+ "NCT02087241": {
+  "registry_name_hits": [],
+  "drug_suffix_flags": []
+ },
  "NCT02088632": {
+  "registry_name_hits": [],
+  "drug_suffix_flags": []
+ },
+ "NCT02088957": {
   "registry_name_hits": [],
   "drug_suffix_flags": []
  },
@@ -1453,9 +2821,41 @@
   "registry_name_hits": [],
   "drug_suffix_flags": []
  },
+ "NCT02094352": {
+  "registry_name_hits": [],
+  "drug_suffix_flags": []
+ },
+ "NCT02098993": {
+  "registry_name_hits": [],
+  "drug_suffix_flags": []
+ },
+ "NCT02109445": {
+  "registry_name_hits": [],
+  "drug_suffix_flags": []
+ },
+ "NCT02111785": {
+  "registry_name_hits": [],
+  "drug_suffix_flags": []
+ },
+ "NCT02115256": {
+  "registry_name_hits": [],
+  "drug_suffix_flags": []
+ },
  "NCT02116660": {
   "registry_name_hits": [],
   "drug_suffix_flags": []
+ },
+ "NCT02117024": {
+  "registry_name_hits": [],
+  "drug_suffix_flags": []
+ },
+ "NCT02129699": {
+  "registry_name_hits": [],
+  "drug_suffix_flags": [
+   "carboplatin",
+   "cisplatin",
+   "ncisplatin"
+  ]
  },
  "NCT02130622": {
   "registry_name_hits": [],
@@ -1473,6 +2873,26 @@
   "registry_name_hits": [],
   "drug_suffix_flags": []
  },
+ "NCT02147990": {
+  "registry_name_hits": [],
+  "drug_suffix_flags": []
+ },
+ "NCT02155309": {
+  "registry_name_hits": [],
+  "drug_suffix_flags": []
+ },
+ "NCT02156076": {
+  "registry_name_hits": [],
+  "drug_suffix_flags": []
+ },
+ "NCT02160288": {
+  "registry_name_hits": [],
+  "drug_suffix_flags": []
+ },
+ "NCT02161705": {
+  "registry_name_hits": [],
+  "drug_suffix_flags": []
+ },
  "NCT02162758": {
   "registry_name_hits": [],
   "drug_suffix_flags": []
@@ -1485,11 +2905,22 @@
   "registry_name_hits": [],
   "drug_suffix_flags": []
  },
+ "NCT02168062": {
+  "registry_name_hits": [
+   "intervention",
+   "month"
+  ],
+  "drug_suffix_flags": []
+ },
  "NCT02168816": {
   "registry_name_hits": [],
   "drug_suffix_flags": []
  },
  "NCT02176863": {
+  "registry_name_hits": [],
+  "drug_suffix_flags": []
+ },
+ "NCT02177266": {
   "registry_name_hits": [],
   "drug_suffix_flags": []
  },
@@ -1509,7 +2940,27 @@
   "registry_name_hits": [],
   "drug_suffix_flags": []
  },
+ "NCT02201524": {
+  "registry_name_hits": [],
+  "drug_suffix_flags": []
+ },
  "NCT02204293": {
+  "registry_name_hits": [],
+  "drug_suffix_flags": []
+ },
+ "NCT02204982": {
+  "registry_name_hits": [],
+  "drug_suffix_flags": []
+ },
+ "NCT02216097": {
+  "registry_name_hits": [],
+  "drug_suffix_flags": []
+ },
+ "NCT02219048": {
+  "registry_name_hits": [],
+  "drug_suffix_flags": []
+ },
+ "NCT02219321": {
   "registry_name_hits": [],
   "drug_suffix_flags": []
  },
@@ -1517,9 +2968,20 @@
   "registry_name_hits": [],
   "drug_suffix_flags": []
  },
+ "NCT02230527": {
+  "registry_name_hits": [],
+  "drug_suffix_flags": []
+ },
  "NCT02231580": {
   "registry_name_hits": [],
   "drug_suffix_flags": []
+ },
+ "NCT02232880": {
+  "registry_name_hits": [],
+  "drug_suffix_flags": [
+   "amlodipine",
+   "lisinopril"
+  ]
  },
  "NCT02234011": {
   "registry_name_hits": [],
@@ -1531,12 +2993,26 @@
   ],
   "drug_suffix_flags": []
  },
+ "NCT02240108": {
+  "registry_name_hits": [],
+  "drug_suffix_flags": []
+ },
+ "NCT02240121": {
+  "registry_name_hits": [],
+  "drug_suffix_flags": []
+ },
  "NCT02241512": {
   "registry_name_hits": [],
   "drug_suffix_flags": []
  },
  "NCT02243007": {
   "registry_name_hits": [],
+  "drug_suffix_flags": []
+ },
+ "NCT02246920": {
+  "registry_name_hits": [
+   "name"
+  ],
   "drug_suffix_flags": []
  },
  "NCT02248701": {
@@ -1563,6 +3039,16 @@
   "registry_name_hits": [],
   "drug_suffix_flags": []
  },
+ "NCT02285283": {
+  "registry_name_hits": [],
+  "drug_suffix_flags": []
+ },
+ "NCT02285855": {
+  "registry_name_hits": [
+   "sbrt"
+  ],
+  "drug_suffix_flags": []
+ },
  "NCT02288897": {
   "registry_name_hits": [],
   "drug_suffix_flags": []
@@ -1575,7 +3061,19 @@
   "registry_name_hits": [],
   "drug_suffix_flags": []
  },
+ "NCT02309515": {
+  "registry_name_hits": [],
+  "drug_suffix_flags": []
+ },
  "NCT02310568": {
+  "registry_name_hits": [],
+  "drug_suffix_flags": []
+ },
+ "NCT02310581": {
+  "registry_name_hits": [],
+  "drug_suffix_flags": []
+ },
+ "NCT02314143": {
   "registry_name_hits": [],
   "drug_suffix_flags": []
  },
@@ -1583,11 +3081,31 @@
   "registry_name_hits": [],
   "drug_suffix_flags": []
  },
+ "NCT02318368": {
+  "registry_name_hits": [],
+  "drug_suffix_flags": []
+ },
  "NCT02322281": {
   "registry_name_hits": [],
   "drug_suffix_flags": []
  },
+ "NCT02322814": {
+  "registry_name_hits": [],
+  "drug_suffix_flags": []
+ },
+ "NCT02323100": {
+  "registry_name_hits": [],
+  "drug_suffix_flags": []
+ },
  "NCT02349386": {
+  "registry_name_hits": [],
+  "drug_suffix_flags": []
+ },
+ "NCT02349633": {
+  "registry_name_hits": [],
+  "drug_suffix_flags": []
+ },
+ "NCT02356900": {
   "registry_name_hits": [],
   "drug_suffix_flags": []
  },
@@ -1601,7 +3119,15 @@
    "paclitaxel"
   ]
  },
+ "NCT02362451": {
+  "registry_name_hits": [],
+  "drug_suffix_flags": []
+ },
  "NCT02364713": {
+  "registry_name_hits": [],
+  "drug_suffix_flags": []
+ },
+ "NCT02365584": {
   "registry_name_hits": [],
   "drug_suffix_flags": []
  },
@@ -1613,11 +3139,31 @@
   "registry_name_hits": [],
   "drug_suffix_flags": []
  },
+ "NCT02368431": {
+  "registry_name_hits": [],
+  "drug_suffix_flags": []
+ },
+ "NCT02377466": {
+  "registry_name_hits": [],
+  "drug_suffix_flags": []
+ },
+ "NCT02379390": {
+  "registry_name_hits": [],
+  "drug_suffix_flags": []
+ },
  "NCT02382588": {
   "registry_name_hits": [],
   "drug_suffix_flags": []
  },
+ "NCT02388165": {
+  "registry_name_hits": [],
+  "drug_suffix_flags": []
+ },
  "NCT02390284": {
+  "registry_name_hits": [],
+  "drug_suffix_flags": []
+ },
+ "NCT02390362": {
   "registry_name_hits": [],
   "drug_suffix_flags": []
  },
@@ -1635,11 +3181,39 @@
   "registry_name_hits": [],
   "drug_suffix_flags": []
  },
+ "NCT02408887": {
+  "registry_name_hits": [],
+  "drug_suffix_flags": []
+ },
+ "NCT02410343": {
+  "registry_name_hits": [],
+  "drug_suffix_flags": []
+ },
+ "NCT02411084": {
+  "registry_name_hits": [],
+  "drug_suffix_flags": []
+ },
  "NCT02417974": {
   "registry_name_hits": [],
   "drug_suffix_flags": []
  },
+ "NCT02420652": {
+  "registry_name_hits": [],
+  "drug_suffix_flags": []
+ },
  "NCT02422446": {
+  "registry_name_hits": [],
+  "drug_suffix_flags": []
+ },
+ "NCT02428231": {
+  "registry_name_hits": [],
+  "drug_suffix_flags": []
+ },
+ "NCT02430532": {
+  "registry_name_hits": [],
+  "drug_suffix_flags": []
+ },
+ "NCT02441309": {
   "registry_name_hits": [],
   "drug_suffix_flags": []
  },
@@ -1667,11 +3241,23 @@
   "registry_name_hits": [],
   "drug_suffix_flags": []
  },
+ "NCT02466243": {
+  "registry_name_hits": [],
+  "drug_suffix_flags": []
+ },
  "NCT02467582": {
   "registry_name_hits": [],
   "drug_suffix_flags": []
  },
+ "NCT02470585": {
+  "registry_name_hits": [],
+  "drug_suffix_flags": []
+ },
  "NCT02472353": {
+  "registry_name_hits": [],
+  "drug_suffix_flags": []
+ },
+ "NCT02485834": {
   "registry_name_hits": [],
   "drug_suffix_flags": []
  },
@@ -1699,6 +3285,18 @@
   "registry_name_hits": [],
   "drug_suffix_flags": []
  },
+ "NCT02523690": {
+  "registry_name_hits": [],
+  "drug_suffix_flags": []
+ },
+ "NCT02524106": {
+  "registry_name_hits": [],
+  "drug_suffix_flags": []
+ },
+ "NCT02528318": {
+  "registry_name_hits": [],
+  "drug_suffix_flags": []
+ },
  "NCT02531633": {
   "registry_name_hits": [],
   "drug_suffix_flags": [
@@ -1717,6 +3315,10 @@
   "registry_name_hits": [],
   "drug_suffix_flags": []
  },
+ "NCT02539342": {
+  "registry_name_hits": [],
+  "drug_suffix_flags": []
+ },
  "NCT02545127": {
   "registry_name_hits": [],
   "drug_suffix_flags": []
@@ -1726,6 +3328,14 @@
   "drug_suffix_flags": []
  },
  "NCT02562625": {
+  "registry_name_hits": [],
+  "drug_suffix_flags": []
+ },
+ "NCT02563522": {
+  "registry_name_hits": [],
+  "drug_suffix_flags": []
+ },
+ "NCT02565901": {
   "registry_name_hits": [],
   "drug_suffix_flags": []
  },
@@ -1741,7 +3351,19 @@
   "registry_name_hits": [],
   "drug_suffix_flags": []
  },
+ "NCT02574637": {
+  "registry_name_hits": [],
+  "drug_suffix_flags": []
+ },
  "NCT02575339": {
+  "registry_name_hits": [],
+  "drug_suffix_flags": []
+ },
+ "NCT02576977": {
+  "registry_name_hits": [],
+  "drug_suffix_flags": []
+ },
+ "NCT02579863": {
   "registry_name_hits": [],
   "drug_suffix_flags": []
  },
@@ -1752,6 +3374,26 @@
   ]
  },
  "NCT02582749": {
+  "registry_name_hits": [],
+  "drug_suffix_flags": []
+ },
+ "NCT02586012": {
+  "registry_name_hits": [],
+  "drug_suffix_flags": []
+ },
+ "NCT02588248": {
+  "registry_name_hits": [],
+  "drug_suffix_flags": []
+ },
+ "NCT02592876": {
+  "registry_name_hits": [],
+  "drug_suffix_flags": []
+ },
+ "NCT02594163": {
+  "registry_name_hits": [],
+  "drug_suffix_flags": []
+ },
+ "NCT02598297": {
   "registry_name_hits": [],
   "drug_suffix_flags": []
  },
@@ -1779,11 +3421,31 @@
   "registry_name_hits": [],
   "drug_suffix_flags": []
  },
+ "NCT02605616": {
+  "registry_name_hits": [],
+  "drug_suffix_flags": []
+ },
  "NCT02606045": {
   "registry_name_hits": [],
   "drug_suffix_flags": []
  },
+ "NCT02612311": {
+  "registry_name_hits": [],
+  "drug_suffix_flags": [
+   "umbralisib"
+  ]
+ },
+ "NCT02615938": {
+  "registry_name_hits": [
+   "name"
+  ],
+  "drug_suffix_flags": []
+ },
  "NCT02616146": {
+  "registry_name_hits": [],
+  "drug_suffix_flags": []
+ },
+ "NCT02619812": {
   "registry_name_hits": [],
   "drug_suffix_flags": []
  },
@@ -1791,10 +3453,22 @@
   "registry_name_hits": [],
   "drug_suffix_flags": []
  },
+ "NCT02620761": {
+  "registry_name_hits": [],
+  "drug_suffix_flags": []
+ },
  "NCT02631603": {
   "registry_name_hits": [
    "name"
   ],
+  "drug_suffix_flags": []
+ },
+ "NCT02634606": {
+  "registry_name_hits": [],
+  "drug_suffix_flags": []
+ },
+ "NCT02639390": {
+  "registry_name_hits": [],
   "drug_suffix_flags": []
  },
  "NCT02648932": {
@@ -1809,6 +3483,14 @@
   "registry_name_hits": [],
   "drug_suffix_flags": []
  },
+ "NCT02654782": {
+  "registry_name_hits": [],
+  "drug_suffix_flags": []
+ },
+ "NCT02656329": {
+  "registry_name_hits": [],
+  "drug_suffix_flags": []
+ },
  "NCT02660359": {
   "registry_name_hits": [
    "type"
@@ -1816,6 +3498,18 @@
   "drug_suffix_flags": []
  },
  "NCT02665364": {
+  "registry_name_hits": [],
+  "drug_suffix_flags": []
+ },
+ "NCT02668783": {
+  "registry_name_hits": [],
+  "drug_suffix_flags": []
+ },
+ "NCT02668822": {
+  "registry_name_hits": [],
+  "drug_suffix_flags": []
+ },
+ "NCT02674204": {
   "registry_name_hits": [],
   "drug_suffix_flags": []
  },
@@ -1837,11 +3531,19 @@
   "registry_name_hits": [],
   "drug_suffix_flags": []
  },
+ "NCT02700048": {
+  "registry_name_hits": [],
+  "drug_suffix_flags": []
+ },
  "NCT02706899": {
   "registry_name_hits": [],
   "drug_suffix_flags": []
  },
  "NCT02712788": {
+  "registry_name_hits": [],
+  "drug_suffix_flags": []
+ },
+ "NCT02715804": {
   "registry_name_hits": [],
   "drug_suffix_flags": []
  },
@@ -1853,6 +3555,10 @@
   "registry_name_hits": [],
   "drug_suffix_flags": []
  },
+ "NCT02727998": {
+  "registry_name_hits": [],
+  "drug_suffix_flags": []
+ },
  "NCT02730962": {
   "registry_name_hits": [],
   "drug_suffix_flags": []
@@ -1861,11 +3567,31 @@
   "registry_name_hits": [],
   "drug_suffix_flags": []
  },
+ "NCT02734147": {
+  "registry_name_hits": [],
+  "drug_suffix_flags": []
+ },
  "NCT02736890": {
   "registry_name_hits": [],
   "drug_suffix_flags": []
  },
+ "NCT02737306": {
+  "registry_name_hits": [],
+  "drug_suffix_flags": []
+ },
+ "NCT02738606": {
+  "registry_name_hits": [],
+  "drug_suffix_flags": []
+ },
  "NCT02739594": {
+  "registry_name_hits": [],
+  "drug_suffix_flags": []
+ },
+ "NCT02742181": {
+  "registry_name_hits": [],
+  "drug_suffix_flags": []
+ },
+ "NCT02745145": {
   "registry_name_hits": [],
   "drug_suffix_flags": []
  },
@@ -1881,7 +3607,39 @@
   "registry_name_hits": [],
   "drug_suffix_flags": []
  },
+ "NCT02759562": {
+  "registry_name_hits": [],
+  "drug_suffix_flags": []
+ },
+ "NCT02762266": {
+  "registry_name_hits": [],
+  "drug_suffix_flags": []
+ },
+ "NCT02769624": {
+  "registry_name_hits": [],
+  "drug_suffix_flags": []
+ },
+ "NCT02772081": {
+  "registry_name_hits": [],
+  "drug_suffix_flags": []
+ },
+ "NCT02780700": {
+  "registry_name_hits": [],
+  "drug_suffix_flags": []
+ },
  "NCT02787083": {
+  "registry_name_hits": [],
+  "drug_suffix_flags": []
+ },
+ "NCT02791906": {
+  "registry_name_hits": [],
+  "drug_suffix_flags": []
+ },
+ "NCT02801617": {
+  "registry_name_hits": [],
+  "drug_suffix_flags": []
+ },
+ "NCT02802592": {
   "registry_name_hits": [],
   "drug_suffix_flags": []
  },
@@ -1915,7 +3673,37 @@
   ],
   "drug_suffix_flags": []
  },
+ "NCT02844933": {
+  "registry_name_hits": [],
+  "drug_suffix_flags": []
+ },
+ "NCT02845336": {
+  "registry_name_hits": [],
+  "drug_suffix_flags": []
+ },
+ "NCT02850081": {
+  "registry_name_hits": [
+   "statin"
+  ],
+  "drug_suffix_flags": [
+   "amlodipine",
+   "rosuvastatin",
+   "simvastatin"
+  ]
+ },
+ "NCT02855359": {
+  "registry_name_hits": [],
+  "drug_suffix_flags": []
+ },
  "NCT02855411": {
+  "registry_name_hits": [],
+  "drug_suffix_flags": []
+ },
+ "NCT02856581": {
+  "registry_name_hits": [],
+  "drug_suffix_flags": []
+ },
+ "NCT02860130": {
   "registry_name_hits": [],
   "drug_suffix_flags": []
  },
@@ -1924,6 +3712,14 @@
   "drug_suffix_flags": []
  },
  "NCT02863991": {
+  "registry_name_hits": [],
+  "drug_suffix_flags": []
+ },
+ "NCT02864953": {
+  "registry_name_hits": [],
+  "drug_suffix_flags": []
+ },
+ "NCT02865122": {
   "registry_name_hits": [],
   "drug_suffix_flags": []
  },
@@ -1937,8 +3733,48 @@
   "registry_name_hits": [],
   "drug_suffix_flags": []
  },
+ "NCT02892500": {
+  "registry_name_hits": [],
+  "drug_suffix_flags": []
+ },
  "NCT02899728": {
   "registry_name_hits": [],
+  "drug_suffix_flags": []
+ },
+ "NCT02901067": {
+  "registry_name_hits": [],
+  "drug_suffix_flags": []
+ },
+ "NCT02915263": {
+  "registry_name_hits": [
+   "globulin"
+  ],
+  "drug_suffix_flags": []
+ },
+ "NCT02917122": {
+  "registry_name_hits": [],
+  "drug_suffix_flags": []
+ },
+ "NCT02917265": {
+  "registry_name_hits": [],
+  "drug_suffix_flags": []
+ },
+ "NCT02917629": {
+  "registry_name_hits": [],
+  "drug_suffix_flags": []
+ },
+ "NCT02919072": {
+  "registry_name_hits": [],
+  "drug_suffix_flags": []
+ },
+ "NCT02920242": {
+  "registry_name_hits": [],
+  "drug_suffix_flags": []
+ },
+ "NCT02922413": {
+  "registry_name_hits": [
+   "hematin"
+  ],
   "drug_suffix_flags": []
  },
  "NCT02922582": {
@@ -1950,6 +3786,14 @@
   "drug_suffix_flags": []
  },
  "NCT02926638": {
+  "registry_name_hits": [],
+  "drug_suffix_flags": []
+ },
+ "NCT02927431": {
+  "registry_name_hits": [],
+  "drug_suffix_flags": []
+ },
+ "NCT02928029": {
   "registry_name_hits": [],
   "drug_suffix_flags": []
  },
@@ -1969,6 +3813,26 @@
   "registry_name_hits": [],
   "drug_suffix_flags": []
  },
+ "NCT02935673": {
+  "registry_name_hits": [],
+  "drug_suffix_flags": []
+ },
+ "NCT02936037": {
+  "registry_name_hits": [],
+  "drug_suffix_flags": []
+ },
+ "NCT02937766": {
+  "registry_name_hits": [],
+  "drug_suffix_flags": []
+ },
+ "NCT02939742": {
+  "registry_name_hits": [],
+  "drug_suffix_flags": []
+ },
+ "NCT02950025": {
+  "registry_name_hits": [],
+  "drug_suffix_flags": []
+ },
  "NCT02950480": {
   "registry_name_hits": [
    "intervention"
@@ -1978,6 +3842,16 @@
  "NCT02953093": {
   "registry_name_hits": [],
   "drug_suffix_flags": []
+ },
+ "NCT02956122": {
+  "registry_name_hits": [],
+  "drug_suffix_flags": []
+ },
+ "NCT02958982": {
+  "registry_name_hits": [],
+  "drug_suffix_flags": [
+   "concept"
+  ]
  },
  "NCT02963090": {
   "registry_name_hits": [],
@@ -1999,11 +3873,31 @@
   "registry_name_hits": [],
   "drug_suffix_flags": []
  },
+ "NCT02971839": {
+  "registry_name_hits": [],
+  "drug_suffix_flags": []
+ },
+ "NCT02979093": {
+  "registry_name_hits": [],
+  "drug_suffix_flags": []
+ },
  "NCT02980705": {
   "registry_name_hits": [],
   "drug_suffix_flags": []
  },
  "NCT02985801": {
+  "registry_name_hits": [],
+  "drug_suffix_flags": []
+ },
+ "NCT02998541": {
+  "registry_name_hits": [],
+  "drug_suffix_flags": []
+ },
+ "NCT02998554": {
+  "registry_name_hits": [],
+  "drug_suffix_flags": []
+ },
+ "NCT03001414": {
   "registry_name_hits": [],
   "drug_suffix_flags": []
  },
@@ -2015,11 +3909,35 @@
   "registry_name_hits": [],
   "drug_suffix_flags": []
  },
+ "NCT03024996": {
+  "registry_name_hits": [],
+  "drug_suffix_flags": []
+ },
+ "NCT03029585": {
+  "registry_name_hits": [],
+  "drug_suffix_flags": []
+ },
  "NCT03037580": {
   "registry_name_hits": [],
   "drug_suffix_flags": []
  },
+ "NCT03041181": {
+  "registry_name_hits": [],
+  "drug_suffix_flags": []
+ },
  "NCT03052400": {
+  "registry_name_hits": [],
+  "drug_suffix_flags": []
+ },
+ "NCT03052517": {
+  "registry_name_hits": [],
+  "drug_suffix_flags": []
+ },
+ "NCT03053271": {
+  "registry_name_hits": [],
+  "drug_suffix_flags": []
+ },
+ "NCT03056638": {
   "registry_name_hits": [],
   "drug_suffix_flags": []
  },
@@ -2035,7 +3953,19 @@
   "registry_name_hits": [],
   "drug_suffix_flags": []
  },
+ "NCT03070730": {
+  "registry_name_hits": [],
+  "drug_suffix_flags": []
+ },
+ "NCT03079102": {
+  "registry_name_hits": [],
+  "drug_suffix_flags": []
+ },
  "NCT03089697": {
+  "registry_name_hits": [],
+  "drug_suffix_flags": []
+ },
+ "NCT03090412": {
   "registry_name_hits": [],
   "drug_suffix_flags": []
  },
@@ -2051,6 +3981,14 @@
   "registry_name_hits": [],
   "drug_suffix_flags": []
  },
+ "NCT03105479": {
+  "registry_name_hits": [],
+  "drug_suffix_flags": []
+ },
+ "NCT03107871": {
+  "registry_name_hits": [],
+  "drug_suffix_flags": []
+ },
  "NCT03109418": {
   "registry_name_hits": [],
   "drug_suffix_flags": []
@@ -2059,11 +3997,42 @@
   "registry_name_hits": [],
   "drug_suffix_flags": []
  },
+ "NCT03112720": {
+  "registry_name_hits": [],
+  "drug_suffix_flags": []
+ },
+ "NCT03115567": {
+  "registry_name_hits": [],
+  "drug_suffix_flags": [
+   "afatinib",
+   "cetuximab",
+   "erlotinib",
+   "panitumumab"
+  ]
+ },
+ "NCT03123588": {
+  "registry_name_hits": [],
+  "drug_suffix_flags": []
+ },
+ "NCT03132571": {
+  "registry_name_hits": [],
+  "drug_suffix_flags": []
+ },
  "NCT03137537": {
   "registry_name_hits": [],
   "drug_suffix_flags": []
  },
+ "NCT03141086": {
+  "registry_name_hits": [
+   "lml134"
+  ],
+  "drug_suffix_flags": []
+ },
  "NCT03142191": {
+  "registry_name_hits": [],
+  "drug_suffix_flags": []
+ },
+ "NCT03146403": {
   "registry_name_hits": [],
   "drug_suffix_flags": []
  },
@@ -2099,10 +4068,18 @@
   "registry_name_hits": [],
   "drug_suffix_flags": []
  },
+ "NCT03199885": {
+  "registry_name_hits": [],
+  "drug_suffix_flags": []
+ },
  "NCT03199963": {
   "registry_name_hits": [
    "tamoxifen"
   ],
+  "drug_suffix_flags": []
+ },
+ "NCT03205046": {
+  "registry_name_hits": [],
   "drug_suffix_flags": []
  },
  "NCT03206788": {
@@ -2121,11 +4098,19 @@
   "registry_name_hits": [],
   "drug_suffix_flags": []
  },
+ "NCT03221842": {
+  "registry_name_hits": [],
+  "drug_suffix_flags": []
+ },
  "NCT03224182": {
   "registry_name_hits": [],
   "drug_suffix_flags": []
  },
  "NCT03236311": {
+  "registry_name_hits": [],
+  "drug_suffix_flags": []
+ },
+ "NCT03241810": {
   "registry_name_hits": [],
   "drug_suffix_flags": []
  },
@@ -2137,11 +4122,37 @@
   "registry_name_hits": [],
   "drug_suffix_flags": []
  },
+ "NCT03259308": {
+  "registry_name_hits": [],
+  "drug_suffix_flags": []
+ },
  "NCT03259334": {
   "registry_name_hits": [],
   "drug_suffix_flags": []
  },
+ "NCT03265132": {
+  "registry_name_hits": [],
+  "drug_suffix_flags": []
+ },
+ "NCT03269695": {
+  "registry_name_hits": [],
+  "drug_suffix_flags": [
+   "infliximab"
+  ]
+ },
+ "NCT03273257": {
+  "registry_name_hits": [],
+  "drug_suffix_flags": []
+ },
+ "NCT03279731": {
+  "registry_name_hits": [],
+  "drug_suffix_flags": []
+ },
  "NCT03281369": {
+  "registry_name_hits": [],
+  "drug_suffix_flags": []
+ },
+ "NCT03284957": {
   "registry_name_hits": [],
   "drug_suffix_flags": []
  },
@@ -2163,7 +4174,15 @@
   "registry_name_hits": [],
   "drug_suffix_flags": []
  },
+ "NCT03297398": {
+  "registry_name_hits": [],
+  "drug_suffix_flags": []
+ },
  "NCT03298048": {
+  "registry_name_hits": [],
+  "drug_suffix_flags": []
+ },
+ "NCT03303911": {
   "registry_name_hits": [],
   "drug_suffix_flags": []
  },
@@ -2192,13 +4211,27 @@
    "ondansetron"
   ]
  },
+ "NCT03331861": {
+  "registry_name_hits": [],
+  "drug_suffix_flags": []
+ },
  "NCT03333317": {
+  "registry_name_hits": [],
+  "drug_suffix_flags": []
+ },
+ "NCT03334409": {
   "registry_name_hits": [],
   "drug_suffix_flags": []
  },
  "NCT03334734": {
   "registry_name_hits": [],
   "drug_suffix_flags": []
+ },
+ "NCT03337698": {
+  "registry_name_hits": [],
+  "drug_suffix_flags": [
+   "comonsertib"
+  ]
  },
  "NCT03339401": {
   "registry_name_hits": [],
@@ -2210,11 +4243,31 @@
   "registry_name_hits": [],
   "drug_suffix_flags": []
  },
+ "NCT03343067": {
+  "registry_name_hits": [],
+  "drug_suffix_flags": []
+ },
  "NCT03345901": {
   "registry_name_hits": [],
   "drug_suffix_flags": []
  },
+ "NCT03346538": {
+  "registry_name_hits": [],
+  "drug_suffix_flags": []
+ },
  "NCT03352414": {
+  "registry_name_hits": [],
+  "drug_suffix_flags": []
+ },
+ "NCT03352453": {
+  "registry_name_hits": [],
+  "drug_suffix_flags": []
+ },
+ "NCT03354754": {
+  "registry_name_hits": [],
+  "drug_suffix_flags": []
+ },
+ "NCT03358290": {
   "registry_name_hits": [],
   "drug_suffix_flags": []
  },
@@ -2224,11 +4277,23 @@
   ],
   "drug_suffix_flags": []
  },
+ "NCT03362515": {
+  "registry_name_hits": [],
+  "drug_suffix_flags": []
+ },
  "NCT03363763": {
   "registry_name_hits": [],
   "drug_suffix_flags": []
  },
  "NCT03366220": {
+  "registry_name_hits": [],
+  "drug_suffix_flags": []
+ },
+ "NCT03376477": {
+  "registry_name_hits": [],
+  "drug_suffix_flags": []
+ },
+ "NCT03383146": {
   "registry_name_hits": [],
   "drug_suffix_flags": []
  },
@@ -2248,11 +4313,39 @@
   "registry_name_hits": [],
   "drug_suffix_flags": []
  },
+ "NCT03393806": {
+  "registry_name_hits": [],
+  "drug_suffix_flags": []
+ },
+ "NCT03394781": {
+  "registry_name_hits": [],
+  "drug_suffix_flags": []
+ },
  "NCT03400852": {
   "registry_name_hits": [],
   "drug_suffix_flags": []
  },
+ "NCT03400943": {
+  "registry_name_hits": [],
+  "drug_suffix_flags": []
+ },
+ "NCT03400956": {
+  "registry_name_hits": [],
+  "drug_suffix_flags": []
+ },
+ "NCT03403205": {
+  "registry_name_hits": [],
+  "drug_suffix_flags": []
+ },
+ "NCT03403621": {
+  "registry_name_hits": [],
+  "drug_suffix_flags": []
+ },
  "NCT03403751": {
+  "registry_name_hits": [],
+  "drug_suffix_flags": []
+ },
+ "NCT03410056": {
   "registry_name_hits": [],
   "drug_suffix_flags": []
  },
@@ -2261,6 +4354,14 @@
   "drug_suffix_flags": []
  },
  "NCT03420781": {
+  "registry_name_hits": [],
+  "drug_suffix_flags": []
+ },
+ "NCT03421496": {
+  "registry_name_hits": [],
+  "drug_suffix_flags": []
+ },
+ "NCT03423147": {
   "registry_name_hits": [],
   "drug_suffix_flags": []
  },
@@ -2284,11 +4385,45 @@
   "registry_name_hits": [],
   "drug_suffix_flags": []
  },
+ "NCT03433755": {
+  "registry_name_hits": [],
+  "drug_suffix_flags": []
+ },
  "NCT03434119": {
   "registry_name_hits": [],
   "drug_suffix_flags": []
  },
+ "NCT03434353": {
+  "registry_name_hits": [],
+  "drug_suffix_flags": [
+   "tenofovir"
+  ]
+ },
+ "NCT03436433": {
+  "registry_name_hits": [],
+  "drug_suffix_flags": []
+ },
+ "NCT03437668": {
+  "registry_name_hits": [],
+  "drug_suffix_flags": []
+ },
+ "NCT03440372": {
+  "registry_name_hits": [],
+  "drug_suffix_flags": []
+ },
+ "NCT03440411": {
+  "registry_name_hits": [],
+  "drug_suffix_flags": []
+ },
+ "NCT03446612": {
+  "registry_name_hits": [],
+  "drug_suffix_flags": []
+ },
  "NCT03451006": {
+  "registry_name_hits": [],
+  "drug_suffix_flags": []
+ },
+ "NCT03452527": {
   "registry_name_hits": [],
   "drug_suffix_flags": []
  },
@@ -2300,6 +4435,18 @@
   "registry_name_hits": [],
   "drug_suffix_flags": []
  },
+ "NCT03461952": {
+  "registry_name_hits": [],
+  "drug_suffix_flags": []
+ },
+ "NCT03464097": {
+  "registry_name_hits": [],
+  "drug_suffix_flags": []
+ },
+ "NCT03476941": {
+  "registry_name_hits": [],
+  "drug_suffix_flags": []
+ },
  "NCT03477903": {
   "registry_name_hits": [],
   "drug_suffix_flags": []
@@ -2308,7 +4455,15 @@
   "registry_name_hits": [],
   "drug_suffix_flags": []
  },
+ "NCT03496623": {
+  "registry_name_hits": [],
+  "drug_suffix_flags": []
+ },
  "NCT03500159": {
+  "registry_name_hits": [],
+  "drug_suffix_flags": []
+ },
+ "NCT03501966": {
   "registry_name_hits": [],
   "drug_suffix_flags": []
  },
@@ -2323,6 +4478,18 @@
   "drug_suffix_flags": [
    "ipilimumab"
   ]
+ },
+ "NCT03519256": {
+  "registry_name_hits": [],
+  "drug_suffix_flags": []
+ },
+ "NCT03520959": {
+  "registry_name_hits": [],
+  "drug_suffix_flags": []
+ },
+ "NCT03521934": {
+  "registry_name_hits": [],
+  "drug_suffix_flags": []
  },
  "NCT03527043": {
   "registry_name_hits": [],
@@ -2346,7 +4513,15 @@
   "registry_name_hits": [],
   "drug_suffix_flags": []
  },
+ "NCT03538015": {
+  "registry_name_hits": [],
+  "drug_suffix_flags": []
+ },
  "NCT03539432": {
+  "registry_name_hits": [],
+  "drug_suffix_flags": []
+ },
+ "NCT03544242": {
   "registry_name_hits": [],
   "drug_suffix_flags": []
  },
@@ -2370,11 +4545,23 @@
   "registry_name_hits": [],
   "drug_suffix_flags": []
  },
+ "NCT03560518": {
+  "registry_name_hits": [],
+  "drug_suffix_flags": []
+ },
  "NCT03560986": {
   "registry_name_hits": [],
   "drug_suffix_flags": [
    "neridronate"
   ]
+ },
+ "NCT03563157": {
+  "registry_name_hits": [],
+  "drug_suffix_flags": []
+ },
+ "NCT03566511": {
+  "registry_name_hits": [],
+  "drug_suffix_flags": []
  },
  "NCT03566823": {
   "registry_name_hits": [],
@@ -2384,11 +4571,19 @@
   "registry_name_hits": [],
   "drug_suffix_flags": []
  },
+ "NCT03573336": {
+  "registry_name_hits": [],
+  "drug_suffix_flags": []
+ },
  "NCT03580044": {
   "registry_name_hits": [],
   "drug_suffix_flags": [
    "metronidazole"
   ]
+ },
+ "NCT03584009": {
+  "registry_name_hits": [],
+  "drug_suffix_flags": []
  },
  "NCT03586284": {
   "registry_name_hits": [],
@@ -2410,6 +4605,10 @@
   "registry_name_hits": [],
   "drug_suffix_flags": []
  },
+ "NCT03600818": {
+  "registry_name_hits": [],
+  "drug_suffix_flags": []
+ },
  "NCT03602066": {
   "registry_name_hits": [],
   "drug_suffix_flags": []
@@ -2417,6 +4616,24 @@
  "NCT03602261": {
   "registry_name_hits": [],
   "drug_suffix_flags": []
+ },
+ "NCT03606980": {
+  "registry_name_hits": [],
+  "drug_suffix_flags": []
+ },
+ "NCT03610581": {
+  "registry_name_hits": [],
+  "drug_suffix_flags": []
+ },
+ "NCT03614156": {
+  "registry_name_hits": [],
+  "drug_suffix_flags": []
+ },
+ "NCT03616821": {
+  "registry_name_hits": [],
+  "drug_suffix_flags": [
+   "vedolizumab"
+  ]
  },
  "NCT03617172": {
   "registry_name_hits": [],
@@ -2428,6 +4645,21 @@
  },
  "NCT03627091": {
   "registry_name_hits": [],
+  "drug_suffix_flags": []
+ },
+ "NCT03629249": {
+  "registry_name_hits": [],
+  "drug_suffix_flags": []
+ },
+ "NCT03632941": {
+  "registry_name_hits": [],
+  "drug_suffix_flags": []
+ },
+ "NCT03638466": {
+  "registry_name_hits": [
+   "aggression",
+   "point"
+  ],
   "drug_suffix_flags": []
  },
  "NCT03640481": {
@@ -2468,7 +4700,23 @@
   "registry_name_hits": [],
   "drug_suffix_flags": []
  },
+ "NCT03690869": {
+  "registry_name_hits": [],
+  "drug_suffix_flags": []
+ },
  "NCT03696342": {
+  "registry_name_hits": [],
+  "drug_suffix_flags": []
+ },
+ "NCT03699475": {
+  "registry_name_hits": [],
+  "drug_suffix_flags": []
+ },
+ "NCT03701074": {
+  "registry_name_hits": [],
+  "drug_suffix_flags": []
+ },
+ "NCT03702920": {
   "registry_name_hits": [],
   "drug_suffix_flags": []
  },
@@ -2480,8 +4728,22 @@
   "registry_name_hits": [],
   "drug_suffix_flags": []
  },
+ "NCT03710122": {
+  "registry_name_hits": [],
+  "drug_suffix_flags": []
+ },
+ "NCT03710564": {
+  "registry_name_hits": [],
+  "drug_suffix_flags": []
+ },
  "NCT03711279": {
   "registry_name_hits": [],
+  "drug_suffix_flags": []
+ },
+ "NCT03711929": {
+  "registry_name_hits": [
+   "label"
+  ],
   "drug_suffix_flags": []
  },
  "NCT03712618": {
@@ -2498,6 +4760,14 @@
   ]
  },
  "NCT03713320": {
+  "registry_name_hits": [],
+  "drug_suffix_flags": []
+ },
+ "NCT03713684": {
+  "registry_name_hits": [],
+  "drug_suffix_flags": []
+ },
+ "NCT03714880": {
   "registry_name_hits": [],
   "drug_suffix_flags": []
  },
@@ -2524,11 +4794,27 @@
   "registry_name_hits": [],
   "drug_suffix_flags": []
  },
+ "NCT03735316": {
+  "registry_name_hits": [],
+  "drug_suffix_flags": []
+ },
  "NCT03737994": {
   "registry_name_hits": [],
   "drug_suffix_flags": []
  },
  "NCT03742973": {
+  "registry_name_hits": [],
+  "drug_suffix_flags": []
+ },
+ "NCT03745222": {
+  "registry_name_hits": [],
+  "drug_suffix_flags": [
+   "carboplatin",
+   "cisplatin",
+   "paclitaxel"
+  ]
+ },
+ "NCT03745898": {
   "registry_name_hits": [],
   "drug_suffix_flags": []
  },
@@ -2560,7 +4846,18 @@
   "registry_name_hits": [],
   "drug_suffix_flags": []
  },
+ "NCT03781778": {
+  "registry_name_hits": [
+   "intervention",
+   "interventions"
+  ],
+  "drug_suffix_flags": []
+ },
  "NCT03782402": {
+  "registry_name_hits": [],
+  "drug_suffix_flags": []
+ },
+ "NCT03784963": {
   "registry_name_hits": [],
   "drug_suffix_flags": []
  },
@@ -2576,7 +4873,25 @@
   "registry_name_hits": [],
   "drug_suffix_flags": []
  },
+ "NCT03810911": {
+  "registry_name_hits": [],
+  "drug_suffix_flags": []
+ },
  "NCT03812380": {
+  "registry_name_hits": [],
+  "drug_suffix_flags": []
+ },
+ "NCT03825341": {
+  "registry_name_hits": [],
+  "drug_suffix_flags": []
+ },
+ "NCT03829618": {
+  "registry_name_hits": [
+   "topical"
+  ],
+  "drug_suffix_flags": []
+ },
+ "NCT03835728": {
   "registry_name_hits": [],
   "drug_suffix_flags": []
  },
@@ -2592,7 +4907,23 @@
   "registry_name_hits": [],
   "drug_suffix_flags": []
  },
+ "NCT03848481": {
+  "registry_name_hits": [],
+  "drug_suffix_flags": []
+ },
  "NCT03850509": {
+  "registry_name_hits": [],
+  "drug_suffix_flags": []
+ },
+ "NCT03862131": {
+  "registry_name_hits": [],
+  "drug_suffix_flags": []
+ },
+ "NCT03865407": {
+  "registry_name_hits": [],
+  "drug_suffix_flags": []
+ },
+ "NCT03866577": {
   "registry_name_hits": [],
   "drug_suffix_flags": []
  },
@@ -2604,6 +4935,22 @@
   "registry_name_hits": [],
   "drug_suffix_flags": []
  },
+ "NCT03870763": {
+  "registry_name_hits": [],
+  "drug_suffix_flags": []
+ },
+ "NCT03883386": {
+  "registry_name_hits": [],
+  "drug_suffix_flags": []
+ },
+ "NCT03885154": {
+  "registry_name_hits": [],
+  "drug_suffix_flags": []
+ },
+ "NCT03887442": {
+  "registry_name_hits": [],
+  "drug_suffix_flags": []
+ },
  "NCT03887533": {
   "registry_name_hits": [],
   "drug_suffix_flags": []
@@ -2612,7 +4959,19 @@
   "registry_name_hits": [],
   "drug_suffix_flags": []
  },
+ "NCT03900754": {
+  "registry_name_hits": [],
+  "drug_suffix_flags": []
+ },
+ "NCT03911869": {
+  "registry_name_hits": [],
+  "drug_suffix_flags": []
+ },
  "NCT03913702": {
+  "registry_name_hits": [],
+  "drug_suffix_flags": []
+ },
+ "NCT03916185": {
   "registry_name_hits": [],
   "drug_suffix_flags": []
  },
@@ -2620,11 +4979,33 @@
   "registry_name_hits": [],
   "drug_suffix_flags": []
  },
+ "NCT03919162": {
+  "registry_name_hits": [],
+  "drug_suffix_flags": []
+ },
  "NCT03924869": {
   "registry_name_hits": [],
   "drug_suffix_flags": []
  },
+ "NCT03925324": {
+  "registry_name_hits": [],
+  "drug_suffix_flags": []
+ },
+ "NCT03933397": {
+  "registry_name_hits": [
+   "protocol"
+  ],
+  "drug_suffix_flags": []
+ },
  "NCT03941834": {
+  "registry_name_hits": [],
+  "drug_suffix_flags": []
+ },
+ "NCT03942211": {
+  "registry_name_hits": [],
+  "drug_suffix_flags": []
+ },
+ "NCT03943147": {
   "registry_name_hits": [],
   "drug_suffix_flags": []
  },
@@ -2632,8 +5013,31 @@
   "registry_name_hits": [],
   "drug_suffix_flags": []
  },
+ "NCT03944707": {
+  "registry_name_hits": [],
+  "drug_suffix_flags": []
+ },
+ "NCT03952377": {
+  "registry_name_hits": [],
+  "drug_suffix_flags": []
+ },
+ "NCT03954041": {
+  "registry_name_hits": [],
+  "drug_suffix_flags": []
+ },
  "NCT03956550": {
   "registry_name_hits": [],
+  "drug_suffix_flags": []
+ },
+ "NCT03958955": {
+  "registry_name_hits": [],
+  "drug_suffix_flags": []
+ },
+ "NCT03960541": {
+  "registry_name_hits": [
+   "fusion",
+   "protein"
+  ],
   "drug_suffix_flags": []
  },
  "NCT03960554": {
@@ -2645,6 +5049,10 @@
   "drug_suffix_flags": []
  },
  "NCT03968419": {
+  "registry_name_hits": [],
+  "drug_suffix_flags": []
+ },
+ "NCT03969420": {
   "registry_name_hits": [],
   "drug_suffix_flags": []
  },
@@ -2668,11 +5076,49 @@
   "registry_name_hits": [],
   "drug_suffix_flags": []
  },
+ "NCT03986944": {
+  "registry_name_hits": [
+   "match"
+  ],
+  "drug_suffix_flags": []
+ },
  "NCT03993314": {
   "registry_name_hits": [],
   "drug_suffix_flags": []
  },
+ "NCT04003610": {
+  "registry_name_hits": [],
+  "drug_suffix_flags": []
+ },
+ "NCT04004325": {
+  "registry_name_hits": [],
+  "drug_suffix_flags": []
+ },
+ "NCT04007055": {
+  "registry_name_hits": [],
+  "drug_suffix_flags": []
+ },
  "NCT04007367": {
+  "registry_name_hits": [],
+  "drug_suffix_flags": []
+ },
+ "NCT04011592": {
+  "registry_name_hits": [],
+  "drug_suffix_flags": []
+ },
+ "NCT04028700": {
+  "registry_name_hits": [
+   "cell"
+  ],
+  "drug_suffix_flags": []
+ },
+ "NCT04028960": {
+  "registry_name_hits": [
+   "intranasal"
+  ],
+  "drug_suffix_flags": []
+ },
+ "NCT04032652": {
   "registry_name_hits": [],
   "drug_suffix_flags": []
  },
@@ -2692,9 +5138,27 @@
   "registry_name_hits": [],
   "drug_suffix_flags": []
  },
+ "NCT04048876": {
+  "registry_name_hits": [],
+  "drug_suffix_flags": []
+ },
+ "NCT04051996": {
+  "registry_name_hits": [],
+  "drug_suffix_flags": []
+ },
  "NCT04055012": {
   "registry_name_hits": [],
   "drug_suffix_flags": []
+ },
+ "NCT04056299": {
+  "registry_name_hits": [],
+  "drug_suffix_flags": []
+ },
+ "NCT04056611": {
+  "registry_name_hits": [],
+  "drug_suffix_flags": [
+   "posaconazole"
+  ]
  },
  "NCT04059484": {
   "registry_name_hits": [],
@@ -2712,7 +5176,27 @@
   "registry_name_hits": [],
   "drug_suffix_flags": []
  },
+ "NCT04070157": {
+  "registry_name_hits": [],
+  "drug_suffix_flags": []
+ },
+ "NCT04071756": {
+  "registry_name_hits": [],
+  "drug_suffix_flags": []
+ },
+ "NCT04074590": {
+  "registry_name_hits": [],
+  "drug_suffix_flags": []
+ },
+ "NCT04079881": {
+  "registry_name_hits": [],
+  "drug_suffix_flags": []
+ },
  "NCT04080505": {
+  "registry_name_hits": [],
+  "drug_suffix_flags": []
+ },
+ "NCT04084678": {
   "registry_name_hits": [],
   "drug_suffix_flags": []
  },
@@ -2724,13 +5208,40 @@
   "registry_name_hits": [],
   "drug_suffix_flags": []
  },
+ "NCT04095858": {
+  "registry_name_hits": [
+   "cd24",
+   "fusion"
+  ],
+  "drug_suffix_flags": []
+ },
+ "NCT04097821": {
+  "registry_name_hits": [],
+  "drug_suffix_flags": []
+ },
  "NCT04099667": {
   "registry_name_hits": [
    "type"
   ],
   "drug_suffix_flags": []
  },
+ "NCT04103814": {
+  "registry_name_hits": [],
+  "drug_suffix_flags": []
+ },
+ "NCT04104646": {
+  "registry_name_hits": [],
+  "drug_suffix_flags": []
+ },
+ "NCT04107675": {
+  "registry_name_hits": [],
+  "drug_suffix_flags": []
+ },
  "NCT04108858": {
+  "registry_name_hits": [],
+  "drug_suffix_flags": []
+ },
+ "NCT04115098": {
   "registry_name_hits": [],
   "drug_suffix_flags": []
  },
@@ -2738,9 +5249,47 @@
   "registry_name_hits": [],
   "drug_suffix_flags": []
  },
+ "NCT04115839": {
+  "registry_name_hits": [],
+  "drug_suffix_flags": []
+ },
+ "NCT04140695": {
+  "registry_name_hits": [],
+  "drug_suffix_flags": []
+ },
+ "NCT04146012": {
+  "registry_name_hits": [],
+  "drug_suffix_flags": []
+ },
+ "NCT04147195": {
+  "registry_name_hits": [],
+  "drug_suffix_flags": []
+ },
+ "NCT04148352": {
+  "registry_name_hits": [],
+  "drug_suffix_flags": []
+ },
+ "NCT04149574": {
+  "registry_name_hits": [],
+  "drug_suffix_flags": []
+ },
+ "NCT04152161": {
+  "registry_name_hits": [],
+  "drug_suffix_flags": []
+ },
  "NCT04152863": {
   "registry_name_hits": [],
   "drug_suffix_flags": []
+ },
+ "NCT04154787": {
+  "registry_name_hits": [],
+  "drug_suffix_flags": []
+ },
+ "NCT04154956": {
+  "registry_name_hits": [],
+  "drug_suffix_flags": [
+   "tusamitamab"
+  ]
  },
  "NCT04161885": {
   "registry_name_hits": [],
@@ -2750,7 +5299,21 @@
   "registry_name_hits": [],
   "drug_suffix_flags": []
  },
+ "NCT04163432": {
+  "registry_name_hits": [],
+  "drug_suffix_flags": []
+ },
  "NCT04167345": {
+  "registry_name_hits": [],
+  "drug_suffix_flags": []
+ },
+ "NCT04171765": {
+  "registry_name_hits": [],
+  "drug_suffix_flags": [
+   "fazpilodemab"
+  ]
+ },
+ "NCT04172597": {
   "registry_name_hits": [],
   "drug_suffix_flags": []
  },
@@ -2766,6 +5329,10 @@
   ],
   "drug_suffix_flags": []
  },
+ "NCT04191135": {
+  "registry_name_hits": [],
+  "drug_suffix_flags": []
+ },
  "NCT04191382": {
   "registry_name_hits": [],
   "drug_suffix_flags": []
@@ -2774,7 +5341,15 @@
   "registry_name_hits": [],
   "drug_suffix_flags": []
  },
+ "NCT04200456": {
+  "registry_name_hits": [],
+  "drug_suffix_flags": []
+ },
  "NCT04203160": {
+  "registry_name_hits": [],
+  "drug_suffix_flags": []
+ },
+ "NCT04203498": {
   "registry_name_hits": [],
   "drug_suffix_flags": []
  },
@@ -2788,7 +5363,27 @@
   "registry_name_hits": [],
   "drug_suffix_flags": []
  },
+ "NCT04224688": {
+  "registry_name_hits": [],
+  "drug_suffix_flags": []
+ },
+ "NCT04225897": {
+  "registry_name_hits": [],
+  "drug_suffix_flags": []
+ },
+ "NCT04236141": {
+  "registry_name_hits": [],
+  "drug_suffix_flags": []
+ },
+ "NCT04237116": {
+  "registry_name_hits": [],
+  "drug_suffix_flags": []
+ },
  "NCT04237584": {
+  "registry_name_hits": [],
+  "drug_suffix_flags": []
+ },
+ "NCT04240457": {
   "registry_name_hits": [],
   "drug_suffix_flags": []
  },
@@ -2796,13 +5391,47 @@
   "registry_name_hits": [],
   "drug_suffix_flags": []
  },
+ "NCT04248712": {
+  "registry_name_hits": [],
+  "drug_suffix_flags": []
+ },
+ "NCT04251533": {
+  "registry_name_hits": [],
+  "drug_suffix_flags": []
+ },
  "NCT04251819": {
+  "registry_name_hits": [],
+  "drug_suffix_flags": []
+ },
+ "NCT04256941": {
+  "registry_name_hits": [],
+  "drug_suffix_flags": []
+ },
+ "NCT04264156": {
+  "registry_name_hits": [],
+  "drug_suffix_flags": []
+ },
+ "NCT04268823": {
+  "registry_name_hits": [],
+  "drug_suffix_flags": []
+ },
+ "NCT04269395": {
   "registry_name_hits": [],
   "drug_suffix_flags": []
  },
  "NCT04291703": {
   "registry_name_hits": [],
   "drug_suffix_flags": []
+ },
+ "NCT04298918": {
+  "registry_name_hits": [],
+  "drug_suffix_flags": []
+ },
+ "NCT04305327": {
+  "registry_name_hits": [],
+  "drug_suffix_flags": [
+   "ustekimumab"
+  ]
  },
  "NCT04320940": {
   "registry_name_hits": [],
@@ -2812,11 +5441,49 @@
   "registry_name_hits": [],
   "drug_suffix_flags": []
  },
+ "NCT04324021": {
+  "registry_name_hits": [],
+  "drug_suffix_flags": []
+ },
+ "NCT04325698": {
+  "registry_name_hits": [],
+  "drug_suffix_flags": [
+   "bevacizumab"
+  ]
+ },
+ "NCT04331002": {
+  "registry_name_hits": [],
+  "drug_suffix_flags": []
+ },
+ "NCT04331067": {
+  "registry_name_hits": [],
+  "drug_suffix_flags": []
+ },
+ "NCT04338074": {
+  "registry_name_hits": [],
+  "drug_suffix_flags": []
+ },
+ "NCT04342689": {
+  "registry_name_hits": [],
+  "drug_suffix_flags": []
+ },
+ "NCT04344535": {
+  "registry_name_hits": [],
+  "drug_suffix_flags": []
+ },
  "NCT04344600": {
   "registry_name_hits": [],
   "drug_suffix_flags": []
  },
+ "NCT04346615": {
+  "registry_name_hits": [],
+  "drug_suffix_flags": []
+ },
  "NCT04349371": {
+  "registry_name_hits": [],
+  "drug_suffix_flags": []
+ },
+ "NCT04353661": {
   "registry_name_hits": [],
   "drug_suffix_flags": []
  },
@@ -2828,6 +5495,10 @@
   "registry_name_hits": [],
   "drug_suffix_flags": []
  },
+ "NCT04358068": {
+  "registry_name_hits": [],
+  "drug_suffix_flags": []
+ },
  "NCT04364763": {
   "registry_name_hits": [],
   "drug_suffix_flags": []
@@ -2836,9 +5507,23 @@
   "registry_name_hits": [],
   "drug_suffix_flags": []
  },
+ "NCT04365985": {
+  "registry_name_hits": [],
+  "drug_suffix_flags": []
+ },
  "NCT04368910": {
   "registry_name_hits": [],
   "drug_suffix_flags": []
+ },
+ "NCT04372121": {
+  "registry_name_hits": [],
+  "drug_suffix_flags": []
+ },
+ "NCT04374019": {
+  "registry_name_hits": [],
+  "drug_suffix_flags": [
+   "azithromycin"
+  ]
  },
  "NCT04375514": {
   "registry_name_hits": [],
@@ -2849,6 +5534,10 @@
   "drug_suffix_flags": []
  },
  "NCT04377620": {
+  "registry_name_hits": [],
+  "drug_suffix_flags": []
+ },
+ "NCT04378010": {
   "registry_name_hits": [],
   "drug_suffix_flags": []
  },
@@ -2868,7 +5557,19 @@
   "registry_name_hits": [],
   "drug_suffix_flags": []
  },
+ "NCT04389840": {
+  "registry_name_hits": [],
+  "drug_suffix_flags": []
+ },
  "NCT04390503": {
+  "registry_name_hits": [],
+  "drug_suffix_flags": []
+ },
+ "NCT04391309": {
+  "registry_name_hits": [],
+  "drug_suffix_flags": []
+ },
+ "NCT04393675": {
   "registry_name_hits": [],
   "drug_suffix_flags": []
  },
@@ -2890,11 +5591,27 @@
   ],
   "drug_suffix_flags": []
  },
+ "NCT04402008": {
+  "registry_name_hits": [],
+  "drug_suffix_flags": []
+ },
  "NCT04402385": {
   "registry_name_hits": [],
   "drug_suffix_flags": []
  },
+ "NCT04403763": {
+  "registry_name_hits": [],
+  "drug_suffix_flags": []
+ },
+ "NCT04406272": {
+  "registry_name_hits": [],
+  "drug_suffix_flags": []
+ },
  "NCT04408755": {
+  "registry_name_hits": [],
+  "drug_suffix_flags": []
+ },
+ "NCT04409873": {
   "registry_name_hits": [],
   "drug_suffix_flags": []
  },
@@ -2910,6 +5627,10 @@
   "registry_name_hits": [],
   "drug_suffix_flags": []
  },
+ "NCT04415073": {
+  "registry_name_hits": [],
+  "drug_suffix_flags": []
+ },
  "NCT04415151": {
   "registry_name_hits": [],
   "drug_suffix_flags": []
@@ -2918,7 +5639,19 @@
   "registry_name_hits": [],
   "drug_suffix_flags": []
  },
+ "NCT04421456": {
+  "registry_name_hits": [],
+  "drug_suffix_flags": []
+ },
+ "NCT04423757": {
+  "registry_name_hits": [],
+  "drug_suffix_flags": []
+ },
  "NCT04427072": {
+  "registry_name_hits": [],
+  "drug_suffix_flags": []
+ },
+ "NCT04430283": {
   "registry_name_hits": [],
   "drug_suffix_flags": []
  },
@@ -2934,7 +5667,23 @@
   "registry_name_hits": [],
   "drug_suffix_flags": []
  },
+ "NCT04438382": {
+  "registry_name_hits": [],
+  "drug_suffix_flags": []
+ },
+ "NCT04439071": {
+  "registry_name_hits": [],
+  "drug_suffix_flags": []
+ },
  "NCT04441788": {
+  "registry_name_hits": [],
+  "drug_suffix_flags": []
+ },
+ "NCT04442230": {
+  "registry_name_hits": [],
+  "drug_suffix_flags": []
+ },
+ "NCT04447404": {
   "registry_name_hits": [],
   "drug_suffix_flags": []
  },
@@ -2950,7 +5699,23 @@
   "registry_name_hits": [],
   "drug_suffix_flags": []
  },
+ "NCT04456517": {
+  "registry_name_hits": [],
+  "drug_suffix_flags": []
+ },
+ "NCT04464564": {
+  "registry_name_hits": [],
+  "drug_suffix_flags": []
+ },
+ "NCT04470622": {
+  "registry_name_hits": [],
+  "drug_suffix_flags": []
+ },
  "NCT04472494": {
+  "registry_name_hits": [],
+  "drug_suffix_flags": []
+ },
+ "NCT04472728": {
   "registry_name_hits": [],
   "drug_suffix_flags": []
  },
@@ -2959,6 +5724,10 @@
   "drug_suffix_flags": []
  },
  "NCT04480554": {
+  "registry_name_hits": [],
+  "drug_suffix_flags": []
+ },
+ "NCT04488575": {
   "registry_name_hits": [],
   "drug_suffix_flags": []
  },
@@ -2972,7 +5741,18 @@
    "docetaxel"
   ]
  },
+ "NCT04493216": {
+  "registry_name_hits": [],
+  "drug_suffix_flags": [
+   "abacavir",
+   "tenofovir"
+  ]
+ },
  "NCT04493333": {
+  "registry_name_hits": [],
+  "drug_suffix_flags": []
+ },
+ "NCT04494256": {
   "registry_name_hits": [],
   "drug_suffix_flags": []
  },
@@ -2981,6 +5761,10 @@
   "drug_suffix_flags": [
    "remdesivir"
   ]
+ },
+ "NCT04502433": {
+  "registry_name_hits": [],
+  "drug_suffix_flags": []
  },
  "NCT04503668": {
   "registry_name_hits": [],
@@ -3002,7 +5786,15 @@
   "registry_name_hits": [],
   "drug_suffix_flags": []
  },
+ "NCT04526288": {
+  "registry_name_hits": [],
+  "drug_suffix_flags": []
+ },
  "NCT04527003": {
+  "registry_name_hits": [],
+  "drug_suffix_flags": []
+ },
+ "NCT04527549": {
   "registry_name_hits": [],
   "drug_suffix_flags": []
  },
@@ -3010,11 +5802,46 @@
   "registry_name_hits": [],
   "drug_suffix_flags": []
  },
+ "NCT04537806": {
+  "registry_name_hits": [],
+  "drug_suffix_flags": []
+ },
+ "NCT04541173": {
+  "registry_name_hits": [],
+  "drug_suffix_flags": []
+ },
+ "NCT04542304": {
+  "registry_name_hits": [],
+  "drug_suffix_flags": []
+ },
+ "NCT04543955": {
+  "registry_name_hits": [],
+  "drug_suffix_flags": []
+ },
+ "NCT04552704": {
+  "registry_name_hits": [],
+  "drug_suffix_flags": []
+ },
+ "NCT04559347": {
+  "registry_name_hits": [],
+  "drug_suffix_flags": []
+ },
  "NCT04570956": {
   "registry_name_hits": [],
   "drug_suffix_flags": []
  },
+ "NCT04571645": {
+  "registry_name_hits": [],
+  "drug_suffix_flags": [
+   "daunorubicin",
+   "idarubicin"
+  ]
+ },
  "NCT04572243": {
+  "registry_name_hits": [],
+  "drug_suffix_flags": []
+ },
+ "NCT04575584": {
   "registry_name_hits": [],
   "drug_suffix_flags": []
  },
@@ -3022,7 +5849,22 @@
   "registry_name_hits": [],
   "drug_suffix_flags": []
  },
+ "NCT04581824": {
+  "registry_name_hits": [],
+  "drug_suffix_flags": [
+   "carboplatin",
+   "cisplatin"
+  ]
+ },
  "NCT04582409": {
+  "registry_name_hits": [],
+  "drug_suffix_flags": []
+ },
+ "NCT04583280": {
+  "registry_name_hits": [],
+  "drug_suffix_flags": []
+ },
+ "NCT04583423": {
   "registry_name_hits": [],
   "drug_suffix_flags": []
  },
@@ -3039,6 +5881,18 @@
   "drug_suffix_flags": []
  },
  "NCT04593784": {
+  "registry_name_hits": [],
+  "drug_suffix_flags": []
+ },
+ "NCT04604184": {
+  "registry_name_hits": [],
+  "drug_suffix_flags": []
+ },
+ "NCT04604275": {
+  "registry_name_hits": [],
+  "drug_suffix_flags": []
+ },
+ "NCT04605588": {
   "registry_name_hits": [],
   "drug_suffix_flags": []
  },
@@ -3061,6 +5915,10 @@
   "registry_name_hits": [],
   "drug_suffix_flags": []
  },
+ "NCT04620148": {
+  "registry_name_hits": [],
+  "drug_suffix_flags": []
+ },
  "NCT04623216": {
   "registry_name_hits": [],
   "drug_suffix_flags": []
@@ -3077,11 +5935,31 @@
   "registry_name_hits": [],
   "drug_suffix_flags": []
  },
+ "NCT04642638": {
+  "registry_name_hits": [],
+  "drug_suffix_flags": []
+ },
  "NCT04668209": {
   "registry_name_hits": [],
   "drug_suffix_flags": []
  },
+ "NCT04668339": {
+  "registry_name_hits": [],
+  "drug_suffix_flags": []
+ },
+ "NCT04677179": {
+  "registry_name_hits": [],
+  "drug_suffix_flags": []
+ },
+ "NCT04679311": {
+  "registry_name_hits": [],
+  "drug_suffix_flags": []
+ },
  "NCT04679389": {
+  "registry_name_hits": [],
+  "drug_suffix_flags": []
+ },
+ "NCT04684394": {
   "registry_name_hits": [],
   "drug_suffix_flags": []
  },
@@ -3105,7 +5983,23 @@
   "registry_name_hits": [],
   "drug_suffix_flags": []
  },
+ "NCT04705597": {
+  "registry_name_hits": [],
+  "drug_suffix_flags": []
+ },
+ "NCT04717557": {
+  "registry_name_hits": [],
+  "drug_suffix_flags": []
+ },
  "NCT04722666": {
+  "registry_name_hits": [],
+  "drug_suffix_flags": []
+ },
+ "NCT04723537": {
+  "registry_name_hits": [],
+  "drug_suffix_flags": []
+ },
+ "NCT04727528": {
   "registry_name_hits": [],
   "drug_suffix_flags": []
  },
@@ -3119,11 +6013,23 @@
   "registry_name_hits": [],
   "drug_suffix_flags": []
  },
+ "NCT04738487": {
+  "registry_name_hits": [],
+  "drug_suffix_flags": []
+ },
  "NCT04741074": {
   "registry_name_hits": [],
   "drug_suffix_flags": []
  },
+ "NCT04743804": {
+  "registry_name_hits": [],
+  "drug_suffix_flags": []
+ },
  "NCT04745351": {
+  "registry_name_hits": [],
+  "drug_suffix_flags": []
+ },
+ "NCT04745832": {
   "registry_name_hits": [],
   "drug_suffix_flags": []
  },
@@ -3139,7 +6045,22 @@
   "registry_name_hits": [],
   "drug_suffix_flags": []
  },
+ "NCT04765202": {
+  "registry_name_hits": [
+   "autograft",
+   "skin"
+  ],
+  "drug_suffix_flags": []
+ },
  "NCT04768569": {
+  "registry_name_hits": [],
+  "drug_suffix_flags": []
+ },
+ "NCT04774250": {
+  "registry_name_hits": [],
+  "drug_suffix_flags": []
+ },
+ "NCT04778059": {
   "registry_name_hits": [],
   "drug_suffix_flags": []
  },
@@ -3147,7 +6068,31 @@
   "registry_name_hits": [],
   "drug_suffix_flags": []
  },
+ "NCT04783389": {
+  "registry_name_hits": [],
+  "drug_suffix_flags": []
+ },
+ "NCT04784143": {
+  "registry_name_hits": [],
+  "drug_suffix_flags": []
+ },
+ "NCT04786093": {
+  "registry_name_hits": [],
+  "drug_suffix_flags": []
+ },
+ "NCT04791761": {
+  "registry_name_hits": [],
+  "drug_suffix_flags": []
+ },
  "NCT04795466": {
+  "registry_name_hits": [],
+  "drug_suffix_flags": []
+ },
+ "NCT04797780": {
+  "registry_name_hits": [],
+  "drug_suffix_flags": []
+ },
+ "NCT04798027": {
   "registry_name_hits": [],
   "drug_suffix_flags": []
  },
@@ -3155,7 +6100,15 @@
   "registry_name_hits": [],
   "drug_suffix_flags": []
  },
+ "NCT04802837": {
+  "registry_name_hits": [],
+  "drug_suffix_flags": []
+ },
  "NCT04804033": {
+  "registry_name_hits": [],
+  "drug_suffix_flags": []
+ },
+ "NCT04810689": {
   "registry_name_hits": [],
   "drug_suffix_flags": []
  },
@@ -3167,6 +6120,28 @@
   "registry_name_hits": [],
   "drug_suffix_flags": []
  },
+ "NCT04815967": {
+  "registry_name_hits": [
+   "type"
+  ],
+  "drug_suffix_flags": []
+ },
+ "NCT04816214": {
+  "registry_name_hits": [],
+  "drug_suffix_flags": []
+ },
+ "NCT04820686": {
+  "registry_name_hits": [],
+  "drug_suffix_flags": []
+ },
+ "NCT04821271": {
+  "registry_name_hits": [],
+  "drug_suffix_flags": []
+ },
+ "NCT04837040": {
+  "registry_name_hits": [],
+  "drug_suffix_flags": []
+ },
  "NCT04847674": {
   "registry_name_hits": [],
   "drug_suffix_flags": []
@@ -3175,11 +6150,31 @@
   "registry_name_hits": [],
   "drug_suffix_flags": []
  },
+ "NCT04853368": {
+  "registry_name_hits": [],
+  "drug_suffix_flags": []
+ },
+ "NCT04854096": {
+  "registry_name_hits": [],
+  "drug_suffix_flags": []
+ },
  "NCT04854434": {
   "registry_name_hits": [],
   "drug_suffix_flags": []
  },
+ "NCT04854499": {
+  "registry_name_hits": [],
+  "drug_suffix_flags": []
+ },
+ "NCT04863014": {
+  "registry_name_hits": [],
+  "drug_suffix_flags": []
+ },
  "NCT04865029": {
+  "registry_name_hits": [],
+  "drug_suffix_flags": []
+ },
+ "NCT04866017": {
   "registry_name_hits": [],
   "drug_suffix_flags": []
  },
@@ -3189,6 +6184,10 @@
    "cisplatin"
   ]
  },
+ "NCT04873869": {
+  "registry_name_hits": [],
+  "drug_suffix_flags": []
+ },
  "NCT04879823": {
   "registry_name_hits": [],
   "drug_suffix_flags": []
@@ -3197,7 +6196,19 @@
   "registry_name_hits": [],
   "drug_suffix_flags": []
  },
+ "NCT04882072": {
+  "registry_name_hits": [],
+  "drug_suffix_flags": []
+ },
  "NCT04887831": {
+  "registry_name_hits": [],
+  "drug_suffix_flags": []
+ },
+ "NCT04888585": {
+  "registry_name_hits": [],
+  "drug_suffix_flags": []
+ },
+ "NCT04889040": {
   "registry_name_hits": [],
   "drug_suffix_flags": []
  },
@@ -3206,6 +6217,10 @@
   "drug_suffix_flags": []
  },
  "NCT04899232": {
+  "registry_name_hits": [],
+  "drug_suffix_flags": []
+ },
+ "NCT04899271": {
   "registry_name_hits": [],
   "drug_suffix_flags": []
  },
@@ -3223,11 +6238,31 @@
   ],
   "drug_suffix_flags": []
  },
+ "NCT04905407": {
+  "registry_name_hits": [],
+  "drug_suffix_flags": []
+ },
+ "NCT04906980": {
+  "registry_name_hits": [],
+  "drug_suffix_flags": []
+ },
  "NCT04913610": {
   "registry_name_hits": [],
   "drug_suffix_flags": []
  },
+ "NCT04915950": {
+  "registry_name_hits": [],
+  "drug_suffix_flags": []
+ },
  "NCT04927247": {
+  "registry_name_hits": [],
+  "drug_suffix_flags": []
+ },
+ "NCT04933968": {
+  "registry_name_hits": [],
+  "drug_suffix_flags": []
+ },
+ "NCT04936230": {
   "registry_name_hits": [],
   "drug_suffix_flags": []
  },
@@ -3237,15 +6272,45 @@
   ],
   "drug_suffix_flags": []
  },
+ "NCT04958031": {
+  "registry_name_hits": [],
+  "drug_suffix_flags": []
+ },
  "NCT04958785": {
   "registry_name_hits": [],
+  "drug_suffix_flags": []
+ },
+ "NCT04964414": {
+  "registry_name_hits": [
+   "irrigation"
+  ],
   "drug_suffix_flags": []
  },
  "NCT04969991": {
   "registry_name_hits": [],
   "drug_suffix_flags": []
  },
+ "NCT04972968": {
+  "registry_name_hits": [],
+  "drug_suffix_flags": []
+ },
+ "NCT04975516": {
+  "registry_name_hits": [],
+  "drug_suffix_flags": []
+ },
+ "NCT04978337": {
+  "registry_name_hits": [],
+  "drug_suffix_flags": []
+ },
  "NCT04978493": {
+  "registry_name_hits": [],
+  "drug_suffix_flags": []
+ },
+ "NCT04979442": {
+  "registry_name_hits": [],
+  "drug_suffix_flags": []
+ },
+ "NCT04984278": {
   "registry_name_hits": [],
   "drug_suffix_flags": []
  },
@@ -3261,11 +6326,45 @@
   "registry_name_hits": [],
   "drug_suffix_flags": []
  },
+ "NCT04999020": {
+  "registry_name_hits": [],
+  "drug_suffix_flags": []
+ },
+ "NCT04999592": {
+  "registry_name_hits": [
+   "antibiotic"
+  ],
+  "drug_suffix_flags": []
+ },
+ "NCT05000216": {
+  "registry_name_hits": [
+   "continue",
+   "pres"
+  ],
+  "drug_suffix_flags": [
+   "abatacept",
+   "belimumab"
+  ]
+ },
  "NCT05005507": {
   "registry_name_hits": [],
   "drug_suffix_flags": [
    "entecavir"
   ]
+ },
+ "NCT05008835": {
+  "registry_name_hits": [],
+  "drug_suffix_flags": []
+ },
+ "NCT05011396": {
+  "registry_name_hits": [
+   "nasal"
+  ],
+  "drug_suffix_flags": []
+ },
+ "NCT05013385": {
+  "registry_name_hits": [],
+  "drug_suffix_flags": []
  },
  "NCT05017246": {
   "registry_name_hits": [],
@@ -3277,11 +6376,22 @@
   "registry_name_hits": [],
   "drug_suffix_flags": []
  },
+ "NCT05020665": {
+  "registry_name_hits": [],
+  "drug_suffix_flags": [
+   "daunorubicin",
+   "idarubicin"
+  ]
+ },
  "NCT05026177": {
   "registry_name_hits": [],
   "drug_suffix_flags": []
  },
  "NCT05044234": {
+  "registry_name_hits": [],
+  "drug_suffix_flags": []
+ },
+ "NCT05047185": {
   "registry_name_hits": [],
   "drug_suffix_flags": []
  },
@@ -3297,7 +6407,29 @@
   "registry_name_hits": [],
   "drug_suffix_flags": []
  },
+ "NCT05060003": {
+  "registry_name_hits": [],
+  "drug_suffix_flags": []
+ },
  "NCT05065567": {
+  "registry_name_hits": [],
+  "drug_suffix_flags": []
+ },
+ "NCT05068284": {
+  "registry_name_hits": [],
+  "drug_suffix_flags": []
+ },
+ "NCT05070728": {
+  "registry_name_hits": [],
+  "drug_suffix_flags": []
+ },
+ "NCT05073458": {
+  "registry_name_hits": [],
+  "drug_suffix_flags": [
+   "parsaclisib"
+  ]
+ },
+ "NCT05073679": {
   "registry_name_hits": [],
   "drug_suffix_flags": []
  },
@@ -3319,7 +6451,29 @@
   ],
   "drug_suffix_flags": []
  },
+ "NCT05082025": {
+  "registry_name_hits": [],
+  "drug_suffix_flags": []
+ },
  "NCT05087628": {
+  "registry_name_hits": [],
+  "drug_suffix_flags": []
+ },
+ "NCT05088460": {
+  "registry_name_hits": [],
+  "drug_suffix_flags": []
+ },
+ "NCT05092360": {
+  "registry_name_hits": [],
+  "drug_suffix_flags": []
+ },
+ "NCT05092646": {
+  "registry_name_hits": [
+   "\"drug"
+  ],
+  "drug_suffix_flags": []
+ },
+ "NCT05097989": {
   "registry_name_hits": [],
   "drug_suffix_flags": []
  },
@@ -3327,7 +6481,19 @@
   "registry_name_hits": [],
   "drug_suffix_flags": []
  },
+ "NCT05109611": {
+  "registry_name_hits": [],
+  "drug_suffix_flags": []
+ },
+ "NCT05111002": {
+  "registry_name_hits": [],
+  "drug_suffix_flags": []
+ },
  "NCT05116774": {
+  "registry_name_hits": [],
+  "drug_suffix_flags": []
+ },
+ "NCT05116787": {
   "registry_name_hits": [],
   "drug_suffix_flags": []
  },
@@ -3338,6 +6504,12 @@
  "NCT05131204": {
   "registry_name_hits": [],
   "drug_suffix_flags": []
+ },
+ "NCT05132569": {
+  "registry_name_hits": [],
+  "drug_suffix_flags": [
+   "tolebrutinib"
+  ]
  },
  "NCT05135000": {
   "registry_name_hits": [],
@@ -3351,7 +6523,33 @@
   "registry_name_hits": [],
   "drug_suffix_flags": []
  },
+ "NCT05142228": {
+  "registry_name_hits": [],
+  "drug_suffix_flags": []
+ },
+ "NCT05144529": {
+  "registry_name_hits": [],
+  "drug_suffix_flags": [
+   "evolucumab"
+  ]
+ },
+ "NCT05149287": {
+  "registry_name_hits": [],
+  "drug_suffix_flags": []
+ },
  "NCT05153499": {
+  "registry_name_hits": [],
+  "drug_suffix_flags": []
+ },
+ "NCT05155085": {
+  "registry_name_hits": [],
+  "drug_suffix_flags": []
+ },
+ "NCT05156125": {
+  "registry_name_hits": [],
+  "drug_suffix_flags": []
+ },
+ "NCT05157360": {
   "registry_name_hits": [],
   "drug_suffix_flags": []
  },
@@ -3363,11 +6561,31 @@
   "registry_name_hits": [],
   "drug_suffix_flags": []
  },
+ "NCT05161936": {
+  "registry_name_hits": [],
+  "drug_suffix_flags": []
+ },
  "NCT05162027": {
   "registry_name_hits": [],
   "drug_suffix_flags": []
  },
+ "NCT05166876": {
+  "registry_name_hits": [],
+  "drug_suffix_flags": []
+ },
+ "NCT05168475": {
+  "registry_name_hits": [],
+  "drug_suffix_flags": []
+ },
  "NCT05169684": {
+  "registry_name_hits": [],
+  "drug_suffix_flags": []
+ },
+ "NCT05169710": {
+  "registry_name_hits": [],
+  "drug_suffix_flags": []
+ },
+ "NCT05170009": {
   "registry_name_hits": [],
   "drug_suffix_flags": []
  },
@@ -3379,11 +6597,23 @@
   "registry_name_hits": [],
   "drug_suffix_flags": []
  },
+ "NCT05192382": {
+  "registry_name_hits": [],
+  "drug_suffix_flags": []
+ },
  "NCT05201794": {
   "registry_name_hits": [],
   "drug_suffix_flags": [
    "concept"
   ]
+ },
+ "NCT05211284": {
+  "registry_name_hits": [],
+  "drug_suffix_flags": []
+ },
+ "NCT05217667": {
+  "registry_name_hits": [],
+  "drug_suffix_flags": []
  },
  "NCT05218096": {
   "registry_name_hits": [],
@@ -3403,7 +6633,34 @@
   ],
   "drug_suffix_flags": []
  },
+ "NCT05243563": {
+  "registry_name_hits": [
+   "steroid",
+   "topical steroid"
+  ],
+  "drug_suffix_flags": []
+ },
+ "NCT05251948": {
+  "registry_name_hits": [],
+  "drug_suffix_flags": []
+ },
+ "NCT05253755": {
+  "registry_name_hits": [],
+  "drug_suffix_flags": []
+ },
+ "NCT05262517": {
+  "registry_name_hits": [],
+  "drug_suffix_flags": []
+ },
+ "NCT05263505": {
+  "registry_name_hits": [],
+  "drug_suffix_flags": []
+ },
  "NCT05269355": {
+  "registry_name_hits": [],
+  "drug_suffix_flags": []
+ },
+ "NCT05275673": {
   "registry_name_hits": [],
   "drug_suffix_flags": []
  },
@@ -3411,7 +6668,15 @@
   "registry_name_hits": [],
   "drug_suffix_flags": []
  },
+ "NCT05282121": {
+  "registry_name_hits": [],
+  "drug_suffix_flags": []
+ },
  "NCT05288283": {
+  "registry_name_hits": [],
+  "drug_suffix_flags": []
+ },
+ "NCT05289830": {
   "registry_name_hits": [],
   "drug_suffix_flags": []
  },
@@ -3423,7 +6688,15 @@
   "registry_name_hits": [],
   "drug_suffix_flags": []
  },
+ "NCT05306873": {
+  "registry_name_hits": [],
+  "drug_suffix_flags": []
+ },
  "NCT05307679": {
+  "registry_name_hits": [],
+  "drug_suffix_flags": []
+ },
+ "NCT05310071": {
   "registry_name_hits": [],
   "drug_suffix_flags": []
  },
@@ -3443,7 +6716,27 @@
   "registry_name_hits": [],
   "drug_suffix_flags": []
  },
+ "NCT05328102": {
+  "registry_name_hits": [],
+  "drug_suffix_flags": []
+ },
  "NCT05330429": {
+  "registry_name_hits": [],
+  "drug_suffix_flags": []
+ },
+ "NCT05330455": {
+  "registry_name_hits": [],
+  "drug_suffix_flags": []
+ },
+ "NCT05339087": {
+  "registry_name_hits": [],
+  "drug_suffix_flags": []
+ },
+ "NCT05347147": {
+  "registry_name_hits": [],
+  "drug_suffix_flags": []
+ },
+ "NCT05349721": {
   "registry_name_hits": [],
   "drug_suffix_flags": []
  },
@@ -3463,6 +6756,14 @@
   "registry_name_hits": [],
   "drug_suffix_flags": []
  },
+ "NCT05370521": {
+  "registry_name_hits": [],
+  "drug_suffix_flags": []
+ },
+ "NCT05376319": {
+  "registry_name_hits": [],
+  "drug_suffix_flags": []
+ },
  "NCT05378113": {
   "registry_name_hits": [],
   "drug_suffix_flags": []
@@ -3475,11 +6776,33 @@
   "registry_name_hits": [],
   "drug_suffix_flags": []
  },
+ "NCT05398263": {
+  "registry_name_hits": [],
+  "drug_suffix_flags": []
+ },
  "NCT05403476": {
   "registry_name_hits": [],
   "drug_suffix_flags": []
  },
+ "NCT05409183": {
+  "registry_name_hits": [],
+  "drug_suffix_flags": []
+ },
+ "NCT05415410": {
+  "registry_name_hits": [],
+  "drug_suffix_flags": [
+   "concept"
+  ]
+ },
+ "NCT05418673": {
+  "registry_name_hits": [],
+  "drug_suffix_flags": []
+ },
  "NCT05418777": {
+  "registry_name_hits": [],
+  "drug_suffix_flags": []
+ },
+ "NCT05461794": {
   "registry_name_hits": [],
   "drug_suffix_flags": []
  },
@@ -3489,6 +6812,10 @@
    "concept"
   ]
  },
+ "NCT05466240": {
+  "registry_name_hits": [],
+  "drug_suffix_flags": []
+ },
  "NCT05470387": {
   "registry_name_hits": [],
   "drug_suffix_flags": []
@@ -3497,11 +6824,43 @@
   "registry_name_hits": [],
   "drug_suffix_flags": []
  },
+ "NCT05479058": {
+  "registry_name_hits": [],
+  "drug_suffix_flags": []
+ },
  "NCT05493501": {
   "registry_name_hits": [],
   "drug_suffix_flags": []
  },
+ "NCT05497284": {
+  "registry_name_hits": [],
+  "drug_suffix_flags": []
+ },
+ "NCT05513391": {
+  "registry_name_hits": [],
+  "drug_suffix_flags": []
+ },
+ "NCT05516498": {
+  "registry_name_hits": [],
+  "drug_suffix_flags": []
+ },
+ "NCT05523440": {
+  "registry_name_hits": [],
+  "drug_suffix_flags": []
+ },
  "NCT05524051": {
+  "registry_name_hits": [],
+  "drug_suffix_flags": []
+ },
+ "NCT05528861": {
+  "registry_name_hits": [],
+  "drug_suffix_flags": []
+ },
+ "NCT05537402": {
+  "registry_name_hits": [],
+  "drug_suffix_flags": []
+ },
+ "NCT05540665": {
   "registry_name_hits": [],
   "drug_suffix_flags": []
  },
@@ -3523,15 +6882,47 @@
   "registry_name_hits": [],
   "drug_suffix_flags": []
  },
+ "NCT05554354": {
+  "registry_name_hits": [
+   "test"
+  ],
+  "drug_suffix_flags": []
+ },
+ "NCT05556265": {
+  "registry_name_hits": [],
+  "drug_suffix_flags": []
+ },
  "NCT05565092": {
   "registry_name_hits": [],
+  "drug_suffix_flags": []
+ },
+ "NCT05567835": {
+  "registry_name_hits": [],
+  "drug_suffix_flags": []
+ },
+ "NCT05571267": {
+  "registry_name_hits": [
+   "name"
+  ],
   "drug_suffix_flags": []
  },
  "NCT05574010": {
   "registry_name_hits": [],
   "drug_suffix_flags": []
  },
+ "NCT05590377": {
+  "registry_name_hits": [],
+  "drug_suffix_flags": []
+ },
  "NCT05610969": {
+  "registry_name_hits": [],
+  "drug_suffix_flags": []
+ },
+ "NCT05623345": {
+  "registry_name_hits": [],
+  "drug_suffix_flags": []
+ },
+ "NCT05626322": {
   "registry_name_hits": [],
   "drug_suffix_flags": []
  },
@@ -3543,8 +6934,22 @@
   "registry_name_hits": [],
   "drug_suffix_flags": []
  },
+ "NCT05664217": {
+  "registry_name_hits": [],
+  "drug_suffix_flags": []
+ },
  "NCT05665088": {
   "registry_name_hits": [],
+  "drug_suffix_flags": []
+ },
+ "NCT05665595": {
+  "registry_name_hits": [],
+  "drug_suffix_flags": []
+ },
+ "NCT05694013": {
+  "registry_name_hits": [
+   "module"
+  ],
   "drug_suffix_flags": []
  },
  "NCT05705167": {
@@ -3555,7 +6960,19 @@
   "registry_name_hits": [],
   "drug_suffix_flags": []
  },
+ "NCT05711862": {
+  "registry_name_hits": [],
+  "drug_suffix_flags": []
+ },
  "NCT05714345": {
+  "registry_name_hits": [],
+  "drug_suffix_flags": []
+ },
+ "NCT05722522": {
+  "registry_name_hits": [],
+  "drug_suffix_flags": []
+ },
+ "NCT05753007": {
   "registry_name_hits": [],
   "drug_suffix_flags": []
  },
@@ -3568,6 +6985,10 @@
   "drug_suffix_flags": []
  },
  "NCT05784129": {
+  "registry_name_hits": [],
+  "drug_suffix_flags": []
+ },
+ "NCT05785715": {
   "registry_name_hits": [],
   "drug_suffix_flags": []
  },
@@ -3591,7 +7012,29 @@
   ],
   "drug_suffix_flags": []
  },
+ "NCT05879718": {
+  "registry_name_hits": [],
+  "drug_suffix_flags": []
+ },
  "NCT05883449": {
+  "registry_name_hits": [],
+  "drug_suffix_flags": []
+ },
+ "NCT05895552": {
+  "registry_name_hits": [],
+  "drug_suffix_flags": [
+   "duloxetine"
+  ]
+ },
+ "NCT05900050": {
+  "registry_name_hits": [],
+  "drug_suffix_flags": []
+ },
+ "NCT05905783": {
+  "registry_name_hits": [],
+  "drug_suffix_flags": []
+ },
+ "NCT05906732": {
   "registry_name_hits": [],
   "drug_suffix_flags": []
  },
@@ -3599,7 +7042,15 @@
   "registry_name_hits": [],
   "drug_suffix_flags": []
  },
+ "NCT05917470": {
+  "registry_name_hits": [],
+  "drug_suffix_flags": []
+ },
  "NCT05941442": {
+  "registry_name_hits": [],
+  "drug_suffix_flags": []
+ },
+ "NCT05946551": {
   "registry_name_hits": [],
   "drug_suffix_flags": []
  },
@@ -3609,7 +7060,19 @@
    "intercept"
   ]
  },
+ "NCT05954143": {
+  "registry_name_hits": [],
+  "drug_suffix_flags": []
+ },
+ "NCT05979831": {
+  "registry_name_hits": [],
+  "drug_suffix_flags": []
+ },
  "NCT05997277": {
+  "registry_name_hits": [],
+  "drug_suffix_flags": []
+ },
+ "NCT06024174": {
   "registry_name_hits": [],
   "drug_suffix_flags": []
  },
@@ -3629,6 +7092,10 @@
   "registry_name_hits": [],
   "drug_suffix_flags": []
  },
+ "NCT06067425": {
+  "registry_name_hits": [],
+  "drug_suffix_flags": []
+ },
  "NCT06069778": {
   "registry_name_hits": [],
   "drug_suffix_flags": []
@@ -3645,6 +7112,32 @@
   ],
   "drug_suffix_flags": []
  },
+ "NCT06079320": {
+  "registry_name_hits": [],
+  "drug_suffix_flags": []
+ },
+ "NCT06082843": {
+  "registry_name_hits": [],
+  "drug_suffix_flags": []
+ },
+ "NCT06094296": {
+  "registry_name_hits": [],
+  "drug_suffix_flags": []
+ },
+ "NCT06107725": {
+  "registry_name_hits": [],
+  "drug_suffix_flags": []
+ },
+ "NCT06113328": {
+  "registry_name_hits": [],
+  "drug_suffix_flags": []
+ },
+ "NCT06142383": {
+  "registry_name_hits": [],
+  "drug_suffix_flags": [
+   "concept"
+  ]
+ },
  "NCT06161116": {
   "registry_name_hits": [],
   "drug_suffix_flags": []
@@ -3654,6 +7147,14 @@
   "drug_suffix_flags": []
  },
  "NCT06202521": {
+  "registry_name_hits": [],
+  "drug_suffix_flags": []
+ },
+ "NCT06524739": {
+  "registry_name_hits": [],
+  "drug_suffix_flags": []
+ },
+ "NCT06536465": {
   "registry_name_hits": [],
   "drug_suffix_flags": []
  },
@@ -3672,6 +7173,12 @@
  "NCT06784973": {
   "registry_name_hits": [],
   "drug_suffix_flags": []
+ },
+ "NCT06984328": {
+  "registry_name_hits": [],
+  "drug_suffix_flags": [
+   "genmab"
+  ]
  },
  "NCT06999603": {
   "registry_name_hits": [],

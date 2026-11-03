@@ -1,0 +1,41 @@
+#judge_outcomes	[]
+protocolSection.identificationModule.briefTitle	"Phase 1/2 Study of [INTERVENTION_1] in Healthy Participants and Participants With Presbyopia"
+protocolSection.statusModule.overallStatus	"TERMINATED"
+protocolSection.statusModule.whyStopped	"Strategic considerations"
+protocolSection.conditionsModule.conditions	["Presbyopia"]
+protocolSection.designModule.phases	["PHASE1", "PHASE2"]
+protocolSection.designModule.designInfo.allocation	"RANDOMIZED"
+protocolSection.designModule.designInfo.primaryPurpose	"TREATMENT"
+protocolSection.designModule.designInfo.maskingInfo.masking	"DOUBLE"
+protocolSection.armsInterventionsModule.armGroups[0].label	"Placebo Dose"
+protocolSection.armsInterventionsModule.armGroups[0].type	"PLACEBO_COMPARATOR"
+protocolSection.armsInterventionsModule.armGroups[0].description	"Administered as single drop in one or both eyes"
+protocolSection.armsInterventionsModule.armGroups[0].interventionNames	["Drug: Vehicle"]
+protocolSection.armsInterventionsModule.armGroups[1].label	"Cohort 1: [INTERVENTION_1] Dose 1 (Low Dose)"
+protocolSection.armsInterventionsModule.armGroups[1].type	"EXPERIMENTAL"
+protocolSection.armsInterventionsModule.armGroups[1].description	"Administered as single drop in one eye"
+protocolSection.armsInterventionsModule.armGroups[1].interventionNames	["Drug: [INTERVENTION_1]"]
+protocolSection.armsInterventionsModule.armGroups[2].label	"Cohort 2: [INTERVENTION_1] Dose 2 (Medium Dose)"
+protocolSection.armsInterventionsModule.armGroups[2].type	"EXPERIMENTAL"
+protocolSection.armsInterventionsModule.armGroups[2].description	"Administered as single drop in one eye"
+protocolSection.armsInterventionsModule.armGroups[2].interventionNames	["Drug: [INTERVENTION_1]"]
+protocolSection.armsInterventionsModule.armGroups[3].label	"Cohort 3: [INTERVENTION_1] Dose 3 (High Dose)"
+protocolSection.armsInterventionsModule.armGroups[3].type	"EXPERIMENTAL"
+protocolSection.armsInterventionsModule.armGroups[3].description	"Administered as single drop in one eye"
+protocolSection.armsInterventionsModule.armGroups[3].interventionNames	["Drug: [INTERVENTION_1]"]
+protocolSection.armsInterventionsModule.armGroups[4].label	"Cohort 4: [INTERVENTION_1] Dose 1 (Low Dose)"
+protocolSection.armsInterventionsModule.armGroups[4].type	"EXPERIMENTAL"
+protocolSection.armsInterventionsModule.armGroups[4].description	"Administered as a single drop in each eye"
+protocolSection.armsInterventionsModule.armGroups[4].interventionNames	["Drug: [INTERVENTION_1]"]
+protocolSection.armsInterventionsModule.armGroups[5].label	"Cohort 5: [INTERVENTION_1] Dose 2 (Medium Dose)"
+protocolSection.armsInterventionsModule.armGroups[5].type	"EXPERIMENTAL"
+protocolSection.armsInterventionsModule.armGroups[5].description	"Administered as single drop in each eye"
+protocolSection.armsInterventionsModule.armGroups[5].interventionNames	["Drug: [INTERVENTION_1]"]
+protocolSection.armsInterventionsModule.armGroups[6].label	"Cohort 6: [INTERVENTION_1] Dose 3 (High Dose)"
+protocolSection.armsInterventionsModule.armGroups[6].type	"EXPERIMENTAL"
+protocolSection.armsInterventionsModule.armGroups[6].description	"Administered as single drop in each eye"
+protocolSection.armsInterventionsModule.armGroups[6].interventionNames	["Drug: [INTERVENTION_1]"]
+protocolSection.armsInterventionsModule.interventions[0].type	"DRUG"
+protocolSection.armsInterventionsModule.interventions[0].name	"[INTERVENTION_1]"
+protocolSection.armsInterventionsModule.interventions[1].type	"DRUG"
+protocolSection.armsInterventionsModule.interventions[1].name	"Vehicle"

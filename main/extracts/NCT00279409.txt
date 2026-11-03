@@ -1,0 +1,21 @@
+#judge_outcomes	[]
+protocolSection.identificationModule.briefTitle	"Treatment of Children With ADHD Who do Not Fully Respond to Stimulants"
+protocolSection.statusModule.overallStatus	"TERMINATED"
+protocolSection.statusModule.whyStopped	"Recruitment Rate too slow"
+protocolSection.conditionsModule.conditions	["Attention Deficit Hyperactivity Disorder"]
+protocolSection.designModule.phases	["PHASE2"]
+protocolSection.designModule.designInfo.allocation	"RANDOMIZED"
+protocolSection.designModule.designInfo.primaryPurpose	"TREATMENT"
+protocolSection.designModule.designInfo.maskingInfo.masking	"QUADRUPLE"
+protocolSection.armsInterventionsModule.armGroups[0].label	"[INTERVENTION_1]"
+protocolSection.armsInterventionsModule.armGroups[0].type	"ACTIVE_COMPARATOR"
+protocolSection.armsInterventionsModule.armGroups[0].description	"This treatment arm (also called the \"combination arm\") consists of parent training plus continued treatment on a stimulant (that is tolerated but has not yet decreased ADHD symptoms enough to meet our criterion of response), plus augmentation with [INTERVENTION_1]. [INTERVENTION_1] pills are taken once daily over a period of 8 weeks, with patients evaluated on a weekly basis. Dosing will start at 2.5 mg and will be titrated up to 5 mg by week 1, and up to 10 mg by week 2 and for the remainder of the trial."
+protocolSection.armsInterventionsModule.armGroups[0].interventionNames	["Drug: [INTERVENTION_1]"]
+protocolSection.armsInterventionsModule.armGroups[1].label	"[INTERVENTION_2]"
+protocolSection.armsInterventionsModule.armGroups[1].type	"PLACEBO_COMPARATOR"
+protocolSection.armsInterventionsModule.armGroups[1].description	"This treatment arm (also called the \"simple treatment\" arm) will consist of parent training plus continued treatment on a stimulant (that is tolerated but has not yet decreased ADHD symptoms enough to meet our criterion of response), plus a placebo matching [INTERVENTION_1]. Placebo pills are taken once daily over a period of 8 weeks, with patients evaluated on a weekly basis."
+protocolSection.armsInterventionsModule.armGroups[1].interventionNames	["Drug: [INTERVENTION_2]"]
+protocolSection.armsInterventionsModule.interventions[0].type	"DRUG"
+protocolSection.armsInterventionsModule.interventions[0].name	"[INTERVENTION_1]"
+protocolSection.armsInterventionsModule.interventions[1].type	"DRUG"
+protocolSection.armsInterventionsModule.interventions[1].name	"[INTERVENTION_2]"

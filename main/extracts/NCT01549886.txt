@@ -1,0 +1,23 @@
+#judge_outcomes	[]
+protocolSection.identificationModule.briefTitle	"Phase 2 Study of [INTERVENTION_1] Versus [INTERVENTION_1] and Motexafin [INTERVENTION_2] in Patients With [INTERVENTION_3]-Refractory Low-grade or Follicular B-cell Non-Hodgkin's Lymphoma"
+protocolSection.statusModule.overallStatus	"TERMINATED"
+protocolSection.statusModule.whyStopped	"Due to business reasons."
+protocolSection.conditionsModule.conditions	["Non-Hodgkin's Lymphoma"]
+protocolSection.designModule.phases	["PHASE2"]
+protocolSection.designModule.designInfo.allocation	"RANDOMIZED"
+protocolSection.designModule.designInfo.primaryPurpose	"TREATMENT"
+protocolSection.designModule.designInfo.maskingInfo.masking	"NONE"
+protocolSection.armsInterventionsModule.armGroups[0].label	"[INTERVENTION_2] + [INTERVENTION_3] + [INTERVENTION_1]"
+protocolSection.armsInterventionsModule.armGroups[0].type	"EXPERIMENTAL"
+protocolSection.armsInterventionsModule.armGroups[0].description	"[INTERVENTION_2]: Day 1-4 Motexafin [INTERVENTION_2] 5 mg/kg intravenously once daily, followed in one hour (Day 1 only) by Day 1 [INTERVENTION_3] 250 mg/m\\^2 intravenous infusion.\n\nDay 8-11 Motexafin [INTERVENTION_2] 5 mg/kg intravenously once daily, followed in one hour (Day 8 only) by Day 8 [INTERVENTION_3] 250 mg/m\\^2 intravenous infusion, followed 4 hours later by [INTERVENTION_1] 0.4 millicurie / kilogram (mCi/kg) 10-minute intravenous push (0.3 mCi/kg in patients with a platelet count in 100,000/μL to 149,000/μL."
+protocolSection.armsInterventionsModule.armGroups[0].interventionNames	["Drug: [INTERVENTION_1]", "Drug: [INTERVENTION_2]", "Drug: [INTERVENTION_3]"]
+protocolSection.armsInterventionsModule.armGroups[1].label	"[INTERVENTION_3] + [INTERVENTION_1]"
+protocolSection.armsInterventionsModule.armGroups[1].type	"ACTIVE_COMPARATOR"
+protocolSection.armsInterventionsModule.armGroups[1].description	"Day 1 [INTERVENTION_3] 250 mg/m\\^2 intravenous infusion. Day 8 [INTERVENTION_3] 250 mg/m\\^2 intravenous infusion, followed 4 hours later by [INTERVENTION_1] 0.4 mCi/kg 10-minute intravenous push"
+protocolSection.armsInterventionsModule.armGroups[1].interventionNames	["Drug: [INTERVENTION_1]", "Drug: [INTERVENTION_3]"]
+protocolSection.armsInterventionsModule.interventions[0].type	"DRUG"
+protocolSection.armsInterventionsModule.interventions[0].name	"[INTERVENTION_1]"
+protocolSection.armsInterventionsModule.interventions[1].type	"DRUG"
+protocolSection.armsInterventionsModule.interventions[1].name	"[INTERVENTION_2]"
+protocolSection.armsInterventionsModule.interventions[2].type	"DRUG"
+protocolSection.armsInterventionsModule.interventions[2].name	"[INTERVENTION_3]"

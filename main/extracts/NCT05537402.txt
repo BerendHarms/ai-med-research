@@ -1,0 +1,21 @@
+#judge_outcomes	[]
+protocolSection.identificationModule.briefTitle	"LOcoregional vs Systemic Therapy in Patients With BCLC Stage B HCC"
+protocolSection.statusModule.overallStatus	"TERMINATED"
+protocolSection.statusModule.whyStopped	"The decision was made to close the study to enrollment due to poor overall accrual and the inability to meet the 31% overall enrollment goal."
+protocolSection.conditionsModule.conditions	["Hepatocellular Carcinoma"]
+protocolSection.designModule.phases	["PHASE2"]
+protocolSection.designModule.designInfo.allocation	"RANDOMIZED"
+protocolSection.designModule.designInfo.primaryPurpose	"TREATMENT"
+protocolSection.designModule.designInfo.maskingInfo.masking	"NONE"
+protocolSection.armsInterventionsModule.armGroups[0].label	"Arm A: [INTERVENTION_1]"
+protocolSection.armsInterventionsModule.armGroups[0].type	"EXPERIMENTAL"
+protocolSection.armsInterventionsModule.armGroups[0].description	"[INTERVENTION_1] will be administered by IV infusion at a fixed dose of 1200 mg on Day 1 of each 21-day cycle. [INTERVENTION_1] will be administered by IV infusion at a dose of 15 mg/kg on Day 1 of each 21-day cycle.\n\n[INTERVENTION_1] will be administered first followed by [INTERVENTION_1], with a minimum of 5 minutes between dosing."
+protocolSection.armsInterventionsModule.armGroups[0].interventionNames	["Drug: [INTERVENTION_1]"]
+protocolSection.armsInterventionsModule.armGroups[1].label	"Arm B: Locoregional therapy with [INTERVENTION_2] or [INTERVENTION_2]"
+protocolSection.armsInterventionsModule.armGroups[1].type	"ACTIVE_COMPARATOR"
+protocolSection.armsInterventionsModule.armGroups[1].description	"Patients will undergo locoregional therapy with [INTERVENTION_2] or [INTERVENTION_2] per investigator preference.\n\n[INTERVENTION_2] will be administered every 8 +/- 4 weeks; [INTERVENTION_2] will be administered every 12 +/- 4 weeks. Proportion of patients being treated with [INTERVENTION_2] will be capped at 50% of cohort at a protocol level. After 50% cap is reached, patients randomized to Arm B will be treated with [INTERVENTION_2]."
+protocolSection.armsInterventionsModule.armGroups[1].interventionNames	["Radiation: [INTERVENTION_2]"]
+protocolSection.armsInterventionsModule.interventions[0].type	"DRUG"
+protocolSection.armsInterventionsModule.interventions[0].name	"[INTERVENTION_1]"
+protocolSection.armsInterventionsModule.interventions[1].type	"RADIATION"
+protocolSection.armsInterventionsModule.interventions[1].name	"[INTERVENTION_2]"

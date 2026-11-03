@@ -1,0 +1,29 @@
+#judge_outcomes	[]
+protocolSection.identificationModule.briefTitle	"Efficacy of [INTERVENTION_1]-3 [INTERVENTION_1] Acid Therapy in Preventing Gastrointestinal Bleeding in Patients With CF-LVAD"
+protocolSection.statusModule.overallStatus	"TERMINATED"
+protocolSection.statusModule.whyStopped	"Low enrollment"
+protocolSection.conditionsModule.conditions	["Heart Failure", "Gastrointestinal Bleeding"]
+protocolSection.designModule.phases	["PHASE1", "PHASE2"]
+protocolSection.designModule.designInfo.allocation	"RANDOMIZED"
+protocolSection.designModule.designInfo.primaryPurpose	"PREVENTION"
+protocolSection.designModule.designInfo.maskingInfo.masking	"NONE"
+protocolSection.armsInterventionsModule.armGroups[0].label	"Primary Prevention Intervention"
+protocolSection.armsInterventionsModule.armGroups[0].type	"EXPERIMENTAL"
+protocolSection.armsInterventionsModule.armGroups[0].description	"In patients with CF-LVAD who have not had a gastrointestinal bleed, patients randomized to intervention will receive 4 grams of Nature Made Ultra [INTERVENTION_1]-3 Fish Oil once daily for 1 year along with standard of care."
+protocolSection.armsInterventionsModule.armGroups[0].interventionNames	["Drug: [INTERVENTION_1]"]
+protocolSection.armsInterventionsModule.armGroups[1].label	"Primary Prevention Non-Intervention"
+protocolSection.armsInterventionsModule.armGroups[1].type	"PLACEBO_COMPARATOR"
+protocolSection.armsInterventionsModule.armGroups[1].description	"In patients with CF-LVAD who have not had a gastrointestinal bleed, patients randomized to placebo will receive no fish oil and only standard of care."
+protocolSection.armsInterventionsModule.armGroups[1].interventionNames	["Other: Placebo"]
+protocolSection.armsInterventionsModule.armGroups[2].label	"Secondary Prevention Intervention"
+protocolSection.armsInterventionsModule.armGroups[2].type	"EXPERIMENTAL"
+protocolSection.armsInterventionsModule.armGroups[2].description	"In patients with CF-LVAD who have had a gastrointestinal bleed, patients randomized to intervention will receive 4 grams of Nature Made Ultra [INTERVENTION_1]-3 Fish Oil once daily for 1 year along with standard of care."
+protocolSection.armsInterventionsModule.armGroups[2].interventionNames	["Drug: [INTERVENTION_1]"]
+protocolSection.armsInterventionsModule.armGroups[3].label	"Secondary Prevention Non-Intervention"
+protocolSection.armsInterventionsModule.armGroups[3].type	"PLACEBO_COMPARATOR"
+protocolSection.armsInterventionsModule.armGroups[3].description	"In patients with CF-LVAD who have had a gastrointestinal bleed, patients randomized to placebo will receive no fish oil and only standard of care."
+protocolSection.armsInterventionsModule.armGroups[3].interventionNames	["Other: Placebo"]
+protocolSection.armsInterventionsModule.interventions[0].type	"DRUG"
+protocolSection.armsInterventionsModule.interventions[0].name	"[INTERVENTION_1]"
+protocolSection.armsInterventionsModule.interventions[1].type	"OTHER"
+protocolSection.armsInterventionsModule.interventions[1].name	"Placebo"

@@ -1,0 +1,21 @@
+#judge_outcomes	[]
+protocolSection.identificationModule.briefTitle	"[INTERVENTION_1]/[INTERVENTION_2], BRAF or BRAF AND MEK Pre-op With BRAF and MEK Post-op, Phase IIB, Melanoma With Brain Mets,Biomarkers and Metabolites"
+protocolSection.statusModule.overallStatus	"TERMINATED"
+protocolSection.statusModule.whyStopped	"This study was terminated due to the limited enrollment."
+protocolSection.conditionsModule.conditions	["Melanoma and Brain Metastases"]
+protocolSection.designModule.phases	["PHASE2"]
+protocolSection.designModule.designInfo.allocation	"RANDOMIZED"
+protocolSection.designModule.designInfo.primaryPurpose	"TREATMENT"
+protocolSection.designModule.designInfo.maskingInfo.masking	"NONE"
+protocolSection.armsInterventionsModule.armGroups[0].label	"Cohort A"
+protocolSection.armsInterventionsModule.armGroups[0].type	"EXPERIMENTAL"
+protocolSection.armsInterventionsModule.armGroups[0].description	"The first cohort of 15 subjects will receive oral [INTERVENTION_1] twice daily orally for 7 to 14 days prior to surgery in Cohort A; Subjects will be treated for at least 7 days prior to craniotomy, but not more than 14 days. Subjects in either cohort with intracranial and/or extracranial metastases remaining after surgery may resume treatment with the combination of [INTERVENTION_1] BID and [INTERVENTION_2] 2 mg once daily no earlier than 72 hours after surgery"
+protocolSection.armsInterventionsModule.armGroups[0].interventionNames	["Drug: [INTERVENTION_1]"]
+protocolSection.armsInterventionsModule.armGroups[1].label	"Cohort B"
+protocolSection.armsInterventionsModule.armGroups[1].type	"EXPERIMENTAL"
+protocolSection.armsInterventionsModule.armGroups[1].description	"The second cohort of 15 subjects will receive [INTERVENTION_1] twice daily combined with [INTERVENTION_2] 2 mg once daily (Cohort B) orally for 7 to 14 days prior to surgery; Subjects will be treated for at least 7 days prior to craniotomy, but not more than 14 days. Subjects in either cohort with intracranial and/or extracranial metastases remaining after surgery may resume treatment with the combination of [INTERVENTION_1] BID and [INTERVENTION_2] 2 mg once daily no earlier than 72 hours after surgery"
+protocolSection.armsInterventionsModule.armGroups[1].interventionNames	["Drug: [INTERVENTION_1]", "Drug: [INTERVENTION_2]"]
+protocolSection.armsInterventionsModule.interventions[0].type	"DRUG"
+protocolSection.armsInterventionsModule.interventions[0].name	"[INTERVENTION_1]"
+protocolSection.armsInterventionsModule.interventions[1].type	"DRUG"
+protocolSection.armsInterventionsModule.interventions[1].name	"[INTERVENTION_2]"

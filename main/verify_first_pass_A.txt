@@ -1,0 +1,60 @@
+NCT00044083: outcome[1].j3: evidence missing
+NCT00187135: outcome[0].j4: favorable_category_index out of range
+NCT00506675: outcome[0].j4: favorable_category_index out of range
+NCT00506675: outcome[2].j4: favorable_category_index out of range
+NCT00514917: j1: quote not found at protocolSection.statusModule.whyStopped: 'changing sponsor priorities'
+NCT00514917: outcome[0].j2: unknown group ids ['OG002', 'OG003']
+NCT00514917: outcome[0].j2.evidence[0]: quote not found at resultsSection.outcomeMeasuresModule.outcomeMeasures[0].groups[0].description: 'participants did not receive any study drug treatment'
+NCT00514917: outcome[0].j4: quote not found at resultsSection.outcomeMeasuresModule.outcomeMeasures[0].title: 'Target Vessel Revascularization at 9 Months'
+NCT00514917: outcome[0].j7: quote not found at resultsSection.outcomeMeasuresModule.outcomeMeasures[0].title: 'Target Vessel Revascularization at 9 Months'
+NCT00518284: j1: quote not found at protocolSection.statusModule.whyStopped: 'Company decision to discontinue the study'
+NCT00518284: outcome[0].j2.evidence[0]: path not shown in the extract: resultsSection.outcomeMeasuresModule.outcomeMeasures[0].analyses[0].estimateComment
+NCT00518284: outcome[0].j3: path not shown in the extract: resultsSection.outcomeMeasuresModule.outcomeMeasures[0].analyses[0].nonInferiorityType
+NCT00518284: outcome[0].j4: quote not found at resultsSection.outcomeMeasuresModule.outcomeMeasures[0].title: 'Median Progression-Free Survival (PFS)'
+NCT00518284: outcome[0].j6[0]: analysis_index out of range
+NCT00518284: outcome[0].j7: quote not found at resultsSection.outcomeMeasuresModule.outcomeMeasures[0].title: 'Median Progression-Free Survival (PFS)'
+NCT00726232: outcome[0].j3: evidence missing
+NCT00726232: outcome[2].j3: evidence missing
+NCT00732940: outcome[0].j3: evidence missing
+NCT00732940: outcome[8].j3: evidence missing
+NCT00732940: outcome[10].j3: evidence missing
+NCT00751101: outcome[0].j3: evidence missing
+NCT00806351: outcome[0].j2.evidence[0]: quote not found at protocolSection.identificationModule.briefTitle: 'Compared to [INTERVENTION_2]'
+NCT01676311: j1: quote not found at protocolSection.statusModule.whyStopped: 'Merck terminated the study for business reasons'
+NCT01676311: outcomes judged [0, 1] but the extract asks for [0]
+NCT01676311: outcome[0].j2.evidence[0]: quote not found at resultsSection.outcomeMeasuresModule.outcomeMeasures[0].groups[0].description: '100 mg/[INTERVENTION_1] 40 mg FDC plus placebo'
+NCT01676311: outcome[0].j2.evidence[1]: quote not found at resultsSection.outcomeMeasuresModule.outcomeMeasures[0].description: 'only includes results for [INTERVENTION_1] vs. [INTERVENTION'
+NCT01676311: outcome[0].j3: quote not found at resultsSection.outcomeMeasuresModule.outcomeMeasures[0].analyses[0].nonInferiorityType: 'SUPERIORITY_OR_OTHER'
+NCT01676311: outcome[0].j4: quote not found at resultsSection.outcomeMeasuresModule.outcomeMeasures[0].title: 'Change From Baseline in Hemoglobin A1C (A1C) at Week 16'
+NCT01676311: outcome[0].j7: quote not found at resultsSection.outcomeMeasuresModule.outcomeMeasures[0].title: 'Change From Baseline in Hemoglobin A1C (A1C) at Week 16'
+NCT01676311: outcome[1]: not a PRIMARY outcome index
+NCT01678820: j1: quote not found at protocolSection.statusModule.whyStopped: 'Insufficient accrual rate'
+NCT01678820: outcomes judged [0] but the extract asks for [0, 1]
+NCT01678820: outcome[0].j2.evidence[1]: quote not found at resultsSection.outcomeMeasuresModule.outcomeMeasures[0].groups[1].description: 'Placebo will be administered to patients at the same frequen'
+NCT01678820: outcome[0].j5: class_index out of range
+NCT01678820: outcome[0].j5: path not shown in the extract: resultsSection.outcomeMeasuresModule.outcomeMeasures[0].classes[14].title
+NCT01678820: outcome[0].j4: quote not found at resultsSection.outcomeMeasuresModule.outcomeMeasures[0].description: 'High scores are indicative of greater memory and learning'
+NCT01678820: outcome[0].j6[1]: analysis_index out of range
+NCT01678820: outcome[0].j6[2]: analysis_index out of range
+NCT01678820: outcome[0].j7: quote not found at resultsSection.outcomeMeasuresModule.outcomeMeasures[0].title: 'California Verbal Learning Test- 2nd Edition (CVLT-II): Lear'
+NCT01925612: j1: quote not found at protocolSection.statusModule.whyStopped: 'stopped due to patient enrollment challenges'
+NCT01925612: outcomes judged [0] but the extract asks for [0, 1, 2]
+NCT01925612: outcome[0].j2.evidence[0]: quote not found at resultsSection.outcomeMeasuresModule.outcomeMeasures[0].groups[0].title: 'Placebo'
+NCT01925612: outcome[0].j4: quote not found at resultsSection.outcomeMeasuresModule.outcomeMeasures[0].description: 'A CR will be defined as a composite score of 0.'
+NCT01925612: outcome[0].j7: quote not found at resultsSection.outcomeMeasuresModule.outcomeMeasures[0].title: 'Graft-vs-Host Disease (GVHD) Symptoms'
+NCT01925950: j1: quote not found at protocolSection.statusModule.whyStopped: 'Sponsor decision based on portfolio prioritization'
+NCT01925950: outcomes judged [0, 1, 2] but the extract asks for [0]
+NCT01925950: outcome[0].j2: unknown group ids ['OG002', 'OG003', 'OG004']
+NCT01925950: outcome[0].j2.evidence[0]: path not shown in the extract: resultsSection.outcomeMeasuresModule.outcomeMeasures[0].groups[4].description
+NCT01925950: outcome[0].j4: quote not found at resultsSection.outcomeMeasuresModule.outcomeMeasures[0].title: 'Complete Remission Rate'
+NCT01925950: outcome[0].j7: quote not found at resultsSection.outcomeMeasuresModule.outcomeMeasures[0].title: 'Complete Remission Rate'
+NCT01925950: outcome[1]: not a PRIMARY outcome index
+NCT01925950: outcome[2]: not a PRIMARY outcome index
+NCT04048876: outcome[0].j4: quote not found at resultsSection.outcomeMeasuresModule.outcomeMeasures[0].description: 'is considered an improvement responder for this endpoint'
+NCT04388683: outcome[0].j6[0]: analysis_index out of range
+NCT04583423: outcome[0].j4: quote not found at resultsSection.outcomeMeasuresModule.outcomeMeasures[0].title: 'NASH Resolution Without Worsening of Fibrosis'
+NCT04583423: outcome[0].j7: quote not found at resultsSection.outcomeMeasuresModule.outcomeMeasures[0].title: 'NASH Resolution Without Worsening of Fibrosis'
+NCT04727528: outcome[0].j4: favorable_category_index out of range
+NCT06079320: outcome[0].j4: quote not found at resultsSection.outcomeMeasuresModule.outcomeMeasures[0].title: 'RSV Related Hospitalization or Death From Any Cause'
+NCT06079320: outcome[0].j7: quote not found at resultsSection.outcomeMeasuresModule.outcomeMeasures[0].title: 'RSV Related Hospitalization or Death From Any Cause'
+verified 1021 judgment files: 1003 pass, 18 fail

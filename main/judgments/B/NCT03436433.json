@@ -1,0 +1,23 @@
+{
+  "nct_id": "NCT03436433",
+  "schema_version": "1.3",
+  "agent": "B",
+  "model": "claude-opus-5-5",
+  "j1": {"category": "ENROLLMENT", "subtype": null, "evidence": {"path": "protocolSection.statusModule.whyStopped", "quote": "Did not enroll as planned"}},
+  "outcomes": [
+    {
+      "outcome_index": 0,
+      "j2": {"experimental_group_ids": ["OG000", "OG001"], "control_group_id": "OG002", "pooled_control_group_ids": [],
+             "evidence": [
+               {"path": "resultsSection.outcomeMeasuresModule.outcomeMeasures[0].groups[2].title", "quote": "No Anti-epileptic"},
+               {"path": "resultsSection.outcomeMeasuresModule.outcomeMeasures[0].groups[2].description", "quote": "randomized to not receive anti-epileptic drugs"}
+             ]},
+      "j3": {"comparison_type": "SUPERIORITY", "evidence": null},
+      "j4": {"better": "LOWER", "favorable_category_index": null, "evidence": {"path": "resultsSection.outcomeMeasuresModule.outcomeMeasures[0].title", "quote": "Percentage of Patients With an ED Visit/Hospital Readmission"}},
+      "j5": {"class_index": null, "evidence": null},
+      "j6": [],
+      "j7": {"outcome_type": "EFFICACY", "evidence": {"path": "resultsSection.outcomeMeasuresModule.outcomeMeasures[0].title", "quote": "ED Visit/Hospital Readmission Within 30 Days of Craniotomy"}}
+    }
+  ],
+  "notes": "J7: ED visits/readmissions are clinical events in a seizure-prophylaxis trial; could partly reflect drug harms, but taken as EFFICACY."
+}

@@ -1,0 +1,21 @@
+#judge_outcomes	[]
+protocolSection.identificationModule.briefTitle	"Clinical Evaluation of BRL29060A ([INTERVENTION_1] Hydrochloride Hydrate) in Posttraumatic Stress Disorder (PTSD)"
+protocolSection.statusModule.overallStatus	"TERMINATED"
+protocolSection.statusModule.whyStopped	"difficulty in achieving target enrollment numbers"
+protocolSection.conditionsModule.conditions	["Post-Traumatic Stress Disorder", "Stress Disorders, Post-Traumatic"]
+protocolSection.designModule.phases	["PHASE2"]
+protocolSection.designModule.designInfo.allocation	"RANDOMIZED"
+protocolSection.designModule.designInfo.primaryPurpose	"TREATMENT"
+protocolSection.designModule.designInfo.maskingInfo.masking	"SINGLE"
+protocolSection.armsInterventionsModule.armGroups[0].label	"[INTERVENTION_1]"
+protocolSection.armsInterventionsModule.armGroups[0].type	"EXPERIMENTAL"
+protocolSection.armsInterventionsModule.armGroups[0].description	"Drug 2 (20 mg/day or placebo) will be administered once daily after supper for the first two weeks after the run-in phase. If the investigator/subinvestigator judges that a sufficient response is achieved, Drug 2 will be continued for the remaining period. If a sufficient response is not achieved with Drug 2 but treatment is well tolerated, the dose will be titrated to one step higher level until a sufficient response is achieved \\[i.e., Drug 3 (30 mg/day or placebo) → Drug 4 (40 mg/day or placebo) → Drug 5 (50 m/day or placebo)\\] at intervals of at least two weeks by once daily administration after supper. Once a sufficient response is achieved, that dose will be continued."
+protocolSection.armsInterventionsModule.armGroups[0].interventionNames	["Drug: [INTERVENTION_1]"]
+protocolSection.armsInterventionsModule.armGroups[1].label	"placebo"
+protocolSection.armsInterventionsModule.armGroups[1].type	"PLACEBO_COMPARATOR"
+protocolSection.armsInterventionsModule.armGroups[1].description	"placebo"
+protocolSection.armsInterventionsModule.armGroups[1].interventionNames	["Other: placebo"]
+protocolSection.armsInterventionsModule.interventions[0].type	"DRUG"
+protocolSection.armsInterventionsModule.interventions[0].name	"[INTERVENTION_1]"
+protocolSection.armsInterventionsModule.interventions[1].type	"OTHER"
+protocolSection.armsInterventionsModule.interventions[1].name	"placebo"

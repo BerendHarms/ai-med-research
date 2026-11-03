@@ -1,0 +1,27 @@
+#judge_outcomes	[]
+protocolSection.identificationModule.briefTitle	"A Phase 3, Multicenter, Randomized, Double-blind,Active-controlled, Parallel-group Trial With an Open-labelExtension Phase to Evaluate the Efficacy and Safety of OralE5501 Versus [INTERVENTION_1], in Adults With Chronic ImmuneThrombocytopenia (Idiopathic Thrombocytopenic Purpura)"
+protocolSection.statusModule.overallStatus	"TERMINATED"
+protocolSection.statusModule.whyStopped	"Study was terminated early due to significant enrollment challenges."
+protocolSection.conditionsModule.conditions	["Idiopathic Thrombocytopenic Purpura"]
+protocolSection.designModule.phases	["PHASE3"]
+protocolSection.designModule.designInfo.allocation	"RANDOMIZED"
+protocolSection.designModule.designInfo.primaryPurpose	"TREATMENT"
+protocolSection.designModule.designInfo.maskingInfo.masking	"TRIPLE"
+protocolSection.armsInterventionsModule.armGroups[0].label	"[INTERVENTION_2] (Core Study)"
+protocolSection.armsInterventionsModule.armGroups[0].type	"ACTIVE_COMPARATOR"
+protocolSection.armsInterventionsModule.armGroups[0].description	"[INTERVENTION_2] will be administered orally as 5 mg, 10 mg, 20 mg, 30 mg or 40 mg in a flexible dose design for 26 weeks. Participants will receive blinded therapy at a starting dose of 20 mg [INTERVENTION_2], once daily and allow to have their dose titrated up (maximum dose of 40 mg [INTERVENTION_2]) or down (minimum dose of 5 mg [INTERVENTION_2]) depending on their response to study drug."
+protocolSection.armsInterventionsModule.armGroups[0].interventionNames	["Drug: [INTERVENTION_2]", "Drug: Standard of care"]
+protocolSection.armsInterventionsModule.armGroups[1].label	"[INTERVENTION_1] (Core Study)"
+protocolSection.armsInterventionsModule.armGroups[1].type	"ACTIVE_COMPARATOR"
+protocolSection.armsInterventionsModule.armGroups[1].description	"[INTERVENTION_1] will be administered orally as 25 mg, 50 mg, or 75 mg in a flexible dose design for 26 weeks. Participants will receive blinded therapy at a starting dose of 50 mg [INTERVENTION_1] once daily and allow to have their dose titrated up (maximum dose of 75 mg [INTERVENTION_1]) or down (minimum dose of 25 mg [INTERVENTION_1]) depending on their response to study drug."
+protocolSection.armsInterventionsModule.armGroups[1].interventionNames	["Drug: [INTERVENTION_1]", "Drug: Standard of care"]
+protocolSection.armsInterventionsModule.armGroups[2].label	"[INTERVENTION_2] (Open-label Extension)"
+protocolSection.armsInterventionsModule.armGroups[2].type	"EXPERIMENTAL"
+protocolSection.armsInterventionsModule.armGroups[2].description	"Participants who meet the eligibility requirements for the Open-label Extension (OLE) Phase or who discontinue the Core Study early because of lack of treatment effect will be eligible to continue into the OLE Phase for up to 104 weeks of open-label [INTERVENTION_2] therapy. Participants who enter the OLE from the Core Study will receive a starting dose of open-label [INTERVENTION_2] which will be determined by the last dose of study drug at the End of Treatment (EOT) Visit (Visit 22) of the Core Study. Participants who discontinue the Core Study early because of lack of treatment effect and enter the OLE will receive open-label [INTERVENTION_2] at a starting dose of 20 mg once daily of open-label [INTERVENTION_2]."
+protocolSection.armsInterventionsModule.armGroups[2].interventionNames	["Drug: [INTERVENTION_2]", "Drug: Standard of care"]
+protocolSection.armsInterventionsModule.interventions[0].type	"DRUG"
+protocolSection.armsInterventionsModule.interventions[0].name	"[INTERVENTION_1]"
+protocolSection.armsInterventionsModule.interventions[1].type	"DRUG"
+protocolSection.armsInterventionsModule.interventions[1].name	"[INTERVENTION_2]"
+protocolSection.armsInterventionsModule.interventions[2].type	"DRUG"
+protocolSection.armsInterventionsModule.interventions[2].name	"Standard of care"

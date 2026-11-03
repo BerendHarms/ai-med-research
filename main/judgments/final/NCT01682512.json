@@ -1,0 +1,208 @@
+{
+ "nct_id": "NCT01682512",
+ "schema_version": "1.3",
+ "agent": "A",
+ "model": "claude-sonnet-5-5",
+ "j1": {
+  "category": "BUSINESS_FUNDING",
+  "subtype": "EXPLICIT_BUSINESS",
+  "evidence": {
+   "path": "protocolSection.statusModule.whyStopped",
+   "quote": "substance discontinued"
+  }
+ },
+ "outcomes": [
+  {
+   "outcome_index": 0,
+   "j2": {
+    "experimental_group_ids": [
+     "OG000"
+    ],
+    "control_group_id": "OG001",
+    "pooled_control_group_ids": [],
+    "evidence": [
+     {
+      "path": "resultsSection.outcomeMeasuresModule.outcomeMeasures[0].groups[0].title",
+      "quote": "[INTERVENTION_1]"
+     },
+     {
+      "path": "resultsSection.outcomeMeasuresModule.outcomeMeasures[0].populationDescription",
+      "quote": "only subjects randomized to [INTERVENTION_1] and [INTERVENTION_3] in part-I"
+     }
+    ]
+   },
+   "j3": {
+    "comparison_type": "EQUIVALENCE",
+    "evidence": {
+     "path": "resultsSection.outcomeMeasuresModule.outcomeMeasures[0].analyses[0].nonInferiorityComment",
+     "quote": "Equivalence for the change in DAS## (ESR) was evaluated"
+    }
+   },
+   "j4": {
+    "better": "LOWER",
+    "favorable_category_index": null,
+    "evidence": {
+     "path": "resultsSection.outcomeMeasuresModule.outcomeMeasures[0].description",
+     "quote": "higher values mean a higher disease activity"
+    }
+   },
+   "j5": {
+    "class_index": null,
+    "evidence": null
+   },
+   "j6": [
+    {
+     "analysis_index": 0,
+     "one_sided": false,
+     "evidence": null
+    }
+   ],
+   "j7": {
+    "outcome_type": "EFFICACY",
+    "evidence": {
+     "path": "resultsSection.outcomeMeasuresModule.outcomeMeasures[0].title",
+     "quote": "Change of Disease Activity Score 28 Erythrocyte Sedimentation Rate"
+    }
+   }
+  },
+  {
+   "outcome_index": 1,
+   "j2": {
+    "experimental_group_ids": [
+     "OG000"
+    ],
+    "control_group_id": "OG001",
+    "pooled_control_group_ids": [
+     "OG002"
+    ],
+    "evidence": [
+     {
+      "path": "resultsSection.outcomeMeasuresModule.outcomeMeasures[1].groups[0].title",
+      "quote": "[INTERVENTION_1]"
+     },
+     {
+      "path": "resultsSection.outcomeMeasuresModule.outcomeMeasures[1].analyses[0].groupDescription",
+      "quote": "between treatment groups [INTERVENTION_#] and Rituxan."
+     },
+     {
+      "path": "resultsSection.outcomeMeasuresModule.outcomeMeasures[1].analyses[1].groupDescription",
+      "quote": "between treatment groups [INTERVENTION_#] and MabThera."
+     }
+    ]
+   },
+   "j3": {
+    "comparison_type": "EQUIVALENCE",
+    "evidence": {
+     "path": "resultsSection.outcomeMeasuresModule.outcomeMeasures[1].analyses[0].groupDescription",
+     "quote": "The similarity of AUC(o- tz) was compared"
+    }
+   },
+   "j4": {
+    "better": null,
+    "favorable_category_index": null,
+    "evidence": {
+     "path": "resultsSection.outcomeMeasuresModule.outcomeMeasures[1].title",
+     "quote": "Area Under the Plasma Concentration Versus Time Curve"
+    }
+   },
+   "j5": {
+    "class_index": null,
+    "evidence": null
+   },
+   "j6": [
+    {
+     "analysis_index": 0,
+     "one_sided": false,
+     "evidence": null
+    },
+    {
+     "analysis_index": 1,
+     "one_sided": false,
+     "evidence": null
+    },
+    {
+     "analysis_index": 2,
+     "one_sided": false,
+     "evidence": null
+    }
+   ],
+   "j7": {
+    "outcome_type": "PHARMACOKINETIC",
+    "evidence": {
+     "path": "resultsSection.outcomeMeasuresModule.outcomeMeasures[1].title",
+     "quote": "Area Under the Plasma Concentration Versus Time Curve"
+    }
+   }
+  },
+  {
+   "outcome_index": 2,
+   "j2": {
+    "experimental_group_ids": [
+     "OG000"
+    ],
+    "control_group_id": "OG001",
+    "pooled_control_group_ids": [
+     "OG002"
+    ],
+    "evidence": [
+     {
+      "path": "resultsSection.outcomeMeasuresModule.outcomeMeasures[2].groups[0].title",
+      "quote": "[INTERVENTION_1]"
+     },
+     {
+      "path": "resultsSection.outcomeMeasuresModule.outcomeMeasures[2].analyses[0].groupDescription",
+      "quote": "between treatment groups [INTERVENTION_#] and Rituxan."
+     },
+     {
+      "path": "resultsSection.outcomeMeasuresModule.outcomeMeasures[2].analyses[1].groupDescription",
+      "quote": "between treatment groups [INTERVENTION_#] and MabThera."
+     }
+    ]
+   },
+   "j3": {
+    "comparison_type": "EQUIVALENCE",
+    "evidence": {
+     "path": "resultsSection.outcomeMeasuresModule.outcomeMeasures[2].analyses[0].groupDescription",
+     "quote": "The similarity of AUC(o-inf pred) was compared"
+    }
+   },
+   "j4": {
+    "better": null,
+    "favorable_category_index": null,
+    "evidence": {
+     "path": "resultsSection.outcomeMeasuresModule.outcomeMeasures[2].title",
+     "quote": "Area Under the Plasma Concentration Versus Time Curve"
+    }
+   },
+   "j5": {
+    "class_index": null,
+    "evidence": null
+   },
+   "j6": [
+    {
+     "analysis_index": 0,
+     "one_sided": false,
+     "evidence": null
+    },
+    {
+     "analysis_index": 1,
+     "one_sided": false,
+     "evidence": null
+    },
+    {
+     "analysis_index": 2,
+     "one_sided": false,
+     "evidence": null
+    }
+   ],
+   "j7": {
+    "outcome_type": "PHARMACOKINETIC",
+    "evidence": {
+     "path": "resultsSection.outcomeMeasuresModule.outcomeMeasures[2].title",
+     "quote": "Area Under the Plasma Concentration Versus Time Curve"
+    }
+   }
+  }
+ ],
+ "notes": "Outcomes 1-2 J3: analyses typed SUPERIORITY_OR_OTHER but text says similarity (bioequivalence-style); chose EQUIVALENCE. OG001 and OG002 are both rituximab, pooled."
+}
