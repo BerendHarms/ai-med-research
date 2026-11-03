@@ -1,0 +1,23 @@
+{
+  "nct_id": "NCT01368211",
+  "schema_version": "1.3",
+  "agent": "B",
+  "model": "claude-opus-5-5",
+  "j1": {"category": "ENROLLMENT", "subtype": null, "evidence": {"path": "protocolSection.statusModule.whyStopped", "quote": "part 2 not done due to slow enrollment"}},
+  "outcomes": [
+    {
+      "outcome_index": 0,
+      "j2": {"experimental_group_ids": ["OG000"], "control_group_id": "OG001", "pooled_control_group_ids": [],
+             "evidence": [
+               {"path": "resultsSection.outcomeMeasuresModule.outcomeMeasures[0].groups[1].title", "quote": "[INTERVENTION_2] Reference"},
+               {"path": "protocolSection.identificationModule.briefTitle", "quote": "([INTERVENTION_1] Extended Storage Study)"}
+             ]},
+      "j3": {"comparison_type": "SUPERIORITY", "evidence": null},
+      "j4": {"better": "HIGHER", "favorable_category_index": null, "evidence": {"path": "resultsSection.outcomeMeasuresModule.outcomeMeasures[0].title", "quote": "Change in Maximum Amplitude at 1-hour Post-[INTERVENTION_1]"}},
+      "j5": {"class_index": null, "evidence": null},
+      "j6": [],
+      "j7": {"outcome_type": "EFFICACY", "evidence": {"path": "resultsSection.outcomeMeasuresModule.outcomeMeasures[0].description", "quote": "Pre- to post-transfusional modification of Maximum Amplitude"}}
+    }
+  ],
+  "notes": "J7/J4: TEG maximum amplitude after platelet transfusion in thrombocytopenia read as hemostatic efficacy (higher clot strength better); could be read as a product-function marker."
+}

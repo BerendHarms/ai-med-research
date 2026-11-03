@@ -1,0 +1,14 @@
+date,step,batch,agent,model,items,api_calls,input_tokens,cache_creation_tokens,cache_creation_1h_tokens,cache_read_tokens,output_tokens,total_tokens,harness_total_tokens,tool_calls,audit_violations
+2026-11-03,6_j1,batch1,A,claude-sonnet-5-5,pilot/j1/input/batch1.txt,3,6,75785,0,117978,12319,206088,76030,5,0
+2026-11-03,6_j1,batch2,A,claude-sonnet-5-5,pilot/j1/input/batch2.txt,3,6,75899,0,118430,11994,206329,76157,5,0
+2026-11-03,2_trials,batch1,A,claude-sonnet-5-5,pilot/batches/batch1.txt,5,10,101191,0,293608,12213,407022,101660,32,0
+2026-11-03,2_trials,batch2,A,claude-sonnet-5-5,pilot/batches/batch2.txt,7,14,133339,0,531157,20190,684700,133742,32,0
+2026-11-03,2_trials,batch1,B,claude-opus-5-5,pilot/batches/batch1.txt,13,26,114821,0,1054685,24274,1193806,115579,36,0
+2026-11-03,6_j1,batch1,B,claude-opus-5-5,pilot/j1/input/batch1.txt,5,10,91967,0,281716,27209,400902,92510,7,0
+2026-11-03,6_j1,batch2,B,claude-opus-5-5,pilot/j1/input/batch2.txt,7,14,95514,0,429758,30224,555510,96131,8,0
+2026-11-03,2_trials,batch2,B,claude-opus-5-5,pilot/batches/batch2.txt,14,28,142256,0,1405907,29220,1577411,142911,34,0
+2026-11-03,2_trials_r2,round2,A,claude-sonnet-5-5,pilot/batches/round2.txt,3,6,66001,0,118707,1769,186483,66243,5,1
+2026-11-03,2_trials_r2,round2,B,claude-opus-5-5,pilot/batches/round2.txt,4,8,27446,0,225682,3299,256435,67964,5,1
+2026-11-03,4_adjudication,round1,ADJUDICATOR,claude-opus-5-5,pilot/adjudication_round1.json,6,12,47925,0,387335,10120,445392,88675,12,1
+2026-11-03,6_j1_adjudication,adjudication,ADJUDICATOR,claude-opus-5-5,pilot/j1/adjudication_input.txt,7,14,32270,0,406257,9827,448368,73204,13,0
+2026-11-03,4_adjudication,round2,ADJUDICATOR,claude-opus-5-5,pilot/adjudication.json (round 2),5,10,30139,0,291898,3949,325996,70747,8,0

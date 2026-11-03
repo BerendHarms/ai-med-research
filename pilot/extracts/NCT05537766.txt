@@ -1,0 +1,31 @@
+#judge_outcomes	[]
+protocolSection.identificationModule.briefTitle	"Study of [INTERVENTION_1] in Adults With Rare B-cell Malignancies"
+protocolSection.statusModule.overallStatus	"TERMINATED"
+protocolSection.statusModule.whyStopped	"Sponsor decision to terminate study."
+protocolSection.conditionsModule.conditions	["Relapsed/Refractory Waldenstrom Macroglobulinemia", "Relapsed/Refractory Richter Transformation", "Relapsed/Refractory Burkitt Lymphoma", "Relapsed/Refractory Hairy Cell Leukemia"]
+protocolSection.designModule.phases	["PHASE2"]
+protocolSection.designModule.designInfo.allocation	"NON_RANDOMIZED"
+protocolSection.designModule.designInfo.primaryPurpose	"TREATMENT"
+protocolSection.designModule.designInfo.maskingInfo.masking	"NONE"
+protocolSection.armsInterventionsModule.armGroups[0].label	"Substudy A (Relapsed/Refractory Waldenstrom Macroglobulinemia): [INTERVENTION_1]"
+protocolSection.armsInterventionsModule.armGroups[0].type	"EXPERIMENTAL"
+protocolSection.armsInterventionsModule.armGroups[0].description	"Participants with Relapsed/Refractory Waldenstrom Macroglobulinemia will receive the following treatment during the study:Lymphodepletion chemotherapy regimen of [INTERVENTION_3] 30 mg/m\\^2/day intravenously (IV) and [INTERVENTION_2] 500 mg/m\\^2/day IV for 3 days (Day -5 to Day -3). A single IV infusion of [INTERVENTION_1] at target dose of 2 × 10\\^6 anti-cluster of differentiation 19 (CD19) chimeric antigen receptor (CAR) T cells/kg on Day 0."
+protocolSection.armsInterventionsModule.armGroups[0].interventionNames	["Biological: [INTERVENTION_1]", "Drug: [INTERVENTION_2]", "Drug: [INTERVENTION_3]"]
+protocolSection.armsInterventionsModule.armGroups[1].label	"Substudy B (Relapsed/Refractory Richter Transformation): [INTERVENTION_1]"
+protocolSection.armsInterventionsModule.armGroups[1].type	"EXPERIMENTAL"
+protocolSection.armsInterventionsModule.armGroups[1].description	"Participants with Relapsed/Refractory Richter Transformation will receive the following treatment during the study: Lymphodepletion chemotherapy regimen of [INTERVENTION_3] 30 mg/m\\^2/day IV and [INTERVENTION_2] 500 mg/m\\^2/day IV for 3 days (Day -5 to Day -3).A single IV infusion of [INTERVENTION_1] at target dose of 2 × 10\\^6 anti-CD19 CAR T cells/kg on Day 0."
+protocolSection.armsInterventionsModule.armGroups[1].interventionNames	["Biological: [INTERVENTION_1]", "Drug: [INTERVENTION_2]", "Drug: [INTERVENTION_3]"]
+protocolSection.armsInterventionsModule.armGroups[2].label	"Substudy C (Relapsed/Refractory Burkitt Lymphoma): [INTERVENTION_1]"
+protocolSection.armsInterventionsModule.armGroups[2].type	"EXPERIMENTAL"
+protocolSection.armsInterventionsModule.armGroups[2].description	"Participants with Relapsed/Refractory Burkitt Lymphoma will receive the following treatment during the study:Lymphodepletion chemotherapy regimen of [INTERVENTION_3] 30 mg/m\\^2/day IV and [INTERVENTION_2] 500 mg/m\\^2/day IV for 3 days (Day -5 to Day -3).A single IV infusion of [INTERVENTION_1] at target dose of 2 × 10\\^6 anti-CD19 CAR T cells/kg on Day 0."
+protocolSection.armsInterventionsModule.armGroups[2].interventionNames	["Biological: [INTERVENTION_1]", "Drug: [INTERVENTION_2]", "Drug: [INTERVENTION_3]"]
+protocolSection.armsInterventionsModule.armGroups[3].label	"Substudy D (Relapsed/Refractory hairy cell leukemia): [INTERVENTION_1]"
+protocolSection.armsInterventionsModule.armGroups[3].type	"EXPERIMENTAL"
+protocolSection.armsInterventionsModule.armGroups[3].description	"Participant with Relapsed/Refractory Hairy Cell Leukemia will receive the following treatment during the study: Lymphodepletion chemotherapy regimen of [INTERVENTION_3] 30 mg/m\\^2/day IV and [INTERVENTION_2] 500 mg/m\\^2/day IV for 3 days (Day -5 to Day -3). A single IV infusion of [INTERVENTION_1] at target dose of 2 × 10\\^6 anti-CD19 CAR T cells/kg on Day 0."
+protocolSection.armsInterventionsModule.armGroups[3].interventionNames	["Biological: [INTERVENTION_1]", "Drug: [INTERVENTION_2]", "Drug: [INTERVENTION_3]"]
+protocolSection.armsInterventionsModule.interventions[0].type	"BIOLOGICAL"
+protocolSection.armsInterventionsModule.interventions[0].name	"[INTERVENTION_1]"
+protocolSection.armsInterventionsModule.interventions[1].type	"DRUG"
+protocolSection.armsInterventionsModule.interventions[1].name	"[INTERVENTION_2]"
+protocolSection.armsInterventionsModule.interventions[2].type	"DRUG"
+protocolSection.armsInterventionsModule.interventions[2].name	"[INTERVENTION_3]"

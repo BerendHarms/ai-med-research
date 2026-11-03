@@ -1,0 +1,62 @@
+{
+ "trials": 30,
+ "assessable": 8,
+ "categories": {
+  "NOT_ASSESSABLE": 22,
+  "NEGATIVE": 7,
+  "POSITIVE": 1
+ },
+ "not_assessable_reasons": {
+  "NO_CONTROL": 14,
+  "UNSUPPORTED_PARAM": 8
+ },
+ "assessable_by_keyword_stratum": {
+  "BUSINESS_FUNDING": {
+   "NOT_ASSESSABLE": 15,
+   "assessable": 5
+  },
+  "ENROLLMENT": {
+   "NOT_ASSESSABLE": 7,
+   "assessable": 3
+  }
+ },
+ "levels_used_assessable": {
+  "B": 4,
+  "A": 4
+ },
+ "j7_of_main_rule_outcome": {
+  "EFFICACY": 8
+ },
+ "main_rule_outcome_position": {
+  "first primary": 8
+ },
+ "rounds_used": 1,
+ "strict_first": {
+  "categories": {
+   "NOT_ASSESSABLE": 22,
+   "NEGATIVE": 7,
+   "POSITIVE": 1
+  },
+  "not_assessable_reasons": {
+   "NO_CONTROL": 14,
+   "UNSUPPORTED_PARAM": 8
+  }
+ },
+ "s8": {
+  "categories": {
+   "NOT_ASSESSABLE": 22,
+   "NEGATIVE": 7,
+   "POSITIVE": 1
+  },
+  "not_assessable_reasons": {
+   "NO_CONTROL": 5,
+   "UNSUPPORTED_PARAM": 8,
+   "NO_ASSESSABLE_EFFICACY_OUTCOME": 8,
+   "NO_EFFICACY_OUTCOME": 1
+  }
+ },
+ "level_a_vs_b_cross_check": {
+  "n": 4,
+  "same_call": 4
+ }
+}

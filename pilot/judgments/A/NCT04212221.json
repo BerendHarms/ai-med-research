@@ -1,0 +1,40 @@
+{
+  "nct_id": "NCT04212221",
+  "schema_version": "1.3",
+  "agent": "A",
+  "model": "claude-sonnet-5-5",
+  "j1": {"category": "BUSINESS_FUNDING", "subtype": "EXPLICIT_BUSINESS", "evidence": {"path": "protocolSection.statusModule.whyStopped", "quote": "adjustment of development strategy"}},
+  "outcomes": [
+    {
+      "outcome_index": 0,
+      "j2": {"experimental_group_ids": ["OG000", "OG001", "OG002", "OG003", "OG004", "OG005"], "control_group_id": null, "pooled_control_group_ids": [],
+             "evidence": [{"path": "resultsSection.outcomeMeasuresModule.outcomeMeasures[0].groups[0].title", "quote": "Phase 1: [INTERVENTION_1] 120mg"}]},
+      "j3": {"comparison_type": "NO_CONTROL", "evidence": {"path": "resultsSection.outcomeMeasuresModule.outcomeMeasures[0].groups[0].title", "quote": "Phase 1: [INTERVENTION_1] 120mg"}},
+      "j4": {"better": "LOWER", "favorable_category_index": null, "evidence": {"path": "resultsSection.outcomeMeasuresModule.outcomeMeasures[0].title", "quote": "Number of Participants With Dose-Limiting Toxicities (DLTs)"}},
+      "j5": {"class_index": null, "evidence": null},
+      "j6": [],
+      "j7": {"outcome_type": "SAFETY", "evidence": {"path": "resultsSection.outcomeMeasuresModule.outcomeMeasures[0].title", "quote": "Number of Participants With Dose-Limiting Toxicities (DLTs)"}}
+    },
+    {
+      "outcome_index": 1,
+      "j2": {"experimental_group_ids": ["OG000", "OG001", "OG002", "OG003", "OG004", "OG005", "OG006", "OG007"], "control_group_id": null, "pooled_control_group_ids": [],
+             "evidence": [{"path": "resultsSection.outcomeMeasuresModule.outcomeMeasures[1].groups[0].title", "quote": "Phase 1: [INTERVENTION_1] 120mg"}]},
+      "j3": {"comparison_type": "NO_CONTROL", "evidence": {"path": "resultsSection.outcomeMeasuresModule.outcomeMeasures[1].groups[0].title", "quote": "Phase 1: [INTERVENTION_1] 120mg"}},
+      "j4": {"better": "LOWER", "favorable_category_index": null, "evidence": {"path": "resultsSection.outcomeMeasuresModule.outcomeMeasures[1].title", "quote": "Phase 1 and Phase 2: Safety"}},
+      "j5": {"class_index": null, "evidence": null},
+      "j6": [],
+      "j7": {"outcome_type": "SAFETY", "evidence": {"path": "resultsSection.outcomeMeasuresModule.outcomeMeasures[1].title", "quote": "Phase 1 and Phase 2: Safety"}}
+    },
+    {
+      "outcome_index": 2,
+      "j2": {"experimental_group_ids": ["OG000", "OG001"], "control_group_id": null, "pooled_control_group_ids": [],
+             "evidence": [{"path": "resultsSection.outcomeMeasuresModule.outcomeMeasures[2].groups[0].title", "quote": "Phase 2: [INTERVENTION_1] 600mg Post-CPI Cohort"}]},
+      "j3": {"comparison_type": "NO_CONTROL", "evidence": {"path": "resultsSection.outcomeMeasuresModule.outcomeMeasures[2].groups[0].title", "quote": "Phase 2: [INTERVENTION_1] 600mg Post-CPI Cohort"}},
+      "j4": {"better": "HIGHER", "favorable_category_index": null, "evidence": {"path": "resultsSection.outcomeMeasuresModule.outcomeMeasures[2].title", "quote": "Phase 2: Objective Response Rate (ORR)"}},
+      "j5": {"class_index": null, "evidence": null},
+      "j6": [],
+      "j7": {"outcome_type": "EFFICACY", "evidence": {"path": "resultsSection.outcomeMeasuresModule.outcomeMeasures[2].title", "quote": "Phase 2: Objective Response Rate (ORR)"}}
+    }
+  ],
+  "notes": ""
+}

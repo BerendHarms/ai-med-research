@@ -1,0 +1,23 @@
+#judge_outcomes	[]
+protocolSection.identificationModule.briefTitle	"[INTERVENTION_1] Aerosol to Treat Cystic Fibrosis [INTERVENTION_2] Disease"
+protocolSection.statusModule.overallStatus	"TERMINATED"
+protocolSection.statusModule.whyStopped	"terminated due to an inability to recruit study subjects"
+protocolSection.conditionsModule.conditions	["Cystic Fibrosis"]
+protocolSection.designModule.phases	["PHASE2"]
+protocolSection.designModule.designInfo.allocation	"RANDOMIZED"
+protocolSection.designModule.designInfo.primaryPurpose	"TREATMENT"
+protocolSection.designModule.designInfo.maskingInfo.masking	"TRIPLE"
+protocolSection.armsInterventionsModule.armGroups[0].label	"Standard Therapy"
+protocolSection.armsInterventionsModule.armGroups[0].type	"ACTIVE_COMPARATOR"
+protocolSection.armsInterventionsModule.armGroups[0].description	"Oral Inhalation via PARI Altera Device: Standard Therapy Comparator ([INTERVENTION_1] 75mg three times a day) AND [INTERVENTION_2] Inhalation via PARI PAS Device: [INTERVENTION_2] Placebo-Normal Saline twice per day"
+protocolSection.armsInterventionsModule.armGroups[0].interventionNames	["Drug: [INTERVENTION_1]", "Drug: [INTERVENTION_2] Placebo"]
+protocolSection.armsInterventionsModule.armGroups[1].label	"Study Therapy"
+protocolSection.armsInterventionsModule.armGroups[1].type	"EXPERIMENTAL"
+protocolSection.armsInterventionsModule.armGroups[1].description	"Oral Inhalation via PARI Altera Device: Standard Therapy Comparator ([INTERVENTION_1] 75mg three times a day) AND [INTERVENTION_2] Inhalation via PARI PAS Device: Experimental- [INTERVENTION_2] 75 mg twice per day"
+protocolSection.armsInterventionsModule.armGroups[1].interventionNames	["Drug: [INTERVENTION_1]", "Drug: [INTERVENTION_2]"]
+protocolSection.armsInterventionsModule.interventions[0].type	"DRUG"
+protocolSection.armsInterventionsModule.interventions[0].name	"[INTERVENTION_1]"
+protocolSection.armsInterventionsModule.interventions[1].type	"DRUG"
+protocolSection.armsInterventionsModule.interventions[1].name	"[INTERVENTION_2]"
+protocolSection.armsInterventionsModule.interventions[2].type	"DRUG"
+protocolSection.armsInterventionsModule.interventions[2].name	"[INTERVENTION_2] Placebo"

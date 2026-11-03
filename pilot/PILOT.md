@@ -1,6 +1,7 @@
 # Pilot design (phase 1)
 
-Status: **designed, not run.** The pilot reads trial results, so it runs only after
+Status: **steps 1–6 run on 2026-11-03 (branch `pilot-1b`); step 7 (hand check) pending.** Results:
+[REPORT.md](REPORT.md). The pilot reads trial results, so it runs only after
 PREREGISTRATION.md v1.0 is committed. It runs in a cloud session (Custom network with
 `clinicaltrials.gov`), because one goal is to measure the real credit cost.
 

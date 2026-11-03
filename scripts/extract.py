@@ -233,6 +233,9 @@ def main():
                           "possible_leaks": leaks}
     report_name = "_extract_report.json" if round_k == 1 else f"_extract_report.r{round_k}.json"
     (out_dir / report_name).write_text(json.dumps(report, indent=1) + "\n")
+    if not report:  # fix 2026-11-03 (pilot 1b): crashed on an empty round
+        print(f"0 extracts: no trial needs judgment round {round_k}")
+        return
     n_leak = sum(1 for r in report.values() if r["possible_leaks"])
     chars = sorted(r["chars"] for r in report.values())
     print(f"{len(report)} extracts; median {chars[len(chars) // 2]} chars, max {chars[-1]}; "

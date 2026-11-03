@@ -1,0 +1,21 @@
+#judge_outcomes	[]
+protocolSection.identificationModule.briefTitle	"[INTERVENTION_2] ([INTERVENTION_2]) With IL-15 in Subjects With Clear-Cell Renal Carcinoma"
+protocolSection.statusModule.overallStatus	"TERMINATED"
+protocolSection.statusModule.whyStopped	"This study was terminated early due to manufacturer withdrawal of support (study medication) due to lack of enrollment."
+protocolSection.conditionsModule.conditions	["Clear-Cell Renal Carcinoma"]
+protocolSection.designModule.phases	["PHASE2"]
+protocolSection.designModule.designInfo.allocation	"NON_RANDOMIZED"
+protocolSection.designModule.designInfo.primaryPurpose	"TREATMENT"
+protocolSection.designModule.designInfo.maskingInfo.masking	"NONE"
+protocolSection.armsInterventionsModule.armGroups[0].label	"Arm 1- Experimental Treatment: Safety Run-in"
+protocolSection.armsInterventionsModule.armGroups[0].type	"EXPERIMENTAL"
+protocolSection.armsInterventionsModule.armGroups[0].description	"[INTERVENTION_1] (IL-15) by continuous intravenous (CIV) infusion at escalating doses of 2 and 4 mcg/kg/day on days 1-5 of each 28-day cycle (max 4 cycles) with [INTERVENTION_2] by intravenous (IV) infusion at a dose of 800mg on Day 8 and 22 of each cycle"
+protocolSection.armsInterventionsModule.armGroups[0].interventionNames	["Drug: [INTERVENTION_1]", "Biological: [INTERVENTION_2]"]
+protocolSection.armsInterventionsModule.armGroups[1].label	"Arm 2-Experimental Treatment: Dose Expansion"
+protocolSection.armsInterventionsModule.armGroups[1].type	"EXPERIMENTAL"
+protocolSection.armsInterventionsModule.armGroups[1].description	"[INTERVENTION_1] (IL-15) by continuous intravenous (CIV) infusion at 4 mcg/kg/day on days 1-5 of each 28- day cycle (max 4 cycles) with [INTERVENTION_2] by intravenous (IV) infusion at a dose of 800mg on Day 8 and 22 of each cycle"
+protocolSection.armsInterventionsModule.armGroups[1].interventionNames	["Drug: [INTERVENTION_1]", "Biological: [INTERVENTION_2]"]
+protocolSection.armsInterventionsModule.interventions[0].type	"DRUG"
+protocolSection.armsInterventionsModule.interventions[0].name	"[INTERVENTION_1]"
+protocolSection.armsInterventionsModule.interventions[1].type	"BIOLOGICAL"
+protocolSection.armsInterventionsModule.interventions[1].name	"[INTERVENTION_2]"

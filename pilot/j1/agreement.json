@@ -1,0 +1,91 @@
+{
+ "items": 200,
+ "fields": {
+  "J1.category": {
+   "n": 200,
+   "agreement": 0.965,
+   "kappa": 0.95551035973052
+  },
+  "J1.subtype": {
+   "n": 200,
+   "agreement": 0.995,
+   "kappa": 0.9892264598146951
+  }
+ },
+ "confusion_category_A_B": {
+  "'ENROLLMENT' / 'ENROLLMENT'": 51,
+  "'BUSINESS_FUNDING' / 'BUSINESS_FUNDING'": 57,
+  "'DATA_LINKED' / 'DATA_LINKED'": 33,
+  "'MIXED' / 'MIXED'": 26,
+  "'ENROLLMENT' / 'DATA_LINKED'": 1,
+  "'OTHER' / 'OTHER'": 21,
+  "'OTHER' / 'ENROLLMENT'": 1,
+  "'UNCLEAR' / 'UNCLEAR'": 5,
+  "'OTHER' / 'UNCLEAR'": 1,
+  "'OTHER' / 'DATA_LINKED'": 2,
+  "'BUSINESS_FUNDING' / 'OTHER'": 1,
+  "'MIXED' / 'ENROLLMENT'": 1
+ },
+ "verification_errors": {
+  "A": {},
+  "B": {},
+  "A_files": [],
+  "B_files": []
+ },
+ "disagreements": {
+  "NCT00263211": [
+   {
+    "field": "J1.category",
+    "A": "ENROLLMENT",
+    "B": "DATA_LINKED"
+   }
+  ],
+  "NCT00441168": [
+   {
+    "field": "J1.category",
+    "A": "OTHER",
+    "B": "ENROLLMENT"
+   }
+  ],
+  "NCT01338012": [
+   {
+    "field": "J1.category",
+    "A": "OTHER",
+    "B": "UNCLEAR"
+   }
+  ],
+  "NCT02884492": [
+   {
+    "field": "J1.category",
+    "A": "OTHER",
+    "B": "DATA_LINKED"
+   }
+  ],
+  "NCT03364738": [
+   {
+    "field": "J1.category",
+    "A": "BUSINESS_FUNDING",
+    "B": "OTHER"
+   },
+   {
+    "field": "J1.subtype",
+    "A": "EXPLICIT_BUSINESS",
+    "B": null
+   }
+  ],
+  "NCT03824704": [
+   {
+    "field": "J1.category",
+    "A": "MIXED",
+    "B": "ENROLLMENT"
+   }
+  ],
+  "NCT05276401": [
+   {
+    "field": "J1.category",
+    "A": "OTHER",
+    "B": "DATA_LINKED"
+   }
+  ]
+ }
+}

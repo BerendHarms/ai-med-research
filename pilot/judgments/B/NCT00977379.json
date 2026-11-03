@@ -1,0 +1,36 @@
+{
+  "nct_id": "NCT00977379",
+  "schema_version": "1.3",
+  "agent": "B",
+  "model": "claude-opus-5-5",
+  "j1": {"category": "ENROLLMENT", "subtype": null, "evidence": {"path": "protocolSection.statusModule.whyStopped", "quote": "insufficient number of participants enrolled"}},
+  "outcomes": [
+    {
+      "outcome_index": 0,
+      "j2": {"experimental_group_ids": ["OG001"], "control_group_id": "OG000", "pooled_control_group_ids": [],
+             "evidence": [
+               {"path": "resultsSection.outcomeMeasuresModule.outcomeMeasures[0].groups[1].title", "quote": "[INTERVENTION_1]+[INTERVENTION_2] Followed by [INTERVENTION_2] Maintenance"},
+               {"path": "resultsSection.outcomeMeasuresModule.outcomeMeasures[0].groups[0].title", "quote": "[INTERVENTION_1] Followed by Standard of Care"}
+             ]},
+      "j3": {"comparison_type": "SUPERIORITY", "evidence": null},
+      "j4": {"better": "HIGHER", "favorable_category_index": null, "evidence": {"path": "resultsSection.outcomeMeasuresModule.outcomeMeasures[0].description", "quote": "defined as having complete response (CR) or partial response (PR)"}},
+      "j5": {"class_index": null, "evidence": null},
+      "j6": [],
+      "j7": {"outcome_type": "EFFICACY", "evidence": {"path": "resultsSection.outcomeMeasuresModule.outcomeMeasures[0].title", "quote": "Percentage of Participants With Best Objective Central Nervous System (CNS) Response"}}
+    },
+    {
+      "outcome_index": 1,
+      "j2": {"experimental_group_ids": ["OG001"], "control_group_id": "OG000", "pooled_control_group_ids": [],
+             "evidence": [
+               {"path": "resultsSection.outcomeMeasuresModule.outcomeMeasures[1].groups[1].title", "quote": "[INTERVENTION_1]+[INTERVENTION_2] Followed by [INTERVENTION_2] Maintenance"},
+               {"path": "resultsSection.outcomeMeasuresModule.outcomeMeasures[1].groups[0].title", "quote": "[INTERVENTION_1] Followed by Standard of Care"}
+             ]},
+      "j3": {"comparison_type": "SUPERIORITY", "evidence": null},
+      "j4": {"better": "HIGHER", "favorable_category_index": null, "evidence": {"path": "resultsSection.outcomeMeasuresModule.outcomeMeasures[1].description", "quote": "defined as having CR or PR for CNS metastasis"}},
+      "j5": {"class_index": null, "evidence": null},
+      "j6": [],
+      "j7": {"outcome_type": "EFFICACY", "evidence": {"path": "resultsSection.outcomeMeasuresModule.outcomeMeasures[1].title", "quote": "Percentage of Participants With Best Objective CNS Response"}}
+    }
+  ],
+  "notes": ""
+}

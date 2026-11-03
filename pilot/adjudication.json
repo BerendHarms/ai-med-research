@@ -1,0 +1,193 @@
+{
+ "disagreements": {
+  "NCT01946880": [
+   {
+    "field": "J2@0",
+    "A": [
+     "OG000",
+     [
+      "OG001"
+     ],
+     []
+    ],
+    "B": [
+     "OG001",
+     [
+      "OG000"
+     ],
+     []
+    ]
+   }
+  ],
+  "NCT04778410": [
+   {
+    "field": "J2@2",
+    "A": [
+     null,
+     [
+      "OG000",
+      "OG001"
+     ],
+     []
+    ],
+    "B": [
+     null,
+     [
+      "OG000",
+      "OG001",
+      "OG002"
+     ],
+     []
+    ]
+   },
+   {
+    "field": "J2@3",
+    "A": [
+     null,
+     [
+      "OG000",
+      "OG001"
+     ],
+     []
+    ],
+    "B": [
+     null,
+     [
+      "OG000",
+      "OG001",
+      "OG002"
+     ],
+     []
+    ]
+   }
+  ],
+  "NCT04778410.r2": [
+   {
+    "field": "J2@4",
+    "A": [
+     null,
+     [
+      "OG000",
+      "OG001"
+     ],
+     []
+    ],
+    "B": [
+     null,
+     [
+      "OG000",
+      "OG001",
+      "OG002"
+     ],
+     []
+    ]
+   }
+  ]
+ },
+ "tasks": {
+  "NCT01946880": {
+   "extract": "pilot/extracts/NCT01946880.txt",
+   "A": "pilot/judgments/A/NCT01946880.json",
+   "B": "pilot/judgments/B/NCT01946880.json",
+   "disagree": [
+    {
+     "field": "J2@0",
+     "A": [
+      "OG000",
+      [
+       "OG001"
+      ],
+      []
+     ],
+     "B": [
+      "OG001",
+      [
+       "OG000"
+      ],
+      []
+     ]
+    }
+   ],
+   "verification_errors_A": [],
+   "verification_errors_B": []
+  },
+  "NCT04778410": {
+   "extract": "pilot/extracts/NCT04778410.txt",
+   "A": "pilot/judgments/A/NCT04778410.json",
+   "B": "pilot/judgments/B/NCT04778410.json",
+   "disagree": [
+    {
+     "field": "J2@2",
+     "A": [
+      null,
+      [
+       "OG000",
+       "OG001"
+      ],
+      []
+     ],
+     "B": [
+      null,
+      [
+       "OG000",
+       "OG001",
+       "OG002"
+      ],
+      []
+     ]
+    },
+    {
+     "field": "J2@3",
+     "A": [
+      null,
+      [
+       "OG000",
+       "OG001"
+      ],
+      []
+     ],
+     "B": [
+      null,
+      [
+       "OG000",
+       "OG001",
+       "OG002"
+      ],
+      []
+     ]
+    }
+   ],
+   "verification_errors_A": [],
+   "verification_errors_B": []
+  },
+  "NCT04778410.r2": {
+   "extract": "pilot/extracts/NCT04778410.r2.txt",
+   "A": "pilot/judgments/A/NCT04778410.r2.json",
+   "B": "pilot/judgments/B/NCT04778410.r2.json",
+   "disagree": [
+    {
+     "field": "J2@4",
+     "A": [
+      null,
+      [
+       "OG000",
+       "OG001"
+      ],
+      []
+     ],
+     "B": [
+      null,
+      [
+       "OG000",
+       "OG001",
+       "OG002"
+      ],
+      []
+     ]
+    }
+   ],
+   "verification_errors_A": [],
+   "verification_errors_B": []
+  }
+ }
+}

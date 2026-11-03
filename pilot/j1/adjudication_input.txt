@@ -1,0 +1,48 @@
+## NCT00263211
+whyStopped: "Stopped due to low percentage of patients with detectable CTCs at baseline."
+A: {"category": "ENROLLMENT", "subtype": null, "evidence": {"path": "whyStopped", "quote": "low percentage of patients with detectable CTCs at baseline"}}
+B: {"category": "DATA_LINKED", "subtype": null, "evidence": {"path": "whyStopped", "quote": "low percentage of patients with detectable CTCs at baseline."}}
+disagree: [{"field": "J1.category", "A": "ENROLLMENT", "B": "DATA_LINKED"}]
+verification errors: A [] B []
+
+## NCT00441168
+whyStopped: "TRIAL STOPPED due to a change in standard of care and the required patient numbers could no longer be achieved"
+A: {"category": "OTHER", "subtype": null, "evidence": {"path": "whyStopped", "quote": "due to a change in standard of care"}}
+B: {"category": "ENROLLMENT", "subtype": null, "evidence": {"path": "whyStopped", "quote": "the required patient numbers could no longer be achieved"}}
+disagree: [{"field": "J1.category", "A": "OTHER", "B": "ENROLLMENT"}]
+verification errors: A [] B []
+
+## NCT01338012
+whyStopped: "Administrative reasons."
+A: {"category": "OTHER", "subtype": null, "evidence": {"path": "whyStopped", "quote": "Administrative reasons."}}
+B: {"category": "UNCLEAR", "subtype": null, "evidence": {"path": "whyStopped", "quote": "Administrative reasons."}}
+disagree: [{"field": "J1.category", "A": "OTHER", "B": "UNCLEAR"}]
+verification errors: A [] B []
+
+## NCT02884492
+whyStopped: "Stopped due to published data regarding THK-5351 non-specificity in Tau imaging"
+A: {"category": "OTHER", "subtype": null, "evidence": {"path": "whyStopped", "quote": "published data regarding THK-5351 non-specificity in Tau imaging"}}
+B: {"category": "DATA_LINKED", "subtype": null, "evidence": {"path": "whyStopped", "quote": "published data regarding THK-5351 non-specificity in Tau imaging"}}
+disagree: [{"field": "J1.category", "A": "OTHER", "B": "DATA_LINKED"}]
+verification errors: A [] B []
+
+## NCT03364738
+whyStopped: "The study was terminated due to Takeda commercial Natpara recall."
+A: {"category": "BUSINESS_FUNDING", "subtype": "EXPLICIT_BUSINESS", "evidence": {"path": "whyStopped", "quote": "Takeda commercial Natpara recall"}}
+B: {"category": "OTHER", "subtype": null, "evidence": {"path": "whyStopped", "quote": "due to Takeda commercial Natpara recall"}}
+disagree: [{"field": "J1.category", "A": "BUSINESS_FUNDING", "B": "OTHER"}, {"field": "J1.subtype", "A": "EXPLICIT_BUSINESS", "B": null}]
+verification errors: A [] B []
+
+## NCT03824704
+whyStopped: "Sponsor made a business decision to discontinue the study due to low accrual."
+A: {"category": "MIXED", "subtype": null, "evidence": {"path": "whyStopped", "quote": "business decision to discontinue the study due to low accrual"}}
+B: {"category": "ENROLLMENT", "subtype": null, "evidence": {"path": "whyStopped", "quote": "business decision to discontinue the study due to low accrual"}}
+disagree: [{"field": "J1.category", "A": "MIXED", "B": "ENROLLMENT"}]
+verification errors: A [] B []
+
+## NCT05276401
+whyStopped: "Request for additional preclinical data."
+A: {"category": "OTHER", "subtype": null, "evidence": {"path": "whyStopped", "quote": "Request for additional preclinical data"}}
+B: {"category": "DATA_LINKED", "subtype": null, "evidence": {"path": "whyStopped", "quote": "Request for additional preclinical data"}}
+disagree: [{"field": "J1.category", "A": "OTHER", "B": "DATA_LINKED"}]
+verification errors: A [] B []

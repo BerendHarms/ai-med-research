@@ -1,0 +1,1043 @@
+{
+ "items": 200,
+ "verification_errors": {},
+ "adjudicator_file_errors": [],
+ "missing_adjudications": [],
+ "adjudicator_sides_with_per_field": {
+  "B": 6,
+  "A": 2
+ },
+ "final_category_by_keyword_stratum": {
+  "BUSINESS_FUNDING": {
+   "BUSINESS_FUNDING": 38,
+   "DATA_LINKED": 1,
+   "OTHER": 1
+  },
+  "DATA_MENTION": {
+   "ENROLLMENT": 4,
+   "OTHER": 1,
+   "DATA_LINKED": 27,
+   "BUSINESS_FUNDING": 7,
+   "UNCLEAR": 1
+  },
+  "ENROLLMENT": {
+   "ENROLLMENT": 38,
+   "BUSINESS_FUNDING": 1,
+   "OTHER": 1
+  },
+  "MIXED": {
+   "MIXED": 27,
+   "BUSINESS_FUNDING": 7,
+   "ENROLLMENT": 6
+  },
+  "OTHER": {
+   "DATA_LINKED": 8,
+   "OTHER": 20,
+   "ENROLLMENT": 4,
+   "BUSINESS_FUNDING": 4,
+   "UNCLEAR": 4
+  }
+ },
+ "final": {
+  "NCT00003526": {
+   "category": "ENROLLMENT",
+   "subtype": null,
+   "source": "A"
+  },
+  "NCT00003726": {
+   "category": "BUSINESS_FUNDING",
+   "subtype": "FUNDING",
+   "source": "A"
+  },
+  "NCT00054704": {
+   "category": "DATA_LINKED",
+   "subtype": null,
+   "source": "A"
+  },
+  "NCT00079326": {
+   "category": "ENROLLMENT",
+   "subtype": null,
+   "source": "A"
+  },
+  "NCT00112866": {
+   "category": "ENROLLMENT",
+   "subtype": null,
+   "source": "A"
+  },
+  "NCT00138125": {
+   "category": "ENROLLMENT",
+   "subtype": null,
+   "source": "A"
+  },
+  "NCT00218036": {
+   "category": "MIXED",
+   "subtype": null,
+   "source": "A"
+  },
+  "NCT00263211": {
+   "category": "DATA_LINKED",
+   "subtype": null,
+   "source": "ADJUDICATOR"
+  },
+  "NCT00282815": {
+   "category": "MIXED",
+   "subtype": null,
+   "source": "A"
+  },
+  "NCT00303719": {
+   "category": "OTHER",
+   "subtype": null,
+   "source": "A"
+  },
+  "NCT00356525": {
+   "category": "ENROLLMENT",
+   "subtype": null,
+   "source": "A"
+  },
+  "NCT00430573": {
+   "category": "ENROLLMENT",
+   "subtype": null,
+   "source": "A"
+  },
+  "NCT00437398": {
+   "category": "MIXED",
+   "subtype": null,
+   "source": "A"
+  },
+  "NCT00441168": {
+   "category": "ENROLLMENT",
+   "subtype": null,
+   "source": "ADJUDICATOR"
+  },
+  "NCT00445549": {
+   "category": "DATA_LINKED",
+   "subtype": null,
+   "source": "A"
+  },
+  "NCT00479856": {
+   "category": "ENROLLMENT",
+   "subtype": null,
+   "source": "A"
+  },
+  "NCT00483119": {
+   "category": "OTHER",
+   "subtype": null,
+   "source": "A"
+  },
+  "NCT00491075": {
+   "category": "ENROLLMENT",
+   "subtype": null,
+   "source": "A"
+  },
+  "NCT00495521": {
+   "category": "ENROLLMENT",
+   "subtype": null,
+   "source": "A"
+  },
+  "NCT00523809": {
+   "category": "ENROLLMENT",
+   "subtype": null,
+   "source": "A"
+  },
+  "NCT00550420": {
+   "category": "DATA_LINKED",
+   "subtype": null,
+   "source": "A"
+  },
+  "NCT00555048": {
+   "category": "ENROLLMENT",
+   "subtype": null,
+   "source": "A"
+  },
+  "NCT00576901": {
+   "category": "ENROLLMENT",
+   "subtype": null,
+   "source": "A"
+  },
+  "NCT00587132": {
+   "category": "BUSINESS_FUNDING",
+   "subtype": "FUNDING",
+   "source": "A"
+  },
+  "NCT00590720": {
+   "category": "OTHER",
+   "subtype": null,
+   "source": "A"
+  },
+  "NCT00614666": {
+   "category": "MIXED",
+   "subtype": null,
+   "source": "A"
+  },
+  "NCT00617890": {
+   "category": "BUSINESS_FUNDING",
+   "subtype": "EXPLICIT_BUSINESS",
+   "source": "A"
+  },
+  "NCT00632827": {
+   "category": "OTHER",
+   "subtype": null,
+   "source": "A"
+  },
+  "NCT00634010": {
+   "category": "ENROLLMENT",
+   "subtype": null,
+   "source": "A"
+  },
+  "NCT00667589": {
+   "category": "ENROLLMENT",
+   "subtype": null,
+   "source": "A"
+  },
+  "NCT00670956": {
+   "category": "ENROLLMENT",
+   "subtype": null,
+   "source": "A"
+  },
+  "NCT00672178": {
+   "category": "ENROLLMENT",
+   "subtype": null,
+   "source": "A"
+  },
+  "NCT00676806": {
+   "category": "ENROLLMENT",
+   "subtype": null,
+   "source": "A"
+  },
+  "NCT00691652": {
+   "category": "BUSINESS_FUNDING",
+   "subtype": "FUNDING",
+   "source": "A"
+  },
+  "NCT00725270": {
+   "category": "BUSINESS_FUNDING",
+   "subtype": "FUNDING",
+   "source": "A"
+  },
+  "NCT00776100": {
+   "category": "ENROLLMENT",
+   "subtype": null,
+   "source": "A"
+  },
+  "NCT00794339": {
+   "category": "BUSINESS_FUNDING",
+   "subtype": "FUNDING",
+   "source": "A"
+  },
+  "NCT00813592": {
+   "category": "BUSINESS_FUNDING",
+   "subtype": "FUNDING",
+   "source": "A"
+  },
+  "NCT00824369": {
+   "category": "UNCLEAR",
+   "subtype": null,
+   "source": "A"
+  },
+  "NCT00876915": {
+   "category": "MIXED",
+   "subtype": null,
+   "source": "A"
+  },
+  "NCT00881504": {
+   "category": "OTHER",
+   "subtype": null,
+   "source": "A"
+  },
+  "NCT00893789": {
+   "category": "BUSINESS_FUNDING",
+   "subtype": "UNSPECIFIED_SPONSOR_DECISION",
+   "source": "A"
+  },
+  "NCT00909363": {
+   "category": "OTHER",
+   "subtype": null,
+   "source": "A"
+  },
+  "NCT00920582": {
+   "category": "BUSINESS_FUNDING",
+   "subtype": "EXPLICIT_BUSINESS",
+   "source": "A"
+  },
+  "NCT00925548": {
+   "category": "UNCLEAR",
+   "subtype": null,
+   "source": "A"
+  },
+  "NCT00935766": {
+   "category": "MIXED",
+   "subtype": null,
+   "source": "A"
+  },
+  "NCT00989092": {
+   "category": "MIXED",
+   "subtype": null,
+   "source": "A"
+  },
+  "NCT00996918": {
+   "category": "DATA_LINKED",
+   "subtype": null,
+   "source": "A"
+  },
+  "NCT01005615": {
+   "category": "BUSINESS_FUNDING",
+   "subtype": "FUNDING",
+   "source": "A"
+  },
+  "NCT01013961": {
+   "category": "ENROLLMENT",
+   "subtype": null,
+   "source": "A"
+  },
+  "NCT01018563": {
+   "category": "DATA_LINKED",
+   "subtype": null,
+   "source": "A"
+  },
+  "NCT01029873": {
+   "category": "BUSINESS_FUNDING",
+   "subtype": "UNSPECIFIED_SPONSOR_DECISION",
+   "source": "A"
+  },
+  "NCT01038856": {
+   "category": "BUSINESS_FUNDING",
+   "subtype": "UNSPECIFIED_SPONSOR_DECISION",
+   "source": "A"
+  },
+  "NCT01103063": {
+   "category": "UNCLEAR",
+   "subtype": null,
+   "source": "A"
+  },
+  "NCT01186406": {
+   "category": "DATA_LINKED",
+   "subtype": null,
+   "source": "A"
+  },
+  "NCT01192815": {
+   "category": "BUSINESS_FUNDING",
+   "subtype": "FUNDING",
+   "source": "A"
+  },
+  "NCT01212588": {
+   "category": "BUSINESS_FUNDING",
+   "subtype": "FUNDING",
+   "source": "A"
+  },
+  "NCT01244503": {
+   "category": "BUSINESS_FUNDING",
+   "subtype": "FUNDING",
+   "source": "A"
+  },
+  "NCT01272141": {
+   "category": "MIXED",
+   "subtype": null,
+   "source": "A"
+  },
+  "NCT01276704": {
+   "category": "MIXED",
+   "subtype": null,
+   "source": "A"
+  },
+  "NCT01279616": {
+   "category": "OTHER",
+   "subtype": null,
+   "source": "A"
+  },
+  "NCT01290822": {
+   "category": "MIXED",
+   "subtype": null,
+   "source": "A"
+  },
+  "NCT01307618": {
+   "category": "DATA_LINKED",
+   "subtype": null,
+   "source": "A"
+  },
+  "NCT01309659": {
+   "category": "ENROLLMENT",
+   "subtype": null,
+   "source": "A"
+  },
+  "NCT01310855": {
+   "category": "BUSINESS_FUNDING",
+   "subtype": "EXPLICIT_BUSINESS",
+   "source": "A"
+  },
+  "NCT01338012": {
+   "category": "OTHER",
+   "subtype": null,
+   "source": "ADJUDICATOR"
+  },
+  "NCT01367444": {
+   "category": "BUSINESS_FUNDING",
+   "subtype": "EXPLICIT_BUSINESS",
+   "source": "A"
+  },
+  "NCT01369147": {
+   "category": "MIXED",
+   "subtype": null,
+   "source": "A"
+  },
+  "NCT01410799": {
+   "category": "BUSINESS_FUNDING",
+   "subtype": "FUNDING",
+   "source": "A"
+  },
+  "NCT01459913": {
+   "category": "BUSINESS_FUNDING",
+   "subtype": "EXPLICIT_BUSINESS",
+   "source": "A"
+  },
+  "NCT01465230": {
+   "category": "ENROLLMENT",
+   "subtype": null,
+   "source": "A"
+  },
+  "NCT01468818": {
+   "category": "ENROLLMENT",
+   "subtype": null,
+   "source": "A"
+  },
+  "NCT01469221": {
+   "category": "BUSINESS_FUNDING",
+   "subtype": "EXPLICIT_BUSINESS",
+   "source": "A"
+  },
+  "NCT01473758": {
+   "category": "BUSINESS_FUNDING",
+   "subtype": "UNSPECIFIED_SPONSOR_DECISION",
+   "source": "A"
+  },
+  "NCT01521143": {
+   "category": "BUSINESS_FUNDING",
+   "subtype": "EXPLICIT_BUSINESS",
+   "source": "A"
+  },
+  "NCT01561430": {
+   "category": "DATA_LINKED",
+   "subtype": null,
+   "source": "A"
+  },
+  "NCT01575028": {
+   "category": "OTHER",
+   "subtype": null,
+   "source": "A"
+  },
+  "NCT01575275": {
+   "category": "OTHER",
+   "subtype": null,
+   "source": "A"
+  },
+  "NCT01592773": {
+   "category": "DATA_LINKED",
+   "subtype": null,
+   "source": "A"
+  },
+  "NCT01602315": {
+   "category": "ENROLLMENT",
+   "subtype": null,
+   "source": "A"
+  },
+  "NCT01622088": {
+   "category": "DATA_LINKED",
+   "subtype": null,
+   "source": "A"
+  },
+  "NCT01650285": {
+   "category": "MIXED",
+   "subtype": null,
+   "source": "A"
+  },
+  "NCT01662102": {
+   "category": "BUSINESS_FUNDING",
+   "subtype": "UNSPECIFIED_SPONSOR_DECISION",
+   "source": "A"
+  },
+  "NCT01675960": {
+   "category": "ENROLLMENT",
+   "subtype": null,
+   "source": "A"
+  },
+  "NCT01693484": {
+   "category": "BUSINESS_FUNDING",
+   "subtype": "FUNDING",
+   "source": "A"
+  },
+  "NCT01696643": {
+   "category": "DATA_LINKED",
+   "subtype": null,
+   "source": "A"
+  },
+  "NCT01702558": {
+   "category": "DATA_LINKED",
+   "subtype": null,
+   "source": "A"
+  },
+  "NCT01705652": {
+   "category": "BUSINESS_FUNDING",
+   "subtype": "FUNDING",
+   "source": "A"
+  },
+  "NCT01714817": {
+   "category": "UNCLEAR",
+   "subtype": null,
+   "source": "A"
+  },
+  "NCT01717482": {
+   "category": "MIXED",
+   "subtype": null,
+   "source": "A"
+  },
+  "NCT01848756": {
+   "category": "BUSINESS_FUNDING",
+   "subtype": "EXPLICIT_BUSINESS",
+   "source": "A"
+  },
+  "NCT01901328": {
+   "category": "ENROLLMENT",
+   "subtype": null,
+   "source": "A"
+  },
+  "NCT01946542": {
+   "category": "ENROLLMENT",
+   "subtype": null,
+   "source": "A"
+  },
+  "NCT01947140": {
+   "category": "MIXED",
+   "subtype": null,
+   "source": "A"
+  },
+  "NCT01963611": {
+   "category": "BUSINESS_FUNDING",
+   "subtype": "UNSPECIFIED_SPONSOR_DECISION",
+   "source": "A"
+  },
+  "NCT01987960": {
+   "category": "ENROLLMENT",
+   "subtype": null,
+   "source": "A"
+  },
+  "NCT01999192": {
+   "category": "DATA_LINKED",
+   "subtype": null,
+   "source": "A"
+  },
+  "NCT02002598": {
+   "category": "MIXED",
+   "subtype": null,
+   "source": "A"
+  },
+  "NCT02007720": {
+   "category": "DATA_LINKED",
+   "subtype": null,
+   "source": "A"
+  },
+  "NCT02009384": {
+   "category": "ENROLLMENT",
+   "subtype": null,
+   "source": "A"
+  },
+  "NCT02029417": {
+   "category": "OTHER",
+   "subtype": null,
+   "source": "A"
+  },
+  "NCT02052440": {
+   "category": "MIXED",
+   "subtype": null,
+   "source": "A"
+  },
+  "NCT02078960": {
+   "category": "ENROLLMENT",
+   "subtype": null,
+   "source": "A"
+  },
+  "NCT02091752": {
+   "category": "ENROLLMENT",
+   "subtype": null,
+   "source": "A"
+  },
+  "NCT02109445": {
+   "category": "BUSINESS_FUNDING",
+   "subtype": "EXPLICIT_BUSINESS",
+   "source": "A"
+  },
+  "NCT02224599": {
+   "category": "ENROLLMENT",
+   "subtype": null,
+   "source": "A"
+  },
+  "NCT02310763": {
+   "category": "DATA_LINKED",
+   "subtype": null,
+   "source": "A"
+  },
+  "NCT02372409": {
+   "category": "ENROLLMENT",
+   "subtype": null,
+   "source": "A"
+  },
+  "NCT02420717": {
+   "category": "DATA_LINKED",
+   "subtype": null,
+   "source": "A"
+  },
+  "NCT02434146": {
+   "category": "BUSINESS_FUNDING",
+   "subtype": "EXPLICIT_BUSINESS",
+   "source": "A"
+  },
+  "NCT02438787": {
+   "category": "DATA_LINKED",
+   "subtype": null,
+   "source": "A"
+  },
+  "NCT02504619": {
+   "category": "ENROLLMENT",
+   "subtype": null,
+   "source": "A"
+  },
+  "NCT02587650": {
+   "category": "BUSINESS_FUNDING",
+   "subtype": "FUNDING",
+   "source": "A"
+  },
+  "NCT02619617": {
+   "category": "DATA_LINKED",
+   "subtype": null,
+   "source": "A"
+  },
+  "NCT02674204": {
+   "category": "ENROLLMENT",
+   "subtype": null,
+   "source": "A"
+  },
+  "NCT02709083": {
+   "category": "OTHER",
+   "subtype": null,
+   "source": "A"
+  },
+  "NCT02732327": {
+   "category": "BUSINESS_FUNDING",
+   "subtype": "EXPLICIT_BUSINESS",
+   "source": "A"
+  },
+  "NCT02842580": {
+   "category": "ENROLLMENT",
+   "subtype": null,
+   "source": "A"
+  },
+  "NCT02880241": {
+   "category": "BUSINESS_FUNDING",
+   "subtype": "EXPLICIT_BUSINESS",
+   "source": "A"
+  },
+  "NCT02884492": {
+   "category": "DATA_LINKED",
+   "subtype": null,
+   "source": "ADJUDICATOR"
+  },
+  "NCT02908490": {
+   "category": "MIXED",
+   "subtype": null,
+   "source": "A"
+  },
+  "NCT02921737": {
+   "category": "MIXED",
+   "subtype": null,
+   "source": "A"
+  },
+  "NCT02929498": {
+   "category": "DATA_LINKED",
+   "subtype": null,
+   "source": "A"
+  },
+  "NCT02942264": {
+   "category": "OTHER",
+   "subtype": null,
+   "source": "A"
+  },
+  "NCT02960217": {
+   "category": "DATA_LINKED",
+   "subtype": null,
+   "source": "A"
+  },
+  "NCT02967692": {
+   "category": "BUSINESS_FUNDING",
+   "subtype": "UNSPECIFIED_SPONSOR_DECISION",
+   "source": "A"
+  },
+  "NCT02980705": {
+   "category": "BUSINESS_FUNDING",
+   "subtype": "UNSPECIFIED_SPONSOR_DECISION",
+   "source": "A"
+  },
+  "NCT03029832": {
+   "category": "MIXED",
+   "subtype": null,
+   "source": "A"
+  },
+  "NCT03041181": {
+   "category": "ENROLLMENT",
+   "subtype": null,
+   "source": "A"
+  },
+  "NCT03065023": {
+   "category": "BUSINESS_FUNDING",
+   "subtype": "EXPLICIT_BUSINESS",
+   "source": "A"
+  },
+  "NCT03066739": {
+   "category": "ENROLLMENT",
+   "subtype": null,
+   "source": "A"
+  },
+  "NCT03077698": {
+   "category": "BUSINESS_FUNDING",
+   "subtype": "EXPLICIT_BUSINESS",
+   "source": "A"
+  },
+  "NCT03089697": {
+   "category": "BUSINESS_FUNDING",
+   "subtype": "EXPLICIT_BUSINESS",
+   "source": "A"
+  },
+  "NCT03179163": {
+   "category": "BUSINESS_FUNDING",
+   "subtype": "FUNDING",
+   "source": "A"
+  },
+  "NCT03258008": {
+   "category": "ENROLLMENT",
+   "subtype": null,
+   "source": "A"
+  },
+  "NCT03340883": {
+   "category": "DATA_LINKED",
+   "subtype": null,
+   "source": "A"
+  },
+  "NCT03342157": {
+   "category": "ENROLLMENT",
+   "subtype": null,
+   "source": "A"
+  },
+  "NCT03364738": {
+   "category": "OTHER",
+   "subtype": null,
+   "source": "ADJUDICATOR"
+  },
+  "NCT03366766": {
+   "category": "MIXED",
+   "subtype": null,
+   "source": "A"
+  },
+  "NCT03367871": {
+   "category": "OTHER",
+   "subtype": null,
+   "source": "A"
+  },
+  "NCT03383666": {
+   "category": "BUSINESS_FUNDING",
+   "subtype": "EXPLICIT_BUSINESS",
+   "source": "A"
+  },
+  "NCT03430791": {
+   "category": "BUSINESS_FUNDING",
+   "subtype": "UNSPECIFIED_SPONSOR_DECISION",
+   "source": "A"
+  },
+  "NCT03451006": {
+   "category": "ENROLLMENT",
+   "subtype": null,
+   "source": "A"
+  },
+  "NCT03465891": {
+   "category": "MIXED",
+   "subtype": null,
+   "source": "A"
+  },
+  "NCT03477006": {
+   "category": "MIXED",
+   "subtype": null,
+   "source": "A"
+  },
+  "NCT03512756": {
+   "category": "BUSINESS_FUNDING",
+   "subtype": "UNSPECIFIED_SPONSOR_DECISION",
+   "source": "A"
+  },
+  "NCT03574818": {
+   "category": "ENROLLMENT",
+   "subtype": null,
+   "source": "A"
+  },
+  "NCT03584516": {
+   "category": "DATA_LINKED",
+   "subtype": null,
+   "source": "A"
+  },
+  "NCT03639987": {
+   "category": "DATA_LINKED",
+   "subtype": null,
+   "source": "A"
+  },
+  "NCT03690869": {
+   "category": "BUSINESS_FUNDING",
+   "subtype": "UNSPECIFIED_SPONSOR_DECISION",
+   "source": "A"
+  },
+  "NCT03705390": {
+   "category": "OTHER",
+   "subtype": null,
+   "source": "A"
+  },
+  "NCT03715153": {
+   "category": "DATA_LINKED",
+   "subtype": null,
+   "source": "A"
+  },
+  "NCT03737123": {
+   "category": "ENROLLMENT",
+   "subtype": null,
+   "source": "A"
+  },
+  "NCT03806556": {
+   "category": "MIXED",
+   "subtype": null,
+   "source": "A"
+  },
+  "NCT03824704": {
+   "category": "MIXED",
+   "subtype": null,
+   "source": "ADJUDICATOR"
+  },
+  "NCT03889756": {
+   "category": "MIXED",
+   "subtype": null,
+   "source": "A"
+  },
+  "NCT03893565": {
+   "category": "DATA_LINKED",
+   "subtype": null,
+   "source": "A"
+  },
+  "NCT03920254": {
+   "category": "DATA_LINKED",
+   "subtype": null,
+   "source": "A"
+  },
+  "NCT03943446": {
+   "category": "ENROLLMENT",
+   "subtype": null,
+   "source": "A"
+  },
+  "NCT03965091": {
+   "category": "DATA_LINKED",
+   "subtype": null,
+   "source": "A"
+  },
+  "NCT03972709": {
+   "category": "DATA_LINKED",
+   "subtype": null,
+   "source": "A"
+  },
+  "NCT03980938": {
+   "category": "DATA_LINKED",
+   "subtype": null,
+   "source": "A"
+  },
+  "NCT04003896": {
+   "category": "BUSINESS_FUNDING",
+   "subtype": "UNSPECIFIED_SPONSOR_DECISION",
+   "source": "A"
+  },
+  "NCT04015336": {
+   "category": "OTHER",
+   "subtype": null,
+   "source": "A"
+  },
+  "NCT04034251": {
+   "category": "BUSINESS_FUNDING",
+   "subtype": "EXPLICIT_BUSINESS",
+   "source": "A"
+  },
+  "NCT04064827": {
+   "category": "BUSINESS_FUNDING",
+   "subtype": "UNSPECIFIED_SPONSOR_DECISION",
+   "source": "A"
+  },
+  "NCT04111107": {
+   "category": "OTHER",
+   "subtype": null,
+   "source": "A"
+  },
+  "NCT04149574": {
+   "category": "ENROLLMENT",
+   "subtype": null,
+   "source": "A"
+  },
+  "NCT04159701": {
+   "category": "DATA_LINKED",
+   "subtype": null,
+   "source": "A"
+  },
+  "NCT04190056": {
+   "category": "OTHER",
+   "subtype": null,
+   "source": "A"
+  },
+  "NCT04208997": {
+   "category": "ENROLLMENT",
+   "subtype": null,
+   "source": "A"
+  },
+  "NCT04251169": {
+   "category": "BUSINESS_FUNDING",
+   "subtype": "FUNDING",
+   "source": "A"
+  },
+  "NCT04259450": {
+   "category": "BUSINESS_FUNDING",
+   "subtype": "UNSPECIFIED_SPONSOR_DECISION",
+   "source": "A"
+  },
+  "NCT04278755": {
+   "category": "ENROLLMENT",
+   "subtype": null,
+   "source": "A"
+  },
+  "NCT04305457": {
+   "category": "OTHER",
+   "subtype": null,
+   "source": "A"
+  },
+  "NCT04312243": {
+   "category": "OTHER",
+   "subtype": null,
+   "source": "A"
+  },
+  "NCT04476797": {
+   "category": "DATA_LINKED",
+   "subtype": null,
+   "source": "A"
+  },
+  "NCT04499235": {
+   "category": "OTHER",
+   "subtype": null,
+   "source": "A"
+  },
+  "NCT04575519": {
+   "category": "MIXED",
+   "subtype": null,
+   "source": "A"
+  },
+  "NCT04652700": {
+   "category": "DATA_LINKED",
+   "subtype": null,
+   "source": "A"
+  },
+  "NCT04700176": {
+   "category": "ENROLLMENT",
+   "subtype": null,
+   "source": "A"
+  },
+  "NCT04715230": {
+   "category": "MIXED",
+   "subtype": null,
+   "source": "A"
+  },
+  "NCT04718961": {
+   "category": "ENROLLMENT",
+   "subtype": null,
+   "source": "A"
+  },
+  "NCT04762875": {
+   "category": "BUSINESS_FUNDING",
+   "subtype": "EXPLICIT_BUSINESS",
+   "source": "A"
+  },
+  "NCT04800627": {
+   "category": "UNCLEAR",
+   "subtype": null,
+   "source": "A"
+  },
+  "NCT04843579": {
+   "category": "ENROLLMENT",
+   "subtype": null,
+   "source": "A"
+  },
+  "NCT04894994": {
+   "category": "OTHER",
+   "subtype": null,
+   "source": "A"
+  },
+  "NCT04985604": {
+   "category": "BUSINESS_FUNDING",
+   "subtype": "UNSPECIFIED_SPONSOR_DECISION",
+   "source": "A"
+  },
+  "NCT05228730": {
+   "category": "ENROLLMENT",
+   "subtype": null,
+   "source": "A"
+  },
+  "NCT05276401": {
+   "category": "DATA_LINKED",
+   "subtype": null,
+   "source": "ADJUDICATOR"
+  },
+  "NCT05297864": {
+   "category": "BUSINESS_FUNDING",
+   "subtype": "FUNDING",
+   "source": "A"
+  },
+  "NCT05315713": {
+   "category": "BUSINESS_FUNDING",
+   "subtype": "UNSPECIFIED_SPONSOR_DECISION",
+   "source": "A"
+  },
+  "NCT05350501": {
+   "category": "ENROLLMENT",
+   "subtype": null,
+   "source": "A"
+  },
+  "NCT05513703": {
+   "category": "BUSINESS_FUNDING",
+   "subtype": "EXPLICIT_BUSINESS",
+   "source": "A"
+  },
+  "NCT05590377": {
+   "category": "BUSINESS_FUNDING",
+   "subtype": "EXPLICIT_BUSINESS",
+   "source": "A"
+  },
+  "NCT05605093": {
+   "category": "DATA_LINKED",
+   "subtype": null,
+   "source": "A"
+  },
+  "NCT05681481": {
+   "category": "BUSINESS_FUNDING",
+   "subtype": "UNSPECIFIED_SPONSOR_DECISION",
+   "source": "A"
+  },
+  "NCT05846659": {
+   "category": "BUSINESS_FUNDING",
+   "subtype": "EXPLICIT_BUSINESS",
+   "source": "A"
+  },
+  "NCT06391775": {
+   "category": "BUSINESS_FUNDING",
+   "subtype": "EXPLICIT_BUSINESS",
+   "source": "A"
+  },
+  "NCT06677203": {
+   "category": "BUSINESS_FUNDING",
+   "subtype": "EXPLICIT_BUSINESS",
+   "source": "A"
+  }
+ }
+}

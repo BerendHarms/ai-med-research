@@ -1,0 +1,88 @@
+{
+ "prices_per_mtok": {
+  "claude-sonnet-5-5": {
+   "input": 2.0,
+   "output": 10.0,
+   "cache_read": 0.2
+  },
+  "claude-opus-5-5": {
+   "input": 4.0,
+   "output": 20.0,
+   "cache_read": 0.2
+  }
+ },
+ "by_step": {
+  "6_j1:A": {
+   "usd": 0.6696456,
+   "tokens": 412417,
+   "batches": 2
+  },
+  "2_trials:A": {
+   "usd": 1.075356,
+   "tokens": 1091722,
+   "batches": 2
+  },
+  "2_trials:B": {
+   "usd": 2.8475994,
+   "tokens": 2771217,
+   "batches": 2
+  },
+  "6_j1:B": {
+   "usd": 2.2284558,
+   "tokens": 956412,
+   "batches": 2
+  },
+  "2_trials_r2:A": {
+   "usd": 0.2064459,
+   "tokens": 186483,
+   "batches": 1
+  },
+  "2_trials_r2:B": {
+   "usd": 0.2483784,
+   "tokens": 256435,
+   "batches": 1
+  },
+  "4_adjudication:ADJUDICATOR": {
+   "usd": 0.8076346,
+   "tokens": 771388,
+   "batches": 2
+  },
+  "6_j1_adjudication:ADJUDICATOR": {
+   "usd": 0.4391974,
+   "tokens": 448368,
+   "batches": 1
+  }
+ },
+ "pilot_trial_usd": 5.1854143,
+ "pilot_string_usd": 3.3372987999999997,
+ "usd_per_trial": 0.17284714333333331,
+ "usd_per_string": 0.016686494,
+ "tokens_per_trial": 169241.5,
+ "tokens_per_string": 9085.985,
+ "main_run_volume": {
+  "strings": 6616,
+  "primary_group_est": 1561.6750000000002,
+  "primary_multi_arm_est": 1085.05,
+  "comparator_multi_arm_est": 901.6124590766354,
+  "agent_judged_trials_est": 1986.6624590766355
+ },
+ "projection": {
+  "j1_all_strings_usd": 110.397844304,
+  "trial_judgments_usd": 343.38893081897163,
+  "total_agents_usd": 453.7867751229716
+ },
+ "budget": 150.0,
+ "within_budget": false,
+ "fallback_n_per_group_if_needed": 114,
+ "orchestrator": {
+  "model": "claude-opus-5-5",
+  "tokens": {
+   "input": 150,
+   "cache_creation": 293931,
+   "cache_read": 18656725,
+   "output": 120579
+  },
+  "cache_creation_1h": 293931,
+  "usd": 8.494973
+ }
+}

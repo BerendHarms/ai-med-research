@@ -1,0 +1,23 @@
+#judge_outcomes	[]
+protocolSection.identificationModule.briefTitle	"Fluorescence [INTERVENTION_2] of Carcinoma During Breast Conserving Surgery"
+protocolSection.statusModule.overallStatus	"TERMINATED"
+protocolSection.statusModule.whyStopped	"Study terminated due to closure of Sponsor business"
+protocolSection.conditionsModule.conditions	["Breast Neoplasm Female", "Breast Cancer"]
+protocolSection.designModule.phases	["PHASE3"]
+protocolSection.designModule.designInfo.allocation	"RANDOMIZED"
+protocolSection.designModule.designInfo.primaryPurpose	"TREATMENT"
+protocolSection.designModule.designInfo.maskingInfo.masking	"DOUBLE"
+protocolSection.armsInterventionsModule.armGroups[0].label	"Standard of Care Arm"
+protocolSection.armsInterventionsModule.armGroups[0].type	"PLACEBO_COMPARATOR"
+protocolSection.armsInterventionsModule.armGroups[0].description	"Patients in this arm will receive the placebo orally approximately 3 hrs prior to anesthesia followed by standard of care BCS. Fluorescence [INTERVENTION_2] will be performed on tissue specimens resected prior to completion of standard of care resection. Fluorescence-guided resection will not be performed in patients in this arm."
+protocolSection.armsInterventionsModule.armGroups[0].interventionNames	["Drug: Placebo"]
+protocolSection.armsInterventionsModule.armGroups[1].label	"[INTERVENTION_1] + Fluorescence-Guided Resection Arm"
+protocolSection.armsInterventionsModule.armGroups[1].type	"EXPERIMENTAL"
+protocolSection.armsInterventionsModule.armGroups[1].description	"Patients in this arm will receive [INTERVENTION_1] orally approximately 3 hrs prior to anesthesia followed by standard of care BCS. Fluorescence [INTERVENTION_2] will be performed on tissue specimens resected prior to completion of standard of care resection. Fluorescence [INTERVENTION_2] performed after SoC BCS is complete will guide the resection of additional tissue."
+protocolSection.armsInterventionsModule.armGroups[1].interventionNames	["Drug: [INTERVENTION_1]", "Device: [INTERVENTION_2]"]
+protocolSection.armsInterventionsModule.interventions[0].type	"DRUG"
+protocolSection.armsInterventionsModule.interventions[0].name	"[INTERVENTION_1]"
+protocolSection.armsInterventionsModule.interventions[1].type	"DEVICE"
+protocolSection.armsInterventionsModule.interventions[1].name	"[INTERVENTION_2]"
+protocolSection.armsInterventionsModule.interventions[2].type	"DRUG"
+protocolSection.armsInterventionsModule.interventions[2].name	"Placebo"

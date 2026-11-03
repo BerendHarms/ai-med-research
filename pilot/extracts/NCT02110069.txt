@@ -1,0 +1,21 @@
+#judge_outcomes	[]
+protocolSection.identificationModule.briefTitle	"A Study to Compare [INTERVENTION_1] to [INTERVENTION_2] for Treatment of High Risk Vascular Tumors"
+protocolSection.statusModule.overallStatus	"TERMINATED"
+protocolSection.statusModule.whyStopped	"This study was challenged by the incidence of KHE with KMP as this continued to be extremely rare, and very sporadic. In July of 2019 grant renewal funding ended."
+protocolSection.conditionsModule.conditions	["Kaposiform Hemangioendothelioma (KHE)", "Kasabach-Merritt Syndrome", "Tufted Angioma"]
+protocolSection.designModule.phases	["PHASE2"]
+protocolSection.designModule.designInfo.allocation	"RANDOMIZED"
+protocolSection.designModule.designInfo.primaryPurpose	"TREATMENT"
+protocolSection.designModule.designInfo.maskingInfo.masking	"NONE"
+protocolSection.armsInterventionsModule.armGroups[0].label	"[INTERVENTION_1]"
+protocolSection.armsInterventionsModule.armGroups[0].type	"ACTIVE_COMPARATOR"
+protocolSection.armsInterventionsModule.armGroups[0].description	"Induction phase: participants assigned to [INTERVENTION_1] will receive [INTERVENTION_1] weekly at a dose of 0.05mg/kg/dose IV (for participants less than 10kg) or a dose of 1.5 mg/m2/dose (for participants greater than 10kg) for 2 months.\n\nMaintenance: if participants continue to receive [INTERVENTION_1] weekly for 2 months, every 2 weeks for 5 months and every 3 weeks for 5 months."
+protocolSection.armsInterventionsModule.armGroups[0].interventionNames	["Drug: [INTERVENTION_1]"]
+protocolSection.armsInterventionsModule.armGroups[1].label	"[INTERVENTION_2]"
+protocolSection.armsInterventionsModule.armGroups[1].type	"EXPERIMENTAL"
+protocolSection.armsInterventionsModule.armGroups[1].description	"[INTERVENTION_2] will be administered at a dose of 0.8mg/m2/dose twice a day on a continuous dosing schedule throughout the trial for participants randomized to [INTERVENTION_2] or for participants who fail [INTERVENTION_1] may cross-over to the [INTERVENTION_2] arm.\n\n[INTERVENTION_2] trough levels will be maintained between 10-15 ng/ml."
+protocolSection.armsInterventionsModule.armGroups[1].interventionNames	["Drug: [INTERVENTION_2]"]
+protocolSection.armsInterventionsModule.interventions[0].type	"DRUG"
+protocolSection.armsInterventionsModule.interventions[0].name	"[INTERVENTION_1]"
+protocolSection.armsInterventionsModule.interventions[1].type	"DRUG"
+protocolSection.armsInterventionsModule.interventions[1].name	"[INTERVENTION_2]"

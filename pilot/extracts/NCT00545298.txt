@@ -1,0 +1,24 @@
+#judge_outcomes	[]
+protocolSection.identificationModule.briefTitle	"Safety and Efficacy of Gaseous [INTERVENTION_1] [INTERVENTION_1] on Venous Stasis Leg Ulcers"
+protocolSection.statusModule.overallStatus	"TERMINATED"
+protocolSection.statusModule.whyStopped	"Strategic direction of the sponsor changed"
+protocolSection.conditionsModule.conditions	["Venous Ulcers"]
+protocolSection.designModule.phases	["PHASE2"]
+protocolSection.designModule.designInfo.allocation	"RANDOMIZED"
+protocolSection.designModule.designInfo.primaryPurpose	"TREATMENT"
+protocolSection.designModule.designInfo.maskingInfo.masking	"NONE"
+protocolSection.armsInterventionsModule.armGroups[0].label	"A - Standard of Care (control)"
+protocolSection.armsInterventionsModule.armGroups[0].type	"NO_INTERVENTION"
+protocolSection.armsInterventionsModule.armGroups[0].description	"Standard of care - dressings and sustained compression only"
+protocolSection.armsInterventionsModule.armGroups[1].label	"B [INTERVENTION_1] treatment for 6 weeks"
+protocolSection.armsInterventionsModule.armGroups[1].type	"EXPERIMENTAL"
+protocolSection.armsInterventionsModule.armGroups[1].description	"200ppm NO gas 8hrs/day 6 weeks NO gas in nitrogen is delivered constantly to a patch over the wound"
+protocolSection.armsInterventionsModule.armGroups[1].interventionNames	["Drug: [INTERVENTION_1] [INTERVENTION_1] - [INTERVENTION_1] dose 6 wks"]
+protocolSection.armsInterventionsModule.armGroups[2].label	"C - [INTERVENTION_2] treatment, 5 wks lower dose"
+protocolSection.armsInterventionsModule.armGroups[2].type	"EXPERIMENTAL"
+protocolSection.armsInterventionsModule.armGroups[2].description	"200 ppm No gas 8 hrs/day 1 wk, 20ppm 8hrs/day 5 weeks Gas is NO in nitrogen delivered constantly for 8 hours to a patch over the wound"
+protocolSection.armsInterventionsModule.armGroups[2].interventionNames	["Drug: [INTERVENTION_2]"]
+protocolSection.armsInterventionsModule.interventions[0].type	"DRUG"
+protocolSection.armsInterventionsModule.interventions[0].name	"[INTERVENTION_1] [INTERVENTION_1] - [INTERVENTION_1] dose 6 wks"
+protocolSection.armsInterventionsModule.interventions[1].type	"DRUG"
+protocolSection.armsInterventionsModule.interventions[1].name	"[INTERVENTION_2]"

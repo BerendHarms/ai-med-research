@@ -1,0 +1,9 @@
+{
+  "nct_id": "NCT04150562",
+  "schema_version": "1.3",
+  "agent": "B",
+  "model": "claude-opus-5-5",
+  "j1": {"category": "MIXED", "subtype": null, "evidence": {"path": "protocolSection.statusModule.whyStopped", "quote": "manufacturer withdrawal of support (study medication) due to lack of enrollment"}},
+  "outcomes": [],
+  "notes": "J1: manufacturer withdrew support (funder decision) because of lack of enrollment; coded MIXED. ENROLLMENT alone is the main alternative."
+}
