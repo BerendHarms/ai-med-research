@@ -1,0 +1,21 @@
+#judge_outcomes	[]
+protocolSection.identificationModule.briefTitle	"Study of [INTERVENTION_2] in Patients With Chronic Phase Chronic Myeloid Leukemia and a Suboptimal Response to [INTERVENTION_1]"
+protocolSection.statusModule.overallStatus	"TERMINATED"
+protocolSection.statusModule.whyStopped	"Terminated due to slow participant accrual"
+protocolSection.conditionsModule.conditions	["Leukemia, Myeloid, Chronic"]
+protocolSection.designModule.phases	["PHASE2"]
+protocolSection.designModule.designInfo.allocation	"RANDOMIZED"
+protocolSection.designModule.designInfo.primaryPurpose	"TREATMENT"
+protocolSection.designModule.designInfo.maskingInfo.masking	"NONE"
+protocolSection.armsInterventionsModule.armGroups[0].label	"[INTERVENTION_2]"
+protocolSection.armsInterventionsModule.armGroups[0].type	"ACTIVE_COMPARATOR"
+protocolSection.armsInterventionsModule.armGroups[0].description	"Participants with chronic phase chronic myeloid leukemia (CML) who had only a suboptimal response after at least 3 months of therapy with [INTERVENTION_1], 400 mg."
+protocolSection.armsInterventionsModule.armGroups[0].interventionNames	["Drug: [INTERVENTION_2]"]
+protocolSection.armsInterventionsModule.armGroups[1].label	"[INTERVENTION_1]"
+protocolSection.armsInterventionsModule.armGroups[1].type	"ACTIVE_COMPARATOR"
+protocolSection.armsInterventionsModule.armGroups[1].description	"Participants with chronic phase CML who had only a suboptimal response after at least 3 months of therapy with [INTERVENTION_1], 400 mg."
+protocolSection.armsInterventionsModule.armGroups[1].interventionNames	["Drug: [INTERVENTION_1]"]
+protocolSection.armsInterventionsModule.interventions[0].type	"DRUG"
+protocolSection.armsInterventionsModule.interventions[0].name	"[INTERVENTION_1]"
+protocolSection.armsInterventionsModule.interventions[1].type	"DRUG"
+protocolSection.armsInterventionsModule.interventions[1].name	"[INTERVENTION_2]"

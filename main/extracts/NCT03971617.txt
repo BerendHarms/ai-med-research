@@ -1,0 +1,21 @@
+#judge_outcomes	[]
+protocolSection.identificationModule.briefTitle	"Clinical Trial to Evaluate the Safety and Tolerability of [INTERVENTION_1] in Patients With Parkinson's Disease"
+protocolSection.statusModule.overallStatus	"TERMINATED"
+protocolSection.statusModule.whyStopped	"Insufficient enrollment to answer research question"
+protocolSection.conditionsModule.conditions	["Parkinson Disease"]
+protocolSection.designModule.phases	["PHASE2", "PHASE3"]
+protocolSection.designModule.designInfo.allocation	"RANDOMIZED"
+protocolSection.designModule.designInfo.primaryPurpose	"TREATMENT"
+protocolSection.designModule.designInfo.maskingInfo.masking	"QUADRUPLE"
+protocolSection.armsInterventionsModule.armGroups[0].label	"[INTERVENTION_1] tablets"
+protocolSection.armsInterventionsModule.armGroups[0].type	"EXPERIMENTAL"
+protocolSection.armsInterventionsModule.armGroups[0].description	"The ingredient in the tablet producing H2 is magnesium. Each tablet contains 80 mg magnesium, a safe level well below the recommended daily dietary allowance of 420 mg for men/ 320 mg for women. Dissolving one tablet in 250 mL of water will achieve a saturating H2 concentration of approximately 1.6 ppm. Twice a day subjects will dissolve a tablet into water and drink the effervescent water."
+protocolSection.armsInterventionsModule.armGroups[0].interventionNames	["Drug: [INTERVENTION_1]"]
+protocolSection.armsInterventionsModule.armGroups[1].label	"Placebo tablets"
+protocolSection.armsInterventionsModule.armGroups[1].type	"PLACEBO_COMPARATOR"
+protocolSection.armsInterventionsModule.armGroups[1].description	"effervescent placebo tablets will also contain 80 mg magnesium but do not generate [INTERVENTION_1]-enriched water"
+protocolSection.armsInterventionsModule.armGroups[1].interventionNames	["Drug: Placebo oral tablet"]
+protocolSection.armsInterventionsModule.interventions[0].type	"DRUG"
+protocolSection.armsInterventionsModule.interventions[0].name	"[INTERVENTION_1]"
+protocolSection.armsInterventionsModule.interventions[1].type	"DRUG"
+protocolSection.armsInterventionsModule.interventions[1].name	"Placebo oral tablet"

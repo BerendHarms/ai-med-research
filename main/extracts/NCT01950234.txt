@@ -1,0 +1,33 @@
+#judge_outcomes	[0]
+protocolSection.identificationModule.briefTitle	"[INTERVENTION_1] in Progressive Forms of MS"
+protocolSection.statusModule.overallStatus	"TERMINATED"
+protocolSection.statusModule.whyStopped	"The funding source discontinued financial support for the study."
+protocolSection.conditionsModule.conditions	["Secondary Progressive Multiple Sclerosis", "Primary Progressive Multiple Sclerosis", "Progressive Relapsing Multiple Sclerosis"]
+protocolSection.designModule.phases	["PHASE2"]
+protocolSection.designModule.designInfo.allocation	"RANDOMIZED"
+protocolSection.designModule.designInfo.primaryPurpose	"TREATMENT"
+protocolSection.designModule.designInfo.maskingInfo.masking	"QUADRUPLE"
+protocolSection.armsInterventionsModule.armGroups[0].label	"[INTERVENTION_1]"
+protocolSection.armsInterventionsModule.armGroups[0].type	"EXPERIMENTAL"
+protocolSection.armsInterventionsModule.armGroups[0].description	"[INTERVENTION_1] administered subcutaneously as a pulsed regimen of 3 consecutive days per month"
+protocolSection.armsInterventionsModule.armGroups[0].interventionNames	["Drug: [INTERVENTION_1]"]
+protocolSection.armsInterventionsModule.armGroups[1].label	"Placebo"
+protocolSection.armsInterventionsModule.armGroups[1].type	"PLACEBO_COMPARATOR"
+protocolSection.armsInterventionsModule.armGroups[1].description	"Placebo subcutaneous injections administered on 3 consecutive days per month"
+protocolSection.armsInterventionsModule.armGroups[1].interventionNames	["Drug: Placebo"]
+protocolSection.armsInterventionsModule.interventions[0].type	"DRUG"
+protocolSection.armsInterventionsModule.interventions[0].name	"[INTERVENTION_1]"
+protocolSection.armsInterventionsModule.interventions[1].type	"DRUG"
+protocolSection.armsInterventionsModule.interventions[1].name	"Placebo"
+resultsSection.outcomeMeasuresModule.outcomeMeasures[0].type	"PRIMARY"
+resultsSection.outcomeMeasuresModule.outcomeMeasures[0].title	"Proportion of Patients Exhibiting a 20% Worsening in T25FW at 36 Months"
+resultsSection.outcomeMeasuresModule.outcomeMeasures[0].reportingStatus	"POSTED"
+resultsSection.outcomeMeasuresModule.outcomeMeasures[0].paramType	"COUNT_OF_PARTICIPANTS"
+resultsSection.outcomeMeasuresModule.outcomeMeasures[0].unitOfMeasure	"Participants"
+resultsSection.outcomeMeasuresModule.outcomeMeasures[0].timeFrame	"Month 36"
+resultsSection.outcomeMeasuresModule.outcomeMeasures[0].groups[0].id	"OG000"
+resultsSection.outcomeMeasuresModule.outcomeMeasures[0].groups[0].title	"[INTERVENTION_1]"
+resultsSection.outcomeMeasuresModule.outcomeMeasures[0].groups[0].description	"[INTERVENTION_1] administered subcutaneously as a pulsed regimen of 3 consecutive days per month\n\n[INTERVENTION_1]: [INTERVENTION_1]"
+resultsSection.outcomeMeasuresModule.outcomeMeasures[0].groups[1].id	"OG001"
+resultsSection.outcomeMeasuresModule.outcomeMeasures[0].groups[1].title	"Placebo"
+resultsSection.outcomeMeasuresModule.outcomeMeasures[0].groups[1].description	"Placebo subcutaneous injections administered on 3 consecutive days per month\n\nPlacebo: Placebo"

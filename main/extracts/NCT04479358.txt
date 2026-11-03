@@ -1,0 +1,41 @@
+#judge_outcomes	[]
+protocolSection.identificationModule.briefTitle	"Low-dose [INTERVENTION_1] Versus Standard of Care in Hospitalized Patients With COVID-19"
+protocolSection.statusModule.overallStatus	"TERMINATED"
+protocolSection.statusModule.whyStopped	"Lack of recruitment of patients into the trial"
+protocolSection.conditionsModule.conditions	["COVID-19"]
+protocolSection.designModule.phases	["PHASE2"]
+protocolSection.designModule.designInfo.allocation	"RANDOMIZED"
+protocolSection.designModule.designInfo.primaryPurpose	"TREATMENT"
+protocolSection.designModule.designInfo.maskingInfo.masking	"NONE"
+protocolSection.armsInterventionsModule.armGroups[0].label	"Sub-study A, [INTERVENTION_1]-Free Standard of Care"
+protocolSection.armsInterventionsModule.armGroups[0].type	"ACTIVE_COMPARATOR"
+protocolSection.armsInterventionsModule.armGroups[0].description	"Patient assigned to Sub-study A by primary treating physicians. Patient enrolled on trial sub-study A and randomized to receive no [INTERVENTION_1]."
+protocolSection.armsInterventionsModule.armGroups[0].interventionNames	["Other: Standard of Care"]
+protocolSection.armsInterventionsModule.armGroups[1].label	"Sub-study A, [INTERVENTION_1]"
+protocolSection.armsInterventionsModule.armGroups[1].type	"EXPERIMENTAL"
+protocolSection.armsInterventionsModule.armGroups[1].description	"Patient assigned to Sub-study A by primary treating physicians. Patient enrolled on trial sub-study A and randomized to receive [INTERVENTION_1]."
+protocolSection.armsInterventionsModule.armGroups[1].interventionNames	["Drug: [INTERVENTION_1]"]
+protocolSection.armsInterventionsModule.armGroups[2].label	"Sub-study A, [INTERVENTION_2]"
+protocolSection.armsInterventionsModule.armGroups[2].type	"EXPERIMENTAL"
+protocolSection.armsInterventionsModule.armGroups[2].description	"Patient assigned to Sub-study A by primary treating physicians. Patient enrolled on trial sub-study A and randomized to receive [INTERVENTION_2]."
+protocolSection.armsInterventionsModule.armGroups[2].interventionNames	["Drug: [INTERVENTION_1]"]
+protocolSection.armsInterventionsModule.armGroups[3].label	"Sub-study B, [INTERVENTION_1] 400mg or 8mg/kg Standard of Care"
+protocolSection.armsInterventionsModule.armGroups[3].type	"ACTIVE_COMPARATOR"
+protocolSection.armsInterventionsModule.armGroups[3].description	"Patient assigned to Sub-study B by primary treating physicians. Patient enrolled on trial sub-study B and randomized to receive standard of care [INTERVENTION_1] dose (400mg or 8mgkg)."
+protocolSection.armsInterventionsModule.armGroups[3].interventionNames	["Other: Standard of Care"]
+protocolSection.armsInterventionsModule.armGroups[4].label	"Sub-study B, [INTERVENTION_1]"
+protocolSection.armsInterventionsModule.armGroups[4].type	"EXPERIMENTAL"
+protocolSection.armsInterventionsModule.armGroups[4].description	"Patient assigned to Sub-study B by primary treating physicians. Patient enrolled on trial sub-study B and randomized to receive standard of care [INTERVENTION_1]."
+protocolSection.armsInterventionsModule.armGroups[4].interventionNames	["Drug: [INTERVENTION_1]"]
+protocolSection.armsInterventionsModule.armGroups[5].label	"Sub-study B, [INTERVENTION_2]"
+protocolSection.armsInterventionsModule.armGroups[5].type	"EXPERIMENTAL"
+protocolSection.armsInterventionsModule.armGroups[5].description	"Patient assigned to Sub-study B by primary treating physicians. Patient enrolled on trial sub-study B and randomized to receive standard of care [INTERVENTION_2]."
+protocolSection.armsInterventionsModule.armGroups[5].interventionNames	["Drug: [INTERVENTION_1]"]
+protocolSection.armsInterventionsModule.interventions[0].type	"DRUG"
+protocolSection.armsInterventionsModule.interventions[0].name	"[INTERVENTION_1]"
+protocolSection.armsInterventionsModule.interventions[1].type	"DRUG"
+protocolSection.armsInterventionsModule.interventions[1].name	"[INTERVENTION_1]"
+protocolSection.armsInterventionsModule.interventions[2].type	"OTHER"
+protocolSection.armsInterventionsModule.interventions[2].name	"Standard of Care"
+protocolSection.armsInterventionsModule.interventions[3].type	"OTHER"
+protocolSection.armsInterventionsModule.interventions[3].name	"Standard of Care"

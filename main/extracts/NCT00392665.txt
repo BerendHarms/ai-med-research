@@ -1,0 +1,23 @@
+#judge_outcomes	[]
+protocolSection.identificationModule.briefTitle	"[INTERVENTION_1]/[INTERVENTION_2] and [INTERVENTION_2]/[INTERVENTION_3] in Squamous Cell Carcinoma of the Head and Neck"
+protocolSection.statusModule.overallStatus	"TERMINATED"
+protocolSection.statusModule.whyStopped	"slow accrual"
+protocolSection.conditionsModule.conditions	["Squamous Cell Carcinoma of the Head and Neck (SCCHN)"]
+protocolSection.designModule.phases	["PHASE2"]
+protocolSection.designModule.designInfo.allocation	"RANDOMIZED"
+protocolSection.designModule.designInfo.primaryPurpose	"TREATMENT"
+protocolSection.designModule.designInfo.maskingInfo.masking	"NONE"
+protocolSection.armsInterventionsModule.armGroups[0].label	"[INTERVENTION_2] + [INTERVENTION_1]"
+protocolSection.armsInterventionsModule.armGroups[0].type	"ACTIVE_COMPARATOR"
+protocolSection.armsInterventionsModule.armGroups[0].description	"[INTERVENTION_2] plus [INTERVENTION_1]"
+protocolSection.armsInterventionsModule.armGroups[0].interventionNames	["Drug: [INTERVENTION_1]", "Drug: [INTERVENTION_2]"]
+protocolSection.armsInterventionsModule.armGroups[1].label	"[INTERVENTION_2] + [INTERVENTION_3]"
+protocolSection.armsInterventionsModule.armGroups[1].type	"ACTIVE_COMPARATOR"
+protocolSection.armsInterventionsModule.armGroups[1].description	"[INTERVENTION_2] plus [INTERVENTION_3]"
+protocolSection.armsInterventionsModule.armGroups[1].interventionNames	["Drug: [INTERVENTION_2]", "Drug: [INTERVENTION_3]"]
+protocolSection.armsInterventionsModule.interventions[0].type	"DRUG"
+protocolSection.armsInterventionsModule.interventions[0].name	"[INTERVENTION_1]"
+protocolSection.armsInterventionsModule.interventions[1].type	"DRUG"
+protocolSection.armsInterventionsModule.interventions[1].name	"[INTERVENTION_2]"
+protocolSection.armsInterventionsModule.interventions[2].type	"DRUG"
+protocolSection.armsInterventionsModule.interventions[2].name	"[INTERVENTION_3]"

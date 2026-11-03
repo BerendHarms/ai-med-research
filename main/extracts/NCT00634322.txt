@@ -1,0 +1,25 @@
+#judge_outcomes	[]
+protocolSection.identificationModule.briefTitle	"High Dose Methotrexate With [INTERVENTION_2] Rescue With or Without [INTERVENTION_1] in Osteosarcoma"
+protocolSection.statusModule.overallStatus	"TERMINATED"
+protocolSection.statusModule.whyStopped	"Lack of enrollment"
+protocolSection.conditionsModule.conditions	["Osteosarcoma"]
+protocolSection.designModule.phases	["PHASE2"]
+protocolSection.designModule.designInfo.allocation	"RANDOMIZED"
+protocolSection.designModule.designInfo.primaryPurpose	"TREATMENT"
+protocolSection.designModule.designInfo.maskingInfo.masking	"DOUBLE"
+protocolSection.armsInterventionsModule.armGroups[0].label	"A"
+protocolSection.armsInterventionsModule.armGroups[0].type	"EXPERIMENTAL"
+protocolSection.armsInterventionsModule.armGroups[0].description	"HDMTX-[INTERVENTION_2] with [INTERVENTION_1]"
+protocolSection.armsInterventionsModule.armGroups[0].interventionNames	["Drug: [INTERVENTION_1]"]
+protocolSection.armsInterventionsModule.armGroups[1].label	"B"
+protocolSection.armsInterventionsModule.armGroups[1].type	"ACTIVE_COMPARATOR"
+protocolSection.armsInterventionsModule.armGroups[1].description	"HDMTX-[INTERVENTION_2] with placebo"
+protocolSection.armsInterventionsModule.armGroups[1].interventionNames	["Drug: [INTERVENTION_2]"]
+protocolSection.armsInterventionsModule.armGroups[2].label	"C"
+protocolSection.armsInterventionsModule.armGroups[2].type	"EXPERIMENTAL"
+protocolSection.armsInterventionsModule.armGroups[2].description	"compassionate use group to treat or prevent life threatening toxicity in the event of delayed elimination of MTX and/or renal impairment"
+protocolSection.armsInterventionsModule.armGroups[2].interventionNames	["Drug: [INTERVENTION_1]"]
+protocolSection.armsInterventionsModule.interventions[0].type	"DRUG"
+protocolSection.armsInterventionsModule.interventions[0].name	"[INTERVENTION_1]"
+protocolSection.armsInterventionsModule.interventions[1].type	"DRUG"
+protocolSection.armsInterventionsModule.interventions[1].name	"[INTERVENTION_2]"

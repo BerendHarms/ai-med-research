@@ -1,0 +1,33 @@
+#judge_outcomes	[]
+protocolSection.identificationModule.briefTitle	"[INTERVENTION_1] and [INTERVENTION_2] as Consolidation Therapy in Postmenopausal Women With Advanced Non-small Cell Lung Cancer"
+protocolSection.statusModule.overallStatus	"TERMINATED"
+protocolSection.statusModule.whyStopped	"Poor enrollment/suspended to accrual; will close per AstraZeneca request"
+protocolSection.conditionsModule.conditions	["Non-small Cell Lung Cancer", "Postmenopausal Women"]
+protocolSection.designModule.phases	["PHASE2"]
+protocolSection.designModule.designInfo.allocation	"RANDOMIZED"
+protocolSection.designModule.designInfo.primaryPurpose	"TREATMENT"
+protocolSection.designModule.designInfo.maskingInfo.masking	"NONE"
+protocolSection.armsInterventionsModule.armGroups[0].label	"Arm B, Group 1"
+protocolSection.armsInterventionsModule.armGroups[0].type	"ACTIVE_COMPARATOR"
+protocolSection.armsInterventionsModule.armGroups[0].description	"Best supportive care only: [INTERVENTION_4] PRN"
+protocolSection.armsInterventionsModule.armGroups[0].interventionNames	["Drug: Best supportive care"]
+protocolSection.armsInterventionsModule.armGroups[1].label	"Arm B, Group 2"
+protocolSection.armsInterventionsModule.armGroups[1].type	"ACTIVE_COMPARATOR"
+protocolSection.armsInterventionsModule.armGroups[1].description	"Best supportive care and [INTERVENTION_3] 15mg/kg every 21 days"
+protocolSection.armsInterventionsModule.armGroups[1].interventionNames	["Drug: [INTERVENTION_3]", "Drug: Best supportive care"]
+protocolSection.armsInterventionsModule.armGroups[2].label	"Arm A, Group 1"
+protocolSection.armsInterventionsModule.armGroups[2].type	"EXPERIMENTAL"
+protocolSection.armsInterventionsModule.armGroups[2].description	"[INTERVENTION_1] and [INTERVENTION_2] only"
+protocolSection.armsInterventionsModule.armGroups[2].interventionNames	["Drug: [INTERVENTION_1]", "Drug: [INTERVENTION_2]"]
+protocolSection.armsInterventionsModule.armGroups[3].label	"Arm A, Group 2"
+protocolSection.armsInterventionsModule.armGroups[3].type	"EXPERIMENTAL"
+protocolSection.armsInterventionsModule.armGroups[3].description	"[INTERVENTION_1], [INTERVENTION_2] and [INTERVENTION_3]"
+protocolSection.armsInterventionsModule.armGroups[3].interventionNames	["Drug: [INTERVENTION_1]", "Drug: [INTERVENTION_2]", "Drug: [INTERVENTION_3]"]
+protocolSection.armsInterventionsModule.interventions[0].type	"DRUG"
+protocolSection.armsInterventionsModule.interventions[0].name	"[INTERVENTION_1]"
+protocolSection.armsInterventionsModule.interventions[1].type	"DRUG"
+protocolSection.armsInterventionsModule.interventions[1].name	"[INTERVENTION_2]"
+protocolSection.armsInterventionsModule.interventions[2].type	"DRUG"
+protocolSection.armsInterventionsModule.interventions[2].name	"[INTERVENTION_3]"
+protocolSection.armsInterventionsModule.interventions[3].type	"DRUG"
+protocolSection.armsInterventionsModule.interventions[3].name	"Best supportive care"

@@ -1,0 +1,21 @@
+#judge_outcomes	[]
+protocolSection.identificationModule.briefTitle	"AV [INTERVENTION_2] [INTERVENTION_2] and Pacemaker Therapy Compared to Drug Therapy for Atrial Fibrillation - Pilot Study"
+protocolSection.statusModule.overallStatus	"TERMINATED"
+protocolSection.statusModule.whyStopped	"Lack of funding"
+protocolSection.conditionsModule.conditions	["Atrial Fibrillation", "Heart Failure"]
+protocolSection.designModule.phases	["PHASE3"]
+protocolSection.designModule.designInfo.allocation	"RANDOMIZED"
+protocolSection.designModule.designInfo.primaryPurpose	"TREATMENT"
+protocolSection.designModule.designInfo.maskingInfo.masking	"NONE"
+protocolSection.armsInterventionsModule.armGroups[0].label	"Drug Therapy"
+protocolSection.armsInterventionsModule.armGroups[0].type	"ACTIVE_COMPARATOR"
+protocolSection.armsInterventionsModule.armGroups[0].description	"FDA [INTERVENTION_1] [INTERVENTION_1] and [INTERVENTION_1] control [INTERVENTION_1]"
+protocolSection.armsInterventionsModule.armGroups[0].interventionNames	["Drug: FDA [INTERVENTION_1] [INTERVENTION_1] and [INTERVENTION_1] control [INTERVENTION_1]"]
+protocolSection.armsInterventionsModule.armGroups[1].label	"Atrioventricular [INTERVENTION_2] (AVN) [INTERVENTION_2] / Pacing"
+protocolSection.armsInterventionsModule.armGroups[1].type	"ACTIVE_COMPARATOR"
+protocolSection.armsInterventionsModule.armGroups[1].description	"[INTERVENTION_2]"
+protocolSection.armsInterventionsModule.armGroups[1].interventionNames	["Device: [INTERVENTION_2]"]
+protocolSection.armsInterventionsModule.interventions[0].type	"DRUG"
+protocolSection.armsInterventionsModule.interventions[0].name	"FDA [INTERVENTION_1] [INTERVENTION_1] and [INTERVENTION_1] control [INTERVENTION_1]"
+protocolSection.armsInterventionsModule.interventions[1].type	"DEVICE"
+protocolSection.armsInterventionsModule.interventions[1].name	"[INTERVENTION_2]"

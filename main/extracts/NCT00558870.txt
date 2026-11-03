@@ -1,0 +1,21 @@
+#judge_outcomes	[]
+protocolSection.identificationModule.briefTitle	"Role of [INTERVENTION_2] As Co-Opioid Analgesic"
+protocolSection.statusModule.overallStatus	"TERMINATED"
+protocolSection.statusModule.whyStopped	"Low Accrual."
+protocolSection.conditionsModule.conditions	["Pain"]
+protocolSection.designModule.phases	["PHASE2"]
+protocolSection.designModule.designInfo.allocation	"RANDOMIZED"
+protocolSection.designModule.designInfo.primaryPurpose	"TREATMENT"
+protocolSection.designModule.designInfo.maskingInfo.masking	"TRIPLE"
+protocolSection.armsInterventionsModule.armGroups[0].label	"[INTERVENTION_1] Only"
+protocolSection.armsInterventionsModule.armGroups[0].type	"ACTIVE_COMPARATOR"
+protocolSection.armsInterventionsModule.armGroups[0].description	"[INTERVENTION_1] - Arm 1: 2 Doses of \"Slow-Release\" [INTERVENTION_1] PO Every 12 Hours, Every Day for 15 Days (plus or minus 3 days).\"Immediate-release\" [INTERVENTION_1] may be used, if needed, for pain."
+protocolSection.armsInterventionsModule.armGroups[0].interventionNames	["Drug: [INTERVENTION_1]"]
+protocolSection.armsInterventionsModule.armGroups[1].label	"[INTERVENTION_1] + [INTERVENTION_2]"
+protocolSection.armsInterventionsModule.armGroups[1].type	"ACTIVE_COMPARATOR"
+protocolSection.armsInterventionsModule.armGroups[1].description	"Arm 2: 1 Dose of Slow-Release [INTERVENTION_1] PO Every 12 Hours, Every Day for 15 Days (plus or minus 3 days).).\"Immediate-release\" [INTERVENTION_1] may be used, if needed, for pain.\n\n1 Dose of [INTERVENTION_2] PO Every 12 Hours, Every Day for 15 Days (plus or minus 3 days)"
+protocolSection.armsInterventionsModule.armGroups[1].interventionNames	["Drug: [INTERVENTION_1]", "Drug: [INTERVENTION_2]"]
+protocolSection.armsInterventionsModule.interventions[0].type	"DRUG"
+protocolSection.armsInterventionsModule.interventions[0].name	"[INTERVENTION_1]"
+protocolSection.armsInterventionsModule.interventions[1].type	"DRUG"
+protocolSection.armsInterventionsModule.interventions[1].name	"[INTERVENTION_2]"

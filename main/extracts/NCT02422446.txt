@@ -1,0 +1,18 @@
+#judge_outcomes	[]
+protocolSection.identificationModule.briefTitle	"Effects of [INTERVENTION_1] on Endothelial Function in Diabetic Subjects"
+protocolSection.statusModule.overallStatus	"TERMINATED"
+protocolSection.statusModule.whyStopped	"Difficulty enrolling patients with elevated triglycerides under statin treatment"
+protocolSection.conditionsModule.conditions	["Type 2 Diabetes", "Coronary Artery Disease"]
+protocolSection.designModule.phases	["PHASE3"]
+protocolSection.designModule.designInfo.allocation	"RANDOMIZED"
+protocolSection.designModule.designInfo.primaryPurpose	"PREVENTION"
+protocolSection.designModule.designInfo.maskingInfo.masking	"SINGLE"
+protocolSection.armsInterventionsModule.armGroups[0].label	"[INTERVENTION_1] arm"
+protocolSection.armsInterventionsModule.armGroups[0].type	"EXPERIMENTAL"
+protocolSection.armsInterventionsModule.armGroups[0].description	"[INTERVENTION_1] arm will receive 4 grams per day of [INTERVENTION_1] ([INTERVENTION_1]) taken twice a day"
+protocolSection.armsInterventionsModule.armGroups[0].interventionNames	["Drug: [INTERVENTION_1]"]
+protocolSection.armsInterventionsModule.armGroups[1].label	"Control"
+protocolSection.armsInterventionsModule.armGroups[1].type	"NO_INTERVENTION"
+protocolSection.armsInterventionsModule.armGroups[1].description	"Control group will not receive [INTERVENTION_1]"
+protocolSection.armsInterventionsModule.interventions[0].type	"DRUG"
+protocolSection.armsInterventionsModule.interventions[0].name	"[INTERVENTION_1]"

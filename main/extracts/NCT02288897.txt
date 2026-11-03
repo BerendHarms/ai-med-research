@@ -1,0 +1,21 @@
+#judge_outcomes	[]
+protocolSection.identificationModule.briefTitle	"[INTERVENTION_1] vs Chemotherapy or Oncolytic Viral Therapy for Treatment of Locally Advanced Cutaneous Melanoma"
+protocolSection.statusModule.overallStatus	"TERMINATED"
+protocolSection.statusModule.whyStopped	"Inadequate rate of enrollment"
+protocolSection.conditionsModule.conditions	["Cutaneous Melanoma"]
+protocolSection.designModule.phases	["PHASE3"]
+protocolSection.designModule.designInfo.allocation	"RANDOMIZED"
+protocolSection.designModule.designInfo.primaryPurpose	"TREATMENT"
+protocolSection.designModule.designInfo.maskingInfo.masking	"SINGLE"
+protocolSection.armsInterventionsModule.armGroups[0].label	"[INTERVENTION_1]"
+protocolSection.armsInterventionsModule.armGroups[0].type	"EXPERIMENTAL"
+protocolSection.armsInterventionsModule.armGroups[0].description	"Subjects will receive intralesional [INTERVENTION_1] to all Study Lesions on study Day 1. [INTERVENTION_1] should be re-administered at 28-day intervals until complete response, disease progression or study termination occurs."
+protocolSection.armsInterventionsModule.armGroups[0].interventionNames	["Drug: [INTERVENTION_1]"]
+protocolSection.armsInterventionsModule.armGroups[1].label	"Chemotherapy or Oncolytic Viral Therapy"
+protocolSection.armsInterventionsModule.armGroups[1].type	"ACTIVE_COMPARATOR"
+protocolSection.armsInterventionsModule.armGroups[1].description	"Subjects will receive (a) [INTERVENTION_2] (intravenously at 850 m/m2) or [INTERVENTION_2] (orally at 200 mg/m2 daily for 5 consecutive days), administered at consecutive 28-day intervals, or (b) intralesional [INTERVENTION_2] [INTERVENTION_2] administered on an initial 21 interval followed by consecutive 14 day intervals, until complete response, disease progression or study termination occurs."
+protocolSection.armsInterventionsModule.armGroups[1].interventionNames	["Drug: [INTERVENTION_2]"]
+protocolSection.armsInterventionsModule.interventions[0].type	"DRUG"
+protocolSection.armsInterventionsModule.interventions[0].name	"[INTERVENTION_1]"
+protocolSection.armsInterventionsModule.interventions[1].type	"DRUG"
+protocolSection.armsInterventionsModule.interventions[1].name	"[INTERVENTION_2]"

@@ -1,0 +1,21 @@
+#judge_outcomes	[]
+protocolSection.identificationModule.briefTitle	"[INTERVENTION_2] vs [INTERVENTION_1] in Patients With Small Cell Lung Cancer"
+protocolSection.statusModule.overallStatus	"TERMINATED"
+protocolSection.statusModule.whyStopped	"Lack of enrollment"
+protocolSection.conditionsModule.conditions	["Small Cell Lung Cancer"]
+protocolSection.designModule.phases	["PHASE2"]
+protocolSection.designModule.designInfo.allocation	"RANDOMIZED"
+protocolSection.designModule.designInfo.primaryPurpose	"TREATMENT"
+protocolSection.designModule.designInfo.maskingInfo.masking	"NONE"
+protocolSection.armsInterventionsModule.armGroups[0].label	"[INTERVENTION_1]"
+protocolSection.armsInterventionsModule.armGroups[0].type	"ACTIVE_COMPARATOR"
+protocolSection.armsInterventionsModule.armGroups[0].description	"[INTERVENTION_1] IV at 1265mg/m\\^2 Days 1-5 of every 21 day cycle"
+protocolSection.armsInterventionsModule.armGroups[0].interventionNames	["Drug: [INTERVENTION_1]", "Drug: [INTERVENTION_2]"]
+protocolSection.armsInterventionsModule.armGroups[1].label	"[INTERVENTION_2]"
+protocolSection.armsInterventionsModule.armGroups[1].type	"EXPERIMENTAL"
+protocolSection.armsInterventionsModule.armGroups[1].description	"[INTERVENTION_2] IV 200mg infusion Day 1 of every 21 day cycle"
+protocolSection.armsInterventionsModule.armGroups[1].interventionNames	["Drug: [INTERVENTION_2]"]
+protocolSection.armsInterventionsModule.interventions[0].type	"DRUG"
+protocolSection.armsInterventionsModule.interventions[0].name	"[INTERVENTION_1]"
+protocolSection.armsInterventionsModule.interventions[1].type	"DRUG"
+protocolSection.armsInterventionsModule.interventions[1].name	"[INTERVENTION_2]"

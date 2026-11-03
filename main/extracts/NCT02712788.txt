@@ -1,0 +1,21 @@
+#judge_outcomes	[]
+protocolSection.identificationModule.briefTitle	"[INTERVENTION_1] in Addition to Hyperdynamic Therapy in the Treatment of Vasospasm Following Aneurysmal Subarachnoid Hemorrhage"
+protocolSection.statusModule.overallStatus	"TERMINATED"
+protocolSection.statusModule.whyStopped	"Completion not feasible due to lack of eligible subjects."
+protocolSection.conditionsModule.conditions	["Cerebral Vasospasm"]
+protocolSection.designModule.phases	["PHASE2"]
+protocolSection.designModule.designInfo.allocation	"RANDOMIZED"
+protocolSection.designModule.designInfo.primaryPurpose	"TREATMENT"
+protocolSection.designModule.designInfo.maskingInfo.masking	"TRIPLE"
+protocolSection.armsInterventionsModule.armGroups[0].label	"[INTERVENTION_1]"
+protocolSection.armsInterventionsModule.armGroups[0].type	"ACTIVE_COMPARATOR"
+protocolSection.armsInterventionsModule.armGroups[0].description	"[INTERVENTION_1] will be administered intravenously at an initial rate of 0.75mCg/kg/min and titrated based on symptoms in addition to hyperdynamic therapy and angiographic therapy as indicated per institutional protocol."
+protocolSection.armsInterventionsModule.armGroups[0].interventionNames	["Drug: [INTERVENTION_1]"]
+protocolSection.armsInterventionsModule.armGroups[1].label	"Placebo"
+protocolSection.armsInterventionsModule.armGroups[1].type	"PLACEBO_COMPARATOR"
+protocolSection.armsInterventionsModule.armGroups[1].description	"Placebo (Normal Saline) will be administered intravenously and titrated based on symptoms in addition to hyperdynamic therapy and angiographic therapy as indicated per institutional protocol."
+protocolSection.armsInterventionsModule.armGroups[1].interventionNames	["Drug: Placebo"]
+protocolSection.armsInterventionsModule.interventions[0].type	"DRUG"
+protocolSection.armsInterventionsModule.interventions[0].name	"[INTERVENTION_1]"
+protocolSection.armsInterventionsModule.interventions[1].type	"DRUG"
+protocolSection.armsInterventionsModule.interventions[1].name	"Placebo"

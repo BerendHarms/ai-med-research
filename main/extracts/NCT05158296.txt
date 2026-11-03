@@ -1,0 +1,25 @@
+#judge_outcomes	[]
+protocolSection.identificationModule.briefTitle	"Study to Evaluate the Efficacy Safety and Tolerability of [INTERVENTION_1] in Subjects With RP Due to Mutations in Exon 13 of the USH2A Gene (Sirius)"
+protocolSection.statusModule.overallStatus	"TERMINATED"
+protocolSection.statusModule.whyStopped	"Business decision"
+protocolSection.conditionsModule.conditions	["Retinitis Pigmentosa", "Usher Syndrome Type 2", "Deaf Blind", "Retinal Disease", "Eye Diseases", "Eye Diseases, Hereditary", "Eye Disorders Congenital", "Vision Disorders"]
+protocolSection.designModule.phases	["PHASE2", "PHASE3"]
+protocolSection.designModule.designInfo.allocation	"RANDOMIZED"
+protocolSection.designModule.designInfo.primaryPurpose	"TREATMENT"
+protocolSection.designModule.designInfo.maskingInfo.masking	"QUADRUPLE"
+protocolSection.armsInterventionsModule.armGroups[0].label	"[INTERVENTION_1] 60/60 µg"
+protocolSection.armsInterventionsModule.armGroups[0].type	"EXPERIMENTAL"
+protocolSection.armsInterventionsModule.armGroups[0].description	"60 µg loading dose administered on Day 1, 60 µg maintenance dose administered at Month 3 and every 6 months thereafter"
+protocolSection.armsInterventionsModule.armGroups[0].interventionNames	["Drug: [INTERVENTION_1]"]
+protocolSection.armsInterventionsModule.armGroups[1].label	"[INTERVENTION_1] 180/60 µg"
+protocolSection.armsInterventionsModule.armGroups[1].type	"EXPERIMENTAL"
+protocolSection.armsInterventionsModule.armGroups[1].description	"180 µg loading dose administered on Day 1, 60 µg maintenance dose administered at Month 3 and every 6 months thereafter"
+protocolSection.armsInterventionsModule.armGroups[1].interventionNames	["Drug: [INTERVENTION_1]"]
+protocolSection.armsInterventionsModule.armGroups[2].label	"[INTERVENTION_2]"
+protocolSection.armsInterventionsModule.armGroups[2].type	"SHAM_COMPARATOR"
+protocolSection.armsInterventionsModule.armGroups[2].description	"[INTERVENTION_2] (no experimental drug administered) on Day 1, Month 3 and every 6 months thereafter"
+protocolSection.armsInterventionsModule.armGroups[2].interventionNames	["Other: [INTERVENTION_2]"]
+protocolSection.armsInterventionsModule.interventions[0].type	"DRUG"
+protocolSection.armsInterventionsModule.interventions[0].name	"[INTERVENTION_1]"
+protocolSection.armsInterventionsModule.interventions[1].type	"OTHER"
+protocolSection.armsInterventionsModule.interventions[1].name	"[INTERVENTION_2]"

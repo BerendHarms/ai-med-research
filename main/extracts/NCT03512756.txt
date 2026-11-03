@@ -1,0 +1,21 @@
+#judge_outcomes	[]
+protocolSection.identificationModule.briefTitle	"A Randomized Phase 2/3 Multi-Center Study of [INTERVENTION_1] in Participants With Metastatic Pancreatic Cancer"
+protocolSection.statusModule.overallStatus	"TERMINATED"
+protocolSection.statusModule.whyStopped	"Sponsor's decision"
+protocolSection.conditionsModule.conditions	["Pancreatic Cancer"]
+protocolSection.designModule.phases	["PHASE2", "PHASE3"]
+protocolSection.designModule.designInfo.allocation	"RANDOMIZED"
+protocolSection.designModule.designInfo.primaryPurpose	"TREATMENT"
+protocolSection.designModule.designInfo.maskingInfo.masking	"NONE"
+protocolSection.armsInterventionsModule.armGroups[0].label	"Part 1 and Part 2 [INTERVENTION_1] Arm"
+protocolSection.armsInterventionsModule.armGroups[0].type	"EXPERIMENTAL"
+protocolSection.armsInterventionsModule.armGroups[0].description	"(Part 1 enrollment complete) [INTERVENTION_1] [INTERVENTION_1] with MPS ([INTERVENTION_1], [INTERVENTION_1] and [INTERVENTION_1])\n\n(Part 2 actively enrolling) [INTERVENTION_1] (920 mg per day) [INTERVENTION_1] with MPS ([INTERVENTION_1], [INTERVENTION_1] and [INTERVENTION_1]) will be administered to 125 evaluable participants until unacceptable toxicity, disease progression, or any of the treatment discontinuation criteria are met."
+protocolSection.armsInterventionsModule.armGroups[0].interventionNames	["Drug: [INTERVENTION_1]"]
+protocolSection.armsInterventionsModule.armGroups[1].label	"[INTERVENTION_2]"
+protocolSection.armsInterventionsModule.armGroups[1].type	"EXPERIMENTAL"
+protocolSection.armsInterventionsModule.armGroups[1].description	"[INTERVENTION_2] therapy will be administered for a total of 125 evaluable participants until unacceptable toxicity, disease progression, or any of the treatment discontinuation criteria are met."
+protocolSection.armsInterventionsModule.armGroups[1].interventionNames	["Drug: [INTERVENTION_2]"]
+protocolSection.armsInterventionsModule.interventions[0].type	"DRUG"
+protocolSection.armsInterventionsModule.interventions[0].name	"[INTERVENTION_1]"
+protocolSection.armsInterventionsModule.interventions[1].type	"DRUG"
+protocolSection.armsInterventionsModule.interventions[1].name	"[INTERVENTION_2]"

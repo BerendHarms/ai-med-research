@@ -1,0 +1,36 @@
+#judge_outcomes	[0]
+protocolSection.identificationModule.briefTitle	"Efficacy and Safety of [INTERVENTION_1] in Acute Spinal Cord Injury: Prevention of Bone Loss"
+protocolSection.statusModule.overallStatus	"TERMINATED"
+protocolSection.statusModule.whyStopped	"difficulty in enrollment"
+protocolSection.conditionsModule.conditions	["Bone Loss"]
+protocolSection.designModule.phases	["PHASE2"]
+protocolSection.designModule.designInfo.allocation	"RANDOMIZED"
+protocolSection.designModule.designInfo.primaryPurpose	"PREVENTION"
+protocolSection.designModule.designInfo.maskingInfo.masking	"TRIPLE"
+protocolSection.armsInterventionsModule.armGroups[0].label	"[INTERVENTION_1]"
+protocolSection.armsInterventionsModule.armGroups[0].type	"EXPERIMENTAL"
+protocolSection.armsInterventionsModule.armGroups[0].interventionNames	["Drug: [INTERVENTION_1]"]
+protocolSection.armsInterventionsModule.armGroups[1].label	"placebo"
+protocolSection.armsInterventionsModule.armGroups[1].type	"PLACEBO_COMPARATOR"
+protocolSection.armsInterventionsModule.armGroups[1].interventionNames	["Drug: placebo"]
+protocolSection.armsInterventionsModule.interventions[0].type	"DRUG"
+protocolSection.armsInterventionsModule.interventions[0].name	"[INTERVENTION_1]"
+protocolSection.armsInterventionsModule.interventions[1].type	"DRUG"
+protocolSection.armsInterventionsModule.interventions[1].name	"placebo"
+resultsSection.outcomeMeasuresModule.outcomeMeasures[0].type	"PRIMARY"
+resultsSection.outcomeMeasuresModule.outcomeMeasures[0].title	"Bone Mass Density (BMD) at Total Hip"
+resultsSection.outcomeMeasuresModule.outcomeMeasures[0].description	"bone mineral density measured by DXA at the total hip"
+resultsSection.outcomeMeasuresModule.outcomeMeasures[0].reportingStatus	"POSTED"
+resultsSection.outcomeMeasuresModule.outcomeMeasures[0].paramType	"MEAN"
+resultsSection.outcomeMeasuresModule.outcomeMeasures[0].dispersionType	"Standard Deviation"
+resultsSection.outcomeMeasuresModule.outcomeMeasures[0].unitOfMeasure	"%change in BMD from baseline"
+resultsSection.outcomeMeasuresModule.outcomeMeasures[0].timeFrame	"6 months"
+resultsSection.outcomeMeasuresModule.outcomeMeasures[0].groups[0].id	"OG000"
+resultsSection.outcomeMeasuresModule.outcomeMeasures[0].groups[0].title	"[INTERVENTION_1]"
+resultsSection.outcomeMeasuresModule.outcomeMeasures[0].groups[0].description	"[INTERVENTION_1]: [INTERVENTION_1], 5mg, iv"
+resultsSection.outcomeMeasuresModule.outcomeMeasures[0].groups[1].id	"OG001"
+resultsSection.outcomeMeasuresModule.outcomeMeasures[0].groups[1].title	"Placebo"
+resultsSection.outcomeMeasuresModule.outcomeMeasures[0].groups[1].description	"placebo: iv"
+resultsSection.outcomeMeasuresModule.outcomeMeasures[0].analyses[0].groupIds	["OG000", "OG001"]
+resultsSection.outcomeMeasuresModule.outcomeMeasures[0].analyses[0].nonInferiorityType	"SUPERIORITY"
+resultsSection.outcomeMeasuresModule.outcomeMeasures[0].analyses[0].statisticalMethod	"t-test, 2 sided"

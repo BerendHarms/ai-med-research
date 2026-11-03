@@ -1,0 +1,25 @@
+#judge_outcomes	[]
+protocolSection.identificationModule.briefTitle	"[INTERVENTION_1] Use in Septic Shock"
+protocolSection.statusModule.overallStatus	"TERMINATED"
+protocolSection.statusModule.whyStopped	"No funding for the study; not enough staff"
+protocolSection.conditionsModule.conditions	["Septic Shock"]
+protocolSection.designModule.phases	["PHASE3"]
+protocolSection.designModule.designInfo.allocation	"RANDOMIZED"
+protocolSection.designModule.designInfo.primaryPurpose	"TREATMENT"
+protocolSection.designModule.designInfo.maskingInfo.masking	"TRIPLE"
+protocolSection.armsInterventionsModule.armGroups[0].label	"Placebo"
+protocolSection.armsInterventionsModule.armGroups[0].type	"PLACEBO_COMPARATOR"
+protocolSection.armsInterventionsModule.armGroups[0].description	"Investigational pharmacy formulated placebo. In early phase patients will be randomized to placebo, 10mg TID [INTERVENTION_1] or 20 mg TID [INTERVENTION_1]. (15 per group)"
+protocolSection.armsInterventionsModule.armGroups[0].interventionNames	["Other: placebo"]
+protocolSection.armsInterventionsModule.armGroups[1].label	"[INTERVENTION_1] 10 mg TID"
+protocolSection.armsInterventionsModule.armGroups[1].type	"EXPERIMENTAL"
+protocolSection.armsInterventionsModule.armGroups[1].description	"In early phase patients will be randomized to placebo, 10mg TID [INTERVENTION_1] or 20 mg TID [INTERVENTION_1]. (15 per group). After the first 45 patients are enrolled, interim safety and efficacy analysis will dictate which experimental group is continued/open to further enrollment (either 10 mg [INTERVENTION_1] TID or 20 mg [INTERVENTION_1] TID)."
+protocolSection.armsInterventionsModule.armGroups[1].interventionNames	["Drug: [INTERVENTION_1]"]
+protocolSection.armsInterventionsModule.armGroups[2].label	"[INTERVENTION_1] 20 mg TID"
+protocolSection.armsInterventionsModule.armGroups[2].type	"EXPERIMENTAL"
+protocolSection.armsInterventionsModule.armGroups[2].description	"In early phase patients will be randomized to placebo, 10mg TID [INTERVENTION_1] or 20 mg TID [INTERVENTION_1]. (15 per group). After the first 45 patients are enrolled, interim safety and efficacy analysis will dictate which experimental group is continued/open to further enrollment (either 10 mg [INTERVENTION_1] TID or 20 mg [INTERVENTION_1] TID)."
+protocolSection.armsInterventionsModule.armGroups[2].interventionNames	["Drug: [INTERVENTION_1]"]
+protocolSection.armsInterventionsModule.interventions[0].type	"DRUG"
+protocolSection.armsInterventionsModule.interventions[0].name	"[INTERVENTION_1]"
+protocolSection.armsInterventionsModule.interventions[1].type	"OTHER"
+protocolSection.armsInterventionsModule.interventions[1].name	"placebo"

@@ -1,0 +1,40 @@
+#judge_outcomes	[0]
+protocolSection.identificationModule.briefTitle	"[INTERVENTION_1] and [INTERVENTION_2] Every 14 Days Versus Every 21 Days in Advanced Non Small Cell Lung Cancer"
+protocolSection.statusModule.overallStatus	"TERMINATED"
+protocolSection.statusModule.whyStopped	"Trial was stopped early due to low enrollment"
+protocolSection.conditionsModule.conditions	["Non-Small-Cell Lung Cancer"]
+protocolSection.designModule.phases	["PHASE2"]
+protocolSection.designModule.designInfo.allocation	"RANDOMIZED"
+protocolSection.designModule.designInfo.primaryPurpose	"TREATMENT"
+protocolSection.designModule.designInfo.maskingInfo.masking	"NONE"
+protocolSection.armsInterventionsModule.armGroups[0].label	"A"
+protocolSection.armsInterventionsModule.armGroups[0].type	"EXPERIMENTAL"
+protocolSection.armsInterventionsModule.armGroups[0].interventionNames	["Drug: [INTERVENTION_1]", "Drug: [INTERVENTION_2]"]
+protocolSection.armsInterventionsModule.armGroups[1].label	"B"
+protocolSection.armsInterventionsModule.armGroups[1].type	"EXPERIMENTAL"
+protocolSection.armsInterventionsModule.armGroups[1].interventionNames	["Drug: [INTERVENTION_1]", "Drug: [INTERVENTION_2]"]
+protocolSection.armsInterventionsModule.interventions[0].type	"DRUG"
+protocolSection.armsInterventionsModule.interventions[0].name	"[INTERVENTION_1]"
+protocolSection.armsInterventionsModule.interventions[1].type	"DRUG"
+protocolSection.armsInterventionsModule.interventions[1].name	"[INTERVENTION_2]"
+resultsSection.outcomeMeasuresModule.outcomeMeasures[0].type	"PRIMARY"
+resultsSection.outcomeMeasuresModule.outcomeMeasures[0].title	"Best Overall Tumor Response"
+resultsSection.outcomeMeasuresModule.outcomeMeasures[0].description	"Best response recorded from the start of treatment until disease progression/recurrence using Response Evaluation Criteria In Solid Tumors (RECIST) criteria that defines when participants improve (\"respond\"), stay the same (\"stable\"), or worsen (\"progression\") during treatment."
+resultsSection.outcomeMeasuresModule.outcomeMeasures[0].reportingStatus	"POSTED"
+resultsSection.outcomeMeasuresModule.outcomeMeasures[0].paramType	"NUMBER"
+resultsSection.outcomeMeasuresModule.outcomeMeasures[0].unitOfMeasure	"participants"
+resultsSection.outcomeMeasuresModule.outcomeMeasures[0].timeFrame	"baseline and every 14 or 21 day cycle (6-9 cycles), every 6 weeks post-therapy follow-up"
+resultsSection.outcomeMeasuresModule.outcomeMeasures[0].groups[0].id	"OG000"
+resultsSection.outcomeMeasuresModule.outcomeMeasures[0].groups[0].title	"21-Day Cycle"
+resultsSection.outcomeMeasuresModule.outcomeMeasures[0].groups[0].description	"[INTERVENTION_1] and [INTERVENTION_2] Day 1 followed by [INTERVENTION_2] Day 8, every 21 days x 6 cycles"
+resultsSection.outcomeMeasuresModule.outcomeMeasures[0].groups[1].id	"OG001"
+resultsSection.outcomeMeasuresModule.outcomeMeasures[0].groups[1].title	"14-Day Cycle"
+resultsSection.outcomeMeasuresModule.outcomeMeasures[0].groups[1].description	"[INTERVENTION_1] and [INTERVENTION_2] Day 1, every 14 days x 9 cycles"
+resultsSection.outcomeMeasuresModule.outcomeMeasures[0].classes[0].title	"Complete Response"
+resultsSection.outcomeMeasuresModule.outcomeMeasures[0].classes[1].title	"Partial Response"
+resultsSection.outcomeMeasuresModule.outcomeMeasures[0].analyses[0].groupIds	["OG000", "OG001"]
+resultsSection.outcomeMeasuresModule.outcomeMeasures[0].analyses[0].groupDescription	"The response rates are separately evaluated for these two treatment arms. For each arm, a sample size of ## achieves ##% power to detect a difference of ##% between the null hypothesis of ##% response rate and the alternative hypothesis of ##% using a one-sided, binomial hypothesis test with a target significance level of #.#% (the actual significance level is #.#%)."
+resultsSection.outcomeMeasuresModule.outcomeMeasures[0].analyses[0].nonInferiorityType	"SUPERIORITY_OR_OTHER"
+resultsSection.outcomeMeasuresModule.outcomeMeasures[0].analyses[0].testedNonInferiority	false
+resultsSection.outcomeMeasuresModule.outcomeMeasures[0].analyses[0].statisticalMethod	"Fisher Exact"
+resultsSection.outcomeMeasuresModule.outcomeMeasures[0].analyses[0].ciPctValue	"95"

@@ -1,0 +1,33 @@
+#judge_outcomes	[]
+protocolSection.identificationModule.briefTitle	"Evaluating the Early Bactericidal Activity, Safety and Tolerability of Nebulised [INTERVENTION_1] in Adults With Tuberculosis"
+protocolSection.statusModule.overallStatus	"TERMINATED"
+protocolSection.statusModule.whyStopped	"Decision was made by the sponsor not to progress to Stage 2"
+protocolSection.conditionsModule.conditions	["Rifampicin Susceptible Pulmonary Tuberculosis"]
+protocolSection.designModule.phases	["PHASE2"]
+protocolSection.designModule.designInfo.allocation	"RANDOMIZED"
+protocolSection.designModule.designInfo.primaryPurpose	"TREATMENT"
+protocolSection.designModule.designInfo.maskingInfo.masking	"SINGLE"
+protocolSection.armsInterventionsModule.armGroups[0].label	"1 (Active)"
+protocolSection.armsInterventionsModule.armGroups[0].type	"EXPERIMENTAL"
+protocolSection.armsInterventionsModule.armGroups[0].description	"Inhaled [INTERVENTION_1] 6ml via nebulisation three times daily"
+protocolSection.armsInterventionsModule.armGroups[0].interventionNames	["Drug: [INTERVENTION_1]"]
+protocolSection.armsInterventionsModule.armGroups[1].label	"2 (Control)"
+protocolSection.armsInterventionsModule.armGroups[1].type	"ACTIVE_COMPARATOR"
+protocolSection.armsInterventionsModule.armGroups[1].description	"[INTERVENTION_2] taken orally once daily"
+protocolSection.armsInterventionsModule.armGroups[1].interventionNames	["Drug: [INTERVENTION_2]"]
+protocolSection.armsInterventionsModule.armGroups[2].label	"3 (Active)"
+protocolSection.armsInterventionsModule.armGroups[2].type	"EXPERIMENTAL"
+protocolSection.armsInterventionsModule.armGroups[2].description	"Inhaled [INTERVENTION_1] 6 ml via nebulisation once daily"
+protocolSection.armsInterventionsModule.armGroups[2].interventionNames	["Drug: [INTERVENTION_1]"]
+protocolSection.armsInterventionsModule.armGroups[3].label	"4 (Active)"
+protocolSection.armsInterventionsModule.armGroups[3].type	"EXPERIMENTAL"
+protocolSection.armsInterventionsModule.armGroups[3].description	"Inhaled [INTERVENTION_1] 6 ml via nebulisation twice daily"
+protocolSection.armsInterventionsModule.armGroups[3].interventionNames	["Drug: [INTERVENTION_1]"]
+protocolSection.armsInterventionsModule.armGroups[4].label	"5 (Active)"
+protocolSection.armsInterventionsModule.armGroups[4].type	"EXPERIMENTAL"
+protocolSection.armsInterventionsModule.armGroups[4].description	"Inhaled [INTERVENTION_1] 6 ml via nebulisation three times daily plus [INTERVENTION_2] taken orally once dialy"
+protocolSection.armsInterventionsModule.armGroups[4].interventionNames	["Drug: [INTERVENTION_1]", "Drug: [INTERVENTION_2]"]
+protocolSection.armsInterventionsModule.interventions[0].type	"DRUG"
+protocolSection.armsInterventionsModule.interventions[0].name	"[INTERVENTION_1]"
+protocolSection.armsInterventionsModule.interventions[1].type	"DRUG"
+protocolSection.armsInterventionsModule.interventions[1].name	"[INTERVENTION_2]"

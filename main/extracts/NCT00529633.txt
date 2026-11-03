@@ -1,0 +1,21 @@
+#judge_outcomes	[]
+protocolSection.identificationModule.briefTitle	"The Effect of [INTERVENTION_1] in Suppression of the Systemic Inflammatory Response Syndrome in Hemodialysis Patients"
+protocolSection.statusModule.overallStatus	"TERMINATED"
+protocolSection.statusModule.whyStopped	"Low enrollment -- We could not recruit patients willing to be enrolled"
+protocolSection.conditionsModule.conditions	["Hypoalbuminemia"]
+protocolSection.designModule.phases	["PHASE3"]
+protocolSection.designModule.designInfo.allocation	"RANDOMIZED"
+protocolSection.designModule.designInfo.primaryPurpose	"TREATMENT"
+protocolSection.designModule.designInfo.maskingInfo.masking	"SINGLE"
+protocolSection.armsInterventionsModule.armGroups[0].label	"[INTERVENTION_1]"
+protocolSection.armsInterventionsModule.armGroups[0].type	"ACTIVE_COMPARATOR"
+protocolSection.armsInterventionsModule.armGroups[0].description	"1. 12 End stage renal disease (ESRD) patients on hemodialysis for at least 3 months\n2. Serum C reactive protein level of ≥ 0.8 mg/dl\n3. Serum albumin \\< 3.8 g/dl (BCG)\n4. Patients will receive 100mg [INTERVENTION_1] for a period of 4 weeks; if somnolence tolerated, dosage is increased to 200mg nightly for a period of 20 more weeks -- to total of 24 weeks on [INTERVENTION_1]."
+protocolSection.armsInterventionsModule.armGroups[0].interventionNames	["Drug: [INTERVENTION_1]"]
+protocolSection.armsInterventionsModule.armGroups[1].label	"No Drug"
+protocolSection.armsInterventionsModule.armGroups[1].type	"PLACEBO_COMPARATOR"
+protocolSection.armsInterventionsModule.armGroups[1].description	"1. 12 End stage renal disease (ESRD) patients on hemodialysis for at least 3 months\n2. Serum C reactive protein level of ≥ 0.8 mg/dl\n3. Serum albumin \\< 3.8 g/dl (BCG)\n4. Patients will receive Placebo ([INTERVENTION_2]) for a period of 24 weeks."
+protocolSection.armsInterventionsModule.armGroups[1].interventionNames	["Other: [INTERVENTION_2]"]
+protocolSection.armsInterventionsModule.interventions[0].type	"DRUG"
+protocolSection.armsInterventionsModule.interventions[0].name	"[INTERVENTION_1]"
+protocolSection.armsInterventionsModule.interventions[1].type	"OTHER"
+protocolSection.armsInterventionsModule.interventions[1].name	"[INTERVENTION_2]"

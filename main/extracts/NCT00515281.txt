@@ -1,0 +1,37 @@
+#judge_outcomes	[1]
+protocolSection.identificationModule.briefTitle	"[INTERVENTION_1] and Neuroprotection in Premature Infants"
+protocolSection.statusModule.overallStatus	"TERMINATED"
+protocolSection.statusModule.whyStopped	"The pace of patient enrolledment forced recruitment to stop after 273 patients."
+protocolSection.conditionsModule.conditions	["Prematurity", "Bronchopulmonary Dysplasia", "Intraventricular Hemorrhage", "Periventricular Leukomalacia"]
+protocolSection.designModule.phases	["PHASE2", "PHASE3"]
+protocolSection.designModule.designInfo.allocation	"RANDOMIZED"
+protocolSection.designModule.designInfo.primaryPurpose	"PREVENTION"
+protocolSection.designModule.designInfo.maskingInfo.masking	"QUADRUPLE"
+protocolSection.armsInterventionsModule.armGroups[0].label	"[INTERVENTION_1] Control (Short [INTERVENTION_1])"
+protocolSection.armsInterventionsModule.armGroups[0].type	"PLACEBO_COMPARATOR"
+protocolSection.armsInterventionsModule.armGroups[0].description	"[INTERVENTION_1] will be given to infants in the control group for the first 7 days of the study gas, then [INTERVENTION_2] or room air, as clinically appropriate, on the 8th day, until 33 weeks corrected age"
+protocolSection.armsInterventionsModule.armGroups[0].interventionNames	["Drug: [INTERVENTION_1]"]
+protocolSection.armsInterventionsModule.armGroups[1].label	"[INTERVENTION_1] Treatment (Long [INTERVENTION_1])"
+protocolSection.armsInterventionsModule.armGroups[1].type	"EXPERIMENTAL"
+protocolSection.armsInterventionsModule.armGroups[1].description	"The treatment group will receive [INTERVENTION_1], combined with [INTERVENTION_2] or room air, until 33 weeks corrected age."
+protocolSection.armsInterventionsModule.armGroups[1].interventionNames	["Drug: [INTERVENTION_1]", "Drug: [INTERVENTION_2]"]
+protocolSection.armsInterventionsModule.interventions[0].type	"DRUG"
+protocolSection.armsInterventionsModule.interventions[0].name	"[INTERVENTION_1]"
+protocolSection.armsInterventionsModule.interventions[1].type	"DRUG"
+protocolSection.armsInterventionsModule.interventions[1].name	"[INTERVENTION_2]"
+resultsSection.outcomeMeasuresModule.outcomeMeasures[1].type	"PRIMARY"
+resultsSection.outcomeMeasuresModule.outcomeMeasures[1].title	"Bronchopulmonary Dysplasia (BPD) or Death"
+resultsSection.outcomeMeasuresModule.outcomeMeasures[1].description	"Need for respiratory support at 36 weeks post-menstrual age, either as positive pressure or supplemental [INTERVENTION_2] to maintain [INTERVENTION_2] saturations \\>90%, or death before discharge"
+resultsSection.outcomeMeasuresModule.outcomeMeasures[1].reportingStatus	"POSTED"
+resultsSection.outcomeMeasuresModule.outcomeMeasures[1].paramType	"COUNT_OF_PARTICIPANTS"
+resultsSection.outcomeMeasuresModule.outcomeMeasures[1].unitOfMeasure	"Participants"
+resultsSection.outcomeMeasuresModule.outcomeMeasures[1].timeFrame	"36 weeks of age corrected (BPD) or before discharge (death)"
+resultsSection.outcomeMeasuresModule.outcomeMeasures[1].groups[0].id	"OG000"
+resultsSection.outcomeMeasuresModule.outcomeMeasures[1].groups[0].title	"[INTERVENTION_1] Control (Short [INTERVENTION_1])"
+resultsSection.outcomeMeasuresModule.outcomeMeasures[1].groups[0].description	"[INTERVENTION_1] will be given to infants in the control group for the first 7 days of the study gas, then [INTERVENTION_2] or room air, as clinically appropriate, on the 8th day, until 33 weeks corrected age\n\n[INTERVENTION_1]: The amount of gas will be carefully controlled and adjusted to the level that best improves the function of subject's lungs. The subject will remain on [INTERVENTION_1] until he/she reaches 33 weeks of gestation if assigned to the treatment arm, or until the 8th day of the study if he/she is assigned to the control arm."
+resultsSection.outcomeMeasuresModule.outcomeMeasures[1].groups[1].id	"OG001"
+resultsSection.outcomeMeasuresModule.outcomeMeasures[1].groups[1].title	"[INTERVENTION_1] Treatment (Long [INTERVENTION_1])"
+resultsSection.outcomeMeasuresModule.outcomeMeasures[1].groups[1].description	"The treatment group will receive [INTERVENTION_1], combined with [INTERVENTION_2] or room air, until 33 weeks corrected age.\n\n[INTERVENTION_1]: The amount of gas will be carefully controlled and adjusted to the level that best improves the function of subject's lungs. The subject will remain on [INTERVENTION_1] until he/she reaches 33 weeks of gestation if assigned to the treatment arm, or until the 8th day of the study if he/she is assigned to the control arm.\n\n[INTERVENTION_2]: The amount of gas will be carefully controlled and adjusted to the level that best improves the function of the subject's lungs. Subjects in the control arm of the study will receive [INTERVENTION_2] beginning on the 8th day of the study until he/she reaches 33 weeks of gestation."
+resultsSection.outcomeMeasuresModule.outcomeMeasures[1].analyses[0].groupIds	["OG000", "OG001"]
+resultsSection.outcomeMeasuresModule.outcomeMeasures[1].analyses[0].nonInferiorityType	"SUPERIORITY"
+resultsSection.outcomeMeasuresModule.outcomeMeasures[1].analyses[0].statisticalMethod	"Chi-squared"

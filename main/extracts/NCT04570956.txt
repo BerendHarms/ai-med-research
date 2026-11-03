@@ -1,0 +1,29 @@
+#judge_outcomes	[]
+protocolSection.identificationModule.briefTitle	"[INTERVENTION_1] vs. TamGel vs. Control in Women With Atypical Hyperplasia, Lobular Carcinoma In Situ, or Increased [INTERVENTION_2] Cancer Risk"
+protocolSection.statusModule.overallStatus	"TERMINATED"
+protocolSection.statusModule.whyStopped	"grant and funding expired"
+protocolSection.conditionsModule.conditions	["[INTERVENTION_2] Atypical Hyperplasia", "[INTERVENTION_2] Lobular Carcinoma in Situ", "[INTERVENTION_2] Atypical Lobular Hyperplasia", "[INTERVENTION_2] Carcinoma"]
+protocolSection.designModule.phases	["PHASE2"]
+protocolSection.designModule.designInfo.allocation	"RANDOMIZED"
+protocolSection.designModule.designInfo.primaryPurpose	"TREATMENT"
+protocolSection.designModule.designInfo.maskingInfo.masking	"TRIPLE"
+protocolSection.armsInterventionsModule.armGroups[0].label	"[INTERVENTION_1] 10 mg/day"
+protocolSection.armsInterventionsModule.armGroups[0].type	"EXPERIMENTAL"
+protocolSection.armsInterventionsModule.armGroups[0].description	"[INTERVENTION_1] 10 mg/day"
+protocolSection.armsInterventionsModule.armGroups[0].interventionNames	["Drug: [INTERVENTION_1]", "Other: [INTERVENTION_4]"]
+protocolSection.armsInterventionsModule.armGroups[1].label	"Topical [INTERVENTION_2] ([INTERVENTION_2]) gel 4 mg/[INTERVENTION_2] [INTERVENTION_2]/day"
+protocolSection.armsInterventionsModule.armGroups[1].type	"EXPERIMENTAL"
+protocolSection.armsInterventionsModule.armGroups[1].description	"Topical [INTERVENTION_2] ([INTERVENTION_2]) gel 4 mg/[INTERVENTION_2] [INTERVENTION_2]/day\n\n+oral placebo"
+protocolSection.armsInterventionsModule.armGroups[1].interventionNames	["Drug: [INTERVENTION_2]", "Other: [INTERVENTION_4]"]
+protocolSection.armsInterventionsModule.armGroups[2].label	"Control"
+protocolSection.armsInterventionsModule.armGroups[2].type	"EXPERIMENTAL"
+protocolSection.armsInterventionsModule.armGroups[2].description	"Oral and gel placebo"
+protocolSection.armsInterventionsModule.armGroups[2].interventionNames	["Drug: Placebo", "Other: [INTERVENTION_4]"]
+protocolSection.armsInterventionsModule.interventions[0].type	"DRUG"
+protocolSection.armsInterventionsModule.interventions[0].name	"[INTERVENTION_1]"
+protocolSection.armsInterventionsModule.interventions[1].type	"DRUG"
+protocolSection.armsInterventionsModule.interventions[1].name	"[INTERVENTION_2]"
+protocolSection.armsInterventionsModule.interventions[2].type	"DRUG"
+protocolSection.armsInterventionsModule.interventions[2].name	"Placebo"
+protocolSection.armsInterventionsModule.interventions[3].type	"OTHER"
+protocolSection.armsInterventionsModule.interventions[3].name	"[INTERVENTION_4]"

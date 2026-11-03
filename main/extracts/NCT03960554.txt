@@ -1,0 +1,21 @@
+#judge_outcomes	[]
+protocolSection.identificationModule.briefTitle	"The Effects of 12-months of [INTERVENTION_1] on Bone Density in Prevalent Kidney Transplant Recipients"
+protocolSection.statusModule.overallStatus	"TERMINATED"
+protocolSection.statusModule.whyStopped	"Study lost funding"
+protocolSection.conditionsModule.conditions	["Osteoporosis", "Renal Osteodystrophy", "Kidney Transplant; Complications"]
+protocolSection.designModule.phases	["PHASE2"]
+protocolSection.designModule.designInfo.allocation	"RANDOMIZED"
+protocolSection.designModule.designInfo.primaryPurpose	"TREATMENT"
+protocolSection.designModule.designInfo.maskingInfo.masking	"DOUBLE"
+protocolSection.armsInterventionsModule.armGroups[0].label	"Active drug"
+protocolSection.armsInterventionsModule.armGroups[0].type	"ACTIVE_COMPARATOR"
+protocolSection.armsInterventionsModule.armGroups[0].description	"[INTERVENTION_1] 60 mg subcutaneous injection every 6 months for 12 months (i.e., 2 injections)"
+protocolSection.armsInterventionsModule.armGroups[0].interventionNames	["Drug: [INTERVENTION_1]"]
+protocolSection.armsInterventionsModule.armGroups[1].label	"Placebo"
+protocolSection.armsInterventionsModule.armGroups[1].type	"PLACEBO_COMPARATOR"
+protocolSection.armsInterventionsModule.armGroups[1].description	"Placebo subcutaneous injection every 6 months for 12 months (i.e., 2 injections)"
+protocolSection.armsInterventionsModule.armGroups[1].interventionNames	["Other: Placebo"]
+protocolSection.armsInterventionsModule.interventions[0].type	"DRUG"
+protocolSection.armsInterventionsModule.interventions[0].name	"[INTERVENTION_1]"
+protocolSection.armsInterventionsModule.interventions[1].type	"OTHER"
+protocolSection.armsInterventionsModule.interventions[1].name	"Placebo"

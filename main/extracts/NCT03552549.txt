@@ -1,0 +1,21 @@
+#judge_outcomes	[]
+protocolSection.identificationModule.briefTitle	"SCH 54031 PEG12000 [INTERVENTION_2] [INTERVENTION_1] ([INTERVENTION_1], [INTERVENTION_1]) vs. [INTERVENTION_2]®A (SCH 30500, [INTERVENTION_2]) as Adjuvant Therapy for Melanoma (C98-135, [INTERVENTION_1]-002)"
+protocolSection.statusModule.overallStatus	"TERMINATED"
+protocolSection.statusModule.whyStopped	"This study was closed to enrollment prematurely due to sub-optimal accrual."
+protocolSection.conditionsModule.conditions	["Melanoma"]
+protocolSection.designModule.phases	["PHASE2", "PHASE3"]
+protocolSection.designModule.designInfo.allocation	"RANDOMIZED"
+protocolSection.designModule.designInfo.primaryPurpose	"TREATMENT"
+protocolSection.designModule.designInfo.maskingInfo.masking	"NONE"
+protocolSection.armsInterventionsModule.armGroups[0].label	"[INTERVENTION_1]"
+protocolSection.armsInterventionsModule.armGroups[0].type	"EXPERIMENTAL"
+protocolSection.armsInterventionsModule.armGroups[0].description	"Participants with stage III node positive cutaneous melanoma will receive subcutaneous [INTERVENTION_1] (6.0 ug/kg weekly) for 2 years post-surgery."
+protocolSection.armsInterventionsModule.armGroups[0].interventionNames	["Biological: [INTERVENTION_1]"]
+protocolSection.armsInterventionsModule.armGroups[1].label	"[INTERVENTION_2]"
+protocolSection.armsInterventionsModule.armGroups[1].type	"EXPERIMENTAL"
+protocolSection.armsInterventionsModule.armGroups[1].description	"Participants with stage III node positive cutaneous melanoma will receive intravenous [INTERVENTION_2] (20 million international units \\[MIU\\]/m\\^2/day, 5 days a week) for 4 weeks followed by subcutaneous [INTERVENTION_2] (10 MIU/m\\^2 three times per week) for 48 weeks post-surgery."
+protocolSection.armsInterventionsModule.armGroups[1].interventionNames	["Biological: [INTERVENTION_2]"]
+protocolSection.armsInterventionsModule.interventions[0].type	"BIOLOGICAL"
+protocolSection.armsInterventionsModule.interventions[0].name	"[INTERVENTION_1]"
+protocolSection.armsInterventionsModule.interventions[1].type	"BIOLOGICAL"
+protocolSection.armsInterventionsModule.interventions[1].name	"[INTERVENTION_2]"

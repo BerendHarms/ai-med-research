@@ -1,0 +1,23 @@
+#judge_outcomes	[]
+protocolSection.identificationModule.briefTitle	"Randomized Efficacy Study of [INTERVENTION_1] to Treat Primary Refractory or Early Relapsed Neuroblastoma"
+protocolSection.statusModule.overallStatus	"TERMINATED"
+protocolSection.statusModule.whyStopped	"Lack of Enrollment"
+protocolSection.conditionsModule.conditions	["Neuroblastoma"]
+protocolSection.designModule.phases	["PHASE1", "PHASE2"]
+protocolSection.designModule.designInfo.allocation	"RANDOMIZED"
+protocolSection.designModule.designInfo.primaryPurpose	"TREATMENT"
+protocolSection.designModule.designInfo.maskingInfo.masking	"NONE"
+protocolSection.armsInterventionsModule.armGroups[0].label	"Arm A- [INTERVENTION_2] and [INTERVENTION_3]"
+protocolSection.armsInterventionsModule.armGroups[0].type	"ACTIVE_COMPARATOR"
+protocolSection.armsInterventionsModule.armGroups[0].description	"1. Oral (PO) [INTERVENTION_2] at a dose of 100mg/m2 on days 1-5 of each 28 day cycle.\n2. Intravenous (IV) [INTERVENTION_3] at a dose of 10mg/m2 on days 1-5 and 8-12 of each 28 day cycle.\n\nPatients who show progression on the I+TMZ arm may crossover to the I+TMZ+[INTERVENTION_1] arm at anytime during cycles 1 to 6. If there is evidence of progression after completion of the I+TMZ arm (after completion of cycle 6) then the patient will have been considered to have completed therapy and is not eligible for the crossover."
+protocolSection.armsInterventionsModule.armGroups[0].interventionNames	["Drug: [INTERVENTION_2]", "Drug: [INTERVENTION_3]"]
+protocolSection.armsInterventionsModule.armGroups[1].label	"Arm B- [INTERVENTION_2]/[INTERVENTION_3] + [INTERVENTION_1]"
+protocolSection.armsInterventionsModule.armGroups[1].type	"EXPERIMENTAL"
+protocolSection.armsInterventionsModule.armGroups[1].description	"Cycle 1 to 6: [INTERVENTION_3] and [INTERVENTION_2] in combination with [INTERVENTION_1]\n\n1. Intravenous (IV) [INTERVENTION_1] at a dose of 125 mg/m2 on Days 1, 8 and 15 of a 28-day cycle.\n2. Oral (PO) [INTERVENTION_2] at a dose of 100mg/m2 on days 1-5 of each 28 day cycle.\n3. Intravenous (IV) [INTERVENTION_3] at a dose of 10mg/m2 on days 1-5 and 8-12 of each 28 day cycle."
+protocolSection.armsInterventionsModule.armGroups[1].interventionNames	["Drug: [INTERVENTION_1]", "Drug: [INTERVENTION_2]", "Drug: [INTERVENTION_3]"]
+protocolSection.armsInterventionsModule.interventions[0].type	"DRUG"
+protocolSection.armsInterventionsModule.interventions[0].name	"[INTERVENTION_1]"
+protocolSection.armsInterventionsModule.interventions[1].type	"DRUG"
+protocolSection.armsInterventionsModule.interventions[1].name	"[INTERVENTION_2]"
+protocolSection.armsInterventionsModule.interventions[2].type	"DRUG"
+protocolSection.armsInterventionsModule.interventions[2].name	"[INTERVENTION_3]"

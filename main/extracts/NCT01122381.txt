@@ -1,0 +1,21 @@
+#judge_outcomes	[]
+protocolSection.identificationModule.briefTitle	"Comparison of a Drug and Placebo in the Prevention of Migraine Headaches"
+protocolSection.statusModule.overallStatus	"TERMINATED"
+protocolSection.statusModule.whyStopped	"poor recruitment"
+protocolSection.conditionsModule.conditions	["Headache, Migraine"]
+protocolSection.designModule.phases	["PHASE1", "PHASE2"]
+protocolSection.designModule.designInfo.allocation	"RANDOMIZED"
+protocolSection.designModule.designInfo.primaryPurpose	"PREVENTION"
+protocolSection.designModule.designInfo.maskingInfo.masking	"QUADRUPLE"
+protocolSection.armsInterventionsModule.armGroups[0].label	"Arm 1-[INTERVENTION_1]"
+protocolSection.armsInterventionsModule.armGroups[0].type	"EXPERIMENTAL"
+protocolSection.armsInterventionsModule.armGroups[0].description	"[INTERVENTION_1] blinded capsules of 250mg ESX; titration up to 4 capsules qd (expected) or 5 or 6 capsules for efficacy (not to exceed \"30mg\"/kg/d) vs maximum tolerability"
+protocolSection.armsInterventionsModule.armGroups[0].interventionNames	["Drug: [INTERVENTION_1]"]
+protocolSection.armsInterventionsModule.armGroups[1].label	"Arm 2-placebo comparator"
+protocolSection.armsInterventionsModule.armGroups[1].type	"PLACEBO_COMPARATOR"
+protocolSection.armsInterventionsModule.armGroups[1].description	"placebo same size blinded capsules as the 250mg ESX; similar titration up to 4 capsules qd (expected) or 5 or 6 capsules for efficacy (not to exceed \"30mg\"/kg/d) vs maximum tolerability"
+protocolSection.armsInterventionsModule.armGroups[1].interventionNames	["Other: placebo comparator"]
+protocolSection.armsInterventionsModule.interventions[0].type	"DRUG"
+protocolSection.armsInterventionsModule.interventions[0].name	"[INTERVENTION_1]"
+protocolSection.armsInterventionsModule.interventions[1].type	"OTHER"
+protocolSection.armsInterventionsModule.interventions[1].name	"placebo comparator"

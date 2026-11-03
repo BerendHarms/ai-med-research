@@ -1,0 +1,41 @@
+#judge_outcomes	[0]
+protocolSection.identificationModule.briefTitle	"Exercise Study in Patient With Chronic Obstructive Pulmonary Disease (0000-036)"
+protocolSection.statusModule.overallStatus	"TERMINATED"
+protocolSection.statusModule.whyStopped	"Termininated for business reasons"
+protocolSection.conditionsModule.conditions	["Chronic Obstructive Pulmonary Disease (COPD)"]
+protocolSection.designModule.phases	["PHASE2"]
+protocolSection.designModule.designInfo.allocation	"RANDOMIZED"
+protocolSection.designModule.designInfo.primaryPurpose	"TREATMENT"
+protocolSection.designModule.designInfo.maskingInfo.masking	"DOUBLE"
+protocolSection.armsInterventionsModule.armGroups[0].label	"1"
+protocolSection.armsInterventionsModule.armGroups[0].type	"OTHER"
+protocolSection.armsInterventionsModule.armGroups[0].description	"Arm 1: drug, crossing over to Pbo comparator"
+protocolSection.armsInterventionsModule.armGroups[0].interventionNames	["Drug: [INTERVENTION_1]"]
+protocolSection.armsInterventionsModule.armGroups[1].label	"2"
+protocolSection.armsInterventionsModule.armGroups[1].type	"OTHER"
+protocolSection.armsInterventionsModule.armGroups[1].description	"Arm 2: Pbo comparator, crossing over to drug"
+protocolSection.armsInterventionsModule.armGroups[1].interventionNames	["Drug: [INTERVENTION_1]", "Drug: Comparator: Placebo"]
+protocolSection.armsInterventionsModule.interventions[0].type	"DRUG"
+protocolSection.armsInterventionsModule.interventions[0].name	"[INTERVENTION_1]"
+protocolSection.armsInterventionsModule.interventions[1].type	"DRUG"
+protocolSection.armsInterventionsModule.interventions[1].name	"Comparator: Placebo"
+resultsSection.outcomeMeasuresModule.outcomeMeasures[0].type	"PRIMARY"
+resultsSection.outcomeMeasuresModule.outcomeMeasures[0].title	"Standardized Dyspnea Score at Isotime During Exercise"
+resultsSection.outcomeMeasuresModule.outcomeMeasures[0].description	"Difference in standardized dyspnea rating at isotime during constant load exercise in patients with COPD between [INTERVENTION_1] Propionate treatment and placebo treatment at the end of the treatment period.\n\nIsotime is the duration of the shortest exercise test on all treatment days (or the longest exercise time point common to all constant-load exercise tests). The standardized dyspnea score will be measured with the modified 10-point Borg Scale (0 \\[Best\\] - 10 \\[Worst\\] )."
+resultsSection.outcomeMeasuresModule.outcomeMeasures[0].populationDescription	"Intention to treat analysis. All patients were included."
+resultsSection.outcomeMeasuresModule.outcomeMeasures[0].reportingStatus	"POSTED"
+resultsSection.outcomeMeasuresModule.outcomeMeasures[0].paramType	"MEAN"
+resultsSection.outcomeMeasuresModule.outcomeMeasures[0].dispersionType	"Standard Deviation"
+resultsSection.outcomeMeasuresModule.outcomeMeasures[0].unitOfMeasure	"Units on a Scale"
+resultsSection.outcomeMeasuresModule.outcomeMeasures[0].timeFrame	"2 Weeks"
+resultsSection.outcomeMeasuresModule.outcomeMeasures[0].groups[0].id	"OG000"
+resultsSection.outcomeMeasuresModule.outcomeMeasures[0].groups[0].title	"[INTERVENTION_1] Propionate"
+resultsSection.outcomeMeasuresModule.outcomeMeasures[0].groups[0].description	"[INTERVENTION_1] Propionate 250 mcg HFA (hydrofluoroalkane) administered 2 inhalations twice daily in first or second intervention"
+resultsSection.outcomeMeasuresModule.outcomeMeasures[0].groups[1].id	"OG001"
+resultsSection.outcomeMeasuresModule.outcomeMeasures[0].groups[1].title	"Placebo"
+resultsSection.outcomeMeasuresModule.outcomeMeasures[0].groups[1].description	"Placebo administered 2 inhalations twice daily in first or second intervention"
+resultsSection.outcomeMeasuresModule.outcomeMeasures[0].analyses[0].groupIds	["OG000", "OG001"]
+resultsSection.outcomeMeasuresModule.outcomeMeasures[0].analyses[0].nonInferiorityType	"SUPERIORITY_OR_OTHER"
+resultsSection.outcomeMeasuresModule.outcomeMeasures[0].analyses[0].testedNonInferiority	false
+resultsSection.outcomeMeasuresModule.outcomeMeasures[0].analyses[0].paramType	"Mean Difference (Final Values)"
+resultsSection.outcomeMeasuresModule.outcomeMeasures[0].analyses[0].ciPctValue	"90"

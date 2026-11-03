@@ -1,0 +1,27 @@
+#judge_outcomes	[]
+protocolSection.identificationModule.briefTitle	"Surgery Plus [INTERVENTION_1] or Surgery Alone for Advanced Colorectal Cancer"
+protocolSection.statusModule.overallStatus	"TERMINATED"
+protocolSection.statusModule.whyStopped	"The trial was prematurely closed due to lack of accrual."
+protocolSection.conditionsModule.conditions	["Colorectal Cancer", "Liver Metastasis", "Colorectal Adenocarcinoma"]
+protocolSection.designModule.phases	["PHASE2"]
+protocolSection.designModule.designInfo.allocation	"RANDOMIZED"
+protocolSection.designModule.designInfo.primaryPurpose	"TREATMENT"
+protocolSection.designModule.designInfo.maskingInfo.masking	"DOUBLE"
+protocolSection.armsInterventionsModule.armGroups[0].label	"[INTERVENTION_1]"
+protocolSection.armsInterventionsModule.armGroups[0].type	"ACTIVE_COMPARATOR"
+protocolSection.armsInterventionsModule.armGroups[0].description	"one tablet twice daily"
+protocolSection.armsInterventionsModule.armGroups[0].interventionNames	["Drug: [INTERVENTION_1]"]
+protocolSection.armsInterventionsModule.armGroups[1].label	"Placebo"
+protocolSection.armsInterventionsModule.armGroups[1].type	"PLACEBO_COMPARATOR"
+protocolSection.armsInterventionsModule.armGroups[1].description	"one tablet twice daily"
+protocolSection.armsInterventionsModule.armGroups[1].interventionNames	["Drug: Placebo"]
+protocolSection.armsInterventionsModule.armGroups[2].label	"Normal Volunteers (or control group)"
+protocolSection.armsInterventionsModule.armGroups[2].type	"OTHER"
+protocolSection.armsInterventionsModule.armGroups[2].description	"Normal volunteers (or control group) enrolled with the only purpose to [INTERVENTION_3] [INTERVENTION_3] and the [INTERVENTION_3] method."
+protocolSection.armsInterventionsModule.armGroups[2].interventionNames	["Other: [INTERVENTION_3]"]
+protocolSection.armsInterventionsModule.interventions[0].type	"DRUG"
+protocolSection.armsInterventionsModule.interventions[0].name	"[INTERVENTION_1]"
+protocolSection.armsInterventionsModule.interventions[1].type	"DRUG"
+protocolSection.armsInterventionsModule.interventions[1].name	"Placebo"
+protocolSection.armsInterventionsModule.interventions[2].type	"OTHER"
+protocolSection.armsInterventionsModule.interventions[2].name	"[INTERVENTION_3]"

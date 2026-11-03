@@ -1,0 +1,38 @@
+#judge_outcomes	[0]
+protocolSection.identificationModule.briefTitle	"A Study of [INTERVENTION_1] +/- [INTERVENTION_2] in Non-small Cell Lung Cancer"
+protocolSection.statusModule.overallStatus	"TERMINATED"
+protocolSection.statusModule.whyStopped	"Lack of enrollment"
+protocolSection.conditionsModule.conditions	["Non-Small-Cell Lung Cancer Metastatic", "Non-Small Cell Carcinoma of Lung, TNM Stage 4", "Nonsmall Cell Lung Cancer", "Non Small Cell Lung Cancer Recurrent"]
+protocolSection.designModule.phases	["PHASE2"]
+protocolSection.designModule.designInfo.allocation	"RANDOMIZED"
+protocolSection.designModule.designInfo.primaryPurpose	"TREATMENT"
+protocolSection.designModule.designInfo.maskingInfo.masking	"NONE"
+protocolSection.armsInterventionsModule.armGroups[0].label	"Arm A"
+protocolSection.armsInterventionsModule.armGroups[0].type	"ACTIVE_COMPARATOR"
+protocolSection.armsInterventionsModule.armGroups[0].description	"[INTERVENTION_1] q 14 days until disease progression/toxicity"
+protocolSection.armsInterventionsModule.armGroups[0].interventionNames	["Drug: [INTERVENTION_1]"]
+protocolSection.armsInterventionsModule.armGroups[1].label	"Arm B"
+protocolSection.armsInterventionsModule.armGroups[1].type	"ACTIVE_COMPARATOR"
+protocolSection.armsInterventionsModule.armGroups[1].description	"[INTERVENTION_1] every 21 days until disease progression\n\n[INTERVENTION_2] every 21 days"
+protocolSection.armsInterventionsModule.armGroups[1].interventionNames	["Drug: [INTERVENTION_1]", "Drug: [INTERVENTION_2]"]
+protocolSection.armsInterventionsModule.interventions[0].type	"DRUG"
+protocolSection.armsInterventionsModule.interventions[0].name	"[INTERVENTION_1]"
+protocolSection.armsInterventionsModule.interventions[1].type	"DRUG"
+protocolSection.armsInterventionsModule.interventions[1].name	"[INTERVENTION_2]"
+resultsSection.outcomeMeasuresModule.outcomeMeasures[0].type	"PRIMARY"
+resultsSection.outcomeMeasuresModule.outcomeMeasures[0].title	"Progression-Free Survival"
+resultsSection.outcomeMeasuresModule.outcomeMeasures[0].description	"This study will compare the progression-free survival of patients with advanced stage non-small cell lung cancer whose cancer has progressed after standard first-line platinum based doublet chemotherapy is improved with [INTERVENTION_1] plus [INTERVENTION_2] compared to [INTERVENTION_1] alone. A progression is defined as at least a 20% increase in the sum of the diameters of target lesions, taking as reference the smallest sum on study (this includes the baseline sum if that is the smallest on study). In addition to the relative increase of 20%, the sum must also demonstrate an absolute increase of at least 5 mm. (Note: the appearance of one or more new lesions is also considered progressions). Appearance of one or more new lesions and/or unequivocal progression of existing non-target lesions. Unequivocal progression should not normally trump target lesion status. It must be representative of overall disease status change, not a single lesion increase."
+resultsSection.outcomeMeasuresModule.outcomeMeasures[0].reportingStatus	"POSTED"
+resultsSection.outcomeMeasuresModule.outcomeMeasures[0].paramType	"MEDIAN"
+resultsSection.outcomeMeasuresModule.outcomeMeasures[0].dispersionType	"95% Confidence Interval"
+resultsSection.outcomeMeasuresModule.outcomeMeasures[0].unitOfMeasure	"Months"
+resultsSection.outcomeMeasuresModule.outcomeMeasures[0].timeFrame	"13 months"
+resultsSection.outcomeMeasuresModule.outcomeMeasures[0].groups[0].id	"OG000"
+resultsSection.outcomeMeasuresModule.outcomeMeasures[0].groups[0].title	"Arm A ([INTERVENTION_1] Alone)"
+resultsSection.outcomeMeasuresModule.outcomeMeasures[0].groups[0].description	"[INTERVENTION_1] q 14 days until disease progression/toxicity [INTERVENTION_1]: Arm A: [INTERVENTION_1] 240 mg via intravenous infusion (IV) over 30 minutes day 1 of each 14 day cycle until disease progression or not tolerated."
+resultsSection.outcomeMeasuresModule.outcomeMeasures[0].groups[1].id	"OG001"
+resultsSection.outcomeMeasuresModule.outcomeMeasures[0].groups[1].title	"Arm B ([INTERVENTION_1] + [INTERVENTION_2])"
+resultsSection.outcomeMeasuresModule.outcomeMeasures[0].groups[1].description	"[INTERVENTION_1] every 21 days until disease progression [INTERVENTION_2] every 21 days [INTERVENTION_2]: Patients in arm B receive [INTERVENTION_2] at a dose of 100 mg/m2 over intravenous infusion on Days 1 and 8 of each 21 day cycle."
+resultsSection.outcomeMeasuresModule.outcomeMeasures[0].analyses[0].groupIds	["OG000", "OG001"]
+resultsSection.outcomeMeasuresModule.outcomeMeasures[0].analyses[0].nonInferiorityType	"SUPERIORITY"
+resultsSection.outcomeMeasuresModule.outcomeMeasures[0].analyses[0].statisticalMethod	"Log Rank"

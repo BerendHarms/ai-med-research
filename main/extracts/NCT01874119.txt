@@ -1,0 +1,32 @@
+#judge_outcomes	[0]
+protocolSection.identificationModule.briefTitle	"[INTERVENTION_1] for N/V With High-dose Interleukin-2 for Metastatic Melanoma and Renal Cell Carcinoma"
+protocolSection.statusModule.overallStatus	"TERMINATED"
+protocolSection.statusModule.whyStopped	"Enrollment issues"
+protocolSection.conditionsModule.conditions	["Chemotherapy-induced Nausea and Vomiting"]
+protocolSection.designModule.phases	["PHASE2"]
+protocolSection.designModule.designInfo.allocation	"RANDOMIZED"
+protocolSection.designModule.designInfo.primaryPurpose	"TREATMENT"
+protocolSection.designModule.designInfo.maskingInfo.masking	"TRIPLE"
+protocolSection.armsInterventionsModule.armGroups[0].label	"[INTERVENTION_1]"
+protocolSection.armsInterventionsModule.armGroups[0].type	"EXPERIMENTAL"
+protocolSection.armsInterventionsModule.armGroups[0].description	"During treatment admission, intravenous [INTERVENTION_1] 150 mg every 48 hours during 6-day hospital admission"
+protocolSection.armsInterventionsModule.armGroups[0].interventionNames	["Drug: [INTERVENTION_1]"]
+protocolSection.armsInterventionsModule.armGroups[1].label	"Placebo"
+protocolSection.armsInterventionsModule.armGroups[1].type	"PLACEBO_COMPARATOR"
+protocolSection.armsInterventionsModule.armGroups[1].description	"During placebo admission, intravenous 0.9% saline every 48 hours during 6-day hospital admission"
+protocolSection.armsInterventionsModule.armGroups[1].interventionNames	["Drug: [INTERVENTION_1]"]
+protocolSection.armsInterventionsModule.interventions[0].type	"DRUG"
+protocolSection.armsInterventionsModule.interventions[0].name	"[INTERVENTION_1]"
+resultsSection.outcomeMeasuresModule.outcomeMeasures[0].type	"PRIMARY"
+resultsSection.outcomeMeasuresModule.outcomeMeasures[0].title	"Number of Patients With Complete Response During Inpatient Admission"
+resultsSection.outcomeMeasuresModule.outcomeMeasures[0].description	"No vomiting from the initiation of through 48 hours following the final dose of HD IL-2"
+resultsSection.outcomeMeasuresModule.outcomeMeasures[0].reportingStatus	"POSTED"
+resultsSection.outcomeMeasuresModule.outcomeMeasures[0].paramType	"COUNT_OF_PARTICIPANTS"
+resultsSection.outcomeMeasuresModule.outcomeMeasures[0].unitOfMeasure	"Participants"
+resultsSection.outcomeMeasuresModule.outcomeMeasures[0].timeFrame	"From the initiation of through 48 hours following the final dose of Interleukin-2"
+resultsSection.outcomeMeasuresModule.outcomeMeasures[0].groups[0].id	"OG000"
+resultsSection.outcomeMeasuresModule.outcomeMeasures[0].groups[0].title	"[INTERVENTION_1]"
+resultsSection.outcomeMeasuresModule.outcomeMeasures[0].groups[0].description	"During treatment admission, intravenous [INTERVENTION_1] 150 mg every 48 hours during 6-day hospital admission\n\n[INTERVENTION_1]: During treatment admission, intravenous [INTERVENTION_1] 150 mg every 48 hours during 6-day hospital admission"
+resultsSection.outcomeMeasuresModule.outcomeMeasures[0].groups[1].id	"OG001"
+resultsSection.outcomeMeasuresModule.outcomeMeasures[0].groups[1].title	"Placebo"
+resultsSection.outcomeMeasuresModule.outcomeMeasures[0].groups[1].description	"During placebo admission, intravenous 0.9% saline every 48 hours during 6-day hospital admission\n\n[INTERVENTION_1]: During treatment admission, intravenous [INTERVENTION_1] 150 mg every 48 hours during 6-day hospital admission"

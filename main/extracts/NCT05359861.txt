@@ -1,0 +1,29 @@
+#judge_outcomes	[]
+protocolSection.identificationModule.briefTitle	"Trial of [INTERVENTION_2] and [INTERVENTION_3] With [INTERVENTION_1] or Placebo in Patients With Hepatocellular Carcinoma"
+protocolSection.statusModule.overallStatus	"TERMINATED"
+protocolSection.statusModule.whyStopped	"Sponsor decision"
+protocolSection.conditionsModule.conditions	["Hepatocellular Carcinoma"]
+protocolSection.designModule.phases	["PHASE2"]
+protocolSection.designModule.designInfo.allocation	"RANDOMIZED"
+protocolSection.designModule.designInfo.primaryPurpose	"TREATMENT"
+protocolSection.designModule.designInfo.maskingInfo.masking	"QUADRUPLE"
+protocolSection.armsInterventionsModule.armGroups[0].label	"Lead-In"
+protocolSection.armsInterventionsModule.armGroups[0].type	"EXPERIMENTAL"
+protocolSection.armsInterventionsModule.armGroups[0].description	"A minimum of 6 patients and up to 30 patients will be enrolled in an open-label Lead-In to assess the preliminary safety and tolerability of [INTERVENTION_1] with [INTERVENTION_2] plus [INTERVENTION_3]."
+protocolSection.armsInterventionsModule.armGroups[0].interventionNames	["Drug: [INTERVENTION_1]", "Drug: [INTERVENTION_2]", "Drug: [INTERVENTION_3]"]
+protocolSection.armsInterventionsModule.armGroups[1].label	"Arm A: [INTERVENTION_1] in Combination with [INTERVENTION_2] plus [INTERVENTION_3]"
+protocolSection.armsInterventionsModule.armGroups[1].type	"EXPERIMENTAL"
+protocolSection.armsInterventionsModule.armGroups[1].description	"Patients randomized to Arm A will receive [INTERVENTION_1] with [INTERVENTION_2] plus [INTERVENTION_3]."
+protocolSection.armsInterventionsModule.armGroups[1].interventionNames	["Drug: [INTERVENTION_1]", "Drug: [INTERVENTION_2]", "Drug: [INTERVENTION_3]"]
+protocolSection.armsInterventionsModule.armGroups[2].label	"Arm B: Placebo in combination with [INTERVENTION_2] plus [INTERVENTION_3]"
+protocolSection.armsInterventionsModule.armGroups[2].type	"EXPERIMENTAL"
+protocolSection.armsInterventionsModule.armGroups[2].description	"Patients randomized to Arm B will receive placebo with [INTERVENTION_2] plus [INTERVENTION_3]."
+protocolSection.armsInterventionsModule.armGroups[2].interventionNames	["Drug: [INTERVENTION_2]", "Drug: [INTERVENTION_3]", "Drug: Placebo"]
+protocolSection.armsInterventionsModule.interventions[0].type	"DRUG"
+protocolSection.armsInterventionsModule.interventions[0].name	"[INTERVENTION_1]"
+protocolSection.armsInterventionsModule.interventions[1].type	"DRUG"
+protocolSection.armsInterventionsModule.interventions[1].name	"[INTERVENTION_2]"
+protocolSection.armsInterventionsModule.interventions[2].type	"DRUG"
+protocolSection.armsInterventionsModule.interventions[2].name	"[INTERVENTION_3]"
+protocolSection.armsInterventionsModule.interventions[3].type	"DRUG"
+protocolSection.armsInterventionsModule.interventions[3].name	"Placebo"

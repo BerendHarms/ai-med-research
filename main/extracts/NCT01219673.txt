@@ -1,0 +1,49 @@
+#judge_outcomes	[]
+protocolSection.identificationModule.briefTitle	"Symptom Burden in Head and Neck Cancer"
+protocolSection.statusModule.overallStatus	"TERMINATED"
+protocolSection.statusModule.whyStopped	"Low accrual."
+protocolSection.conditionsModule.conditions	["Head And Neck Cancer"]
+protocolSection.designModule.phases	["PHASE1", "PHASE2"]
+protocolSection.designModule.designInfo.allocation	"RANDOMIZED"
+protocolSection.designModule.designInfo.primaryPurpose	"TREATMENT"
+protocolSection.designModule.designInfo.maskingInfo.masking	"TRIPLE"
+protocolSection.armsInterventionsModule.armGroups[0].label	"Placebo"
+protocolSection.armsInterventionsModule.armGroups[0].type	"PLACEBO_COMPARATOR"
+protocolSection.armsInterventionsModule.armGroups[0].description	"Placebo by mouth 2 times every day."
+protocolSection.armsInterventionsModule.armGroups[0].interventionNames	["Other: Placebo"]
+protocolSection.armsInterventionsModule.armGroups[1].label	"[INTERVENTION_2]"
+protocolSection.armsInterventionsModule.armGroups[1].type	"EXPERIMENTAL"
+protocolSection.armsInterventionsModule.armGroups[1].description	"[INTERVENTION_2] 150 mg by mouth once a day."
+protocolSection.armsInterventionsModule.armGroups[1].interventionNames	["Drug: [INTERVENTION_2]"]
+protocolSection.armsInterventionsModule.armGroups[2].label	"[INTERVENTION_3]"
+protocolSection.armsInterventionsModule.armGroups[2].type	"EXPERIMENTAL"
+protocolSection.armsInterventionsModule.armGroups[2].description	"[INTERVENTION_3] 100 mg by muth two times a day."
+protocolSection.armsInterventionsModule.armGroups[2].interventionNames	["Drug: [INTERVENTION_3]"]
+protocolSection.armsInterventionsModule.armGroups[3].label	"[INTERVENTION_4]"
+protocolSection.armsInterventionsModule.armGroups[3].type	"EXPERIMENTAL"
+protocolSection.armsInterventionsModule.armGroups[3].description	"[INTERVENTION_4] 100 mg by mouth two times a day."
+protocolSection.armsInterventionsModule.armGroups[3].interventionNames	["Drug: [INTERVENTION_4]"]
+protocolSection.armsInterventionsModule.armGroups[4].label	"[INTERVENTION_2] + [INTERVENTION_3]"
+protocolSection.armsInterventionsModule.armGroups[4].type	"EXPERIMENTAL"
+protocolSection.armsInterventionsModule.armGroups[4].description	"[INTERVENTION_2] 150 mg by mouth once a day.\n\n[INTERVENTION_3] 100 mg by mouth two times a day."
+protocolSection.armsInterventionsModule.armGroups[4].interventionNames	["Drug: [INTERVENTION_2]", "Drug: [INTERVENTION_3]"]
+protocolSection.armsInterventionsModule.armGroups[5].label	"[INTERVENTION_2] + [INTERVENTION_4]"
+protocolSection.armsInterventionsModule.armGroups[5].type	"EXPERIMENTAL"
+protocolSection.armsInterventionsModule.armGroups[5].description	"[INTERVENTION_2] 150 mg by mouth once a day.\n\n[INTERVENTION_4] 100 mg by mouth two times a day."
+protocolSection.armsInterventionsModule.armGroups[5].interventionNames	["Drug: [INTERVENTION_2]", "Drug: [INTERVENTION_4]"]
+protocolSection.armsInterventionsModule.armGroups[6].label	"[INTERVENTION_3] + [INTERVENTION_4]"
+protocolSection.armsInterventionsModule.armGroups[6].type	"EXPERIMENTAL"
+protocolSection.armsInterventionsModule.armGroups[6].description	"[INTERVENTION_3] 100 mg by muth two times a day.\n\n[INTERVENTION_4] 100 mg by mouth two times a day."
+protocolSection.armsInterventionsModule.armGroups[6].interventionNames	["Drug: [INTERVENTION_3]", "Drug: [INTERVENTION_4]"]
+protocolSection.armsInterventionsModule.armGroups[7].label	"[INTERVENTION_2] + [INTERVENTION_3] + [INTERVENTION_4]"
+protocolSection.armsInterventionsModule.armGroups[7].type	"EXPERIMENTAL"
+protocolSection.armsInterventionsModule.armGroups[7].description	"[INTERVENTION_2] 150 mg by mouth once a day.\n\n[INTERVENTION_3] 100 mg by muth two times a day.\n\n[INTERVENTION_4] 100 mg by mouth two times a day."
+protocolSection.armsInterventionsModule.armGroups[7].interventionNames	["Drug: [INTERVENTION_2]", "Drug: [INTERVENTION_3]", "Drug: [INTERVENTION_4]"]
+protocolSection.armsInterventionsModule.interventions[0].type	"OTHER"
+protocolSection.armsInterventionsModule.interventions[0].name	"Placebo"
+protocolSection.armsInterventionsModule.interventions[1].type	"DRUG"
+protocolSection.armsInterventionsModule.interventions[1].name	"[INTERVENTION_2]"
+protocolSection.armsInterventionsModule.interventions[2].type	"DRUG"
+protocolSection.armsInterventionsModule.interventions[2].name	"[INTERVENTION_3]"
+protocolSection.armsInterventionsModule.interventions[3].type	"DRUG"
+protocolSection.armsInterventionsModule.interventions[3].name	"[INTERVENTION_4]"

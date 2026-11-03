@@ -1,0 +1,25 @@
+#judge_outcomes	[]
+protocolSection.identificationModule.briefTitle	"Randomized Phase II Adjuvant Chemotherapy ± [INTERVENTION_1] in Colorectal Carcinoma With Liver Metastases"
+protocolSection.statusModule.overallStatus	"TERMINATED"
+protocolSection.statusModule.whyStopped	"Terminated (Business Decision to pursue other indications)"
+protocolSection.conditionsModule.conditions	["Colon Cancer"]
+protocolSection.designModule.phases	["PHASE2"]
+protocolSection.designModule.designInfo.allocation	"RANDOMIZED"
+protocolSection.designModule.designInfo.primaryPurpose	"TREATMENT"
+protocolSection.designModule.designInfo.maskingInfo.masking	"SINGLE"
+protocolSection.armsInterventionsModule.armGroups[0].label	"[INTERVENTION_1]"
+protocolSection.armsInterventionsModule.armGroups[0].type	"EXPERIMENTAL"
+protocolSection.armsInterventionsModule.armGroups[0].description	"Patients will receive 1 x 10\\^7 cells (Group A) via intradermal injection for a minimum of 4 doses and a maximum of 12 doses (vaccine) starting post-surgery Week 4-8 (C1W1D1) and continuing C1W3D1, C2W3D1, then every 28 days."
+protocolSection.armsInterventionsModule.armGroups[0].interventionNames	["Biological: [INTERVENTION_1]"]
+protocolSection.armsInterventionsModule.armGroups[1].label	"Placebo"
+protocolSection.armsInterventionsModule.armGroups[1].type	"PLACEBO_COMPARATOR"
+protocolSection.armsInterventionsModule.armGroups[1].description	"Patients will receive placebo (Group B) via intradermal injection for a minimum of 4 doses and a maximum of 12 doses starting post-surgery Week 4-8 (C1W1D1) and continuing C1W3D1, C2W3D1, then every 28 days."
+protocolSection.armsInterventionsModule.armGroups[1].interventionNames	["Drug: Placebo"]
+protocolSection.armsInterventionsModule.armGroups[2].label	"[INTERVENTION_1] (6 patient run-in)"
+protocolSection.armsInterventionsModule.armGroups[2].type	"EXPERIMENTAL"
+protocolSection.armsInterventionsModule.armGroups[2].description	"Six patients will be enrolled into the Part 1 of the study to receive intradermal autologous [INTERVENTION_1] cancer vaccine (1.0 x 10e7 cells/injection; maximum of 12 vaccinations)."
+protocolSection.armsInterventionsModule.armGroups[2].interventionNames	["Biological: [INTERVENTION_1]"]
+protocolSection.armsInterventionsModule.interventions[0].type	"BIOLOGICAL"
+protocolSection.armsInterventionsModule.interventions[0].name	"[INTERVENTION_1]"
+protocolSection.armsInterventionsModule.interventions[1].type	"DRUG"
+protocolSection.armsInterventionsModule.interventions[1].name	"Placebo"

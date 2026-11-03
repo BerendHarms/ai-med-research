@@ -1,0 +1,27 @@
+#judge_outcomes	[]
+protocolSection.identificationModule.briefTitle	"A Safety and Tolerability Study of [INTERVENTION_3] Compared With [INTERVENTION_1] in Hospitalized Children With Bacterial Pneumonia"
+protocolSection.statusModule.overallStatus	"TERMINATED"
+protocolSection.statusModule.whyStopped	"Trial terminated early per business decision"
+protocolSection.conditionsModule.conditions	["Pneumonia, Bacterial", "Community-Acquired Infections", "Nosocomial Infection", "Pneumonia, Ventilator-Associated"]
+protocolSection.designModule.phases	["PHASE3"]
+protocolSection.designModule.designInfo.allocation	"RANDOMIZED"
+protocolSection.designModule.designInfo.primaryPurpose	"TREATMENT"
+protocolSection.designModule.designInfo.maskingInfo.masking	"QUADRUPLE"
+protocolSection.armsInterventionsModule.armGroups[0].label	"[INTERVENTION_3]"
+protocolSection.armsInterventionsModule.armGroups[0].type	"EXPERIMENTAL"
+protocolSection.armsInterventionsModule.armGroups[0].description	"[INTERVENTION_3] 20 mg/kg per dose (up to 500 mg/dose) will be administered every 8 hours as 60-minutes IV (at least 3 days of IV [INTERVENTION_3] only or IV [INTERVENTION_3] followed by oral [INTERVENTION_5] or ciprofloxacin). Total duration of treatment 10 to 14 days."
+protocolSection.armsInterventionsModule.armGroups[0].interventionNames	["Drug: [INTERVENTION_1] placebo", "Drug: [INTERVENTION_3]", "Drug: [INTERVENTION_5]"]
+protocolSection.armsInterventionsModule.armGroups[1].label	"[INTERVENTION_1]"
+protocolSection.armsInterventionsModule.armGroups[1].type	"EXPERIMENTAL"
+protocolSection.armsInterventionsModule.armGroups[1].description	"[INTERVENTION_1] 50 mg/kg per dose (up to 2 g/dose) will be administered every 8 hours as 30-minutes IV (at least 3 days of IV [INTERVENTION_1] only or IV cefipime followed by oral [INTERVENTION_5] or ciprofloxacin). Total duration of treatment 10 to 14 days."
+protocolSection.armsInterventionsModule.armGroups[1].interventionNames	["Drug: [INTERVENTION_1]", "Drug: [INTERVENTION_3] placebo", "Drug: [INTERVENTION_5]"]
+protocolSection.armsInterventionsModule.interventions[0].type	"DRUG"
+protocolSection.armsInterventionsModule.interventions[0].name	"[INTERVENTION_1] placebo"
+protocolSection.armsInterventionsModule.interventions[1].type	"DRUG"
+protocolSection.armsInterventionsModule.interventions[1].name	"[INTERVENTION_1]"
+protocolSection.armsInterventionsModule.interventions[2].type	"DRUG"
+protocolSection.armsInterventionsModule.interventions[2].name	"[INTERVENTION_3]"
+protocolSection.armsInterventionsModule.interventions[3].type	"DRUG"
+protocolSection.armsInterventionsModule.interventions[3].name	"[INTERVENTION_3] placebo"
+protocolSection.armsInterventionsModule.interventions[4].type	"DRUG"
+protocolSection.armsInterventionsModule.interventions[4].name	"[INTERVENTION_5]"

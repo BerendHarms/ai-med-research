@@ -1,0 +1,23 @@
+#judge_outcomes	[]
+protocolSection.identificationModule.briefTitle	"[INTERVENTION_1] in Combination With [INTERVENTION_2] and [INTERVENTION_3] Versus [INTERVENTION_2] and [INTERVENTION_3] Alone in Patients With Advanced or Metastatic Solid Tumors and Previously Untreated Gastric Cancer"
+protocolSection.statusModule.overallStatus	"TERMINATED"
+protocolSection.statusModule.whyStopped	"Sites not recruiting"
+protocolSection.conditionsModule.conditions	["Advanced or Metastatic Solid Tumors", "Previously Untreated Gastric Cancer"]
+protocolSection.designModule.phases	["PHASE1", "PHASE2"]
+protocolSection.designModule.designInfo.allocation	"RANDOMIZED"
+protocolSection.designModule.designInfo.primaryPurpose	"TREATMENT"
+protocolSection.designModule.designInfo.maskingInfo.masking	"NONE"
+protocolSection.armsInterventionsModule.armGroups[0].label	"Phase Ib: Cohort 1 and 2 and 3"
+protocolSection.armsInterventionsModule.armGroups[0].type	"EXPERIMENTAL"
+protocolSection.armsInterventionsModule.armGroups[0].description	"Phase Ib: Cohort 1; 200 mg [INTERVENTION_1] + 80 mg/m2 [INTERVENTION_2] + 1000 mg/m2 [INTERVENTION_3]\n\nCohort 2; 300 mg [INTERVENTION_1] + 80 mg/m2 [INTERVENTION_2] + 2000 mg/m2 [INTERVENTION_3] Cohort 3; 400 mg [INTERVENTION_1] + 80 mg/m2 [INTERVENTION_2] + 2000 mg/m2 [INTERVENTION_3]"
+protocolSection.armsInterventionsModule.armGroups[0].interventionNames	["Drug: [INTERVENTION_1]", "Drug: [INTERVENTION_2]", "Drug: [INTERVENTION_3]"]
+protocolSection.armsInterventionsModule.armGroups[1].label	"Phase II: Arm 1; [INTERVENTION_1] + [INTERVENTION_2]+ [INTERVENTION_3]"
+protocolSection.armsInterventionsModule.armGroups[1].type	"ACTIVE_COMPARATOR"
+protocolSection.armsInterventionsModule.armGroups[1].description	"Phase II: Arm 1; MTD [INTERVENTION_1] + 80 mg/m2 [INTERVENTION_2] + 2000 mg/m2 [INTERVENTION_3]"
+protocolSection.armsInterventionsModule.armGroups[1].interventionNames	["Drug: [INTERVENTION_1]", "Drug: [INTERVENTION_2]", "Drug: [INTERVENTION_3]"]
+protocolSection.armsInterventionsModule.interventions[0].type	"DRUG"
+protocolSection.armsInterventionsModule.interventions[0].name	"[INTERVENTION_1]"
+protocolSection.armsInterventionsModule.interventions[1].type	"DRUG"
+protocolSection.armsInterventionsModule.interventions[1].name	"[INTERVENTION_2]"
+protocolSection.armsInterventionsModule.interventions[2].type	"DRUG"
+protocolSection.armsInterventionsModule.interventions[2].name	"[INTERVENTION_3]"

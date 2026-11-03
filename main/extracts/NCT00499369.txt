@@ -1,0 +1,31 @@
+#judge_outcomes	[]
+protocolSection.identificationModule.briefTitle	"[INTERVENTION_1] and [INTERVENTION_4] With or Without [INTERVENTION_5] in Treating Patients With Metastatic Colorectal Cancer That Progressed During First-Line Therapy"
+protocolSection.statusModule.overallStatus	"TERMINATED"
+protocolSection.statusModule.whyStopped	"Due to inadequate accrual, study was terminated and limited outcome data was reported."
+protocolSection.conditionsModule.conditions	["Recurrent Colon Cancer", "Recurrent Rectal Cancer", "Stage IVA Colon Cancer", "Stage IVA Rectal Cancer", "Stage IVB Colon Cancer", "Stage IVB Rectal Cancer"]
+protocolSection.designModule.phases	["PHASE3"]
+protocolSection.designModule.designInfo.allocation	"RANDOMIZED"
+protocolSection.designModule.designInfo.primaryPurpose	"TREATMENT"
+protocolSection.designModule.designInfo.maskingInfo.masking	"NONE"
+protocolSection.armsInterventionsModule.armGroups[0].label	"Arm I (chemotherapy, [INTERVENTION_4])"
+protocolSection.armsInterventionsModule.armGroups[0].type	"EXPERIMENTAL"
+protocolSection.armsInterventionsModule.armGroups[0].description	"Patients receive single-agent [INTERVENTION_1] IV or FOLFIRI IV. They also receive [INTERVENTION_4] IV over 1-2 hours on day 1. Courses repeat every 14-21 days (depending upon chemotherapy regimen) in the absence of disease progression or unacceptable toxicity."
+protocolSection.armsInterventionsModule.armGroups[0].interventionNames	["Drug: [INTERVENTION_1]", "Drug: [INTERVENTION_2]", "Drug: [INTERVENTION_3]", "Biological: [INTERVENTION_4]"]
+protocolSection.armsInterventionsModule.armGroups[1].label	"Arm II (chemotherapy, [INTERVENTION_4], [INTERVENTION_5])"
+protocolSection.armsInterventionsModule.armGroups[1].type	"EXPERIMENTAL"
+protocolSection.armsInterventionsModule.armGroups[1].description	"Patients receive single-agent [INTERVENTION_1] or FOLFIRI AND [INTERVENTION_4] as in arm I. Patients also receive [INTERVENTION_5] IV over 30 minutes on day 1. Courses repeat every 14-21 days (depending upon chemotherapy regimen) in the absence of disease progression or unacceptable toxicity."
+protocolSection.armsInterventionsModule.armGroups[1].interventionNames	["Drug: [INTERVENTION_1]", "Drug: [INTERVENTION_2]", "Drug: [INTERVENTION_3]", "Biological: [INTERVENTION_4]", "Biological: [INTERVENTION_5]"]
+protocolSection.armsInterventionsModule.armGroups[2].label	"Arm III (closed to accrual as of 4/20/2009)"
+protocolSection.armsInterventionsModule.armGroups[2].type	"EXPERIMENTAL"
+protocolSection.armsInterventionsModule.armGroups[2].description	"Patients receive single-agent [INTERVENTION_1] or FOLFIRI AND [INTERVENTION_4] as in arm I. Patients also receive a higher dose of [INTERVENTION_5] (higher than in arm II) IV over 30 minutes on day 1. Courses repeat every 14-21 days (depending upon chemotherapy regimen) in the absence of disease progression or unacceptable toxicity."
+protocolSection.armsInterventionsModule.armGroups[2].interventionNames	["Drug: [INTERVENTION_1]", "Drug: [INTERVENTION_2]", "Drug: [INTERVENTION_3]", "Biological: [INTERVENTION_4]", "Biological: [INTERVENTION_5]"]
+protocolSection.armsInterventionsModule.interventions[0].type	"DRUG"
+protocolSection.armsInterventionsModule.interventions[0].name	"[INTERVENTION_1]"
+protocolSection.armsInterventionsModule.interventions[1].type	"DRUG"
+protocolSection.armsInterventionsModule.interventions[1].name	"[INTERVENTION_2]"
+protocolSection.armsInterventionsModule.interventions[2].type	"DRUG"
+protocolSection.armsInterventionsModule.interventions[2].name	"[INTERVENTION_3]"
+protocolSection.armsInterventionsModule.interventions[3].type	"BIOLOGICAL"
+protocolSection.armsInterventionsModule.interventions[3].name	"[INTERVENTION_4]"
+protocolSection.armsInterventionsModule.interventions[4].type	"BIOLOGICAL"
+protocolSection.armsInterventionsModule.interventions[4].name	"[INTERVENTION_5]"

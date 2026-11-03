@@ -1,0 +1,7448 @@
+{
+ "NCT00024167": {
+  "lines": 41,
+  "chars": 3730,
+  "mask_terms": 22,
+  "judge_outcomes": [],
+  "possible_leaks": []
+ },
+ "NCT00075023": {
+  "lines": 35,
+  "chars": 3051,
+  "mask_terms": 2,
+  "judge_outcomes": [
+   0
+  ],
+  "possible_leaks": []
+ },
+ "NCT00085631": {
+  "lines": 25,
+  "chars": 2529,
+  "mask_terms": 8,
+  "judge_outcomes": [],
+  "possible_leaks": []
+ },
+ "NCT00089778": {
+  "lines": 62,
+  "chars": 9674,
+  "mask_terms": 14,
+  "judge_outcomes": [
+   0,
+   1
+  ],
+  "possible_leaks": []
+ },
+ "NCT00108485": {
+  "lines": 21,
+  "chars": 1664,
+  "mask_terms": 3,
+  "judge_outcomes": [],
+  "possible_leaks": []
+ },
+ "NCT00111917": {
+  "lines": 21,
+  "chars": 1733,
+  "mask_terms": 2,
+  "judge_outcomes": [],
+  "possible_leaks": []
+ },
+ "NCT00112866": {
+  "lines": 25,
+  "chars": 3073,
+  "mask_terms": 13,
+  "judge_outcomes": [],
+  "possible_leaks": []
+ },
+ "NCT00113386": {
+  "lines": 33,
+  "chars": 3096,
+  "mask_terms": 10,
+  "judge_outcomes": [],
+  "possible_leaks": []
+ },
+ "NCT00131508": {
+  "lines": 39,
+  "chars": 4187,
+  "mask_terms": 1,
+  "judge_outcomes": [
+   0
+  ],
+  "possible_leaks": []
+ },
+ "NCT00143819": {
+  "lines": 36,
+  "chars": 3576,
+  "mask_terms": 4,
+  "judge_outcomes": [
+   0
+  ],
+  "possible_leaks": []
+ },
+ "NCT00171925": {
+  "lines": 35,
+  "chars": 3703,
+  "mask_terms": 5,
+  "judge_outcomes": [
+   0
+  ],
+  "possible_leaks": []
+ },
+ "NCT00183963": {
+  "lines": 29,
+  "chars": 2198,
+  "mask_terms": 2,
+  "judge_outcomes": [],
+  "possible_leaks": []
+ },
+ "NCT00187135": {
+  "lines": 59,
+  "chars": 7102,
+  "mask_terms": 4,
+  "judge_outcomes": [
+   0
+  ],
+  "possible_leaks": []
+ },
+ "NCT00201448": {
+  "lines": 21,
+  "chars": 1685,
+  "mask_terms": 4,
+  "judge_outcomes": [],
+  "possible_leaks": []
+ },
+ "NCT00208949": {
+  "lines": 21,
+  "chars": 2021,
+  "mask_terms": 4,
+  "judge_outcomes": [],
+  "possible_leaks": []
+ },
+ "NCT00217022": {
+  "lines": 21,
+  "chars": 1573,
+  "mask_terms": 3,
+  "judge_outcomes": [],
+  "possible_leaks": []
+ },
+ "NCT00243022": {
+  "lines": 78,
+  "chars": 9389,
+  "mask_terms": 7,
+  "judge_outcomes": [
+   0,
+   1,
+   2
+  ],
+  "possible_leaks": []
+ },
+ "NCT00245583": {
+  "lines": 55,
+  "chars": 5831,
+  "mask_terms": 2,
+  "judge_outcomes": [
+   0,
+   1
+  ],
+  "possible_leaks": []
+ },
+ "NCT00257894": {
+  "lines": 62,
+  "chars": 7339,
+  "mask_terms": 2,
+  "judge_outcomes": [
+   0,
+   3
+  ],
+  "possible_leaks": []
+ },
+ "NCT00285779": {
+  "lines": 39,
+  "chars": 3835,
+  "mask_terms": 2,
+  "judge_outcomes": [
+   0
+  ],
+  "possible_leaks": []
+ },
+ "NCT00288353": {
+  "lines": 38,
+  "chars": 3611,
+  "mask_terms": 6,
+  "judge_outcomes": [
+   0
+  ],
+  "possible_leaks": []
+ },
+ "NCT00300391": {
+  "lines": 49,
+  "chars": 6035,
+  "mask_terms": 2,
+  "judge_outcomes": [
+   0,
+   1
+  ],
+  "possible_leaks": []
+ },
+ "NCT00300495": {
+  "lines": 34,
+  "chars": 3204,
+  "mask_terms": 3,
+  "judge_outcomes": [
+   0
+  ],
+  "possible_leaks": []
+ },
+ "NCT00301080": {
+  "lines": 33,
+  "chars": 2991,
+  "mask_terms": 4,
+  "judge_outcomes": [],
+  "possible_leaks": []
+ },
+ "NCT00311766": {
+  "lines": 21,
+  "chars": 1782,
+  "mask_terms": 3,
+  "judge_outcomes": [],
+  "possible_leaks": []
+ },
+ "NCT00320190": {
+  "lines": 21,
+  "chars": 1901,
+  "mask_terms": 2,
+  "judge_outcomes": [],
+  "possible_leaks": []
+ },
+ "NCT00323063": {
+  "lines": 38,
+  "chars": 3620,
+  "mask_terms": 5,
+  "judge_outcomes": [
+   0
+  ],
+  "possible_leaks": []
+ },
+ "NCT00324987": {
+  "lines": 25,
+  "chars": 2481,
+  "mask_terms": 45,
+  "judge_outcomes": [],
+  "possible_leaks": []
+ },
+ "NCT00349752": {
+  "lines": 35,
+  "chars": 3813,
+  "mask_terms": 6,
+  "judge_outcomes": [
+   0
+  ],
+  "possible_leaks": []
+ },
+ "NCT00356525": {
+  "lines": 33,
+  "chars": 3048,
+  "mask_terms": 7,
+  "judge_outcomes": [],
+  "possible_leaks": []
+ },
+ "NCT00362466": {
+  "lines": 21,
+  "chars": 1673,
+  "mask_terms": 3,
+  "judge_outcomes": [],
+  "possible_leaks": []
+ },
+ "NCT00364845": {
+  "lines": 36,
+  "chars": 3998,
+  "mask_terms": 4,
+  "judge_outcomes": [
+   0
+  ],
+  "possible_leaks": []
+ },
+ "NCT00372996": {
+  "lines": 72,
+  "chars": 9509,
+  "mask_terms": 4,
+  "judge_outcomes": [
+   0,
+   1
+  ],
+  "possible_leaks": []
+ },
+ "NCT00382863": {
+  "lines": 81,
+  "chars": 9501,
+  "mask_terms": 14,
+  "judge_outcomes": [
+   0,
+   1,
+   2
+  ],
+  "possible_leaks": []
+ },
+ "NCT00383331": {
+  "lines": 40,
+  "chars": 4173,
+  "mask_terms": 6,
+  "judge_outcomes": [
+   0
+  ],
+  "possible_leaks": []
+ },
+ "NCT00386152": {
+  "lines": 43,
+  "chars": 4700,
+  "mask_terms": 7,
+  "judge_outcomes": [
+   1
+  ],
+  "possible_leaks": []
+ },
+ "NCT00387036": {
+  "lines": 41,
+  "chars": 4132,
+  "mask_terms": 1,
+  "judge_outcomes": [
+   0
+  ],
+  "possible_leaks": []
+ },
+ "NCT00392665": {
+  "lines": 23,
+  "chars": 1906,
+  "mask_terms": 4,
+  "judge_outcomes": [],
+  "possible_leaks": []
+ },
+ "NCT00394212": {
+  "lines": 43,
+  "chars": 4310,
+  "mask_terms": 4,
+  "judge_outcomes": [
+   0
+  ],
+  "possible_leaks": []
+ },
+ "NCT00394589": {
+  "lines": 45,
+  "chars": 4410,
+  "mask_terms": 7,
+  "judge_outcomes": [
+   0
+  ],
+  "possible_leaks": []
+ },
+ "NCT00401882": {
+  "lines": 34,
+  "chars": 3365,
+  "mask_terms": 4,
+  "judge_outcomes": [
+   0
+  ],
+  "possible_leaks": []
+ },
+ "NCT00406653": {
+  "lines": 58,
+  "chars": 7580,
+  "mask_terms": 3,
+  "judge_outcomes": [
+   0
+  ],
+  "possible_leaks": []
+ },
+ "NCT00412217": {
+  "lines": 23,
+  "chars": 2158,
+  "mask_terms": 2,
+  "judge_outcomes": [],
+  "possible_leaks": []
+ },
+ "NCT00414206": {
+  "lines": 39,
+  "chars": 3416,
+  "mask_terms": 1,
+  "judge_outcomes": [
+   0
+  ],
+  "possible_leaks": []
+ },
+ "NCT00415857": {
+  "lines": 38,
+  "chars": 5311,
+  "mask_terms": 11,
+  "judge_outcomes": [
+   0
+  ],
+  "possible_leaks": []
+ },
+ "NCT00418145": {
+  "lines": 21,
+  "chars": 1585,
+  "mask_terms": 4,
+  "judge_outcomes": [],
+  "possible_leaks": []
+ },
+ "NCT00418691": {
+  "lines": 45,
+  "chars": 4653,
+  "mask_terms": 6,
+  "judge_outcomes": [
+   0
+  ],
+  "possible_leaks": []
+ },
+ "NCT00422513": {
+  "lines": 21,
+  "chars": 1672,
+  "mask_terms": 9,
+  "judge_outcomes": [],
+  "possible_leaks": []
+ },
+ "NCT00423176": {
+  "lines": 71,
+  "chars": 9361,
+  "mask_terms": 7,
+  "judge_outcomes": [
+   0,
+   1
+  ],
+  "possible_leaks": [
+   "amoxicillin"
+  ]
+ },
+ "NCT00423683": {
+  "lines": 32,
+  "chars": 2607,
+  "mask_terms": 5,
+  "judge_outcomes": [
+   0
+  ],
+  "possible_leaks": []
+ },
+ "NCT00423800": {
+  "lines": 19,
+  "chars": 1917,
+  "mask_terms": 11,
+  "judge_outcomes": [],
+  "possible_leaks": []
+ },
+ "NCT00436345": {
+  "lines": 66,
+  "chars": 8217,
+  "mask_terms": 2,
+  "judge_outcomes": [
+   0,
+   2,
+   3
+  ],
+  "possible_leaks": []
+ },
+ "NCT00442416": {
+  "lines": 36,
+  "chars": 5456,
+  "mask_terms": 9,
+  "judge_outcomes": [
+   0
+  ],
+  "possible_leaks": []
+ },
+ "NCT00447603": {
+  "lines": 33,
+  "chars": 3672,
+  "mask_terms": 8,
+  "judge_outcomes": [],
+  "possible_leaks": []
+ },
+ "NCT00454246": {
+  "lines": 43,
+  "chars": 5547,
+  "mask_terms": 11,
+  "judge_outcomes": [
+   0
+  ],
+  "possible_leaks": []
+ },
+ "NCT00473824": {
+  "lines": 32,
+  "chars": 4050,
+  "mask_terms": 6,
+  "judge_outcomes": [
+   0
+  ],
+  "possible_leaks": []
+ },
+ "NCT00477230": {
+  "lines": 21,
+  "chars": 1685,
+  "mask_terms": 5,
+  "judge_outcomes": [],
+  "possible_leaks": []
+ },
+ "NCT00481845": {
+  "lines": 38,
+  "chars": 3759,
+  "mask_terms": 5,
+  "judge_outcomes": [
+   0
+  ],
+  "possible_leaks": []
+ },
+ "NCT00493974": {
+  "lines": 40,
+  "chars": 3991,
+  "mask_terms": 3,
+  "judge_outcomes": [
+   0
+  ],
+  "possible_leaks": []
+ },
+ "NCT00495521": {
+  "lines": 19,
+  "chars": 1852,
+  "mask_terms": 8,
+  "judge_outcomes": [],
+  "possible_leaks": []
+ },
+ "NCT00499369": {
+  "lines": 31,
+  "chars": 3878,
+  "mask_terms": 34,
+  "judge_outcomes": [],
+  "possible_leaks": []
+ },
+ "NCT00499681": {
+  "lines": 23,
+  "chars": 2093,
+  "mask_terms": 6,
+  "judge_outcomes": [],
+  "possible_leaks": []
+ },
+ "NCT00503776": {
+  "lines": 31,
+  "chars": 2960,
+  "mask_terms": 9,
+  "judge_outcomes": [],
+  "possible_leaks": []
+ },
+ "NCT00515112": {
+  "lines": 21,
+  "chars": 1593,
+  "mask_terms": 1,
+  "judge_outcomes": [],
+  "possible_leaks": []
+ },
+ "NCT00515281": {
+  "lines": 37,
+  "chars": 5096,
+  "mask_terms": 7,
+  "judge_outcomes": [
+   1
+  ],
+  "possible_leaks": []
+ },
+ "NCT00516269": {
+  "lines": 42,
+  "chars": 4738,
+  "mask_terms": 4,
+  "judge_outcomes": [
+   0
+  ],
+  "possible_leaks": []
+ },
+ "NCT00519090": {
+  "lines": 32,
+  "chars": 2919,
+  "mask_terms": 9,
+  "judge_outcomes": [
+   0
+  ],
+  "possible_leaks": []
+ },
+ "NCT00520975": {
+  "lines": 48,
+  "chars": 7685,
+  "mask_terms": 19,
+  "judge_outcomes": [
+   0
+  ],
+  "possible_leaks": []
+ },
+ "NCT00526591": {
+  "lines": 21,
+  "chars": 1758,
+  "mask_terms": 4,
+  "judge_outcomes": [],
+  "possible_leaks": []
+ },
+ "NCT00527124": {
+  "lines": 51,
+  "chars": 5514,
+  "mask_terms": 15,
+  "judge_outcomes": [
+   0
+  ],
+  "possible_leaks": []
+ },
+ "NCT00529464": {
+  "lines": 27,
+  "chars": 2564,
+  "mask_terms": 10,
+  "judge_outcomes": [],
+  "possible_leaks": []
+ },
+ "NCT00529633": {
+  "lines": 21,
+  "chars": 2235,
+  "mask_terms": 4,
+  "judge_outcomes": [],
+  "possible_leaks": []
+ },
+ "NCT00533351": {
+  "lines": 21,
+  "chars": 1612,
+  "mask_terms": 1,
+  "judge_outcomes": [],
+  "possible_leaks": []
+ },
+ "NCT00536939": {
+  "lines": 25,
+  "chars": 2766,
+  "mask_terms": 4,
+  "judge_outcomes": [],
+  "possible_leaks": []
+ },
+ "NCT00538759": {
+  "lines": 47,
+  "chars": 4575,
+  "mask_terms": 3,
+  "judge_outcomes": [
+   0,
+   1
+  ],
+  "possible_leaks": []
+ },
+ "NCT00539513": {
+  "lines": 51,
+  "chars": 7555,
+  "mask_terms": 2,
+  "judge_outcomes": [
+   0,
+   2
+  ],
+  "possible_leaks": []
+ },
+ "NCT00546364": {
+  "lines": 41,
+  "chars": 4438,
+  "mask_terms": 8,
+  "judge_outcomes": [
+   8
+  ],
+  "possible_leaks": []
+ },
+ "NCT00550862": {
+  "lines": 70,
+  "chars": 9827,
+  "mask_terms": 9,
+  "judge_outcomes": [
+   0
+  ],
+  "possible_leaks": []
+ },
+ "NCT00556400": {
+  "lines": 21,
+  "chars": 1800,
+  "mask_terms": 6,
+  "judge_outcomes": [],
+  "possible_leaks": []
+ },
+ "NCT00558870": {
+  "lines": 21,
+  "chars": 2008,
+  "mask_terms": 2,
+  "judge_outcomes": [],
+  "possible_leaks": []
+ },
+ "NCT00573755": {
+  "lines": 27,
+  "chars": 2680,
+  "mask_terms": 6,
+  "judge_outcomes": [],
+  "possible_leaks": []
+ },
+ "NCT00573937": {
+  "lines": 21,
+  "chars": 1780,
+  "mask_terms": 7,
+  "judge_outcomes": [],
+  "possible_leaks": []
+ },
+ "NCT00574080": {
+  "lines": 61,
+  "chars": 6033,
+  "mask_terms": 47,
+  "judge_outcomes": [],
+  "possible_leaks": []
+ },
+ "NCT00586209": {
+  "lines": 21,
+  "chars": 1804,
+  "mask_terms": 1,
+  "judge_outcomes": [],
+  "possible_leaks": []
+ },
+ "NCT00589303": {
+  "lines": 21,
+  "chars": 1861,
+  "mask_terms": 27,
+  "judge_outcomes": [],
+  "possible_leaks": []
+ },
+ "NCT00590369": {
+  "lines": 21,
+  "chars": 1553,
+  "mask_terms": 4,
+  "judge_outcomes": [],
+  "possible_leaks": []
+ },
+ "NCT00593554": {
+  "lines": 42,
+  "chars": 4697,
+  "mask_terms": 20,
+  "judge_outcomes": [
+   0
+  ],
+  "possible_leaks": []
+ },
+ "NCT00594854": {
+  "lines": 21,
+  "chars": 1715,
+  "mask_terms": 7,
+  "judge_outcomes": [],
+  "possible_leaks": [
+   "esomeprazole"
+  ]
+ },
+ "NCT00603525": {
+  "lines": 21,
+  "chars": 2102,
+  "mask_terms": 1,
+  "judge_outcomes": [],
+  "possible_leaks": []
+ },
+ "NCT00605384": {
+  "lines": 19,
+  "chars": 1494,
+  "mask_terms": 8,
+  "judge_outcomes": [],
+  "possible_leaks": []
+ },
+ "NCT00608894": {
+  "lines": 34,
+  "chars": 3746,
+  "mask_terms": 7,
+  "judge_outcomes": [
+   0
+  ],
+  "possible_leaks": []
+ },
+ "NCT00611455": {
+  "lines": 41,
+  "chars": 5248,
+  "mask_terms": 1,
+  "judge_outcomes": [
+   0
+  ],
+  "possible_leaks": []
+ },
+ "NCT00617890": {
+  "lines": 27,
+  "chars": 3899,
+  "mask_terms": 5,
+  "judge_outcomes": [],
+  "possible_leaks": [
+   "doxorubicin"
+  ]
+ },
+ "NCT00634322": {
+  "lines": 25,
+  "chars": 2021,
+  "mask_terms": 7,
+  "judge_outcomes": [],
+  "possible_leaks": []
+ },
+ "NCT00637728": {
+  "lines": 21,
+  "chars": 1606,
+  "mask_terms": 5,
+  "judge_outcomes": [],
+  "possible_leaks": []
+ },
+ "NCT00642694": {
+  "lines": 40,
+  "chars": 3884,
+  "mask_terms": 6,
+  "judge_outcomes": [
+   0
+  ],
+  "possible_leaks": []
+ },
+ "NCT00657553": {
+  "lines": 18,
+  "chars": 1536,
+  "mask_terms": 2,
+  "judge_outcomes": [],
+  "possible_leaks": []
+ },
+ "NCT00664209": {
+  "lines": 21,
+  "chars": 1825,
+  "mask_terms": 7,
+  "judge_outcomes": [],
+  "possible_leaks": []
+ },
+ "NCT00667589": {
+  "lines": 29,
+  "chars": 2212,
+  "mask_terms": 16,
+  "judge_outcomes": [],
+  "possible_leaks": [
+   "sorafenib"
+  ]
+ },
+ "NCT00670202": {
+  "lines": 21,
+  "chars": 1605,
+  "mask_terms": 2,
+  "judge_outcomes": [],
+  "possible_leaks": []
+ },
+ "NCT00670228": {
+  "lines": 38,
+  "chars": 4173,
+  "mask_terms": 11,
+  "judge_outcomes": [
+   0
+  ],
+  "possible_leaks": []
+ },
+ "NCT00678587": {
+  "lines": 41,
+  "chars": 4488,
+  "mask_terms": 1,
+  "judge_outcomes": [
+   0
+  ],
+  "possible_leaks": []
+ },
+ "NCT00682929": {
+  "lines": 83,
+  "chars": 14402,
+  "mask_terms": 5,
+  "judge_outcomes": [
+   0,
+   7,
+   8
+  ],
+  "possible_leaks": []
+ },
+ "NCT00684957": {
+  "lines": 21,
+  "chars": 1924,
+  "mask_terms": 8,
+  "judge_outcomes": [],
+  "possible_leaks": []
+ },
+ "NCT00686881": {
+  "lines": 21,
+  "chars": 1894,
+  "mask_terms": 12,
+  "judge_outcomes": [],
+  "possible_leaks": []
+ },
+ "NCT00695903": {
+  "lines": 21,
+  "chars": 1773,
+  "mask_terms": 5,
+  "judge_outcomes": [],
+  "possible_leaks": []
+ },
+ "NCT00697697": {
+  "lines": 21,
+  "chars": 1663,
+  "mask_terms": 3,
+  "judge_outcomes": [],
+  "possible_leaks": []
+ },
+ "NCT00701935": {
+  "lines": 44,
+  "chars": 4764,
+  "mask_terms": 1,
+  "judge_outcomes": [
+   0
+  ],
+  "possible_leaks": []
+ },
+ "NCT00706992": {
+  "lines": 47,
+  "chars": 5954,
+  "mask_terms": 17,
+  "judge_outcomes": [],
+  "possible_leaks": []
+ },
+ "NCT00711087": {
+  "lines": 21,
+  "chars": 1736,
+  "mask_terms": 6,
+  "judge_outcomes": [],
+  "possible_leaks": []
+ },
+ "NCT00719914": {
+  "lines": 23,
+  "chars": 1812,
+  "mask_terms": 2,
+  "judge_outcomes": [],
+  "possible_leaks": []
+ },
+ "NCT00725270": {
+  "lines": 62,
+  "chars": 5906,
+  "mask_terms": 1,
+  "judge_outcomes": [
+   0,
+   1
+  ],
+  "possible_leaks": []
+ },
+ "NCT00726232": {
+  "lines": 57,
+  "chars": 10916,
+  "mask_terms": 2,
+  "judge_outcomes": [
+   0,
+   2
+  ],
+  "possible_leaks": []
+ },
+ "NCT00728507": {
+  "lines": 35,
+  "chars": 3895,
+  "mask_terms": 11,
+  "judge_outcomes": [
+   0
+  ],
+  "possible_leaks": []
+ },
+ "NCT00732940": {
+  "lines": 60,
+  "chars": 5990,
+  "mask_terms": 3,
+  "judge_outcomes": [
+   0,
+   8,
+   10
+  ],
+  "possible_leaks": []
+ },
+ "NCT00739024": {
+  "lines": 21,
+  "chars": 1646,
+  "mask_terms": 2,
+  "judge_outcomes": [],
+  "possible_leaks": []
+ },
+ "NCT00741611": {
+  "lines": 21,
+  "chars": 1584,
+  "mask_terms": 7,
+  "judge_outcomes": [],
+  "possible_leaks": []
+ },
+ "NCT00742872": {
+  "lines": 21,
+  "chars": 1589,
+  "mask_terms": 4,
+  "judge_outcomes": [],
+  "possible_leaks": []
+ },
+ "NCT00747006": {
+  "lines": 21,
+  "chars": 2595,
+  "mask_terms": 8,
+  "judge_outcomes": [],
+  "possible_leaks": []
+ },
+ "NCT00748969": {
+  "lines": 18,
+  "chars": 1481,
+  "mask_terms": 5,
+  "judge_outcomes": [],
+  "possible_leaks": []
+ },
+ "NCT00751101": {
+  "lines": 35,
+  "chars": 4311,
+  "mask_terms": 3,
+  "judge_outcomes": [
+   0
+  ],
+  "possible_leaks": []
+ },
+ "NCT00760929": {
+  "lines": 50,
+  "chars": 5538,
+  "mask_terms": 4,
+  "judge_outcomes": [
+   0
+  ],
+  "possible_leaks": []
+ },
+ "NCT00761280": {
+  "lines": 44,
+  "chars": 5807,
+  "mask_terms": 19,
+  "judge_outcomes": [
+   0
+  ],
+  "possible_leaks": []
+ },
+ "NCT00771602": {
+  "lines": 25,
+  "chars": 2024,
+  "mask_terms": 5,
+  "judge_outcomes": [],
+  "possible_leaks": []
+ },
+ "NCT00790452": {
+  "lines": 21,
+  "chars": 1549,
+  "mask_terms": 2,
+  "judge_outcomes": [],
+  "possible_leaks": []
+ },
+ "NCT00799110": {
+  "lines": 23,
+  "chars": 1995,
+  "mask_terms": 8,
+  "judge_outcomes": [],
+  "possible_leaks": []
+ },
+ "NCT00799773": {
+  "lines": 23,
+  "chars": 1952,
+  "mask_terms": 6,
+  "judge_outcomes": [],
+  "possible_leaks": []
+ },
+ "NCT00805493": {
+  "lines": 54,
+  "chars": 5406,
+  "mask_terms": 1,
+  "judge_outcomes": [
+   0,
+   1
+  ],
+  "possible_leaks": []
+ },
+ "NCT00806351": {
+  "lines": 45,
+  "chars": 7203,
+  "mask_terms": 4,
+  "judge_outcomes": [
+   0
+  ],
+  "possible_leaks": [
+   "fluconazole",
+   "voriconazole"
+  ]
+ },
+ "NCT00815516": {
+  "lines": 36,
+  "chars": 4655,
+  "mask_terms": 10,
+  "judge_outcomes": [
+   0
+  ],
+  "possible_leaks": []
+ },
+ "NCT00816556": {
+  "lines": 74,
+  "chars": 8159,
+  "mask_terms": 8,
+  "judge_outcomes": [
+   0
+  ],
+  "possible_leaks": []
+ },
+ "NCT00816777": {
+  "lines": 21,
+  "chars": 1758,
+  "mask_terms": 9,
+  "judge_outcomes": [],
+  "possible_leaks": []
+ },
+ "NCT00821184": {
+  "lines": 21,
+  "chars": 1732,
+  "mask_terms": 5,
+  "judge_outcomes": [],
+  "possible_leaks": []
+ },
+ "NCT00825266": {
+  "lines": 21,
+  "chars": 1700,
+  "mask_terms": 4,
+  "judge_outcomes": [],
+  "possible_leaks": []
+ },
+ "NCT00831233": {
+  "lines": 60,
+  "chars": 7534,
+  "mask_terms": 6,
+  "judge_outcomes": [
+   0
+  ],
+  "possible_leaks": []
+ },
+ "NCT00833053": {
+  "lines": 19,
+  "chars": 1511,
+  "mask_terms": 5,
+  "judge_outcomes": [],
+  "possible_leaks": []
+ },
+ "NCT00839917": {
+  "lines": 64,
+  "chars": 7145,
+  "mask_terms": 13,
+  "judge_outcomes": [
+   0,
+   1,
+   2
+  ],
+  "possible_leaks": []
+ },
+ "NCT00844480": {
+  "lines": 36,
+  "chars": 2933,
+  "mask_terms": 4,
+  "judge_outcomes": [
+   0
+  ],
+  "possible_leaks": []
+ },
+ "NCT00853229": {
+  "lines": 19,
+  "chars": 1497,
+  "mask_terms": 2,
+  "judge_outcomes": [],
+  "possible_leaks": []
+ },
+ "NCT00857818": {
+  "lines": 51,
+  "chars": 5778,
+  "mask_terms": 7,
+  "judge_outcomes": [
+   0,
+   11
+  ],
+  "possible_leaks": []
+ },
+ "NCT00859573": {
+  "lines": 35,
+  "chars": 3545,
+  "mask_terms": 1,
+  "judge_outcomes": [
+   0
+  ],
+  "possible_leaks": []
+ },
+ "NCT00862121": {
+  "lines": 43,
+  "chars": 4627,
+  "mask_terms": 1,
+  "judge_outcomes": [
+   0
+  ],
+  "possible_leaks": []
+ },
+ "NCT00863057": {
+  "lines": 54,
+  "chars": 8169,
+  "mask_terms": 2,
+  "judge_outcomes": [
+   0
+  ],
+  "possible_leaks": []
+ },
+ "NCT00867360": {
+  "lines": 50,
+  "chars": 5669,
+  "mask_terms": 3,
+  "judge_outcomes": [
+   0,
+   1
+  ],
+  "possible_leaks": []
+ },
+ "NCT00869518": {
+  "lines": 21,
+  "chars": 1745,
+  "mask_terms": 5,
+  "judge_outcomes": [],
+  "possible_leaks": []
+ },
+ "NCT00874497": {
+  "lines": 113,
+  "chars": 12125,
+  "mask_terms": 1,
+  "judge_outcomes": [
+   0,
+   1
+  ],
+  "possible_leaks": []
+ },
+ "NCT00893516": {
+  "lines": 21,
+  "chars": 1588,
+  "mask_terms": 2,
+  "judge_outcomes": [],
+  "possible_leaks": []
+ },
+ "NCT00903006": {
+  "lines": 31,
+  "chars": 2823,
+  "mask_terms": 6,
+  "judge_outcomes": [],
+  "possible_leaks": []
+ },
+ "NCT00914628": {
+  "lines": 77,
+  "chars": 8853,
+  "mask_terms": 6,
+  "judge_outcomes": [
+   0
+  ],
+  "possible_leaks": []
+ },
+ "NCT00920582": {
+  "lines": 89,
+  "chars": 10940,
+  "mask_terms": 7,
+  "judge_outcomes": [
+   0,
+   1
+  ],
+  "possible_leaks": []
+ },
+ "NCT00932152": {
+  "lines": 33,
+  "chars": 2905,
+  "mask_terms": 19,
+  "judge_outcomes": [],
+  "possible_leaks": []
+ },
+ "NCT00938314": {
+  "lines": 53,
+  "chars": 5532,
+  "mask_terms": 11,
+  "judge_outcomes": [
+   0
+  ],
+  "possible_leaks": []
+ },
+ "NCT00940875": {
+  "lines": 64,
+  "chars": 8607,
+  "mask_terms": 4,
+  "judge_outcomes": [
+   0,
+   2
+  ],
+  "possible_leaks": []
+ },
+ "NCT00948857": {
+  "lines": 21,
+  "chars": 1651,
+  "mask_terms": 2,
+  "judge_outcomes": [],
+  "possible_leaks": []
+ },
+ "NCT00951379": {
+  "lines": 23,
+  "chars": 1817,
+  "mask_terms": 8,
+  "judge_outcomes": [],
+  "possible_leaks": []
+ },
+ "NCT00957034": {
+  "lines": 43,
+  "chars": 3983,
+  "mask_terms": 1,
+  "judge_outcomes": [
+   0
+  ],
+  "possible_leaks": []
+ },
+ "NCT00966992": {
+  "lines": 18,
+  "chars": 1991,
+  "mask_terms": 3,
+  "judge_outcomes": [],
+  "possible_leaks": []
+ },
+ "NCT00979550": {
+  "lines": 21,
+  "chars": 1786,
+  "mask_terms": 5,
+  "judge_outcomes": [],
+  "possible_leaks": []
+ },
+ "NCT00984594": {
+  "lines": 21,
+  "chars": 1838,
+  "mask_terms": 6,
+  "judge_outcomes": [],
+  "possible_leaks": []
+ },
+ "NCT00985738": {
+  "lines": 21,
+  "chars": 1719,
+  "mask_terms": 2,
+  "judge_outcomes": [],
+  "possible_leaks": []
+ },
+ "NCT00990509": {
+  "lines": 35,
+  "chars": 3820,
+  "mask_terms": 14,
+  "judge_outcomes": [
+   2
+  ],
+  "possible_leaks": []
+ },
+ "NCT00991939": {
+  "lines": 40,
+  "chars": 4770,
+  "mask_terms": 4,
+  "judge_outcomes": [
+   0
+  ],
+  "possible_leaks": []
+ },
+ "NCT00995449": {
+  "lines": 25,
+  "chars": 1916,
+  "mask_terms": 7,
+  "judge_outcomes": [],
+  "possible_leaks": []
+ },
+ "NCT00996944": {
+  "lines": 51,
+  "chars": 8912,
+  "mask_terms": 3,
+  "judge_outcomes": [
+   0,
+   6
+  ],
+  "possible_leaks": []
+ },
+ "NCT00998738": {
+  "lines": 29,
+  "chars": 2683,
+  "mask_terms": 23,
+  "judge_outcomes": [],
+  "possible_leaks": []
+ },
+ "NCT01004185": {
+  "lines": 35,
+  "chars": 4087,
+  "mask_terms": 7,
+  "judge_outcomes": [
+   0
+  ],
+  "possible_leaks": []
+ },
+ "NCT01005615": {
+  "lines": 19,
+  "chars": 1472,
+  "mask_terms": 10,
+  "judge_outcomes": [],
+  "possible_leaks": []
+ },
+ "NCT01012414": {
+  "lines": 21,
+  "chars": 1721,
+  "mask_terms": 2,
+  "judge_outcomes": [],
+  "possible_leaks": []
+ },
+ "NCT01013961": {
+  "lines": 59,
+  "chars": 10677,
+  "mask_terms": 2,
+  "judge_outcomes": [
+   0,
+   1
+  ],
+  "possible_leaks": []
+ },
+ "NCT01015443": {
+  "lines": 49,
+  "chars": 6269,
+  "mask_terms": 5,
+  "judge_outcomes": [
+   0
+  ],
+  "possible_leaks": []
+ },
+ "NCT01016067": {
+  "lines": 21,
+  "chars": 1653,
+  "mask_terms": 9,
+  "judge_outcomes": [],
+  "possible_leaks": []
+ },
+ "NCT01016262": {
+  "lines": 51,
+  "chars": 6602,
+  "mask_terms": 3,
+  "judge_outcomes": [
+   0
+  ],
+  "possible_leaks": []
+ },
+ "NCT01039376": {
+  "lines": 65,
+  "chars": 8980,
+  "mask_terms": 1,
+  "judge_outcomes": [
+   0,
+   1
+  ],
+  "possible_leaks": []
+ },
+ "NCT01053221": {
+  "lines": 21,
+  "chars": 1886,
+  "mask_terms": 5,
+  "judge_outcomes": [],
+  "possible_leaks": []
+ },
+ "NCT01059682": {
+  "lines": 45,
+  "chars": 3944,
+  "mask_terms": 1,
+  "judge_outcomes": [
+   0,
+   1
+  ],
+  "possible_leaks": []
+ },
+ "NCT01066871": {
+  "lines": 50,
+  "chars": 5010,
+  "mask_terms": 5,
+  "judge_outcomes": [
+   0
+  ],
+  "possible_leaks": []
+ },
+ "NCT01068782": {
+  "lines": 47,
+  "chars": 5448,
+  "mask_terms": 2,
+  "judge_outcomes": [
+   0
+  ],
+  "possible_leaks": []
+ },
+ "NCT01079949": {
+  "lines": 43,
+  "chars": 6096,
+  "mask_terms": 16,
+  "judge_outcomes": [
+   0
+  ],
+  "possible_leaks": []
+ },
+ "NCT01089595": {
+  "lines": 35,
+  "chars": 3343,
+  "mask_terms": 5,
+  "judge_outcomes": [
+   0
+  ],
+  "possible_leaks": []
+ },
+ "NCT01110421": {
+  "lines": 27,
+  "chars": 2806,
+  "mask_terms": 6,
+  "judge_outcomes": [],
+  "possible_leaks": [
+   "ciprofloxacin"
+  ]
+ },
+ "NCT01111539": {
+  "lines": 67,
+  "chars": 13069,
+  "mask_terms": 4,
+  "judge_outcomes": [
+   0
+  ],
+  "possible_leaks": []
+ },
+ "NCT01111552": {
+  "lines": 65,
+  "chars": 10066,
+  "mask_terms": 3,
+  "judge_outcomes": [
+   0
+  ],
+  "possible_leaks": []
+ },
+ "NCT01122381": {
+  "lines": 21,
+  "chars": 1906,
+  "mask_terms": 2,
+  "judge_outcomes": [],
+  "possible_leaks": []
+ },
+ "NCT01126879": {
+  "lines": 23,
+  "chars": 2075,
+  "mask_terms": 11,
+  "judge_outcomes": [],
+  "possible_leaks": []
+ },
+ "NCT01132547": {
+  "lines": 36,
+  "chars": 3116,
+  "mask_terms": 3,
+  "judge_outcomes": [
+   1
+  ],
+  "possible_leaks": []
+ },
+ "NCT01133756": {
+  "lines": 23,
+  "chars": 1969,
+  "mask_terms": 6,
+  "judge_outcomes": [],
+  "possible_leaks": []
+ },
+ "NCT01155388": {
+  "lines": 21,
+  "chars": 2508,
+  "mask_terms": 6,
+  "judge_outcomes": [],
+  "possible_leaks": []
+ },
+ "NCT01155479": {
+  "lines": 93,
+  "chars": 11325,
+  "mask_terms": 8,
+  "judge_outcomes": [
+   0
+  ],
+  "possible_leaks": []
+ },
+ "NCT01155518": {
+  "lines": 39,
+  "chars": 3073,
+  "mask_terms": 2,
+  "judge_outcomes": [],
+  "possible_leaks": []
+ },
+ "NCT01174082": {
+  "lines": 49,
+  "chars": 5325,
+  "mask_terms": 10,
+  "judge_outcomes": [
+   0
+  ],
+  "possible_leaks": []
+ },
+ "NCT01190306": {
+  "lines": 21,
+  "chars": 1768,
+  "mask_terms": 6,
+  "judge_outcomes": [],
+  "possible_leaks": []
+ },
+ "NCT01190839": {
+  "lines": 40,
+  "chars": 5178,
+  "mask_terms": 1,
+  "judge_outcomes": [
+   0
+  ],
+  "possible_leaks": []
+ },
+ "NCT01193530": {
+  "lines": 29,
+  "chars": 2606,
+  "mask_terms": 12,
+  "judge_outcomes": [],
+  "possible_leaks": []
+ },
+ "NCT01196104": {
+  "lines": 47,
+  "chars": 4684,
+  "mask_terms": 9,
+  "judge_outcomes": [
+   0
+  ],
+  "possible_leaks": []
+ },
+ "NCT01199783": {
+  "lines": 35,
+  "chars": 4338,
+  "mask_terms": 3,
+  "judge_outcomes": [
+   0
+  ],
+  "possible_leaks": []
+ },
+ "NCT01200992": {
+  "lines": 21,
+  "chars": 1960,
+  "mask_terms": 3,
+  "judge_outcomes": [],
+  "possible_leaks": []
+ },
+ "NCT01202721": {
+  "lines": 42,
+  "chars": 4569,
+  "mask_terms": 5,
+  "judge_outcomes": [
+   0
+  ],
+  "possible_leaks": []
+ },
+ "NCT01206166": {
+  "lines": 52,
+  "chars": 5366,
+  "mask_terms": 3,
+  "judge_outcomes": [
+   0,
+   11
+  ],
+  "possible_leaks": []
+ },
+ "NCT01212588": {
+  "lines": 68,
+  "chars": 8377,
+  "mask_terms": 1,
+  "judge_outcomes": [
+   0,
+   1,
+   2
+  ],
+  "possible_leaks": []
+ },
+ "NCT01219673": {
+  "lines": 49,
+  "chars": 4507,
+  "mask_terms": 12,
+  "judge_outcomes": [],
+  "possible_leaks": []
+ },
+ "NCT01223001": {
+  "lines": 21,
+  "chars": 1940,
+  "mask_terms": 6,
+  "judge_outcomes": [],
+  "possible_leaks": []
+ },
+ "NCT01225172": {
+  "lines": 19,
+  "chars": 1544,
+  "mask_terms": 3,
+  "judge_outcomes": [],
+  "possible_leaks": []
+ },
+ "NCT01226745": {
+  "lines": 148,
+  "chars": 19386,
+  "mask_terms": 3,
+  "judge_outcomes": [
+   4,
+   5,
+   6
+  ],
+  "possible_leaks": []
+ },
+ "NCT01227681": {
+  "lines": 25,
+  "chars": 2069,
+  "mask_terms": 5,
+  "judge_outcomes": [],
+  "possible_leaks": []
+ },
+ "NCT01255163": {
+  "lines": 38,
+  "chars": 3278,
+  "mask_terms": 4,
+  "judge_outcomes": [
+   0
+  ],
+  "possible_leaks": []
+ },
+ "NCT01264770": {
+  "lines": 144,
+  "chars": 18859,
+  "mask_terms": 4,
+  "judge_outcomes": [
+   0,
+   1
+  ],
+  "possible_leaks": []
+ },
+ "NCT01277289": {
+  "lines": 33,
+  "chars": 3710,
+  "mask_terms": 2,
+  "judge_outcomes": [
+   0
+  ],
+  "possible_leaks": []
+ },
+ "NCT01278745": {
+  "lines": 40,
+  "chars": 5877,
+  "mask_terms": 7,
+  "judge_outcomes": [
+   0
+  ],
+  "possible_leaks": []
+ },
+ "NCT01301963": {
+  "lines": 21,
+  "chars": 1736,
+  "mask_terms": 6,
+  "judge_outcomes": [],
+  "possible_leaks": []
+ },
+ "NCT01309659": {
+  "lines": 36,
+  "chars": 4641,
+  "mask_terms": 4,
+  "judge_outcomes": [
+   0
+  ],
+  "possible_leaks": []
+ },
+ "NCT01313559": {
+  "lines": 23,
+  "chars": 2057,
+  "mask_terms": 14,
+  "judge_outcomes": [],
+  "possible_leaks": []
+ },
+ "NCT01330355": {
+  "lines": 21,
+  "chars": 1646,
+  "mask_terms": 2,
+  "judge_outcomes": [],
+  "possible_leaks": [
+   "besifloxacin"
+  ]
+ },
+ "NCT01333488": {
+  "lines": 22,
+  "chars": 1756,
+  "mask_terms": 4,
+  "judge_outcomes": [],
+  "possible_leaks": []
+ },
+ "NCT01335997": {
+  "lines": 27,
+  "chars": 3212,
+  "mask_terms": 14,
+  "judge_outcomes": [],
+  "possible_leaks": []
+ },
+ "NCT01349595": {
+  "lines": 18,
+  "chars": 1440,
+  "mask_terms": 2,
+  "judge_outcomes": [],
+  "possible_leaks": []
+ },
+ "NCT01351753": {
+  "lines": 61,
+  "chars": 5421,
+  "mask_terms": 3,
+  "judge_outcomes": [
+   0
+  ],
+  "possible_leaks": []
+ },
+ "NCT01355302": {
+  "lines": 23,
+  "chars": 2429,
+  "mask_terms": 3,
+  "judge_outcomes": [],
+  "possible_leaks": []
+ },
+ "NCT01366612": {
+  "lines": 21,
+  "chars": 1807,
+  "mask_terms": 10,
+  "judge_outcomes": [],
+  "possible_leaks": []
+ },
+ "NCT01370863": {
+  "lines": 40,
+  "chars": 3880,
+  "mask_terms": 1,
+  "judge_outcomes": [
+   0
+  ],
+  "possible_leaks": []
+ },
+ "NCT01379521": {
+  "lines": 21,
+  "chars": 1791,
+  "mask_terms": 4,
+  "judge_outcomes": [],
+  "possible_leaks": []
+ },
+ "NCT01384292": {
+  "lines": 27,
+  "chars": 2093,
+  "mask_terms": 1,
+  "judge_outcomes": [],
+  "possible_leaks": []
+ },
+ "NCT01395797": {
+  "lines": 63,
+  "chars": 6568,
+  "mask_terms": 2,
+  "judge_outcomes": [
+   0
+  ],
+  "possible_leaks": []
+ },
+ "NCT01400958": {
+  "lines": 21,
+  "chars": 2818,
+  "mask_terms": 2,
+  "judge_outcomes": [],
+  "possible_leaks": []
+ },
+ "NCT01413087": {
+  "lines": 38,
+  "chars": 5358,
+  "mask_terms": 6,
+  "judge_outcomes": [
+   0
+  ],
+  "possible_leaks": []
+ },
+ "NCT01413750": {
+  "lines": 27,
+  "chars": 2706,
+  "mask_terms": 45,
+  "judge_outcomes": [],
+  "possible_leaks": []
+ },
+ "NCT01426113": {
+  "lines": 23,
+  "chars": 2186,
+  "mask_terms": 6,
+  "judge_outcomes": [],
+  "possible_leaks": []
+ },
+ "NCT01433159": {
+  "lines": 20,
+  "chars": 1583,
+  "mask_terms": 3,
+  "judge_outcomes": [],
+  "possible_leaks": []
+ },
+ "NCT01436266": {
+  "lines": 34,
+  "chars": 2901,
+  "mask_terms": 6,
+  "judge_outcomes": [
+   0
+  ],
+  "possible_leaks": []
+ },
+ "NCT01437878": {
+  "lines": 21,
+  "chars": 1742,
+  "mask_terms": 2,
+  "judge_outcomes": [],
+  "possible_leaks": []
+ },
+ "NCT01458561": {
+  "lines": 21,
+  "chars": 1718,
+  "mask_terms": 8,
+  "judge_outcomes": [],
+  "possible_leaks": []
+ },
+ "NCT01459913": {
+  "lines": 45,
+  "chars": 8240,
+  "mask_terms": 13,
+  "judge_outcomes": [
+   0
+  ],
+  "possible_leaks": []
+ },
+ "NCT01467713": {
+  "lines": 98,
+  "chars": 10819,
+  "mask_terms": 3,
+  "judge_outcomes": [
+   0
+  ],
+  "possible_leaks": []
+ },
+ "NCT01471054": {
+  "lines": 21,
+  "chars": 2942,
+  "mask_terms": 7,
+  "judge_outcomes": [],
+  "possible_leaks": []
+ },
+ "NCT01471379": {
+  "lines": 29,
+  "chars": 2557,
+  "mask_terms": 2,
+  "judge_outcomes": [],
+  "possible_leaks": []
+ },
+ "NCT01472445": {
+  "lines": 36,
+  "chars": 4229,
+  "mask_terms": 3,
+  "judge_outcomes": [
+   0
+  ],
+  "possible_leaks": []
+ },
+ "NCT01474122": {
+  "lines": 58,
+  "chars": 6226,
+  "mask_terms": 4,
+  "judge_outcomes": [
+   0
+  ],
+  "possible_leaks": []
+ },
+ "NCT01496430": {
+  "lines": 55,
+  "chars": 5820,
+  "mask_terms": 4,
+  "judge_outcomes": [
+   0
+  ],
+  "possible_leaks": []
+ },
+ "NCT01497197": {
+  "lines": 38,
+  "chars": 5674,
+  "mask_terms": 8,
+  "judge_outcomes": [
+   0
+  ],
+  "possible_leaks": []
+ },
+ "NCT01505166": {
+  "lines": 25,
+  "chars": 2523,
+  "mask_terms": 6,
+  "judge_outcomes": [],
+  "possible_leaks": []
+ },
+ "NCT01505608": {
+  "lines": 23,
+  "chars": 2752,
+  "mask_terms": 4,
+  "judge_outcomes": [],
+  "possible_leaks": []
+ },
+ "NCT01505764": {
+  "lines": 36,
+  "chars": 3054,
+  "mask_terms": 2,
+  "judge_outcomes": [
+   0
+  ],
+  "possible_leaks": []
+ },
+ "NCT01505933": {
+  "lines": 36,
+  "chars": 3739,
+  "mask_terms": 7,
+  "judge_outcomes": [
+   0
+  ],
+  "possible_leaks": []
+ },
+ "NCT01512446": {
+  "lines": 19,
+  "chars": 1451,
+  "mask_terms": 2,
+  "judge_outcomes": [],
+  "possible_leaks": []
+ },
+ "NCT01514357": {
+  "lines": 38,
+  "chars": 3585,
+  "mask_terms": 3,
+  "judge_outcomes": [
+   0
+  ],
+  "possible_leaks": []
+ },
+ "NCT01526408": {
+  "lines": 21,
+  "chars": 1577,
+  "mask_terms": 2,
+  "judge_outcomes": [],
+  "possible_leaks": []
+ },
+ "NCT01531387": {
+  "lines": 18,
+  "chars": 1829,
+  "mask_terms": 4,
+  "judge_outcomes": [],
+  "possible_leaks": []
+ },
+ "NCT01534351": {
+  "lines": 29,
+  "chars": 3113,
+  "mask_terms": 6,
+  "judge_outcomes": [],
+  "possible_leaks": []
+ },
+ "NCT01536015": {
+  "lines": 21,
+  "chars": 1736,
+  "mask_terms": 2,
+  "judge_outcomes": [],
+  "possible_leaks": []
+ },
+ "NCT01537315": {
+  "lines": 41,
+  "chars": 4813,
+  "mask_terms": 2,
+  "judge_outcomes": [
+   0
+  ],
+  "possible_leaks": [
+   "concept"
+  ]
+ },
+ "NCT01545050": {
+  "lines": 85,
+  "chars": 8611,
+  "mask_terms": 2,
+  "judge_outcomes": [
+   0
+  ],
+  "possible_leaks": []
+ },
+ "NCT01549977": {
+  "lines": 21,
+  "chars": 1692,
+  "mask_terms": 3,
+  "judge_outcomes": [],
+  "possible_leaks": []
+ },
+ "NCT01554176": {
+  "lines": 100,
+  "chars": 13283,
+  "mask_terms": 2,
+  "judge_outcomes": [
+   0,
+   4,
+   5
+  ],
+  "possible_leaks": []
+ },
+ "NCT01564277": {
+  "lines": 21,
+  "chars": 2664,
+  "mask_terms": 11,
+  "judge_outcomes": [],
+  "possible_leaks": []
+ },
+ "NCT01566370": {
+  "lines": 21,
+  "chars": 1808,
+  "mask_terms": 2,
+  "judge_outcomes": [],
+  "possible_leaks": []
+ },
+ "NCT01578551": {
+  "lines": 25,
+  "chars": 2567,
+  "mask_terms": 24,
+  "judge_outcomes": [],
+  "possible_leaks": []
+ },
+ "NCT01579578": {
+  "lines": 46,
+  "chars": 5084,
+  "mask_terms": 2,
+  "judge_outcomes": [
+   0
+  ],
+  "possible_leaks": []
+ },
+ "NCT01603420": {
+  "lines": 23,
+  "chars": 2102,
+  "mask_terms": 30,
+  "judge_outcomes": [],
+  "possible_leaks": []
+ },
+ "NCT01620944": {
+  "lines": 23,
+  "chars": 1879,
+  "mask_terms": 8,
+  "judge_outcomes": [],
+  "possible_leaks": []
+ },
+ "NCT01632020": {
+  "lines": 21,
+  "chars": 1672,
+  "mask_terms": 8,
+  "judge_outcomes": [],
+  "possible_leaks": []
+ },
+ "NCT01633112": {
+  "lines": 55,
+  "chars": 7032,
+  "mask_terms": 9,
+  "judge_outcomes": [
+   0
+  ],
+  "possible_leaks": []
+ },
+ "NCT01645709": {
+  "lines": 21,
+  "chars": 1810,
+  "mask_terms": 1,
+  "judge_outcomes": [],
+  "possible_leaks": []
+ },
+ "NCT01656434": {
+  "lines": 27,
+  "chars": 2674,
+  "mask_terms": 15,
+  "judge_outcomes": [],
+  "possible_leaks": []
+ },
+ "NCT01662102": {
+  "lines": 21,
+  "chars": 2651,
+  "mask_terms": 6,
+  "judge_outcomes": [],
+  "possible_leaks": []
+ },
+ "NCT01665950": {
+  "lines": 25,
+  "chars": 2180,
+  "mask_terms": 1,
+  "judge_outcomes": [],
+  "possible_leaks": []
+ },
+ "NCT01667029": {
+  "lines": 35,
+  "chars": 3064,
+  "mask_terms": 1,
+  "judge_outcomes": [
+   0
+  ],
+  "possible_leaks": []
+ },
+ "NCT01671956": {
+  "lines": 21,
+  "chars": 1812,
+  "mask_terms": 1,
+  "judge_outcomes": [],
+  "possible_leaks": []
+ },
+ "NCT01673386": {
+  "lines": 21,
+  "chars": 1916,
+  "mask_terms": 4,
+  "judge_outcomes": [],
+  "possible_leaks": []
+ },
+ "NCT01675050": {
+  "lines": 33,
+  "chars": 3167,
+  "mask_terms": 5,
+  "judge_outcomes": [
+   0
+  ],
+  "possible_leaks": []
+ },
+ "NCT01676311": {
+  "lines": 65,
+  "chars": 9191,
+  "mask_terms": 9,
+  "judge_outcomes": [
+   0
+  ],
+  "possible_leaks": []
+ },
+ "NCT01678820": {
+  "lines": 88,
+  "chars": 12684,
+  "mask_terms": 24,
+  "judge_outcomes": [
+   0,
+   1
+  ],
+  "possible_leaks": []
+ },
+ "NCT01682031": {
+  "lines": 27,
+  "chars": 3508,
+  "mask_terms": 17,
+  "judge_outcomes": [],
+  "possible_leaks": []
+ },
+ "NCT01682148": {
+  "lines": 119,
+  "chars": 18450,
+  "mask_terms": 7,
+  "judge_outcomes": [
+   0
+  ],
+  "possible_leaks": []
+ },
+ "NCT01682512": {
+  "lines": 154,
+  "chars": 21457,
+  "mask_terms": 3,
+  "judge_outcomes": [
+   0,
+   1,
+   2
+  ],
+  "possible_leaks": [
+   "rituximab"
+  ]
+ },
+ "NCT01683864": {
+  "lines": 21,
+  "chars": 1818,
+  "mask_terms": 7,
+  "judge_outcomes": [],
+  "possible_leaks": []
+ },
+ "NCT01703208": {
+  "lines": 83,
+  "chars": 9378,
+  "mask_terms": 1,
+  "judge_outcomes": [
+   2,
+   3,
+   4
+  ],
+  "possible_leaks": []
+ },
+ "NCT01703260": {
+  "lines": 64,
+  "chars": 6881,
+  "mask_terms": 6,
+  "judge_outcomes": [
+   0,
+   1
+  ],
+  "possible_leaks": []
+ },
+ "NCT01708603": {
+  "lines": 90,
+  "chars": 9895,
+  "mask_terms": 4,
+  "judge_outcomes": [
+   0,
+   1,
+   2
+  ],
+  "possible_leaks": []
+ },
+ "NCT01709162": {
+  "lines": 21,
+  "chars": 1918,
+  "mask_terms": 4,
+  "judge_outcomes": [],
+  "possible_leaks": []
+ },
+ "NCT01740388": {
+  "lines": 21,
+  "chars": 1873,
+  "mask_terms": 2,
+  "judge_outcomes": [],
+  "possible_leaks": []
+ },
+ "NCT01745913": {
+  "lines": 29,
+  "chars": 3618,
+  "mask_terms": 24,
+  "judge_outcomes": [],
+  "possible_leaks": []
+ },
+ "NCT01751802": {
+  "lines": 46,
+  "chars": 6118,
+  "mask_terms": 4,
+  "judge_outcomes": [
+   0
+  ],
+  "possible_leaks": []
+ },
+ "NCT01752023": {
+  "lines": 21,
+  "chars": 1834,
+  "mask_terms": 8,
+  "judge_outcomes": [],
+  "possible_leaks": []
+ },
+ "NCT01752985": {
+  "lines": 48,
+  "chars": 5517,
+  "mask_terms": 1,
+  "judge_outcomes": [
+   0
+  ],
+  "possible_leaks": []
+ },
+ "NCT01755169": {
+  "lines": 47,
+  "chars": 4980,
+  "mask_terms": 2,
+  "judge_outcomes": [
+   0
+  ],
+  "possible_leaks": []
+ },
+ "NCT01755702": {
+  "lines": 101,
+  "chars": 10596,
+  "mask_terms": 9,
+  "judge_outcomes": [
+   0
+  ],
+  "possible_leaks": []
+ },
+ "NCT01757691": {
+  "lines": 21,
+  "chars": 1796,
+  "mask_terms": 4,
+  "judge_outcomes": [],
+  "possible_leaks": []
+ },
+ "NCT01760889": {
+  "lines": 24,
+  "chars": 1991,
+  "mask_terms": 8,
+  "judge_outcomes": [],
+  "possible_leaks": []
+ },
+ "NCT01764685": {
+  "lines": 23,
+  "chars": 2103,
+  "mask_terms": 5,
+  "judge_outcomes": [],
+  "possible_leaks": []
+ },
+ "NCT01769443": {
+  "lines": 20,
+  "chars": 2177,
+  "mask_terms": 6,
+  "judge_outcomes": [],
+  "possible_leaks": []
+ },
+ "NCT01779050": {
+  "lines": 60,
+  "chars": 9965,
+  "mask_terms": 35,
+  "judge_outcomes": [
+   0,
+   1
+  ],
+  "possible_leaks": []
+ },
+ "NCT01803607": {
+  "lines": 36,
+  "chars": 4813,
+  "mask_terms": 2,
+  "judge_outcomes": [
+   0
+  ],
+  "possible_leaks": []
+ },
+ "NCT01806584": {
+  "lines": 39,
+  "chars": 5350,
+  "mask_terms": 14,
+  "judge_outcomes": [
+   0
+  ],
+  "possible_leaks": []
+ },
+ "NCT01821898": {
+  "lines": 21,
+  "chars": 1592,
+  "mask_terms": 6,
+  "judge_outcomes": [],
+  "possible_leaks": []
+ },
+ "NCT01824823": {
+  "lines": 21,
+  "chars": 1705,
+  "mask_terms": 3,
+  "judge_outcomes": [],
+  "possible_leaks": []
+ },
+ "NCT01827930": {
+  "lines": 45,
+  "chars": 5228,
+  "mask_terms": 6,
+  "judge_outcomes": [
+   0
+  ],
+  "possible_leaks": []
+ },
+ "NCT01832766": {
+  "lines": 35,
+  "chars": 3306,
+  "mask_terms": 5,
+  "judge_outcomes": [
+   0
+  ],
+  "possible_leaks": []
+ },
+ "NCT01833455": {
+  "lines": 42,
+  "chars": 6209,
+  "mask_terms": 5,
+  "judge_outcomes": [
+   0
+  ],
+  "possible_leaks": []
+ },
+ "NCT01851720": {
+  "lines": 21,
+  "chars": 2115,
+  "mask_terms": 3,
+  "judge_outcomes": [],
+  "possible_leaks": []
+ },
+ "NCT01856322": {
+  "lines": 27,
+  "chars": 2245,
+  "mask_terms": 6,
+  "judge_outcomes": [],
+  "possible_leaks": []
+ },
+ "NCT01858532": {
+  "lines": 46,
+  "chars": 5462,
+  "mask_terms": 2,
+  "judge_outcomes": [
+   0
+  ],
+  "possible_leaks": []
+ },
+ "NCT01868243": {
+  "lines": 21,
+  "chars": 1669,
+  "mask_terms": 7,
+  "judge_outcomes": [],
+  "possible_leaks": []
+ },
+ "NCT01874119": {
+  "lines": 32,
+  "chars": 3339,
+  "mask_terms": 2,
+  "judge_outcomes": [
+   0
+  ],
+  "possible_leaks": []
+ },
+ "NCT01874340": {
+  "lines": 29,
+  "chars": 3349,
+  "mask_terms": 1,
+  "judge_outcomes": [],
+  "possible_leaks": [
+   "secukinumab"
+  ]
+ },
+ "NCT01874756": {
+  "lines": 108,
+  "chars": 12385,
+  "mask_terms": 4,
+  "judge_outcomes": [
+   0,
+   1,
+   2
+  ],
+  "possible_leaks": []
+ },
+ "NCT01875003": {
+  "lines": 56,
+  "chars": 8913,
+  "mask_terms": 1,
+  "judge_outcomes": [
+   0
+  ],
+  "possible_leaks": []
+ },
+ "NCT01887353": {
+  "lines": 19,
+  "chars": 1389,
+  "mask_terms": 1,
+  "judge_outcomes": [],
+  "possible_leaks": []
+ },
+ "NCT01887717": {
+  "lines": 21,
+  "chars": 2742,
+  "mask_terms": 6,
+  "judge_outcomes": [],
+  "possible_leaks": []
+ },
+ "NCT01889797": {
+  "lines": 36,
+  "chars": 4169,
+  "mask_terms": 16,
+  "judge_outcomes": [
+   0
+  ],
+  "possible_leaks": []
+ },
+ "NCT01891643": {
+  "lines": 23,
+  "chars": 3055,
+  "mask_terms": 10,
+  "judge_outcomes": [],
+  "possible_leaks": []
+ },
+ "NCT01891890": {
+  "lines": 47,
+  "chars": 5291,
+  "mask_terms": 6,
+  "judge_outcomes": [
+   0
+  ],
+  "possible_leaks": []
+ },
+ "NCT01892267": {
+  "lines": 19,
+  "chars": 1680,
+  "mask_terms": 3,
+  "judge_outcomes": [],
+  "possible_leaks": []
+ },
+ "NCT01897792": {
+  "lines": 25,
+  "chars": 2636,
+  "mask_terms": 6,
+  "judge_outcomes": [],
+  "possible_leaks": []
+ },
+ "NCT01901328": {
+  "lines": 21,
+  "chars": 1711,
+  "mask_terms": 3,
+  "judge_outcomes": [],
+  "possible_leaks": []
+ },
+ "NCT01901341": {
+  "lines": 21,
+  "chars": 1739,
+  "mask_terms": 3,
+  "judge_outcomes": [],
+  "possible_leaks": []
+ },
+ "NCT01908803": {
+  "lines": 35,
+  "chars": 3558,
+  "mask_terms": 7,
+  "judge_outcomes": [
+   0
+  ],
+  "possible_leaks": [
+   "concept"
+  ]
+ },
+ "NCT01917006": {
+  "lines": 103,
+  "chars": 12501,
+  "mask_terms": 7,
+  "judge_outcomes": [
+   0
+  ],
+  "possible_leaks": []
+ },
+ "NCT01919229": {
+  "lines": 24,
+  "chars": 2183,
+  "mask_terms": 4,
+  "judge_outcomes": [],
+  "possible_leaks": []
+ },
+ "NCT01925274": {
+  "lines": 25,
+  "chars": 2148,
+  "mask_terms": 9,
+  "judge_outcomes": [],
+  "possible_leaks": []
+ },
+ "NCT01928485": {
+  "lines": 69,
+  "chars": 7449,
+  "mask_terms": 35,
+  "judge_outcomes": [
+   0,
+   1,
+   2
+  ],
+  "possible_leaks": []
+ },
+ "NCT01928693": {
+  "lines": 27,
+  "chars": 2322,
+  "mask_terms": 13,
+  "judge_outcomes": [],
+  "possible_leaks": []
+ },
+ "NCT01930175": {
+  "lines": 43,
+  "chars": 4736,
+  "mask_terms": 2,
+  "judge_outcomes": [
+   0
+  ],
+  "possible_leaks": []
+ },
+ "NCT01935622": {
+  "lines": 25,
+  "chars": 1976,
+  "mask_terms": 1,
+  "judge_outcomes": [],
+  "possible_leaks": []
+ },
+ "NCT01937364": {
+  "lines": 43,
+  "chars": 4263,
+  "mask_terms": 2,
+  "judge_outcomes": [
+   0
+  ],
+  "possible_leaks": []
+ },
+ "NCT01945281": {
+  "lines": 43,
+  "chars": 5266,
+  "mask_terms": 4,
+  "judge_outcomes": [
+   0
+  ],
+  "possible_leaks": []
+ },
+ "NCT01946542": {
+  "lines": 21,
+  "chars": 1686,
+  "mask_terms": 8,
+  "judge_outcomes": [],
+  "possible_leaks": []
+ },
+ "NCT01947946": {
+  "lines": 25,
+  "chars": 2198,
+  "mask_terms": 1,
+  "judge_outcomes": [],
+  "possible_leaks": []
+ },
+ "NCT01950234": {
+  "lines": 33,
+  "chars": 3046,
+  "mask_terms": 3,
+  "judge_outcomes": [
+   0
+  ],
+  "possible_leaks": []
+ },
+ "NCT01958593": {
+  "lines": 37,
+  "chars": 4387,
+  "mask_terms": 8,
+  "judge_outcomes": [
+   0
+  ],
+  "possible_leaks": []
+ },
+ "NCT01963611": {
+  "lines": 70,
+  "chars": 7496,
+  "mask_terms": 8,
+  "judge_outcomes": [
+   0
+  ],
+  "possible_leaks": []
+ },
+ "NCT01964378": {
+  "lines": 70,
+  "chars": 11273,
+  "mask_terms": 5,
+  "judge_outcomes": [
+   0,
+   1
+  ],
+  "possible_leaks": []
+ },
+ "NCT01973608": {
+  "lines": 31,
+  "chars": 2669,
+  "mask_terms": 11,
+  "judge_outcomes": [],
+  "possible_leaks": []
+ },
+ "NCT01977820": {
+  "lines": 19,
+  "chars": 1355,
+  "mask_terms": 2,
+  "judge_outcomes": [],
+  "possible_leaks": []
+ },
+ "NCT01983462": {
+  "lines": 46,
+  "chars": 3729,
+  "mask_terms": 3,
+  "judge_outcomes": [
+   0
+  ],
+  "possible_leaks": []
+ },
+ "NCT01986348": {
+  "lines": 45,
+  "chars": 6513,
+  "mask_terms": 2,
+  "judge_outcomes": [
+   0
+  ],
+  "possible_leaks": []
+ },
+ "NCT01987960": {
+  "lines": 42,
+  "chars": 6045,
+  "mask_terms": 1,
+  "judge_outcomes": [
+   0
+  ],
+  "possible_leaks": [
+   "paroxetine"
+  ]
+ },
+ "NCT02012608": {
+  "lines": 21,
+  "chars": 1747,
+  "mask_terms": 7,
+  "judge_outcomes": [],
+  "possible_leaks": []
+ },
+ "NCT02014649": {
+  "lines": 37,
+  "chars": 3694,
+  "mask_terms": 6,
+  "judge_outcomes": [
+   0
+  ],
+  "possible_leaks": []
+ },
+ "NCT02026297": {
+  "lines": 36,
+  "chars": 3708,
+  "mask_terms": 3,
+  "judge_outcomes": [
+   1
+  ],
+  "possible_leaks": []
+ },
+ "NCT02029495": {
+  "lines": 44,
+  "chars": 4339,
+  "mask_terms": 4,
+  "judge_outcomes": [
+   0
+  ],
+  "possible_leaks": []
+ },
+ "NCT02031536": {
+  "lines": 21,
+  "chars": 2005,
+  "mask_terms": 9,
+  "judge_outcomes": [],
+  "possible_leaks": []
+ },
+ "NCT02050048": {
+  "lines": 19,
+  "chars": 2290,
+  "mask_terms": 4,
+  "judge_outcomes": [],
+  "possible_leaks": []
+ },
+ "NCT02074995": {
+  "lines": 23,
+  "chars": 1890,
+  "mask_terms": 1,
+  "judge_outcomes": [],
+  "possible_leaks": []
+ },
+ "NCT02075411": {
+  "lines": 33,
+  "chars": 3867,
+  "mask_terms": 14,
+  "judge_outcomes": [],
+  "possible_leaks": []
+ },
+ "NCT02082522": {
+  "lines": 23,
+  "chars": 2901,
+  "mask_terms": 14,
+  "judge_outcomes": [],
+  "possible_leaks": []
+ },
+ "NCT02088632": {
+  "lines": 36,
+  "chars": 3288,
+  "mask_terms": 3,
+  "judge_outcomes": [
+   0
+  ],
+  "possible_leaks": []
+ },
+ "NCT02092961": {
+  "lines": 71,
+  "chars": 8433,
+  "mask_terms": 2,
+  "judge_outcomes": [
+   0
+  ],
+  "possible_leaks": []
+ },
+ "NCT02116660": {
+  "lines": 50,
+  "chars": 6165,
+  "mask_terms": 11,
+  "judge_outcomes": [
+   0
+  ],
+  "possible_leaks": []
+ },
+ "NCT02130622": {
+  "lines": 21,
+  "chars": 1593,
+  "mask_terms": 5,
+  "judge_outcomes": [],
+  "possible_leaks": []
+ },
+ "NCT02137252": {
+  "lines": 21,
+  "chars": 2603,
+  "mask_terms": 5,
+  "judge_outcomes": [],
+  "possible_leaks": []
+ },
+ "NCT02138838": {
+  "lines": 66,
+  "chars": 8737,
+  "mask_terms": 4,
+  "judge_outcomes": [
+   0,
+   1
+  ],
+  "possible_leaks": []
+ },
+ "NCT02146833": {
+  "lines": 23,
+  "chars": 1968,
+  "mask_terms": 2,
+  "judge_outcomes": [],
+  "possible_leaks": []
+ },
+ "NCT02162758": {
+  "lines": 35,
+  "chars": 3731,
+  "mask_terms": 2,
+  "judge_outcomes": [
+   0
+  ],
+  "possible_leaks": []
+ },
+ "NCT02162979": {
+  "lines": 21,
+  "chars": 1772,
+  "mask_terms": 2,
+  "judge_outcomes": [],
+  "possible_leaks": []
+ },
+ "NCT02163187": {
+  "lines": 27,
+  "chars": 2707,
+  "mask_terms": 19,
+  "judge_outcomes": [],
+  "possible_leaks": []
+ },
+ "NCT02168816": {
+  "lines": 41,
+  "chars": 4984,
+  "mask_terms": 32,
+  "judge_outcomes": [
+   0
+  ],
+  "possible_leaks": []
+ },
+ "NCT02176863": {
+  "lines": 63,
+  "chars": 9564,
+  "mask_terms": 6,
+  "judge_outcomes": [
+   0
+  ],
+  "possible_leaks": []
+ },
+ "NCT02178566": {
+  "lines": 19,
+  "chars": 2368,
+  "mask_terms": 4,
+  "judge_outcomes": [],
+  "possible_leaks": []
+ },
+ "NCT02179177": {
+  "lines": 41,
+  "chars": 3930,
+  "mask_terms": 1,
+  "judge_outcomes": [
+   0
+  ],
+  "possible_leaks": []
+ },
+ "NCT02186301": {
+  "lines": 52,
+  "chars": 5941,
+  "mask_terms": 5,
+  "judge_outcomes": [
+   0
+  ],
+  "possible_leaks": []
+ },
+ "NCT02196168": {
+  "lines": 27,
+  "chars": 4014,
+  "mask_terms": 64,
+  "judge_outcomes": [],
+  "possible_leaks": []
+ },
+ "NCT02204293": {
+  "lines": 40,
+  "chars": 5834,
+  "mask_terms": 2,
+  "judge_outcomes": [
+   0
+  ],
+  "possible_leaks": []
+ },
+ "NCT02227784": {
+  "lines": 72,
+  "chars": 9078,
+  "mask_terms": 4,
+  "judge_outcomes": [
+   0
+  ],
+  "possible_leaks": []
+ },
+ "NCT02231580": {
+  "lines": 21,
+  "chars": 1750,
+  "mask_terms": 1,
+  "judge_outcomes": [],
+  "possible_leaks": []
+ },
+ "NCT02234011": {
+  "lines": 21,
+  "chars": 2056,
+  "mask_terms": 1,
+  "judge_outcomes": [],
+  "possible_leaks": []
+ },
+ "NCT02239926": {
+  "lines": 21,
+  "chars": 1612,
+  "mask_terms": 7,
+  "judge_outcomes": [],
+  "possible_leaks": []
+ },
+ "NCT02241512": {
+  "lines": 34,
+  "chars": 2829,
+  "mask_terms": 3,
+  "judge_outcomes": [
+   0
+  ],
+  "possible_leaks": []
+ },
+ "NCT02243007": {
+  "lines": 38,
+  "chars": 5677,
+  "mask_terms": 7,
+  "judge_outcomes": [
+   0
+  ],
+  "possible_leaks": []
+ },
+ "NCT02248701": {
+  "lines": 76,
+  "chars": 9624,
+  "mask_terms": 12,
+  "judge_outcomes": [
+   0,
+   1,
+   2
+  ],
+  "possible_leaks": []
+ },
+ "NCT02249377": {
+  "lines": 21,
+  "chars": 2788,
+  "mask_terms": 2,
+  "judge_outcomes": [],
+  "possible_leaks": []
+ },
+ "NCT02258464": {
+  "lines": 46,
+  "chars": 5870,
+  "mask_terms": 8,
+  "judge_outcomes": [
+   0
+  ],
+  "possible_leaks": []
+ },
+ "NCT02261883": {
+  "lines": 37,
+  "chars": 4868,
+  "mask_terms": 3,
+  "judge_outcomes": [
+   0
+  ],
+  "possible_leaks": []
+ },
+ "NCT02264288": {
+  "lines": 53,
+  "chars": 6525,
+  "mask_terms": 1,
+  "judge_outcomes": [
+   0
+  ],
+  "possible_leaks": []
+ },
+ "NCT02285153": {
+  "lines": 42,
+  "chars": 3881,
+  "mask_terms": 5,
+  "judge_outcomes": [
+   0
+  ],
+  "possible_leaks": []
+ },
+ "NCT02288897": {
+  "lines": 21,
+  "chars": 2210,
+  "mask_terms": 10,
+  "judge_outcomes": [],
+  "possible_leaks": []
+ },
+ "NCT02292771": {
+  "lines": 46,
+  "chars": 6422,
+  "mask_terms": 2,
+  "judge_outcomes": [
+   0
+  ],
+  "possible_leaks": []
+ },
+ "NCT02302092": {
+  "lines": 35,
+  "chars": 4124,
+  "mask_terms": 3,
+  "judge_outcomes": [
+   0
+  ],
+  "possible_leaks": []
+ },
+ "NCT02310568": {
+  "lines": 127,
+  "chars": 16587,
+  "mask_terms": 2,
+  "judge_outcomes": [
+   0,
+   1,
+   2
+  ],
+  "possible_leaks": []
+ },
+ "NCT02316548": {
+  "lines": 32,
+  "chars": 3813,
+  "mask_terms": 3,
+  "judge_outcomes": [
+   0
+  ],
+  "possible_leaks": []
+ },
+ "NCT02322281": {
+  "lines": 25,
+  "chars": 3252,
+  "mask_terms": 7,
+  "judge_outcomes": [],
+  "possible_leaks": []
+ },
+ "NCT02349386": {
+  "lines": 49,
+  "chars": 5777,
+  "mask_terms": 4,
+  "judge_outcomes": [
+   0
+  ],
+  "possible_leaks": []
+ },
+ "NCT02357147": {
+  "lines": 47,
+  "chars": 5489,
+  "mask_terms": 3,
+  "judge_outcomes": [
+   0
+  ],
+  "possible_leaks": []
+ },
+ "NCT02360059": {
+  "lines": 25,
+  "chars": 3392,
+  "mask_terms": 11,
+  "judge_outcomes": [],
+  "possible_leaks": [
+   "paclitaxel"
+  ]
+ },
+ "NCT02364713": {
+  "lines": 33,
+  "chars": 4445,
+  "mask_terms": 129,
+  "judge_outcomes": [],
+  "possible_leaks": []
+ },
+ "NCT02366637": {
+  "lines": 37,
+  "chars": 3991,
+  "mask_terms": 1,
+  "judge_outcomes": [
+   0
+  ],
+  "possible_leaks": []
+ },
+ "NCT02366663": {
+  "lines": 31,
+  "chars": 3307,
+  "mask_terms": 31,
+  "judge_outcomes": [],
+  "possible_leaks": []
+ },
+ "NCT02382588": {
+  "lines": 21,
+  "chars": 1962,
+  "mask_terms": 7,
+  "judge_outcomes": [],
+  "possible_leaks": []
+ },
+ "NCT02390284": {
+  "lines": 35,
+  "chars": 3592,
+  "mask_terms": 16,
+  "judge_outcomes": [],
+  "possible_leaks": []
+ },
+ "NCT02391545": {
+  "lines": 47,
+  "chars": 6632,
+  "mask_terms": 12,
+  "judge_outcomes": [
+   0,
+   1
+  ],
+  "possible_leaks": []
+ },
+ "NCT02392377": {
+  "lines": 33,
+  "chars": 4370,
+  "mask_terms": 25,
+  "judge_outcomes": [],
+  "possible_leaks": []
+ },
+ "NCT02401542": {
+  "lines": 50,
+  "chars": 6377,
+  "mask_terms": 7,
+  "judge_outcomes": [
+   0
+  ],
+  "possible_leaks": []
+ },
+ "NCT02417974": {
+  "lines": 31,
+  "chars": 2845,
+  "mask_terms": 7,
+  "judge_outcomes": [
+   0
+  ],
+  "possible_leaks": []
+ },
+ "NCT02422446": {
+  "lines": 18,
+  "chars": 1497,
+  "mask_terms": 7,
+  "judge_outcomes": [],
+  "possible_leaks": []
+ },
+ "NCT02452463": {
+  "lines": 49,
+  "chars": 6993,
+  "mask_terms": 34,
+  "judge_outcomes": [
+   0
+  ],
+  "possible_leaks": []
+ },
+ "NCT02452528": {
+  "lines": 27,
+  "chars": 2754,
+  "mask_terms": 6,
+  "judge_outcomes": [],
+  "possible_leaks": []
+ },
+ "NCT02460874": {
+  "lines": 35,
+  "chars": 6216,
+  "mask_terms": 1,
+  "judge_outcomes": [
+   0
+  ],
+  "possible_leaks": []
+ },
+ "NCT02462473": {
+  "lines": 31,
+  "chars": 4070,
+  "mask_terms": 5,
+  "judge_outcomes": [],
+  "possible_leaks": []
+ },
+ "NCT02462837": {
+  "lines": 21,
+  "chars": 1751,
+  "mask_terms": 2,
+  "judge_outcomes": [],
+  "possible_leaks": []
+ },
+ "NCT02465437": {
+  "lines": 49,
+  "chars": 4781,
+  "mask_terms": 4,
+  "judge_outcomes": [
+   0
+  ],
+  "possible_leaks": []
+ },
+ "NCT02467582": {
+  "lines": 50,
+  "chars": 4707,
+  "mask_terms": 3,
+  "judge_outcomes": [
+   0
+  ],
+  "possible_leaks": []
+ },
+ "NCT02472353": {
+  "lines": 34,
+  "chars": 3805,
+  "mask_terms": 3,
+  "judge_outcomes": [
+   0
+  ],
+  "possible_leaks": []
+ },
+ "NCT02490878": {
+  "lines": 42,
+  "chars": 6544,
+  "mask_terms": 2,
+  "judge_outcomes": [
+   0
+  ],
+  "possible_leaks": []
+ },
+ "NCT02501473": {
+  "lines": 105,
+  "chars": 13927,
+  "mask_terms": 11,
+  "judge_outcomes": [
+   0,
+   1
+  ],
+  "possible_leaks": []
+ },
+ "NCT02506114": {
+  "lines": 25,
+  "chars": 2289,
+  "mask_terms": 3,
+  "judge_outcomes": [],
+  "possible_leaks": []
+ },
+ "NCT02510560": {
+  "lines": 48,
+  "chars": 4848,
+  "mask_terms": 1,
+  "judge_outcomes": [
+   0
+  ],
+  "possible_leaks": []
+ },
+ "NCT02519738": {
+  "lines": 48,
+  "chars": 7072,
+  "mask_terms": 9,
+  "judge_outcomes": [
+   0
+  ],
+  "possible_leaks": []
+ },
+ "NCT02520011": {
+  "lines": 23,
+  "chars": 2467,
+  "mask_terms": 5,
+  "judge_outcomes": [],
+  "possible_leaks": []
+ },
+ "NCT02531633": {
+  "lines": 64,
+  "chars": 8952,
+  "mask_terms": 3,
+  "judge_outcomes": [
+   0
+  ],
+  "possible_leaks": [
+   "sirutkumab"
+  ]
+ },
+ "NCT02533570": {
+  "lines": 46,
+  "chars": 4354,
+  "mask_terms": 5,
+  "judge_outcomes": [
+   0
+  ],
+  "possible_leaks": []
+ },
+ "NCT02534038": {
+  "lines": 21,
+  "chars": 1849,
+  "mask_terms": 5,
+  "judge_outcomes": [],
+  "possible_leaks": []
+ },
+ "NCT02536300": {
+  "lines": 58,
+  "chars": 8231,
+  "mask_terms": 4,
+  "judge_outcomes": [
+   0,
+   1
+  ],
+  "possible_leaks": []
+ },
+ "NCT02545127": {
+  "lines": 19,
+  "chars": 1534,
+  "mask_terms": 2,
+  "judge_outcomes": [],
+  "possible_leaks": []
+ },
+ "NCT02552225": {
+  "lines": 36,
+  "chars": 3749,
+  "mask_terms": 2,
+  "judge_outcomes": [
+   0
+  ],
+  "possible_leaks": []
+ },
+ "NCT02562625": {
+  "lines": 35,
+  "chars": 3981,
+  "mask_terms": 2,
+  "judge_outcomes": [
+   0
+  ],
+  "possible_leaks": []
+ },
+ "NCT02569801": {
+  "lines": 21,
+  "chars": 2286,
+  "mask_terms": 3,
+  "judge_outcomes": [],
+  "possible_leaks": []
+ },
+ "NCT02569957": {
+  "lines": 23,
+  "chars": 2614,
+  "mask_terms": 7,
+  "judge_outcomes": [],
+  "possible_leaks": []
+ },
+ "NCT02570711": {
+  "lines": 36,
+  "chars": 3668,
+  "mask_terms": 6,
+  "judge_outcomes": [
+   0
+  ],
+  "possible_leaks": []
+ },
+ "NCT02575339": {
+  "lines": 27,
+  "chars": 2560,
+  "mask_terms": 6,
+  "judge_outcomes": [],
+  "possible_leaks": []
+ },
+ "NCT02581059": {
+  "lines": 51,
+  "chars": 7681,
+  "mask_terms": 6,
+  "judge_outcomes": [
+   0,
+   1
+  ],
+  "possible_leaks": [
+   "concept"
+  ]
+ },
+ "NCT02582749": {
+  "lines": 23,
+  "chars": 2386,
+  "mask_terms": 10,
+  "judge_outcomes": [],
+  "possible_leaks": []
+ },
+ "NCT02599129": {
+  "lines": 34,
+  "chars": 2976,
+  "mask_terms": 1,
+  "judge_outcomes": [
+   0
+  ],
+  "possible_leaks": []
+ },
+ "NCT02600429": {
+  "lines": 34,
+  "chars": 3445,
+  "mask_terms": 2,
+  "judge_outcomes": [
+   0
+  ],
+  "possible_leaks": []
+ },
+ "NCT02604199": {
+  "lines": 75,
+  "chars": 9102,
+  "mask_terms": 5,
+  "judge_outcomes": [
+   0
+  ],
+  "possible_leaks": []
+ },
+ "NCT02604212": {
+  "lines": 71,
+  "chars": 7793,
+  "mask_terms": 4,
+  "judge_outcomes": [
+   0
+  ],
+  "possible_leaks": []
+ },
+ "NCT02605122": {
+  "lines": 44,
+  "chars": 4654,
+  "mask_terms": 11,
+  "judge_outcomes": [
+   0
+  ],
+  "possible_leaks": []
+ },
+ "NCT02605304": {
+  "lines": 56,
+  "chars": 7473,
+  "mask_terms": 7,
+  "judge_outcomes": [
+   0,
+   1
+  ],
+  "possible_leaks": []
+ },
+ "NCT02606045": {
+  "lines": 41,
+  "chars": 4492,
+  "mask_terms": 11,
+  "judge_outcomes": [
+   0
+  ],
+  "possible_leaks": []
+ },
+ "NCT02616146": {
+  "lines": 49,
+  "chars": 7529,
+  "mask_terms": 12,
+  "judge_outcomes": [
+   1,
+   2
+  ],
+  "possible_leaks": []
+ },
+ "NCT02620384": {
+  "lines": 63,
+  "chars": 8939,
+  "mask_terms": 3,
+  "judge_outcomes": [
+   0,
+   1
+  ],
+  "possible_leaks": []
+ },
+ "NCT02631603": {
+  "lines": 21,
+  "chars": 1924,
+  "mask_terms": 5,
+  "judge_outcomes": [],
+  "possible_leaks": []
+ },
+ "NCT02648932": {
+  "lines": 21,
+  "chars": 1954,
+  "mask_terms": 6,
+  "judge_outcomes": [],
+  "possible_leaks": []
+ },
+ "NCT02653417": {
+  "lines": 65,
+  "chars": 6664,
+  "mask_terms": 2,
+  "judge_outcomes": [
+   0
+  ],
+  "possible_leaks": []
+ },
+ "NCT02654314": {
+  "lines": 34,
+  "chars": 3258,
+  "mask_terms": 4,
+  "judge_outcomes": [
+   0
+  ],
+  "possible_leaks": []
+ },
+ "NCT02660359": {
+  "lines": 63,
+  "chars": 9080,
+  "mask_terms": 11,
+  "judge_outcomes": [
+   0
+  ],
+  "possible_leaks": []
+ },
+ "NCT02665364": {
+  "lines": 66,
+  "chars": 8259,
+  "mask_terms": 2,
+  "judge_outcomes": [
+   0,
+   1
+  ],
+  "possible_leaks": []
+ },
+ "NCT02681809": {
+  "lines": 41,
+  "chars": 3828,
+  "mask_terms": 3,
+  "judge_outcomes": [
+   0
+  ],
+  "possible_leaks": []
+ },
+ "NCT02682407": {
+  "lines": 42,
+  "chars": 3801,
+  "mask_terms": 3,
+  "judge_outcomes": [
+   0
+  ],
+  "possible_leaks": []
+ },
+ "NCT02683941": {
+  "lines": 23,
+  "chars": 2224,
+  "mask_terms": 7,
+  "judge_outcomes": [],
+  "possible_leaks": [
+   "somatostatin"
+  ]
+ },
+ "NCT02685293": {
+  "lines": 36,
+  "chars": 3757,
+  "mask_terms": 2,
+  "judge_outcomes": [
+   0
+  ],
+  "possible_leaks": []
+ },
+ "NCT02706899": {
+  "lines": 23,
+  "chars": 1970,
+  "mask_terms": 6,
+  "judge_outcomes": [],
+  "possible_leaks": []
+ },
+ "NCT02712788": {
+  "lines": 21,
+  "chars": 1997,
+  "mask_terms": 1,
+  "judge_outcomes": [],
+  "possible_leaks": []
+ },
+ "NCT02718300": {
+  "lines": 94,
+  "chars": 14433,
+  "mask_terms": 4,
+  "judge_outcomes": [
+   0,
+   1,
+   2
+  ],
+  "possible_leaks": []
+ },
+ "NCT02720510": {
+  "lines": 25,
+  "chars": 2150,
+  "mask_terms": 10,
+  "judge_outcomes": [],
+  "possible_leaks": []
+ },
+ "NCT02730962": {
+  "lines": 27,
+  "chars": 2349,
+  "mask_terms": 7,
+  "judge_outcomes": [],
+  "possible_leaks": []
+ },
+ "NCT02732327": {
+  "lines": 29,
+  "chars": 3517,
+  "mask_terms": 13,
+  "judge_outcomes": [],
+  "possible_leaks": []
+ },
+ "NCT02736890": {
+  "lines": 45,
+  "chars": 4973,
+  "mask_terms": 4,
+  "judge_outcomes": [
+   0
+  ],
+  "possible_leaks": []
+ },
+ "NCT02739594": {
+  "lines": 51,
+  "chars": 6868,
+  "mask_terms": 3,
+  "judge_outcomes": [
+   0,
+   1
+  ],
+  "possible_leaks": []
+ },
+ "NCT02748889": {
+  "lines": 23,
+  "chars": 2241,
+  "mask_terms": 8,
+  "judge_outcomes": [],
+  "possible_leaks": []
+ },
+ "NCT02750514": {
+  "lines": 68,
+  "chars": 7803,
+  "mask_terms": 13,
+  "judge_outcomes": [
+   0
+  ],
+  "possible_leaks": []
+ },
+ "NCT02753595": {
+  "lines": 31,
+  "chars": 3797,
+  "mask_terms": 12,
+  "judge_outcomes": [],
+  "possible_leaks": []
+ },
+ "NCT02787083": {
+  "lines": 34,
+  "chars": 3008,
+  "mask_terms": 2,
+  "judge_outcomes": [
+   0
+  ],
+  "possible_leaks": []
+ },
+ "NCT02807181": {
+  "lines": 37,
+  "chars": 4863,
+  "mask_terms": 5,
+  "judge_outcomes": [
+   0
+  ],
+  "possible_leaks": [
+   "cisplatin"
+  ]
+ },
+ "NCT02808390": {
+  "lines": 27,
+  "chars": 2015,
+  "mask_terms": 3,
+  "judge_outcomes": [],
+  "possible_leaks": []
+ },
+ "NCT02808429": {
+  "lines": 52,
+  "chars": 6181,
+  "mask_terms": 3,
+  "judge_outcomes": [
+   0
+  ],
+  "possible_leaks": []
+ },
+ "NCT02829814": {
+  "lines": 21,
+  "chars": 1965,
+  "mask_terms": 5,
+  "judge_outcomes": [],
+  "possible_leaks": []
+ },
+ "NCT02834793": {
+  "lines": 44,
+  "chars": 6986,
+  "mask_terms": 2,
+  "judge_outcomes": [
+   0
+  ],
+  "possible_leaks": []
+ },
+ "NCT02842580": {
+  "lines": 44,
+  "chars": 6757,
+  "mask_terms": 18,
+  "judge_outcomes": [
+   0
+  ],
+  "possible_leaks": []
+ },
+ "NCT02855411": {
+  "lines": 25,
+  "chars": 2293,
+  "mask_terms": 4,
+  "judge_outcomes": [],
+  "possible_leaks": []
+ },
+ "NCT02862574": {
+  "lines": 51,
+  "chars": 6036,
+  "mask_terms": 4,
+  "judge_outcomes": [
+   0
+  ],
+  "possible_leaks": []
+ },
+ "NCT02863991": {
+  "lines": 36,
+  "chars": 4292,
+  "mask_terms": 2,
+  "judge_outcomes": [
+   0
+  ],
+  "possible_leaks": []
+ },
+ "NCT02873702": {
+  "lines": 52,
+  "chars": 6370,
+  "mask_terms": 2,
+  "judge_outcomes": [
+   0
+  ],
+  "possible_leaks": [
+   "dexlansprazole"
+  ]
+ },
+ "NCT02887521": {
+  "lines": 27,
+  "chars": 3716,
+  "mask_terms": 4,
+  "judge_outcomes": [],
+  "possible_leaks": []
+ },
+ "NCT02899728": {
+  "lines": 29,
+  "chars": 3616,
+  "mask_terms": 101,
+  "judge_outcomes": [],
+  "possible_leaks": []
+ },
+ "NCT02922582": {
+  "lines": 89,
+  "chars": 9982,
+  "mask_terms": 3,
+  "judge_outcomes": [
+   0,
+   1,
+   2
+  ],
+  "possible_leaks": []
+ },
+ "NCT02923739": {
+  "lines": 27,
+  "chars": 3555,
+  "mask_terms": 58,
+  "judge_outcomes": [],
+  "possible_leaks": []
+ },
+ "NCT02926638": {
+  "lines": 23,
+  "chars": 2511,
+  "mask_terms": 19,
+  "judge_outcomes": [],
+  "possible_leaks": []
+ },
+ "NCT02930122": {
+  "lines": 21,
+  "chars": 1770,
+  "mask_terms": 4,
+  "judge_outcomes": [],
+  "possible_leaks": []
+ },
+ "NCT02931253": {
+  "lines": 31,
+  "chars": 3156,
+  "mask_terms": 1,
+  "judge_outcomes": [
+   0
+  ],
+  "possible_leaks": []
+ },
+ "NCT02931565": {
+  "lines": 73,
+  "chars": 8367,
+  "mask_terms": 2,
+  "judge_outcomes": [
+   0,
+   1,
+   2
+  ],
+  "possible_leaks": []
+ },
+ "NCT02934932": {
+  "lines": 23,
+  "chars": 1914,
+  "mask_terms": 2,
+  "judge_outcomes": [],
+  "possible_leaks": []
+ },
+ "NCT02950480": {
+  "lines": 21,
+  "chars": 1688,
+  "mask_terms": 3,
+  "judge_outcomes": [],
+  "possible_leaks": []
+ },
+ "NCT02953093": {
+  "lines": 21,
+  "chars": 2195,
+  "mask_terms": 2,
+  "judge_outcomes": [],
+  "possible_leaks": []
+ },
+ "NCT02963090": {
+  "lines": 21,
+  "chars": 1672,
+  "mask_terms": 5,
+  "judge_outcomes": [],
+  "possible_leaks": []
+ },
+ "NCT02965599": {
+  "lines": 21,
+  "chars": 1742,
+  "mask_terms": 1,
+  "judge_outcomes": [],
+  "possible_leaks": []
+ },
+ "NCT02967133": {
+  "lines": 38,
+  "chars": 4717,
+  "mask_terms": 4,
+  "judge_outcomes": [
+   0
+  ],
+  "possible_leaks": []
+ },
+ "NCT02967692": {
+  "lines": 54,
+  "chars": 6842,
+  "mask_terms": 4,
+  "judge_outcomes": [
+   3
+  ],
+  "possible_leaks": []
+ },
+ "NCT02971033": {
+  "lines": 27,
+  "chars": 2034,
+  "mask_terms": 6,
+  "judge_outcomes": [],
+  "possible_leaks": []
+ },
+ "NCT02980705": {
+  "lines": 35,
+  "chars": 3223,
+  "mask_terms": 2,
+  "judge_outcomes": [
+   0
+  ],
+  "possible_leaks": []
+ },
+ "NCT02985801": {
+  "lines": 21,
+  "chars": 2479,
+  "mask_terms": 2,
+  "judge_outcomes": [],
+  "possible_leaks": []
+ },
+ "NCT03018288": {
+  "lines": 52,
+  "chars": 9068,
+  "mask_terms": 12,
+  "judge_outcomes": [
+   0
+  ],
+  "possible_leaks": []
+ },
+ "NCT03019588": {
+  "lines": 67,
+  "chars": 8321,
+  "mask_terms": 3,
+  "judge_outcomes": [
+   0,
+   1
+  ],
+  "possible_leaks": []
+ },
+ "NCT03037580": {
+  "lines": 21,
+  "chars": 1717,
+  "mask_terms": 7,
+  "judge_outcomes": [],
+  "possible_leaks": []
+ },
+ "NCT03052400": {
+  "lines": 35,
+  "chars": 3192,
+  "mask_terms": 3,
+  "judge_outcomes": [
+   0
+  ],
+  "possible_leaks": []
+ },
+ "NCT03059355": {
+  "lines": 43,
+  "chars": 4617,
+  "mask_terms": 2,
+  "judge_outcomes": [],
+  "possible_leaks": []
+ },
+ "NCT03060473": {
+  "lines": 25,
+  "chars": 2446,
+  "mask_terms": 4,
+  "judge_outcomes": [],
+  "possible_leaks": []
+ },
+ "NCT03066739": {
+  "lines": 63,
+  "chars": 8140,
+  "mask_terms": 7,
+  "judge_outcomes": [
+   0,
+   1
+  ],
+  "possible_leaks": []
+ },
+ "NCT03089697": {
+  "lines": 37,
+  "chars": 4714,
+  "mask_terms": 3,
+  "judge_outcomes": [
+   0
+  ],
+  "possible_leaks": []
+ },
+ "NCT03091439": {
+  "lines": 38,
+  "chars": 4473,
+  "mask_terms": 3,
+  "judge_outcomes": [
+   0
+  ],
+  "possible_leaks": []
+ },
+ "NCT03093025": {
+  "lines": 42,
+  "chars": 3944,
+  "mask_terms": 3,
+  "judge_outcomes": [
+   0
+  ],
+  "possible_leaks": []
+ },
+ "NCT03098420": {
+  "lines": 52,
+  "chars": 7041,
+  "mask_terms": 14,
+  "judge_outcomes": [
+   0
+  ],
+  "possible_leaks": []
+ },
+ "NCT03109418": {
+  "lines": 21,
+  "chars": 1781,
+  "mask_terms": 2,
+  "judge_outcomes": [],
+  "possible_leaks": []
+ },
+ "NCT03110107": {
+  "lines": 291,
+  "chars": 36351,
+  "mask_terms": 5,
+  "judge_outcomes": [
+   0,
+   1,
+   2
+  ],
+  "possible_leaks": []
+ },
+ "NCT03137537": {
+  "lines": 39,
+  "chars": 4282,
+  "mask_terms": 2,
+  "judge_outcomes": [
+   0
+  ],
+  "possible_leaks": []
+ },
+ "NCT03142191": {
+  "lines": 58,
+  "chars": 5484,
+  "mask_terms": 1,
+  "judge_outcomes": [
+   0
+  ],
+  "possible_leaks": []
+ },
+ "NCT03148756": {
+  "lines": 37,
+  "chars": 4287,
+  "mask_terms": 1,
+  "judge_outcomes": [
+   0
+  ],
+  "possible_leaks": []
+ },
+ "NCT03150797": {
+  "lines": 25,
+  "chars": 1872,
+  "mask_terms": 1,
+  "judge_outcomes": [],
+  "possible_leaks": []
+ },
+ "NCT03152409": {
+  "lines": 21,
+  "chars": 2101,
+  "mask_terms": 5,
+  "judge_outcomes": [],
+  "possible_leaks": []
+ },
+ "NCT03161964": {
+  "lines": 21,
+  "chars": 1938,
+  "mask_terms": 5,
+  "judge_outcomes": [],
+  "possible_leaks": []
+ },
+ "NCT03179163": {
+  "lines": 30,
+  "chars": 2641,
+  "mask_terms": 15,
+  "judge_outcomes": [],
+  "possible_leaks": []
+ },
+ "NCT03179995": {
+  "lines": 21,
+  "chars": 1646,
+  "mask_terms": 1,
+  "judge_outcomes": [],
+  "possible_leaks": []
+ },
+ "NCT03189433": {
+  "lines": 18,
+  "chars": 2446,
+  "mask_terms": 3,
+  "judge_outcomes": [],
+  "possible_leaks": []
+ },
+ "NCT03194646": {
+  "lines": 75,
+  "chars": 7559,
+  "mask_terms": 3,
+  "judge_outcomes": [
+   0
+  ],
+  "possible_leaks": []
+ },
+ "NCT03199963": {
+  "lines": 21,
+  "chars": 1970,
+  "mask_terms": 4,
+  "judge_outcomes": [],
+  "possible_leaks": []
+ },
+ "NCT03206788": {
+  "lines": 35,
+  "chars": 3662,
+  "mask_terms": 2,
+  "judge_outcomes": [
+   0
+  ],
+  "possible_leaks": []
+ },
+ "NCT03207815": {
+  "lines": 46,
+  "chars": 6346,
+  "mask_terms": 5,
+  "judge_outcomes": [
+   0
+  ],
+  "possible_leaks": []
+ },
+ "NCT03218384": {
+  "lines": 37,
+  "chars": 5565,
+  "mask_terms": 7,
+  "judge_outcomes": [
+   0
+  ],
+  "possible_leaks": []
+ },
+ "NCT03219372": {
+  "lines": 21,
+  "chars": 1606,
+  "mask_terms": 4,
+  "judge_outcomes": [],
+  "possible_leaks": []
+ },
+ "NCT03224182": {
+  "lines": 21,
+  "chars": 2131,
+  "mask_terms": 1,
+  "judge_outcomes": [],
+  "possible_leaks": []
+ },
+ "NCT03236311": {
+  "lines": 44,
+  "chars": 4667,
+  "mask_terms": 5,
+  "judge_outcomes": [
+   0
+  ],
+  "possible_leaks": []
+ },
+ "NCT03245827": {
+  "lines": 42,
+  "chars": 3757,
+  "mask_terms": 2,
+  "judge_outcomes": [
+   0
+  ],
+  "possible_leaks": []
+ },
+ "NCT03251326": {
+  "lines": 33,
+  "chars": 2562,
+  "mask_terms": 3,
+  "judge_outcomes": [],
+  "possible_leaks": []
+ },
+ "NCT03259334": {
+  "lines": 50,
+  "chars": 6380,
+  "mask_terms": 3,
+  "judge_outcomes": [
+   0
+  ],
+  "possible_leaks": []
+ },
+ "NCT03281369": {
+  "lines": 135,
+  "chars": 20597,
+  "mask_terms": 24,
+  "judge_outcomes": [
+   0
+  ],
+  "possible_leaks": []
+ },
+ "NCT03285308": {
+  "lines": 52,
+  "chars": 6447,
+  "mask_terms": 1,
+  "judge_outcomes": [
+   0,
+   1
+  ],
+  "possible_leaks": []
+ },
+ "NCT03287414": {
+  "lines": 45,
+  "chars": 5442,
+  "mask_terms": 2,
+  "judge_outcomes": [
+   0
+  ],
+  "possible_leaks": [
+   "nintedanib"
+  ]
+ },
+ "NCT03289039": {
+  "lines": 45,
+  "chars": 6099,
+  "mask_terms": 4,
+  "judge_outcomes": [
+   0
+  ],
+  "possible_leaks": []
+ },
+ "NCT03292731": {
+  "lines": 108,
+  "chars": 11134,
+  "mask_terms": 6,
+  "judge_outcomes": [
+   0,
+   1,
+   2
+  ],
+  "possible_leaks": []
+ },
+ "NCT03298048": {
+  "lines": 72,
+  "chars": 8682,
+  "mask_terms": 7,
+  "judge_outcomes": [
+   0,
+   1,
+   2
+  ],
+  "possible_leaks": []
+ },
+ "NCT03313076": {
+  "lines": 118,
+  "chars": 16108,
+  "mask_terms": 18,
+  "judge_outcomes": [
+   1,
+   2
+  ],
+  "possible_leaks": []
+ },
+ "NCT03315143": {
+  "lines": 42,
+  "chars": 4840,
+  "mask_terms": 2,
+  "judge_outcomes": [
+   0
+  ],
+  "possible_leaks": []
+ },
+ "NCT03318939": {
+  "lines": 97,
+  "chars": 15305,
+  "mask_terms": 1,
+  "judge_outcomes": [
+   0
+  ],
+  "possible_leaks": [
+   "osimertinib"
+  ]
+ },
+ "NCT03330119": {
+  "lines": 34,
+  "chars": 4461,
+  "mask_terms": 6,
+  "judge_outcomes": [
+   0
+  ],
+  "possible_leaks": [
+   "ibuprofen",
+   "ondansetron"
+  ]
+ },
+ "NCT03333317": {
+  "lines": 25,
+  "chars": 2708,
+  "mask_terms": 3,
+  "judge_outcomes": [],
+  "possible_leaks": []
+ },
+ "NCT03334734": {
+  "lines": 71,
+  "chars": 7072,
+  "mask_terms": 2,
+  "judge_outcomes": [
+   0,
+   1
+  ],
+  "possible_leaks": []
+ },
+ "NCT03339401": {
+  "lines": 21,
+  "chars": 3332,
+  "mask_terms": 3,
+  "judge_outcomes": [],
+  "possible_leaks": [
+   "cidofovir"
+  ]
+ },
+ "NCT03342157": {
+  "lines": 19,
+  "chars": 1442,
+  "mask_terms": 4,
+  "judge_outcomes": [],
+  "possible_leaks": []
+ },
+ "NCT03345901": {
+  "lines": 21,
+  "chars": 1578,
+  "mask_terms": 1,
+  "judge_outcomes": [],
+  "possible_leaks": []
+ },
+ "NCT03352414": {
+  "lines": 21,
+  "chars": 1652,
+  "mask_terms": 3,
+  "judge_outcomes": [],
+  "possible_leaks": []
+ },
+ "NCT03361189": {
+  "lines": 37,
+  "chars": 4182,
+  "mask_terms": 6,
+  "judge_outcomes": [
+   0
+  ],
+  "possible_leaks": []
+ },
+ "NCT03363763": {
+  "lines": 93,
+  "chars": 11478,
+  "mask_terms": 7,
+  "judge_outcomes": [
+   0,
+   1
+  ],
+  "possible_leaks": []
+ },
+ "NCT03366220": {
+  "lines": 78,
+  "chars": 14886,
+  "mask_terms": 4,
+  "judge_outcomes": [
+   0,
+   1,
+   3
+  ],
+  "possible_leaks": []
+ },
+ "NCT03386344": {
+  "lines": 57,
+  "chars": 7924,
+  "mask_terms": 2,
+  "judge_outcomes": [
+   0
+  ],
+  "possible_leaks": []
+ },
+ "NCT03386357": {
+  "lines": 48,
+  "chars": 5887,
+  "mask_terms": 5,
+  "judge_outcomes": [
+   0
+  ],
+  "possible_leaks": []
+ },
+ "NCT03387046": {
+  "lines": 39,
+  "chars": 5407,
+  "mask_terms": 4,
+  "judge_outcomes": [
+   0
+  ],
+  "possible_leaks": []
+ },
+ "NCT03393000": {
+  "lines": 21,
+  "chars": 1973,
+  "mask_terms": 3,
+  "judge_outcomes": [],
+  "possible_leaks": []
+ },
+ "NCT03400852": {
+  "lines": 25,
+  "chars": 2141,
+  "mask_terms": 6,
+  "judge_outcomes": [],
+  "possible_leaks": []
+ },
+ "NCT03403751": {
+  "lines": 66,
+  "chars": 7260,
+  "mask_terms": 5,
+  "judge_outcomes": [
+   0,
+   1,
+   2
+  ],
+  "possible_leaks": []
+ },
+ "NCT03420222": {
+  "lines": 21,
+  "chars": 2051,
+  "mask_terms": 1,
+  "judge_outcomes": [],
+  "possible_leaks": []
+ },
+ "NCT03420781": {
+  "lines": 64,
+  "chars": 8188,
+  "mask_terms": 1,
+  "judge_outcomes": [
+   0,
+   1
+  ],
+  "possible_leaks": []
+ },
+ "NCT03425799": {
+  "lines": 21,
+  "chars": 1797,
+  "mask_terms": 4,
+  "judge_outcomes": [],
+  "possible_leaks": []
+ },
+ "NCT03426137": {
+  "lines": 27,
+  "chars": 2626,
+  "mask_terms": 5,
+  "judge_outcomes": [],
+  "possible_leaks": []
+ },
+ "NCT03426345": {
+  "lines": 52,
+  "chars": 6408,
+  "mask_terms": 1,
+  "judge_outcomes": [
+   0,
+   1
+  ],
+  "possible_leaks": []
+ },
+ "NCT03429556": {
+  "lines": 50,
+  "chars": 5198,
+  "mask_terms": 7,
+  "judge_outcomes": [
+   0
+  ],
+  "possible_leaks": []
+ },
+ "NCT03430063": {
+  "lines": 42,
+  "chars": 5333,
+  "mask_terms": 6,
+  "judge_outcomes": [
+   0
+  ],
+  "possible_leaks": []
+ },
+ "NCT03434119": {
+  "lines": 38,
+  "chars": 4055,
+  "mask_terms": 13,
+  "judge_outcomes": [
+   0
+  ],
+  "possible_leaks": []
+ },
+ "NCT03451006": {
+  "lines": 21,
+  "chars": 1618,
+  "mask_terms": 1,
+  "judge_outcomes": [],
+  "possible_leaks": []
+ },
+ "NCT03457818": {
+  "lines": 21,
+  "chars": 1676,
+  "mask_terms": 4,
+  "judge_outcomes": [],
+  "possible_leaks": []
+ },
+ "NCT03460704": {
+  "lines": 43,
+  "chars": 7336,
+  "mask_terms": 2,
+  "judge_outcomes": [
+   0
+  ],
+  "possible_leaks": []
+ },
+ "NCT03477903": {
+  "lines": 31,
+  "chars": 3488,
+  "mask_terms": 3,
+  "judge_outcomes": [],
+  "possible_leaks": []
+ },
+ "NCT03496298": {
+  "lines": 49,
+  "chars": 6462,
+  "mask_terms": 3,
+  "judge_outcomes": [
+   0
+  ],
+  "possible_leaks": []
+ },
+ "NCT03500159": {
+  "lines": 21,
+  "chars": 1587,
+  "mask_terms": 3,
+  "judge_outcomes": [],
+  "possible_leaks": []
+ },
+ "NCT03512756": {
+  "lines": 21,
+  "chars": 2207,
+  "mask_terms": 14,
+  "judge_outcomes": [],
+  "possible_leaks": []
+ },
+ "NCT03515629": {
+  "lines": 27,
+  "chars": 2138,
+  "mask_terms": 6,
+  "judge_outcomes": [],
+  "possible_leaks": [
+   "ipilimumab"
+  ]
+ },
+ "NCT03527043": {
+  "lines": 21,
+  "chars": 1568,
+  "mask_terms": 1,
+  "judge_outcomes": [],
+  "possible_leaks": []
+ },
+ "NCT03530345": {
+  "lines": 46,
+  "chars": 5780,
+  "mask_terms": 2,
+  "judge_outcomes": [
+   0
+  ],
+  "possible_leaks": [
+   "neridronate"
+  ]
+ },
+ "NCT03532308": {
+  "lines": 42,
+  "chars": 6029,
+  "mask_terms": 4,
+  "judge_outcomes": [
+   0
+  ],
+  "possible_leaks": []
+ },
+ "NCT03535272": {
+  "lines": 34,
+  "chars": 3301,
+  "mask_terms": 6,
+  "judge_outcomes": [
+   0
+  ],
+  "possible_leaks": []
+ },
+ "NCT03535688": {
+  "lines": 42,
+  "chars": 4019,
+  "mask_terms": 1,
+  "judge_outcomes": [
+   0
+  ],
+  "possible_leaks": []
+ },
+ "NCT03539432": {
+  "lines": 21,
+  "chars": 1639,
+  "mask_terms": 2,
+  "judge_outcomes": [],
+  "possible_leaks": []
+ },
+ "NCT03548051": {
+  "lines": 63,
+  "chars": 8161,
+  "mask_terms": 4,
+  "judge_outcomes": [
+   0,
+   1,
+   2
+  ],
+  "possible_leaks": []
+ },
+ "NCT03552549": {
+  "lines": 21,
+  "chars": 2156,
+  "mask_terms": 10,
+  "judge_outcomes": [],
+  "possible_leaks": []
+ },
+ "NCT03555149": {
+  "lines": 111,
+  "chars": 14704,
+  "mask_terms": 13,
+  "judge_outcomes": [
+   0
+  ],
+  "possible_leaks": []
+ },
+ "NCT03558984": {
+  "lines": 34,
+  "chars": 3674,
+  "mask_terms": 1,
+  "judge_outcomes": [
+   0
+  ],
+  "possible_leaks": []
+ },
+ "NCT03559517": {
+  "lines": 59,
+  "chars": 8145,
+  "mask_terms": 3,
+  "judge_outcomes": [
+   0,
+   1
+  ],
+  "possible_leaks": []
+ },
+ "NCT03560986": {
+  "lines": 46,
+  "chars": 5813,
+  "mask_terms": 2,
+  "judge_outcomes": [
+   0
+  ],
+  "possible_leaks": [
+   "neridronate"
+  ]
+ },
+ "NCT03566823": {
+  "lines": 59,
+  "chars": 8149,
+  "mask_terms": 3,
+  "judge_outcomes": [
+   0,
+   1
+  ],
+  "possible_leaks": []
+ },
+ "NCT03572062": {
+  "lines": 190,
+  "chars": 25134,
+  "mask_terms": 4,
+  "judge_outcomes": [
+   0,
+   1,
+   2
+  ],
+  "possible_leaks": []
+ },
+ "NCT03580044": {
+  "lines": 34,
+  "chars": 4948,
+  "mask_terms": 7,
+  "judge_outcomes": [
+   0
+  ],
+  "possible_leaks": [
+   "metronidazole"
+  ]
+ },
+ "NCT03586284": {
+  "lines": 47,
+  "chars": 4531,
+  "mask_terms": 4,
+  "judge_outcomes": [
+   0
+  ],
+  "possible_leaks": []
+ },
+ "NCT03591458": {
+  "lines": 21,
+  "chars": 2242,
+  "mask_terms": 1,
+  "judge_outcomes": [],
+  "possible_leaks": []
+ },
+ "NCT03594175": {
+  "lines": 48,
+  "chars": 6386,
+  "mask_terms": 3,
+  "judge_outcomes": [
+   0
+  ],
+  "possible_leaks": []
+ },
+ "NCT03597503": {
+  "lines": 36,
+  "chars": 4098,
+  "mask_terms": 1,
+  "judge_outcomes": [
+   0
+  ],
+  "possible_leaks": []
+ },
+ "NCT03600805": {
+  "lines": 73,
+  "chars": 12808,
+  "mask_terms": 4,
+  "judge_outcomes": [
+   0,
+   1
+  ],
+  "possible_leaks": []
+ },
+ "NCT03602066": {
+  "lines": 36,
+  "chars": 4249,
+  "mask_terms": 10,
+  "judge_outcomes": [
+   0
+  ],
+  "possible_leaks": []
+ },
+ "NCT03602261": {
+  "lines": 66,
+  "chars": 7162,
+  "mask_terms": 3,
+  "judge_outcomes": [
+   0,
+   1,
+   2
+  ],
+  "possible_leaks": []
+ },
+ "NCT03617172": {
+  "lines": 32,
+  "chars": 2772,
+  "mask_terms": 2,
+  "judge_outcomes": [
+   0
+  ],
+  "possible_leaks": []
+ },
+ "NCT03617263": {
+  "lines": 39,
+  "chars": 3869,
+  "mask_terms": 4,
+  "judge_outcomes": [
+   0
+  ],
+  "possible_leaks": []
+ },
+ "NCT03627091": {
+  "lines": 59,
+  "chars": 9440,
+  "mask_terms": 3,
+  "judge_outcomes": [
+   0,
+   1
+  ],
+  "possible_leaks": []
+ },
+ "NCT03640481": {
+  "lines": 47,
+  "chars": 6640,
+  "mask_terms": 4,
+  "judge_outcomes": [
+   0
+  ],
+  "possible_leaks": []
+ },
+ "NCT03644706": {
+  "lines": 36,
+  "chars": 3614,
+  "mask_terms": 5,
+  "judge_outcomes": [
+   0
+  ],
+  "possible_leaks": []
+ },
+ "NCT03649841": {
+  "lines": 25,
+  "chars": 3061,
+  "mask_terms": 40,
+  "judge_outcomes": [],
+  "possible_leaks": []
+ },
+ "NCT03656510": {
+  "lines": 43,
+  "chars": 7074,
+  "mask_terms": 1,
+  "judge_outcomes": [
+   0
+  ],
+  "possible_leaks": []
+ },
+ "NCT03656536": {
+  "lines": 45,
+  "chars": 6026,
+  "mask_terms": 4,
+  "judge_outcomes": [
+   0
+  ],
+  "possible_leaks": []
+ },
+ "NCT03672292": {
+  "lines": 23,
+  "chars": 2846,
+  "mask_terms": 3,
+  "judge_outcomes": [],
+  "possible_leaks": []
+ },
+ "NCT03675776": {
+  "lines": 43,
+  "chars": 4533,
+  "mask_terms": 1,
+  "judge_outcomes": [
+   0
+  ],
+  "possible_leaks": []
+ },
+ "NCT03682367": {
+  "lines": 21,
+  "chars": 2025,
+  "mask_terms": 5,
+  "judge_outcomes": [],
+  "possible_leaks": []
+ },
+ "NCT03684642": {
+  "lines": 67,
+  "chars": 8954,
+  "mask_terms": 7,
+  "judge_outcomes": [
+   0
+  ],
+  "possible_leaks": []
+ },
+ "NCT03696342": {
+  "lines": 51,
+  "chars": 6577,
+  "mask_terms": 4,
+  "judge_outcomes": [
+   0,
+   1
+  ],
+  "possible_leaks": []
+ },
+ "NCT03703791": {
+  "lines": 18,
+  "chars": 1827,
+  "mask_terms": 1,
+  "judge_outcomes": [],
+  "possible_leaks": []
+ },
+ "NCT03706053": {
+  "lines": 25,
+  "chars": 2680,
+  "mask_terms": 2,
+  "judge_outcomes": [],
+  "possible_leaks": []
+ },
+ "NCT03711279": {
+  "lines": 19,
+  "chars": 1372,
+  "mask_terms": 9,
+  "judge_outcomes": [],
+  "possible_leaks": []
+ },
+ "NCT03712618": {
+  "lines": 36,
+  "chars": 6130,
+  "mask_terms": 6,
+  "judge_outcomes": [
+   0
+  ],
+  "possible_leaks": []
+ },
+ "NCT03712904": {
+  "lines": 34,
+  "chars": 3931,
+  "mask_terms": 17,
+  "judge_outcomes": [
+   0
+  ],
+  "possible_leaks": [
+   "aflibercept"
+  ]
+ },
+ "NCT03713320": {
+  "lines": 39,
+  "chars": 6097,
+  "mask_terms": 3,
+  "judge_outcomes": [
+   0
+  ],
+  "possible_leaks": []
+ },
+ "NCT03717415": {
+  "lines": 113,
+  "chars": 16493,
+  "mask_terms": 3,
+  "judge_outcomes": [
+   0,
+   1
+  ],
+  "possible_leaks": []
+ },
+ "NCT03720392": {
+  "lines": 21,
+  "chars": 2210,
+  "mask_terms": 1,
+  "judge_outcomes": [],
+  "possible_leaks": []
+ },
+ "NCT03723551": {
+  "lines": 255,
+  "chars": 41892,
+  "mask_terms": 5,
+  "judge_outcomes": [
+   0,
+   1,
+   2
+  ],
+  "possible_leaks": [
+   "methicillin",
+   "oxacillin"
+  ]
+ },
+ "NCT03728933": {
+  "lines": 80,
+  "chars": 11685,
+  "mask_terms": 6,
+  "judge_outcomes": [
+   0,
+   1,
+   2
+  ],
+  "possible_leaks": []
+ },
+ "NCT03729245": {
+  "lines": 41,
+  "chars": 5523,
+  "mask_terms": 10,
+  "judge_outcomes": [
+   0
+  ],
+  "possible_leaks": []
+ },
+ "NCT03737994": {
+  "lines": 89,
+  "chars": 13178,
+  "mask_terms": 135,
+  "judge_outcomes": [
+   0
+  ],
+  "possible_leaks": []
+ },
+ "NCT03742973": {
+  "lines": 29,
+  "chars": 2946,
+  "mask_terms": 2,
+  "judge_outcomes": [],
+  "possible_leaks": []
+ },
+ "NCT03756038": {
+  "lines": 20,
+  "chars": 1736,
+  "mask_terms": 3,
+  "judge_outcomes": [],
+  "possible_leaks": []
+ },
+ "NCT03759288": {
+  "lines": 41,
+  "chars": 4008,
+  "mask_terms": 4,
+  "judge_outcomes": [],
+  "possible_leaks": []
+ },
+ "NCT03763929": {
+  "lines": 21,
+  "chars": 2030,
+  "mask_terms": 4,
+  "judge_outcomes": [],
+  "possible_leaks": []
+ },
+ "NCT03770728": {
+  "lines": 52,
+  "chars": 6752,
+  "mask_terms": 6,
+  "judge_outcomes": [
+   0
+  ],
+  "possible_leaks": []
+ },
+ "NCT03771664": {
+  "lines": 45,
+  "chars": 7220,
+  "mask_terms": 1,
+  "judge_outcomes": [
+   0
+  ],
+  "possible_leaks": []
+ },
+ "NCT03773302": {
+  "lines": 23,
+  "chars": 2277,
+  "mask_terms": 4,
+  "judge_outcomes": [],
+  "possible_leaks": []
+ },
+ "NCT03777982": {
+  "lines": 25,
+  "chars": 2327,
+  "mask_terms": 10,
+  "judge_outcomes": [],
+  "possible_leaks": []
+ },
+ "NCT03782402": {
+  "lines": 33,
+  "chars": 3163,
+  "mask_terms": 1,
+  "judge_outcomes": [
+   0
+  ],
+  "possible_leaks": []
+ },
+ "NCT03801525": {
+  "lines": 48,
+  "chars": 7786,
+  "mask_terms": 7,
+  "judge_outcomes": [
+   2
+  ],
+  "possible_leaks": []
+ },
+ "NCT03806231": {
+  "lines": 21,
+  "chars": 2703,
+  "mask_terms": 8,
+  "judge_outcomes": [],
+  "possible_leaks": []
+ },
+ "NCT03810183": {
+  "lines": 36,
+  "chars": 3721,
+  "mask_terms": 1,
+  "judge_outcomes": [
+   0
+  ],
+  "possible_leaks": []
+ },
+ "NCT03812380": {
+  "lines": 21,
+  "chars": 2273,
+  "mask_terms": 6,
+  "judge_outcomes": [],
+  "possible_leaks": []
+ },
+ "NCT03837509": {
+  "lines": 56,
+  "chars": 9390,
+  "mask_terms": 3,
+  "judge_outcomes": [
+   0,
+   1
+  ],
+  "possible_leaks": []
+ },
+ "NCT03839355": {
+  "lines": 19,
+  "chars": 1518,
+  "mask_terms": 4,
+  "judge_outcomes": [],
+  "possible_leaks": []
+ },
+ "NCT03839940": {
+  "lines": 62,
+  "chars": 7870,
+  "mask_terms": 6,
+  "judge_outcomes": [
+   0,
+   1
+  ],
+  "possible_leaks": []
+ },
+ "NCT03850509": {
+  "lines": 29,
+  "chars": 2873,
+  "mask_terms": 1,
+  "judge_outcomes": [],
+  "possible_leaks": []
+ },
+ "NCT03869190": {
+  "lines": 201,
+  "chars": 29119,
+  "mask_terms": 15,
+  "judge_outcomes": [
+   12,
+   13
+  ],
+  "possible_leaks": []
+ },
+ "NCT03870334": {
+  "lines": 34,
+  "chars": 2807,
+  "mask_terms": 2,
+  "judge_outcomes": [
+   0
+  ],
+  "possible_leaks": []
+ },
+ "NCT03887533": {
+  "lines": 66,
+  "chars": 8543,
+  "mask_terms": 1,
+  "judge_outcomes": [
+   0,
+   1,
+   2
+  ],
+  "possible_leaks": []
+ },
+ "NCT03887702": {
+  "lines": 53,
+  "chars": 7573,
+  "mask_terms": 23,
+  "judge_outcomes": [
+   0
+  ],
+  "possible_leaks": []
+ },
+ "NCT03913702": {
+  "lines": 21,
+  "chars": 1782,
+  "mask_terms": 7,
+  "judge_outcomes": [],
+  "possible_leaks": []
+ },
+ "NCT03918447": {
+  "lines": 63,
+  "chars": 10040,
+  "mask_terms": 4,
+  "judge_outcomes": [
+   0,
+   1
+  ],
+  "possible_leaks": []
+ },
+ "NCT03924869": {
+  "lines": 46,
+  "chars": 6301,
+  "mask_terms": 8,
+  "judge_outcomes": [
+   0
+  ],
+  "possible_leaks": []
+ },
+ "NCT03941834": {
+  "lines": 40,
+  "chars": 4640,
+  "mask_terms": 1,
+  "judge_outcomes": [
+   0
+  ],
+  "possible_leaks": []
+ },
+ "NCT03943446": {
+  "lines": 54,
+  "chars": 5868,
+  "mask_terms": 2,
+  "judge_outcomes": [
+   0
+  ],
+  "possible_leaks": []
+ },
+ "NCT03956550": {
+  "lines": 49,
+  "chars": 5352,
+  "mask_terms": 1,
+  "judge_outcomes": [
+   0
+  ],
+  "possible_leaks": []
+ },
+ "NCT03960554": {
+  "lines": 21,
+  "chars": 1747,
+  "mask_terms": 3,
+  "judge_outcomes": [],
+  "possible_leaks": []
+ },
+ "NCT03964337": {
+  "lines": 21,
+  "chars": 1868,
+  "mask_terms": 5,
+  "judge_outcomes": [],
+  "possible_leaks": []
+ },
+ "NCT03968419": {
+  "lines": 40,
+  "chars": 4928,
+  "mask_terms": 3,
+  "judge_outcomes": [
+   0
+  ],
+  "possible_leaks": []
+ },
+ "NCT03970330": {
+  "lines": 44,
+  "chars": 4798,
+  "mask_terms": 4,
+  "judge_outcomes": [
+   0
+  ],
+  "possible_leaks": []
+ },
+ "NCT03971617": {
+  "lines": 21,
+  "chars": 2117,
+  "mask_terms": 1,
+  "judge_outcomes": [],
+  "possible_leaks": []
+ },
+ "NCT03979066": {
+  "lines": 21,
+  "chars": 1955,
+  "mask_terms": 6,
+  "judge_outcomes": [],
+  "possible_leaks": []
+ },
+ "NCT03980730": {
+  "lines": 39,
+  "chars": 4058,
+  "mask_terms": 2,
+  "judge_outcomes": [
+   0
+  ],
+  "possible_leaks": []
+ },
+ "NCT03982199": {
+  "lines": 59,
+  "chars": 9391,
+  "mask_terms": 1,
+  "judge_outcomes": [
+   0
+  ],
+  "possible_leaks": []
+ },
+ "NCT03993314": {
+  "lines": 61,
+  "chars": 7733,
+  "mask_terms": 2,
+  "judge_outcomes": [
+   0,
+   1
+  ],
+  "possible_leaks": []
+ },
+ "NCT04007367": {
+  "lines": 25,
+  "chars": 2945,
+  "mask_terms": 1,
+  "judge_outcomes": [],
+  "possible_leaks": []
+ },
+ "NCT04032704": {
+  "lines": 105,
+  "chars": 13155,
+  "mask_terms": 6,
+  "judge_outcomes": [
+   0,
+   1
+  ],
+  "possible_leaks": []
+ },
+ "NCT04035668": {
+  "lines": 61,
+  "chars": 6662,
+  "mask_terms": 2,
+  "judge_outcomes": [
+   0
+  ],
+  "possible_leaks": []
+ },
+ "NCT04043455": {
+  "lines": 117,
+  "chars": 14004,
+  "mask_terms": 2,
+  "judge_outcomes": [
+   0,
+   1,
+   2
+  ],
+  "possible_leaks": []
+ },
+ "NCT04046328": {
+  "lines": 35,
+  "chars": 4150,
+  "mask_terms": 3,
+  "judge_outcomes": [
+   0
+  ],
+  "possible_leaks": []
+ },
+ "NCT04055012": {
+  "lines": 73,
+  "chars": 8603,
+  "mask_terms": 5,
+  "judge_outcomes": [
+   0,
+   1
+  ],
+  "possible_leaks": []
+ },
+ "NCT04059484": {
+  "lines": 54,
+  "chars": 7294,
+  "mask_terms": 16,
+  "judge_outcomes": [
+   25
+  ],
+  "possible_leaks": []
+ },
+ "NCT04064346": {
+  "lines": 21,
+  "chars": 1819,
+  "mask_terms": 1,
+  "judge_outcomes": [],
+  "possible_leaks": []
+ },
+ "NCT04064684": {
+  "lines": 21,
+  "chars": 1705,
+  "mask_terms": 5,
+  "judge_outcomes": [],
+  "possible_leaks": []
+ },
+ "NCT04065841": {
+  "lines": 71,
+  "chars": 8882,
+  "mask_terms": 4,
+  "judge_outcomes": [
+   0,
+   1
+  ],
+  "possible_leaks": []
+ },
+ "NCT04080505": {
+  "lines": 18,
+  "chars": 1528,
+  "mask_terms": 4,
+  "judge_outcomes": [],
+  "possible_leaks": []
+ },
+ "NCT04084990": {
+  "lines": 18,
+  "chars": 1401,
+  "mask_terms": 3,
+  "judge_outcomes": [],
+  "possible_leaks": []
+ },
+ "NCT04093362": {
+  "lines": 23,
+  "chars": 2213,
+  "mask_terms": 4,
+  "judge_outcomes": [],
+  "possible_leaks": []
+ },
+ "NCT04099667": {
+  "lines": 78,
+  "chars": 9412,
+  "mask_terms": 11,
+  "judge_outcomes": [
+   0,
+   1
+  ],
+  "possible_leaks": []
+ },
+ "NCT04108858": {
+  "lines": 37,
+  "chars": 4664,
+  "mask_terms": 74,
+  "judge_outcomes": [
+   0
+  ],
+  "possible_leaks": []
+ },
+ "NCT04115748": {
+  "lines": 76,
+  "chars": 9849,
+  "mask_terms": 5,
+  "judge_outcomes": [
+   0
+  ],
+  "possible_leaks": []
+ },
+ "NCT04152863": {
+  "lines": 65,
+  "chars": 9147,
+  "mask_terms": 15,
+  "judge_outcomes": [
+   0
+  ],
+  "possible_leaks": []
+ },
+ "NCT04161885": {
+  "lines": 63,
+  "chars": 8174,
+  "mask_terms": 5,
+  "judge_outcomes": [
+   0,
+   1
+  ],
+  "possible_leaks": []
+ },
+ "NCT04162873": {
+  "lines": 40,
+  "chars": 6396,
+  "mask_terms": 19,
+  "judge_outcomes": [
+   0
+  ],
+  "possible_leaks": []
+ },
+ "NCT04167345": {
+  "lines": 68,
+  "chars": 7054,
+  "mask_terms": 1,
+  "judge_outcomes": [
+   0
+  ],
+  "possible_leaks": []
+ },
+ "NCT04175392": {
+  "lines": 36,
+  "chars": 3843,
+  "mask_terms": 4,
+  "judge_outcomes": [
+   0
+  ],
+  "possible_leaks": []
+ },
+ "NCT04187404": {
+  "lines": 113,
+  "chars": 16421,
+  "mask_terms": 2,
+  "judge_outcomes": [
+   0,
+   1,
+   2
+  ],
+  "possible_leaks": []
+ },
+ "NCT04191382": {
+  "lines": 57,
+  "chars": 6906,
+  "mask_terms": 4,
+  "judge_outcomes": [
+   0
+  ],
+  "possible_leaks": []
+ },
+ "NCT04197986": {
+  "lines": 21,
+  "chars": 2105,
+  "mask_terms": 3,
+  "judge_outcomes": [],
+  "possible_leaks": []
+ },
+ "NCT04203160": {
+  "lines": 75,
+  "chars": 12883,
+  "mask_terms": 9,
+  "judge_outcomes": [
+   0,
+   1
+  ],
+  "possible_leaks": []
+ },
+ "NCT04208997": {
+  "lines": 31,
+  "chars": 3162,
+  "mask_terms": 4,
+  "judge_outcomes": [
+   0
+  ],
+  "possible_leaks": []
+ },
+ "NCT04222972": {
+  "lines": 54,
+  "chars": 8006,
+  "mask_terms": 9,
+  "judge_outcomes": [
+   0
+  ],
+  "possible_leaks": []
+ },
+ "NCT04237584": {
+  "lines": 71,
+  "chars": 8456,
+  "mask_terms": 15,
+  "judge_outcomes": [
+   0
+  ],
+  "possible_leaks": []
+ },
+ "NCT04246177": {
+  "lines": 77,
+  "chars": 12942,
+  "mask_terms": 8,
+  "judge_outcomes": [
+   0,
+   1
+  ],
+  "possible_leaks": []
+ },
+ "NCT04251819": {
+  "lines": 79,
+  "chars": 9284,
+  "mask_terms": 4,
+  "judge_outcomes": [
+   0,
+   1,
+   2
+  ],
+  "possible_leaks": []
+ },
+ "NCT04291703": {
+  "lines": 21,
+  "chars": 1683,
+  "mask_terms": 4,
+  "judge_outcomes": [],
+  "possible_leaks": []
+ },
+ "NCT04320940": {
+  "lines": 32,
+  "chars": 3925,
+  "mask_terms": 2,
+  "judge_outcomes": [
+   0
+  ],
+  "possible_leaks": []
+ },
+ "NCT04322682": {
+  "lines": 40,
+  "chars": 4197,
+  "mask_terms": 2,
+  "judge_outcomes": [
+   0
+  ],
+  "possible_leaks": []
+ },
+ "NCT04344600": {
+  "lines": 34,
+  "chars": 3430,
+  "mask_terms": 4,
+  "judge_outcomes": [
+   0
+  ],
+  "possible_leaks": []
+ },
+ "NCT04349371": {
+  "lines": 21,
+  "chars": 2869,
+  "mask_terms": 3,
+  "judge_outcomes": [],
+  "possible_leaks": []
+ },
+ "NCT04356352": {
+  "lines": 44,
+  "chars": 4419,
+  "mask_terms": 2,
+  "judge_outcomes": [
+   0
+  ],
+  "possible_leaks": []
+ },
+ "NCT04356690": {
+  "lines": 31,
+  "chars": 3588,
+  "mask_terms": 2,
+  "judge_outcomes": [
+   0
+  ],
+  "possible_leaks": []
+ },
+ "NCT04364763": {
+  "lines": 46,
+  "chars": 5464,
+  "mask_terms": 3,
+  "judge_outcomes": [
+   0
+  ],
+  "possible_leaks": []
+ },
+ "NCT04365257": {
+  "lines": 60,
+  "chars": 9954,
+  "mask_terms": 9,
+  "judge_outcomes": [
+   0,
+   1,
+   2
+  ],
+  "possible_leaks": []
+ },
+ "NCT04368910": {
+  "lines": 36,
+  "chars": 4673,
+  "mask_terms": 5,
+  "judge_outcomes": [
+   0
+  ],
+  "possible_leaks": []
+ },
+ "NCT04375514": {
+  "lines": 102,
+  "chars": 12132,
+  "mask_terms": 1,
+  "judge_outcomes": [
+   0
+  ],
+  "possible_leaks": []
+ },
+ "NCT04376827": {
+  "lines": 39,
+  "chars": 5727,
+  "mask_terms": 7,
+  "judge_outcomes": [
+   0
+  ],
+  "possible_leaks": []
+ },
+ "NCT04377620": {
+  "lines": 56,
+  "chars": 6301,
+  "mask_terms": 3,
+  "judge_outcomes": [
+   0
+  ],
+  "possible_leaks": []
+ },
+ "NCT04378075": {
+  "lines": 42,
+  "chars": 4850,
+  "mask_terms": 3,
+  "judge_outcomes": [
+   0
+  ],
+  "possible_leaks": []
+ },
+ "NCT04381052": {
+  "lines": 21,
+  "chars": 2654,
+  "mask_terms": 2,
+  "judge_outcomes": [],
+  "possible_leaks": []
+ },
+ "NCT04382898": {
+  "lines": 65,
+  "chars": 9096,
+  "mask_terms": 2,
+  "judge_outcomes": [
+   1
+  ],
+  "possible_leaks": []
+ },
+ "NCT04388683": {
+  "lines": 36,
+  "chars": 4373,
+  "mask_terms": 3,
+  "judge_outcomes": [
+   0
+  ],
+  "possible_leaks": []
+ },
+ "NCT04390503": {
+  "lines": 62,
+  "chars": 8364,
+  "mask_terms": 5,
+  "judge_outcomes": [
+   0,
+   1,
+   2
+  ],
+  "possible_leaks": []
+ },
+ "NCT04396236": {
+  "lines": 88,
+  "chars": 11017,
+  "mask_terms": 2,
+  "judge_outcomes": [
+   0
+  ],
+  "possible_leaks": []
+ },
+ "NCT04396366": {
+  "lines": 36,
+  "chars": 3512,
+  "mask_terms": 2,
+  "judge_outcomes": [
+   0
+  ],
+  "possible_leaks": []
+ },
+ "NCT04396574": {
+  "lines": 47,
+  "chars": 7751,
+  "mask_terms": 2,
+  "judge_outcomes": [
+   0,
+   1
+  ],
+  "possible_leaks": []
+ },
+ "NCT04399889": {
+  "lines": 42,
+  "chars": 5710,
+  "mask_terms": 11,
+  "judge_outcomes": [
+   2
+  ],
+  "possible_leaks": []
+ },
+ "NCT04402385": {
+  "lines": 37,
+  "chars": 3613,
+  "mask_terms": 2,
+  "judge_outcomes": [
+   0
+  ],
+  "possible_leaks": []
+ },
+ "NCT04408755": {
+  "lines": 44,
+  "chars": 6158,
+  "mask_terms": 1,
+  "judge_outcomes": [
+   1
+  ],
+  "possible_leaks": []
+ },
+ "NCT04410042": {
+  "lines": 44,
+  "chars": 6272,
+  "mask_terms": 7,
+  "judge_outcomes": [
+   0
+  ],
+  "possible_leaks": []
+ },
+ "NCT04410445": {
+  "lines": 21,
+  "chars": 1986,
+  "mask_terms": 6,
+  "judge_outcomes": [],
+  "possible_leaks": []
+ },
+ "NCT04410523": {
+  "lines": 99,
+  "chars": 10080,
+  "mask_terms": 1,
+  "judge_outcomes": [
+   0
+  ],
+  "possible_leaks": []
+ },
+ "NCT04415151": {
+  "lines": 35,
+  "chars": 3525,
+  "mask_terms": 2,
+  "judge_outcomes": [
+   0
+  ],
+  "possible_leaks": []
+ },
+ "NCT04419558": {
+  "lines": 42,
+  "chars": 4916,
+  "mask_terms": 2,
+  "judge_outcomes": [
+   0
+  ],
+  "possible_leaks": []
+ },
+ "NCT04427072": {
+  "lines": 21,
+  "chars": 1831,
+  "mask_terms": 3,
+  "judge_outcomes": [],
+  "possible_leaks": []
+ },
+ "NCT04432298": {
+  "lines": 34,
+  "chars": 3193,
+  "mask_terms": 2,
+  "judge_outcomes": [
+   0
+  ],
+  "possible_leaks": []
+ },
+ "NCT04434560": {
+  "lines": 20,
+  "chars": 1695,
+  "mask_terms": 4,
+  "judge_outcomes": [],
+  "possible_leaks": []
+ },
+ "NCT04435795": {
+  "lines": 36,
+  "chars": 3699,
+  "mask_terms": 8,
+  "judge_outcomes": [
+   0
+  ],
+  "possible_leaks": []
+ },
+ "NCT04441788": {
+  "lines": 45,
+  "chars": 5300,
+  "mask_terms": 1,
+  "judge_outcomes": [
+   0
+  ],
+  "possible_leaks": []
+ },
+ "NCT04454411": {
+  "lines": 21,
+  "chars": 1660,
+  "mask_terms": 7,
+  "judge_outcomes": [],
+  "possible_leaks": []
+ },
+ "NCT04454567": {
+  "lines": 23,
+  "chars": 2736,
+  "mask_terms": 6,
+  "judge_outcomes": [],
+  "possible_leaks": []
+ },
+ "NCT04455815": {
+  "lines": 18,
+  "chars": 1440,
+  "mask_terms": 5,
+  "judge_outcomes": [],
+  "possible_leaks": []
+ },
+ "NCT04472494": {
+  "lines": 40,
+  "chars": 3692,
+  "mask_terms": 3,
+  "judge_outcomes": [
+   0
+  ],
+  "possible_leaks": []
+ },
+ "NCT04479358": {
+  "lines": 41,
+  "chars": 4200,
+  "mask_terms": 3,
+  "judge_outcomes": [],
+  "possible_leaks": []
+ },
+ "NCT04480554": {
+  "lines": 55,
+  "chars": 6730,
+  "mask_terms": 7,
+  "judge_outcomes": [
+   0
+  ],
+  "possible_leaks": []
+ },
+ "NCT04489381": {
+  "lines": 23,
+  "chars": 1905,
+  "mask_terms": 7,
+  "judge_outcomes": [],
+  "possible_leaks": []
+ },
+ "NCT04491084": {
+  "lines": 23,
+  "chars": 2650,
+  "mask_terms": 9,
+  "judge_outcomes": [],
+  "possible_leaks": [
+   "docetaxel"
+  ]
+ },
+ "NCT04493333": {
+  "lines": 36,
+  "chars": 4019,
+  "mask_terms": 11,
+  "judge_outcomes": [
+   0
+  ],
+  "possible_leaks": []
+ },
+ "NCT04501952": {
+  "lines": 57,
+  "chars": 6879,
+  "mask_terms": 4,
+  "judge_outcomes": [
+   0,
+   1
+  ],
+  "possible_leaks": [
+   "remdesivir"
+  ]
+ },
+ "NCT04503668": {
+  "lines": 40,
+  "chars": 4573,
+  "mask_terms": 10,
+  "judge_outcomes": [
+   0
+  ],
+  "possible_leaks": []
+ },
+ "NCT04508023": {
+  "lines": 60,
+  "chars": 8275,
+  "mask_terms": 4,
+  "judge_outcomes": [
+   0,
+   1
+  ],
+  "possible_leaks": []
+ },
+ "NCT04511819": {
+  "lines": 41,
+  "chars": 4909,
+  "mask_terms": 2,
+  "judge_outcomes": [
+   0
+  ],
+  "possible_leaks": []
+ },
+ "NCT04517864": {
+  "lines": 67,
+  "chars": 9674,
+  "mask_terms": 2,
+  "judge_outcomes": [
+   0,
+   1
+  ],
+  "possible_leaks": []
+ },
+ "NCT04520607": {
+  "lines": 84,
+  "chars": 13521,
+  "mask_terms": 2,
+  "judge_outcomes": [
+   0,
+   1,
+   2
+  ],
+  "possible_leaks": []
+ },
+ "NCT04527003": {
+  "lines": 27,
+  "chars": 2360,
+  "mask_terms": 5,
+  "judge_outcomes": [],
+  "possible_leaks": []
+ },
+ "NCT04536077": {
+  "lines": 37,
+  "chars": 4263,
+  "mask_terms": 6,
+  "judge_outcomes": [
+   0
+  ],
+  "possible_leaks": []
+ },
+ "NCT04570956": {
+  "lines": 29,
+  "chars": 2639,
+  "mask_terms": 12,
+  "judge_outcomes": [],
+  "possible_leaks": []
+ },
+ "NCT04572243": {
+  "lines": 41,
+  "chars": 6069,
+  "mask_terms": 2,
+  "judge_outcomes": [
+   0
+  ],
+  "possible_leaks": []
+ },
+ "NCT04577001": {
+  "lines": 21,
+  "chars": 1639,
+  "mask_terms": 1,
+  "judge_outcomes": [],
+  "possible_leaks": []
+ },
+ "NCT04582409": {
+  "lines": 35,
+  "chars": 3830,
+  "mask_terms": 1,
+  "judge_outcomes": [
+   0
+  ],
+  "possible_leaks": []
+ },
+ "NCT04586244": {
+  "lines": 65,
+  "chars": 7947,
+  "mask_terms": 4,
+  "judge_outcomes": [
+   0
+  ],
+  "possible_leaks": []
+ },
+ "NCT04588207": {
+  "lines": 59,
+  "chars": 5997,
+  "mask_terms": 2,
+  "judge_outcomes": [
+   0,
+   1,
+   2
+  ],
+  "possible_leaks": []
+ },
+ "NCT04588246": {
+  "lines": 47,
+  "chars": 6881,
+  "mask_terms": 76,
+  "judge_outcomes": [
+   0
+  ],
+  "possible_leaks": []
+ },
+ "NCT04593784": {
+  "lines": 64,
+  "chars": 9081,
+  "mask_terms": 9,
+  "judge_outcomes": [
+   0
+  ],
+  "possible_leaks": []
+ },
+ "NCT04607668": {
+  "lines": 63,
+  "chars": 9524,
+  "mask_terms": 3,
+  "judge_outcomes": [
+   0,
+   1
+  ],
+  "possible_leaks": [
+   "bevacizumab",
+   "oxaliplatin"
+  ]
+ },
+ "NCT04614246": {
+  "lines": 87,
+  "chars": 9375,
+  "mask_terms": 2,
+  "judge_outcomes": [
+   0
+  ],
+  "possible_leaks": []
+ },
+ "NCT04614467": {
+  "lines": 62,
+  "chars": 6450,
+  "mask_terms": 1,
+  "judge_outcomes": [
+   0,
+   1,
+   2
+  ],
+  "possible_leaks": []
+ },
+ "NCT04614974": {
+  "lines": 133,
+  "chars": 17572,
+  "mask_terms": 4,
+  "judge_outcomes": [
+   0,
+   1,
+   2
+  ],
+  "possible_leaks": []
+ },
+ "NCT04623216": {
+  "lines": 68,
+  "chars": 8564,
+  "mask_terms": 3,
+  "judge_outcomes": [
+   0,
+   1
+  ],
+  "possible_leaks": []
+ },
+ "NCT04631601": {
+  "lines": 133,
+  "chars": 25313,
+  "mask_terms": 15,
+  "judge_outcomes": [
+   28,
+   29
+  ],
+  "possible_leaks": []
+ },
+ "NCT04633187": {
+  "lines": 31,
+  "chars": 3043,
+  "mask_terms": 1,
+  "judge_outcomes": [
+   0
+  ],
+  "possible_leaks": []
+ },
+ "NCT04639310": {
+  "lines": 35,
+  "chars": 4777,
+  "mask_terms": 3,
+  "judge_outcomes": [
+   0
+  ],
+  "possible_leaks": []
+ },
+ "NCT04668209": {
+  "lines": 34,
+  "chars": 4145,
+  "mask_terms": 2,
+  "judge_outcomes": [
+   0
+  ],
+  "possible_leaks": []
+ },
+ "NCT04679389": {
+  "lines": 39,
+  "chars": 4767,
+  "mask_terms": 6,
+  "judge_outcomes": [
+   0
+  ],
+  "possible_leaks": []
+ },
+ "NCT04695977": {
+  "lines": 36,
+  "chars": 3918,
+  "mask_terms": 4,
+  "judge_outcomes": [
+   0
+  ],
+  "possible_leaks": []
+ },
+ "NCT04697056": {
+  "lines": 21,
+  "chars": 1884,
+  "mask_terms": 2,
+  "judge_outcomes": [],
+  "possible_leaks": []
+ },
+ "NCT04697069": {
+  "lines": 21,
+  "chars": 1894,
+  "mask_terms": 2,
+  "judge_outcomes": [],
+  "possible_leaks": []
+ },
+ "NCT04699461": {
+  "lines": 21,
+  "chars": 2047,
+  "mask_terms": 6,
+  "judge_outcomes": [],
+  "possible_leaks": []
+ },
+ "NCT04700280": {
+  "lines": 42,
+  "chars": 5002,
+  "mask_terms": 1,
+  "judge_outcomes": [
+   0
+  ],
+  "possible_leaks": []
+ },
+ "NCT04722666": {
+  "lines": 65,
+  "chars": 7584,
+  "mask_terms": 2,
+  "judge_outcomes": [
+   0
+  ],
+  "possible_leaks": []
+ },
+ "NCT04729387": {
+  "lines": 49,
+  "chars": 6518,
+  "mask_terms": 8,
+  "judge_outcomes": [
+   0
+  ],
+  "possible_leaks": [
+   "bevacizumab"
+  ]
+ },
+ "NCT04734873": {
+  "lines": 44,
+  "chars": 5250,
+  "mask_terms": 3,
+  "judge_outcomes": [
+   0
+  ],
+  "possible_leaks": []
+ },
+ "NCT04741074": {
+  "lines": 34,
+  "chars": 3634,
+  "mask_terms": 4,
+  "judge_outcomes": [
+   0
+  ],
+  "possible_leaks": []
+ },
+ "NCT04745351": {
+  "lines": 44,
+  "chars": 4807,
+  "mask_terms": 3,
+  "judge_outcomes": [
+   0
+  ],
+  "possible_leaks": []
+ },
+ "NCT04750278": {
+  "lines": 45,
+  "chars": 4191,
+  "mask_terms": 5,
+  "judge_outcomes": [
+   0
+  ],
+  "possible_leaks": []
+ },
+ "NCT04752332": {
+  "lines": 23,
+  "chars": 2055,
+  "mask_terms": 2,
+  "judge_outcomes": [],
+  "possible_leaks": []
+ },
+ "NCT04764448": {
+  "lines": 94,
+  "chars": 12010,
+  "mask_terms": 1,
+  "judge_outcomes": [
+   1,
+   2,
+   3
+  ],
+  "possible_leaks": []
+ },
+ "NCT04768569": {
+  "lines": 44,
+  "chars": 5846,
+  "mask_terms": 7,
+  "judge_outcomes": [
+   0
+  ],
+  "possible_leaks": []
+ },
+ "NCT04781647": {
+  "lines": 72,
+  "chars": 11237,
+  "mask_terms": 8,
+  "judge_outcomes": [
+   0,
+   1,
+   2
+  ],
+  "possible_leaks": []
+ },
+ "NCT04795466": {
+  "lines": 43,
+  "chars": 5121,
+  "mask_terms": 2,
+  "judge_outcomes": [
+   0
+  ],
+  "possible_leaks": []
+ },
+ "NCT04798989": {
+  "lines": 34,
+  "chars": 3108,
+  "mask_terms": 3,
+  "judge_outcomes": [
+   0
+  ],
+  "possible_leaks": []
+ },
+ "NCT04804033": {
+  "lines": 59,
+  "chars": 7772,
+  "mask_terms": 3,
+  "judge_outcomes": [
+   0
+  ],
+  "possible_leaks": []
+ },
+ "NCT04811131": {
+  "lines": 33,
+  "chars": 3012,
+  "mask_terms": 5,
+  "judge_outcomes": [],
+  "possible_leaks": []
+ },
+ "NCT04814368": {
+  "lines": 61,
+  "chars": 7227,
+  "mask_terms": 3,
+  "judge_outcomes": [
+   0,
+   1
+  ],
+  "possible_leaks": []
+ },
+ "NCT04847674": {
+  "lines": 56,
+  "chars": 5629,
+  "mask_terms": 3,
+  "judge_outcomes": [
+   0
+  ],
+  "possible_leaks": []
+ },
+ "NCT04848220": {
+  "lines": 40,
+  "chars": 5035,
+  "mask_terms": 1,
+  "judge_outcomes": [
+   0
+  ],
+  "possible_leaks": []
+ },
+ "NCT04854434": {
+  "lines": 29,
+  "chars": 3325,
+  "mask_terms": 7,
+  "judge_outcomes": [],
+  "possible_leaks": []
+ },
+ "NCT04865029": {
+  "lines": 37,
+  "chars": 5121,
+  "mask_terms": 6,
+  "judge_outcomes": [
+   0
+  ],
+  "possible_leaks": []
+ },
+ "NCT04871529": {
+  "lines": 42,
+  "chars": 5741,
+  "mask_terms": 83,
+  "judge_outcomes": [
+   0
+  ],
+  "possible_leaks": [
+   "cisplatin"
+  ]
+ },
+ "NCT04879823": {
+  "lines": 44,
+  "chars": 8225,
+  "mask_terms": 3,
+  "judge_outcomes": [
+   0
+  ],
+  "possible_leaks": []
+ },
+ "NCT04880109": {
+  "lines": 39,
+  "chars": 3943,
+  "mask_terms": 1,
+  "judge_outcomes": [
+   0
+  ],
+  "possible_leaks": []
+ },
+ "NCT04887831": {
+  "lines": 41,
+  "chars": 6011,
+  "mask_terms": 8,
+  "judge_outcomes": [
+   0
+  ],
+  "possible_leaks": []
+ },
+ "NCT04898023": {
+  "lines": 34,
+  "chars": 3677,
+  "mask_terms": 3,
+  "judge_outcomes": [
+   0
+  ],
+  "possible_leaks": []
+ },
+ "NCT04899232": {
+  "lines": 39,
+  "chars": 4619,
+  "mask_terms": 4,
+  "judge_outcomes": [
+   0
+  ],
+  "possible_leaks": []
+ },
+ "NCT04899921": {
+  "lines": 37,
+  "chars": 5364,
+  "mask_terms": 11,
+  "judge_outcomes": [],
+  "possible_leaks": []
+ },
+ "NCT04900038": {
+  "lines": 53,
+  "chars": 6807,
+  "mask_terms": 5,
+  "judge_outcomes": [
+   0
+  ],
+  "possible_leaks": []
+ },
+ "NCT04904549": {
+  "lines": 97,
+  "chars": 13123,
+  "mask_terms": 19,
+  "judge_outcomes": [
+   0,
+   1,
+   2
+  ],
+  "possible_leaks": []
+ },
+ "NCT04913610": {
+  "lines": 37,
+  "chars": 4799,
+  "mask_terms": 4,
+  "judge_outcomes": [],
+  "possible_leaks": []
+ },
+ "NCT04927247": {
+  "lines": 42,
+  "chars": 4886,
+  "mask_terms": 1,
+  "judge_outcomes": [
+   0
+  ],
+  "possible_leaks": []
+ },
+ "NCT04941703": {
+  "lines": 44,
+  "chars": 6218,
+  "mask_terms": 4,
+  "judge_outcomes": [
+   0
+  ],
+  "possible_leaks": []
+ },
+ "NCT04958785": {
+  "lines": 81,
+  "chars": 15042,
+  "mask_terms": 11,
+  "judge_outcomes": [
+   0,
+   1,
+   2
+  ],
+  "possible_leaks": []
+ },
+ "NCT04969991": {
+  "lines": 56,
+  "chars": 8125,
+  "mask_terms": 2,
+  "judge_outcomes": [
+   0
+  ],
+  "possible_leaks": []
+ },
+ "NCT04978493": {
+  "lines": 45,
+  "chars": 8204,
+  "mask_terms": 2,
+  "judge_outcomes": [
+   0
+  ],
+  "possible_leaks": []
+ },
+ "NCT04984876": {
+  "lines": 64,
+  "chars": 7800,
+  "mask_terms": 1,
+  "judge_outcomes": [
+   0
+  ],
+  "possible_leaks": []
+ },
+ "NCT04988087": {
+  "lines": 44,
+  "chars": 5027,
+  "mask_terms": 1,
+  "judge_outcomes": [
+   0
+  ],
+  "possible_leaks": []
+ },
+ "NCT04990388": {
+  "lines": 70,
+  "chars": 9928,
+  "mask_terms": 10,
+  "judge_outcomes": [
+   0
+  ],
+  "possible_leaks": []
+ },
+ "NCT05005507": {
+  "lines": 31,
+  "chars": 3798,
+  "mask_terms": 8,
+  "judge_outcomes": [],
+  "possible_leaks": [
+   "entecavir"
+  ]
+ },
+ "NCT05017246": {
+  "lines": 44,
+  "chars": 5573,
+  "mask_terms": 4,
+  "judge_outcomes": [
+   0
+  ],
+  "possible_leaks": [
+   "ibuprofen"
+  ]
+ },
+ "NCT05019742": {
+  "lines": 59,
+  "chars": 7196,
+  "mask_terms": 1,
+  "judge_outcomes": [
+   0,
+   1
+  ],
+  "possible_leaks": []
+ },
+ "NCT05026177": {
+  "lines": 85,
+  "chars": 10954,
+  "mask_terms": 2,
+  "judge_outcomes": [
+   0,
+   1
+  ],
+  "possible_leaks": []
+ },
+ "NCT05044234": {
+  "lines": 50,
+  "chars": 5746,
+  "mask_terms": 2,
+  "judge_outcomes": [
+   0
+  ],
+  "possible_leaks": []
+ },
+ "NCT05047523": {
+  "lines": 21,
+  "chars": 1749,
+  "mask_terms": 4,
+  "judge_outcomes": [],
+  "possible_leaks": []
+ },
+ "NCT05047640": {
+  "lines": 35,
+  "chars": 3667,
+  "mask_terms": 4,
+  "judge_outcomes": [
+   0
+  ],
+  "possible_leaks": []
+ },
+ "NCT05056727": {
+  "lines": 73,
+  "chars": 7360,
+  "mask_terms": 8,
+  "judge_outcomes": [
+   0,
+   1
+  ],
+  "possible_leaks": []
+ },
+ "NCT05065567": {
+  "lines": 78,
+  "chars": 8545,
+  "mask_terms": 4,
+  "judge_outcomes": [
+   0,
+   1,
+   3
+  ],
+  "possible_leaks": []
+ },
+ "NCT05077969": {
+  "lines": 50,
+  "chars": 6721,
+  "mask_terms": 4,
+  "judge_outcomes": [
+   0,
+   1
+  ],
+  "possible_leaks": []
+ },
+ "NCT05079789": {
+  "lines": 21,
+  "chars": 1643,
+  "mask_terms": 2,
+  "judge_outcomes": [],
+  "possible_leaks": []
+ },
+ "NCT05081388": {
+  "lines": 107,
+  "chars": 11516,
+  "mask_terms": 10,
+  "judge_outcomes": [
+   2,
+   4,
+   6
+  ],
+  "possible_leaks": []
+ },
+ "NCT05081882": {
+  "lines": 40,
+  "chars": 4067,
+  "mask_terms": 1,
+  "judge_outcomes": [
+   0
+  ],
+  "possible_leaks": []
+ },
+ "NCT05087628": {
+  "lines": 44,
+  "chars": 5442,
+  "mask_terms": 2,
+  "judge_outcomes": [
+   0
+  ],
+  "possible_leaks": []
+ },
+ "NCT05098509": {
+  "lines": 29,
+  "chars": 2703,
+  "mask_terms": 1,
+  "judge_outcomes": [],
+  "possible_leaks": []
+ },
+ "NCT05116774": {
+  "lines": 39,
+  "chars": 5016,
+  "mask_terms": 8,
+  "judge_outcomes": [
+   0
+  ],
+  "possible_leaks": []
+ },
+ "NCT05128773": {
+  "lines": 25,
+  "chars": 2373,
+  "mask_terms": 4,
+  "judge_outcomes": [],
+  "possible_leaks": []
+ },
+ "NCT05131204": {
+  "lines": 25,
+  "chars": 2146,
+  "mask_terms": 9,
+  "judge_outcomes": [],
+  "possible_leaks": []
+ },
+ "NCT05135000": {
+  "lines": 36,
+  "chars": 3583,
+  "mask_terms": 1,
+  "judge_outcomes": [
+   0
+  ],
+  "possible_leaks": []
+ },
+ "NCT05138549": {
+  "lines": 21,
+  "chars": 1874,
+  "mask_terms": 7,
+  "judge_outcomes": [],
+  "possible_leaks": []
+ },
+ "NCT05139615": {
+  "lines": 45,
+  "chars": 5238,
+  "mask_terms": 1,
+  "judge_outcomes": [
+   0
+  ],
+  "possible_leaks": []
+ },
+ "NCT05153499": {
+  "lines": 19,
+  "chars": 1477,
+  "mask_terms": 1,
+  "judge_outcomes": [],
+  "possible_leaks": []
+ },
+ "NCT05158296": {
+  "lines": 25,
+  "chars": 2426,
+  "mask_terms": 6,
+  "judge_outcomes": [],
+  "possible_leaks": []
+ },
+ "NCT05161481": {
+  "lines": 57,
+  "chars": 11053,
+  "mask_terms": 2,
+  "judge_outcomes": [
+   0
+  ],
+  "possible_leaks": []
+ },
+ "NCT05162027": {
+  "lines": 21,
+  "chars": 1856,
+  "mask_terms": 5,
+  "judge_outcomes": [],
+  "possible_leaks": []
+ },
+ "NCT05169684": {
+  "lines": 75,
+  "chars": 8289,
+  "mask_terms": 8,
+  "judge_outcomes": [
+   0,
+   1,
+   2
+  ],
+  "possible_leaks": []
+ },
+ "NCT05176717": {
+  "lines": 25,
+  "chars": 2462,
+  "mask_terms": 6,
+  "judge_outcomes": [],
+  "possible_leaks": []
+ },
+ "NCT05178862": {
+  "lines": 52,
+  "chars": 5954,
+  "mask_terms": 8,
+  "judge_outcomes": [
+   0,
+   1
+  ],
+  "possible_leaks": []
+ },
+ "NCT05201794": {
+  "lines": 62,
+  "chars": 10088,
+  "mask_terms": 1,
+  "judge_outcomes": [
+   0
+  ],
+  "possible_leaks": [
+   "concept"
+  ]
+ },
+ "NCT05218096": {
+  "lines": 59,
+  "chars": 6464,
+  "mask_terms": 4,
+  "judge_outcomes": [
+   0
+  ],
+  "possible_leaks": []
+ },
+ "NCT05223673": {
+  "lines": 21,
+  "chars": 1872,
+  "mask_terms": 6,
+  "judge_outcomes": [],
+  "possible_leaks": []
+ },
+ "NCT05228730": {
+  "lines": 33,
+  "chars": 3197,
+  "mask_terms": 11,
+  "judge_outcomes": [],
+  "possible_leaks": []
+ },
+ "NCT05228834": {
+  "lines": 21,
+  "chars": 1602,
+  "mask_terms": 4,
+  "judge_outcomes": [],
+  "possible_leaks": []
+ },
+ "NCT05269355": {
+  "lines": 44,
+  "chars": 5750,
+  "mask_terms": 4,
+  "judge_outcomes": [
+   0
+  ],
+  "possible_leaks": []
+ },
+ "NCT05276830": {
+  "lines": 27,
+  "chars": 2187,
+  "mask_terms": 2,
+  "judge_outcomes": [],
+  "possible_leaks": []
+ },
+ "NCT05288283": {
+  "lines": 21,
+  "chars": 2066,
+  "mask_terms": 5,
+  "judge_outcomes": [],
+  "possible_leaks": []
+ },
+ "NCT05292950": {
+  "lines": 131,
+  "chars": 14867,
+  "mask_terms": 1,
+  "judge_outcomes": [
+   0
+  ],
+  "possible_leaks": []
+ },
+ "NCT05306353": {
+  "lines": 27,
+  "chars": 3153,
+  "mask_terms": 5,
+  "judge_outcomes": [],
+  "possible_leaks": []
+ },
+ "NCT05307679": {
+  "lines": 21,
+  "chars": 1942,
+  "mask_terms": 1,
+  "judge_outcomes": [],
+  "possible_leaks": []
+ },
+ "NCT05312697": {
+  "lines": 19,
+  "chars": 2039,
+  "mask_terms": 3,
+  "judge_outcomes": [],
+  "possible_leaks": []
+ },
+ "NCT05314517": {
+  "lines": 42,
+  "chars": 4553,
+  "mask_terms": 1,
+  "judge_outcomes": [
+   0
+  ],
+  "possible_leaks": []
+ },
+ "NCT05327361": {
+  "lines": 40,
+  "chars": 4781,
+  "mask_terms": 3,
+  "judge_outcomes": [
+   0
+  ],
+  "possible_leaks": []
+ },
+ "NCT05327556": {
+  "lines": 41,
+  "chars": 4254,
+  "mask_terms": 6,
+  "judge_outcomes": [
+   0
+  ],
+  "possible_leaks": []
+ },
+ "NCT05330429": {
+  "lines": 54,
+  "chars": 8903,
+  "mask_terms": 7,
+  "judge_outcomes": [
+   3
+  ],
+  "possible_leaks": []
+ },
+ "NCT05359861": {
+  "lines": 29,
+  "chars": 2831,
+  "mask_terms": 7,
+  "judge_outcomes": [],
+  "possible_leaks": []
+ },
+ "NCT05366855": {
+  "lines": 82,
+  "chars": 8974,
+  "mask_terms": 7,
+  "judge_outcomes": [
+   0
+  ],
+  "possible_leaks": []
+ },
+ "NCT05368402": {
+  "lines": 35,
+  "chars": 4573,
+  "mask_terms": 2,
+  "judge_outcomes": [
+   0
+  ],
+  "possible_leaks": []
+ },
+ "NCT05368558": {
+  "lines": 66,
+  "chars": 9149,
+  "mask_terms": 2,
+  "judge_outcomes": [
+   0,
+   1
+  ],
+  "possible_leaks": []
+ },
+ "NCT05378113": {
+  "lines": 53,
+  "chars": 7316,
+  "mask_terms": 6,
+  "judge_outcomes": [
+   0,
+   1
+  ],
+  "possible_leaks": []
+ },
+ "NCT05394064": {
+  "lines": 35,
+  "chars": 3805,
+  "mask_terms": 2,
+  "judge_outcomes": [
+   0
+  ],
+  "possible_leaks": []
+ },
+ "NCT05397470": {
+  "lines": 46,
+  "chars": 5350,
+  "mask_terms": 1,
+  "judge_outcomes": [
+   0
+  ],
+  "possible_leaks": []
+ },
+ "NCT05403476": {
+  "lines": 32,
+  "chars": 3329,
+  "mask_terms": 5,
+  "judge_outcomes": [
+   0
+  ],
+  "possible_leaks": []
+ },
+ "NCT05418777": {
+  "lines": 39,
+  "chars": 3820,
+  "mask_terms": 9,
+  "judge_outcomes": [
+   0
+  ],
+  "possible_leaks": []
+ },
+ "NCT05462990": {
+  "lines": 43,
+  "chars": 4801,
+  "mask_terms": 1,
+  "judge_outcomes": [
+   0
+  ],
+  "possible_leaks": [
+   "concept"
+  ]
+ },
+ "NCT05470387": {
+  "lines": 34,
+  "chars": 3336,
+  "mask_terms": 2,
+  "judge_outcomes": [
+   0
+  ],
+  "possible_leaks": []
+ },
+ "NCT05470985": {
+  "lines": 17,
+  "chars": 1421,
+  "mask_terms": 3,
+  "judge_outcomes": [],
+  "possible_leaks": []
+ },
+ "NCT05493501": {
+  "lines": 35,
+  "chars": 3434,
+  "mask_terms": 21,
+  "judge_outcomes": [],
+  "possible_leaks": []
+ },
+ "NCT05524051": {
+  "lines": 56,
+  "chars": 5983,
+  "mask_terms": 1,
+  "judge_outcomes": [
+   0
+  ],
+  "possible_leaks": []
+ },
+ "NCT05543629": {
+  "lines": 137,
+  "chars": 14565,
+  "mask_terms": 19,
+  "judge_outcomes": [
+   0,
+   1,
+   2
+  ],
+  "possible_leaks": []
+ },
+ "NCT05545072": {
+  "lines": 41,
+  "chars": 5136,
+  "mask_terms": 7,
+  "judge_outcomes": [
+   1
+  ],
+  "possible_leaks": []
+ },
+ "NCT05546411": {
+  "lines": 47,
+  "chars": 7678,
+  "mask_terms": 22,
+  "judge_outcomes": [
+   0
+  ],
+  "possible_leaks": []
+ },
+ "NCT05551117": {
+  "lines": 35,
+  "chars": 3430,
+  "mask_terms": 8,
+  "judge_outcomes": [],
+  "possible_leaks": []
+ },
+ "NCT05565092": {
+  "lines": 23,
+  "chars": 2022,
+  "mask_terms": 1,
+  "judge_outcomes": [],
+  "possible_leaks": []
+ },
+ "NCT05574010": {
+  "lines": 105,
+  "chars": 12563,
+  "mask_terms": 6,
+  "judge_outcomes": [
+   0,
+   1,
+   2
+  ],
+  "possible_leaks": []
+ },
+ "NCT05610969": {
+  "lines": 38,
+  "chars": 3881,
+  "mask_terms": 4,
+  "judge_outcomes": [
+   0
+  ],
+  "possible_leaks": []
+ },
+ "NCT05651633": {
+  "lines": 32,
+  "chars": 2947,
+  "mask_terms": 3,
+  "judge_outcomes": [
+   0
+  ],
+  "possible_leaks": []
+ },
+ "NCT05652907": {
+  "lines": 21,
+  "chars": 1875,
+  "mask_terms": 1,
+  "judge_outcomes": [],
+  "possible_leaks": []
+ },
+ "NCT05665088": {
+  "lines": 79,
+  "chars": 9609,
+  "mask_terms": 2,
+  "judge_outcomes": [
+   0,
+   1,
+   2
+  ],
+  "possible_leaks": []
+ },
+ "NCT05705167": {
+  "lines": 48,
+  "chars": 7820,
+  "mask_terms": 1,
+  "judge_outcomes": [
+   0
+  ],
+  "possible_leaks": []
+ },
+ "NCT05710640": {
+  "lines": 42,
+  "chars": 5348,
+  "mask_terms": 7,
+  "judge_outcomes": [
+   0
+  ],
+  "possible_leaks": []
+ },
+ "NCT05714345": {
+  "lines": 25,
+  "chars": 2303,
+  "mask_terms": 4,
+  "judge_outcomes": [],
+  "possible_leaks": []
+ },
+ "NCT05758415": {
+  "lines": 36,
+  "chars": 3870,
+  "mask_terms": 2,
+  "judge_outcomes": [
+   0
+  ],
+  "possible_leaks": []
+ },
+ "NCT05781750": {
+  "lines": 42,
+  "chars": 5353,
+  "mask_terms": 2,
+  "judge_outcomes": [
+   0
+  ],
+  "possible_leaks": []
+ },
+ "NCT05784129": {
+  "lines": 21,
+  "chars": 2016,
+  "mask_terms": 2,
+  "judge_outcomes": [],
+  "possible_leaks": []
+ },
+ "NCT05832281": {
+  "lines": 35,
+  "chars": 4071,
+  "mask_terms": 4,
+  "judge_outcomes": [
+   0
+  ],
+  "possible_leaks": []
+ },
+ "NCT05836883": {
+  "lines": 33,
+  "chars": 2878,
+  "mask_terms": 3,
+  "judge_outcomes": [
+   0
+  ],
+  "possible_leaks": []
+ },
+ "NCT05846646": {
+  "lines": 23,
+  "chars": 1861,
+  "mask_terms": 7,
+  "judge_outcomes": [],
+  "possible_leaks": []
+ },
+ "NCT05846659": {
+  "lines": 40,
+  "chars": 3531,
+  "mask_terms": 7,
+  "judge_outcomes": [
+   0
+  ],
+  "possible_leaks": []
+ },
+ "NCT05883449": {
+  "lines": 55,
+  "chars": 8127,
+  "mask_terms": 5,
+  "judge_outcomes": [
+   0
+  ],
+  "possible_leaks": []
+ },
+ "NCT05908786": {
+  "lines": 44,
+  "chars": 5860,
+  "mask_terms": 7,
+  "judge_outcomes": [
+   0
+  ],
+  "possible_leaks": []
+ },
+ "NCT05941442": {
+  "lines": 43,
+  "chars": 5064,
+  "mask_terms": 2,
+  "judge_outcomes": [
+   0
+  ],
+  "possible_leaks": []
+ },
+ "NCT05952076": {
+  "lines": 44,
+  "chars": 5233,
+  "mask_terms": 3,
+  "judge_outcomes": [
+   0
+  ],
+  "possible_leaks": [
+   "intercept"
+  ]
+ },
+ "NCT05997277": {
+  "lines": 21,
+  "chars": 1700,
+  "mask_terms": 3,
+  "judge_outcomes": [],
+  "possible_leaks": []
+ },
+ "NCT06041919": {
+  "lines": 33,
+  "chars": 2909,
+  "mask_terms": 2,
+  "judge_outcomes": [],
+  "possible_leaks": []
+ },
+ "NCT06046482": {
+  "lines": 40,
+  "chars": 4349,
+  "mask_terms": 6,
+  "judge_outcomes": [
+   0
+  ],
+  "possible_leaks": []
+ },
+ "NCT06055075": {
+  "lines": 113,
+  "chars": 18891,
+  "mask_terms": 3,
+  "judge_outcomes": [
+   0,
+   1,
+   2
+  ],
+  "possible_leaks": []
+ },
+ "NCT06061081": {
+  "lines": 57,
+  "chars": 7788,
+  "mask_terms": 1,
+  "judge_outcomes": [
+   0
+  ],
+  "possible_leaks": []
+ },
+ "NCT06069778": {
+  "lines": 33,
+  "chars": 3163,
+  "mask_terms": 6,
+  "judge_outcomes": [],
+  "possible_leaks": []
+ },
+ "NCT06077773": {
+  "lines": 60,
+  "chars": 7110,
+  "mask_terms": 2,
+  "judge_outcomes": [
+   0
+  ],
+  "possible_leaks": [
+   "omalizumab"
+  ]
+ },
+ "NCT06078501": {
+  "lines": 34,
+  "chars": 3204,
+  "mask_terms": 4,
+  "judge_outcomes": [
+   0
+  ],
+  "possible_leaks": []
+ },
+ "NCT06161116": {
+  "lines": 116,
+  "chars": 15086,
+  "mask_terms": 1,
+  "judge_outcomes": [
+   16,
+   17,
+   18
+  ],
+  "possible_leaks": []
+ },
+ "NCT06181227": {
+  "lines": 32,
+  "chars": 3758,
+  "mask_terms": 1,
+  "judge_outcomes": [
+   0
+  ],
+  "possible_leaks": []
+ },
+ "NCT06202521": {
+  "lines": 52,
+  "chars": 7446,
+  "mask_terms": 8,
+  "judge_outcomes": [
+   0
+  ],
+  "possible_leaks": []
+ },
+ "NCT06585150": {
+  "lines": 71,
+  "chars": 9568,
+  "mask_terms": 2,
+  "judge_outcomes": [
+   0,
+   1,
+   2
+  ],
+  "possible_leaks": []
+ },
+ "NCT06677203": {
+  "lines": 25,
+  "chars": 2367,
+  "mask_terms": 1,
+  "judge_outcomes": [],
+  "possible_leaks": []
+ },
+ "NCT06705140": {
+  "lines": 127,
+  "chars": 16802,
+  "mask_terms": 4,
+  "judge_outcomes": [
+   2,
+   3,
+   4
+  ],
+  "possible_leaks": []
+ },
+ "NCT06784973": {
+  "lines": 59,
+  "chars": 7675,
+  "mask_terms": 3,
+  "judge_outcomes": [
+   0,
+   1
+  ],
+  "possible_leaks": []
+ },
+ "NCT06999603": {
+  "lines": 52,
+  "chars": 5665,
+  "mask_terms": 1,
+  "judge_outcomes": [
+   0
+  ],
+  "possible_leaks": []
+ },
+ "NCT07030868": {
+  "lines": 29,
+  "chars": 2440,
+  "mask_terms": 1,
+  "judge_outcomes": [],
+  "possible_leaks": []
+ },
+ "NCT07085468": {
+  "lines": 25,
+  "chars": 2109,
+  "mask_terms": 1,
+  "judge_outcomes": [],
+  "possible_leaks": []
+ }
+}

@@ -1,0 +1,19 @@
+#judge_outcomes	[]
+protocolSection.identificationModule.briefTitle	"Efficacy and Safety of 24 vs 48 Weeks of [INTERVENTION_1] ([INTERVENTION_1] [INTERVENTION_1] + [INTERVENTION_1]) in Naïve Genotype 1 Hepatitis C (Study P05016)(TERMINATED)"
+protocolSection.statusModule.overallStatus	"TERMINATED"
+protocolSection.statusModule.whyStopped	"The study was terminated due to difficulty in recruiting participants."
+protocolSection.conditionsModule.conditions	["Hepatitis C, Chronic"]
+protocolSection.designModule.phases	["PHASE3"]
+protocolSection.designModule.designInfo.allocation	"RANDOMIZED"
+protocolSection.designModule.designInfo.primaryPurpose	"TREATMENT"
+protocolSection.designModule.designInfo.maskingInfo.masking	"NONE"
+protocolSection.armsInterventionsModule.armGroups[0].label	"[INTERVENTION_1] - 24 Weeks"
+protocolSection.armsInterventionsModule.armGroups[0].type	"EXPERIMENTAL"
+protocolSection.armsInterventionsModule.armGroups[0].description	"Participants are treated with [INTERVENTION_1] ([INTERVENTION_1] [INTERVENTION_1] [INTERVENTION_1] and [INTERVENTION_1]) for 8 weeks and then randomized to an additional 16 weeks of treatment"
+protocolSection.armsInterventionsModule.armGroups[0].interventionNames	["Drug: [INTERVENTION_1]"]
+protocolSection.armsInterventionsModule.armGroups[1].label	"[INTERVENTION_1]- 48 Weeks"
+protocolSection.armsInterventionsModule.armGroups[1].type	"ACTIVE_COMPARATOR"
+protocolSection.armsInterventionsModule.armGroups[1].description	"Participants are treated with [INTERVENTION_1] ([INTERVENTION_1] [INTERVENTION_1] [INTERVENTION_1] and [INTERVENTION_1]) for 8 weeks and then randomized to an additional 40 weeks of treatment."
+protocolSection.armsInterventionsModule.armGroups[1].interventionNames	["Drug: [INTERVENTION_1]"]
+protocolSection.armsInterventionsModule.interventions[0].type	"DRUG"
+protocolSection.armsInterventionsModule.interventions[0].name	"[INTERVENTION_1]"

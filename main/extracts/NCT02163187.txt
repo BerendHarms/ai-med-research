@@ -1,0 +1,27 @@
+#judge_outcomes	[]
+protocolSection.identificationModule.briefTitle	"Sacral Neuromodulation (SNM) With [INTERVENTION_1] for Bowel Dysfunction Following Surgery for Rectal Cancers With Sphincter Preservation"
+protocolSection.statusModule.overallStatus	"TERMINATED"
+protocolSection.statusModule.whyStopped	"Study permanently closed due to low accrual"
+protocolSection.conditionsModule.conditions	["Rectal Cancer", "for Bowel Dysfunction Following Surgery for Rectal Cancers"]
+protocolSection.designModule.phases	["PHASE2", "PHASE3"]
+protocolSection.designModule.designInfo.allocation	"RANDOMIZED"
+protocolSection.designModule.designInfo.primaryPurpose	"TREATMENT"
+protocolSection.designModule.designInfo.maskingInfo.masking	"SINGLE"
+protocolSection.armsInterventionsModule.armGroups[0].label	"[INTERVENTION_1] the device on"
+protocolSection.armsInterventionsModule.armGroups[0].type	"EXPERIMENTAL"
+protocolSection.armsInterventionsModule.armGroups[0].description	"The device will be set to stimulate for 4 weeks, then off for two weeks, and then the device will be on but will not stimulate for 4 weeks."
+protocolSection.armsInterventionsModule.armGroups[0].interventionNames	["Device: [INTERVENTION_1]", "Behavioral: [INTERVENTION_2]", "Behavioral: [INTERVENTION_3]", "Behavioral: [INTERVENTION_4]", "Behavioral: [INTERVENTION_5]"]
+protocolSection.armsInterventionsModule.armGroups[1].label	"[INTERVENTION_1] the device off"
+protocolSection.armsInterventionsModule.armGroups[1].type	"EXPERIMENTAL"
+protocolSection.armsInterventionsModule.armGroups[1].description	"The device will be on but will not stimulate for 4 weeks, then off for two weeks, and then the device will be set to stimulate for 4 weeks."
+protocolSection.armsInterventionsModule.armGroups[1].interventionNames	["Device: [INTERVENTION_1]", "Behavioral: [INTERVENTION_2]", "Behavioral: [INTERVENTION_3]", "Behavioral: [INTERVENTION_4]", "Behavioral: [INTERVENTION_5]"]
+protocolSection.armsInterventionsModule.interventions[0].type	"DEVICE"
+protocolSection.armsInterventionsModule.interventions[0].name	"[INTERVENTION_1]"
+protocolSection.armsInterventionsModule.interventions[1].type	"BEHAVIORAL"
+protocolSection.armsInterventionsModule.interventions[1].name	"[INTERVENTION_2]"
+protocolSection.armsInterventionsModule.interventions[2].type	"BEHAVIORAL"
+protocolSection.armsInterventionsModule.interventions[2].name	"[INTERVENTION_3]"
+protocolSection.armsInterventionsModule.interventions[3].type	"BEHAVIORAL"
+protocolSection.armsInterventionsModule.interventions[3].name	"[INTERVENTION_4]"
+protocolSection.armsInterventionsModule.interventions[4].type	"BEHAVIORAL"
+protocolSection.armsInterventionsModule.interventions[4].name	"[INTERVENTION_5]"

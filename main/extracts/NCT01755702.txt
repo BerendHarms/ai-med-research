@@ -1,0 +1,101 @@
+#judge_outcomes	[0]
+protocolSection.identificationModule.briefTitle	"[INTERVENTION_2] With [INTERVENTION_2] to Treat Episodic Tension Type Headache"
+protocolSection.statusModule.overallStatus	"TERMINATED"
+protocolSection.statusModule.whyStopped	"Study was terminated due to unforeseen difficulties with subject recruitment. No safety issues were identified in the study with this new [INTERVENTION_2]."
+protocolSection.conditionsModule.conditions	["Headache, Tension-Type"]
+protocolSection.designModule.phases	["PHASE2", "PHASE3"]
+protocolSection.designModule.designInfo.allocation	"RANDOMIZED"
+protocolSection.designModule.designInfo.primaryPurpose	"TREATMENT"
+protocolSection.designModule.designInfo.maskingInfo.masking	"DOUBLE"
+protocolSection.armsInterventionsModule.armGroups[0].label	"Arm 1"
+protocolSection.armsInterventionsModule.armGroups[0].type	"PLACEBO_COMPARATOR"
+protocolSection.armsInterventionsModule.armGroups[0].description	"Placebo"
+protocolSection.armsInterventionsModule.armGroups[0].interventionNames	["Drug: Placebo"]
+protocolSection.armsInterventionsModule.armGroups[1].label	"Arm 2"
+protocolSection.armsInterventionsModule.armGroups[1].type	"ACTIVE_COMPARATOR"
+protocolSection.armsInterventionsModule.armGroups[1].description	"[INTERVENTION_2] [INTERVENTION_3] forumulation"
+protocolSection.armsInterventionsModule.armGroups[1].interventionNames	["Drug: [INTERVENTION_4]"]
+protocolSection.armsInterventionsModule.armGroups[2].label	"Arm 3"
+protocolSection.armsInterventionsModule.armGroups[2].type	"ACTIVE_COMPARATOR"
+protocolSection.armsInterventionsModule.armGroups[2].description	"[INTERVENTION_3]"
+protocolSection.armsInterventionsModule.armGroups[2].interventionNames	["Drug: [INTERVENTION_3]"]
+protocolSection.armsInterventionsModule.armGroups[3].label	"Arm 4"
+protocolSection.armsInterventionsModule.armGroups[3].type	"[INTERVENTION_2]"
+protocolSection.armsInterventionsModule.armGroups[3].description	"[INTERVENTION_2]"
+protocolSection.armsInterventionsModule.armGroups[3].interventionNames	["Drug: [INTERVENTION_2]"]
+protocolSection.armsInterventionsModule.interventions[0].type	"DRUG"
+protocolSection.armsInterventionsModule.interventions[0].name	"Placebo"
+protocolSection.armsInterventionsModule.interventions[1].type	"DRUG"
+protocolSection.armsInterventionsModule.interventions[1].name	"[INTERVENTION_2]"
+protocolSection.armsInterventionsModule.interventions[2].type	"DRUG"
+protocolSection.armsInterventionsModule.interventions[2].name	"[INTERVENTION_3]"
+protocolSection.armsInterventionsModule.interventions[3].type	"DRUG"
+protocolSection.armsInterventionsModule.interventions[3].name	"[INTERVENTION_4]"
+resultsSection.outcomeMeasuresModule.outcomeMeasures[0].type	"PRIMARY"
+resultsSection.outcomeMeasuresModule.outcomeMeasures[0].title	"Time to First Perceptible Headache Relief"
+resultsSection.outcomeMeasuresModule.outcomeMeasures[0].description	"Time to first perceptible pain relief, calculated as time when partcipant selected 'a little' pain relief in the electronic pad minus the time of treatment. If this time was not available in the electronic pad then the earliest time corresponding to a pain relief score 1 or greater was recorded as time to 'a little' pain relief."
+resultsSection.outcomeMeasuresModule.outcomeMeasures[0].populationDescription	"Intention to treat (ITT) population: All randomized participants who received at least one study medication and who had at least one post-baseline efficacy assessment."
+resultsSection.outcomeMeasuresModule.outcomeMeasures[0].reportingStatus	"POSTED"
+resultsSection.outcomeMeasuresModule.outcomeMeasures[0].paramType	"MEDIAN"
+resultsSection.outcomeMeasuresModule.outcomeMeasures[0].dispersionType	"Full Range"
+resultsSection.outcomeMeasuresModule.outcomeMeasures[0].unitOfMeasure	"minutes"
+resultsSection.outcomeMeasuresModule.outcomeMeasures[0].timeFrame	"Baseline to 6 hours"
+resultsSection.outcomeMeasuresModule.outcomeMeasures[0].groups[0].id	"OG000"
+resultsSection.outcomeMeasuresModule.outcomeMeasures[0].groups[0].title	"[INTERVENTION_2]/[INTERVENTION_2]"
+resultsSection.outcomeMeasuresModule.outcomeMeasures[0].groups[0].description	"Participants were administered with two [INTERVENTION_2]/ [INTERVENTION_2] caplets (500/65 mg each) and two placebo caplets (matching [INTERVENTION_3]) orally with approx. 250 mL of water."
+resultsSection.outcomeMeasuresModule.outcomeMeasures[0].groups[1].id	"OG001"
+resultsSection.outcomeMeasuresModule.outcomeMeasures[0].groups[1].title	"[INTERVENTION_3]"
+resultsSection.outcomeMeasuresModule.outcomeMeasures[0].groups[1].description	"Participants were administered with two 200 mg [INTERVENTION_3] caplets and two placebo caplets (matching [INTERVENTION_2]/[INTERVENTION_2]) orally with approx. 250 mL of water."
+resultsSection.outcomeMeasuresModule.outcomeMeasures[0].groups[2].id	"OG002"
+resultsSection.outcomeMeasuresModule.outcomeMeasures[0].groups[2].title	"[INTERVENTION_2]"
+resultsSection.outcomeMeasuresModule.outcomeMeasures[0].groups[2].description	"Participants were administered with two 500 mg [INTERVENTION_2] caplets and two placebo caplets (matching [INTERVENTION_2]/[INTERVENTION_2]) orally with approx. 250 mL of water."
+resultsSection.outcomeMeasuresModule.outcomeMeasures[0].groups[3].id	"OG003"
+resultsSection.outcomeMeasuresModule.outcomeMeasures[0].groups[3].title	"Placebo"
+resultsSection.outcomeMeasuresModule.outcomeMeasures[0].groups[3].description	"Participants were administered with four placebo caplets (two caplets matching [INTERVENTION_2]/[INTERVENTION_2] and two caplets matching [INTERVENTION_3]) orally with approx. 250 mL of water."
+resultsSection.outcomeMeasuresModule.outcomeMeasures[0].analyses[0].groupIds	["OG000", "OG003"]
+resultsSection.outcomeMeasuresModule.outcomeMeasures[0].analyses[0].groupDescription	"Null hypothesis considered no difference between the treatments in comparison."
+resultsSection.outcomeMeasuresModule.outcomeMeasures[0].analyses[0].nonInferiorityType	"SUPERIORITY_OR_OTHER"
+resultsSection.outcomeMeasuresModule.outcomeMeasures[0].analyses[0].testedNonInferiority	false
+resultsSection.outcomeMeasuresModule.outcomeMeasures[0].analyses[0].statisticalMethod	"Cox Proportional Hazard Model"
+resultsSection.outcomeMeasuresModule.outcomeMeasures[0].analyses[0].paramType	"Hazard Ratio (HR)"
+resultsSection.outcomeMeasuresModule.outcomeMeasures[0].analyses[0].ciPctValue	"95"
+resultsSection.outcomeMeasuresModule.outcomeMeasures[0].analyses[0].ciNumSides	"TWO_SIDED"
+resultsSection.outcomeMeasuresModule.outcomeMeasures[0].analyses[1].groupIds	["OG000", "OG002"]
+resultsSection.outcomeMeasuresModule.outcomeMeasures[0].analyses[1].groupDescription	"Null hypothesis considered no difference between the treatments in comparison."
+resultsSection.outcomeMeasuresModule.outcomeMeasures[0].analyses[1].nonInferiorityType	"SUPERIORITY_OR_OTHER"
+resultsSection.outcomeMeasuresModule.outcomeMeasures[0].analyses[1].testedNonInferiority	false
+resultsSection.outcomeMeasuresModule.outcomeMeasures[0].analyses[1].statisticalMethod	"Cox Proportional Hazard Model"
+resultsSection.outcomeMeasuresModule.outcomeMeasures[0].analyses[1].paramType	"Hazard Ratio (HR)"
+resultsSection.outcomeMeasuresModule.outcomeMeasures[0].analyses[1].ciPctValue	"95"
+resultsSection.outcomeMeasuresModule.outcomeMeasures[0].analyses[1].ciNumSides	"TWO_SIDED"
+resultsSection.outcomeMeasuresModule.outcomeMeasures[0].analyses[2].groupIds	["OG000", "OG001"]
+resultsSection.outcomeMeasuresModule.outcomeMeasures[0].analyses[2].groupDescription	"Null hypothesis considered no difference between the treatments in comparison."
+resultsSection.outcomeMeasuresModule.outcomeMeasures[0].analyses[2].nonInferiorityType	"SUPERIORITY_OR_OTHER"
+resultsSection.outcomeMeasuresModule.outcomeMeasures[0].analyses[2].testedNonInferiority	false
+resultsSection.outcomeMeasuresModule.outcomeMeasures[0].analyses[2].statisticalMethod	"Cox Proportional Hazard Model"
+resultsSection.outcomeMeasuresModule.outcomeMeasures[0].analyses[2].paramType	"Hazard Ratio (HR)"
+resultsSection.outcomeMeasuresModule.outcomeMeasures[0].analyses[2].ciPctValue	"95"
+resultsSection.outcomeMeasuresModule.outcomeMeasures[0].analyses[2].ciNumSides	"TWO_SIDED"
+resultsSection.outcomeMeasuresModule.outcomeMeasures[0].analyses[3].groupIds	["OG001", "OG002"]
+resultsSection.outcomeMeasuresModule.outcomeMeasures[0].analyses[3].nonInferiorityType	"SUPERIORITY_OR_OTHER"
+resultsSection.outcomeMeasuresModule.outcomeMeasures[0].analyses[3].testedNonInferiority	false
+resultsSection.outcomeMeasuresModule.outcomeMeasures[0].analyses[3].statisticalMethod	"Cox Proportional Hazard Model"
+resultsSection.outcomeMeasuresModule.outcomeMeasures[0].analyses[3].paramType	"Hazard Ratio (HR)"
+resultsSection.outcomeMeasuresModule.outcomeMeasures[0].analyses[3].ciPctValue	"95"
+resultsSection.outcomeMeasuresModule.outcomeMeasures[0].analyses[3].ciNumSides	"TWO_SIDED"
+resultsSection.outcomeMeasuresModule.outcomeMeasures[0].analyses[4].groupIds	["OG001", "OG003"]
+resultsSection.outcomeMeasuresModule.outcomeMeasures[0].analyses[4].groupDescription	"Null hypothesis considered no difference between the treatments in comparison."
+resultsSection.outcomeMeasuresModule.outcomeMeasures[0].analyses[4].nonInferiorityType	"SUPERIORITY_OR_OTHER"
+resultsSection.outcomeMeasuresModule.outcomeMeasures[0].analyses[4].testedNonInferiority	false
+resultsSection.outcomeMeasuresModule.outcomeMeasures[0].analyses[4].statisticalMethod	"Cox Proportional Hazard Model"
+resultsSection.outcomeMeasuresModule.outcomeMeasures[0].analyses[4].paramType	"Hazard Ratio (HR)"
+resultsSection.outcomeMeasuresModule.outcomeMeasures[0].analyses[4].ciPctValue	"95"
+resultsSection.outcomeMeasuresModule.outcomeMeasures[0].analyses[4].ciNumSides	"TWO_SIDED"
+resultsSection.outcomeMeasuresModule.outcomeMeasures[0].analyses[5].groupIds	["OG002", "OG003"]
+resultsSection.outcomeMeasuresModule.outcomeMeasures[0].analyses[5].groupDescription	"Null hypothesis considered no difference between the treatments in comparison."
+resultsSection.outcomeMeasuresModule.outcomeMeasures[0].analyses[5].nonInferiorityType	"SUPERIORITY_OR_OTHER"
+resultsSection.outcomeMeasuresModule.outcomeMeasures[0].analyses[5].testedNonInferiority	false
+resultsSection.outcomeMeasuresModule.outcomeMeasures[0].analyses[5].statisticalMethod	"Cox Proportional Hazard Model"
+resultsSection.outcomeMeasuresModule.outcomeMeasures[0].analyses[5].paramType	"Hazard Ratio (HR)"
+resultsSection.outcomeMeasuresModule.outcomeMeasures[0].analyses[5].ciPctValue	"95"
+resultsSection.outcomeMeasuresModule.outcomeMeasures[0].analyses[5].ciNumSides	"TWO_SIDED"

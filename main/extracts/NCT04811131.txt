@@ -1,0 +1,33 @@
+#judge_outcomes	[]
+protocolSection.identificationModule.briefTitle	"Safety and Efficacy of [INTERVENTION_1] in Subjects With Non-Segmental Facial Vitiligo"
+protocolSection.statusModule.overallStatus	"TERMINATED"
+protocolSection.statusModule.whyStopped	"Sponsor Decision"
+protocolSection.conditionsModule.conditions	["Vitiligo"]
+protocolSection.designModule.phases	["PHASE2"]
+protocolSection.designModule.designInfo.allocation	"RANDOMIZED"
+protocolSection.designModule.designInfo.primaryPurpose	"TREATMENT"
+protocolSection.designModule.designInfo.maskingInfo.masking	"QUADRUPLE"
+protocolSection.armsInterventionsModule.armGroups[0].label	"Active IP and Active [INTERVENTION_3]"
+protocolSection.armsInterventionsModule.armGroups[0].type	"ACTIVE_COMPARATOR"
+protocolSection.armsInterventionsModule.armGroups[0].description	"[INTERVENTION_1] BID with [INTERVENTION_3]."
+protocolSection.armsInterventionsModule.armGroups[0].interventionNames	["Drug: [INTERVENTION_1]", "Device: [INTERVENTION_3]"]
+protocolSection.armsInterventionsModule.armGroups[1].label	"Active IP and Sham [INTERVENTION_3]"
+protocolSection.armsInterventionsModule.armGroups[1].type	"ACTIVE_COMPARATOR"
+protocolSection.armsInterventionsModule.armGroups[1].description	"[INTERVENTION_1] BID with sham [INTERVENTION_3]"
+protocolSection.armsInterventionsModule.armGroups[1].interventionNames	["Drug: [INTERVENTION_1]", "Device: [INTERVENTION_3] [INTERVENTION_3] sham treatment"]
+protocolSection.armsInterventionsModule.armGroups[2].label	"Vehicle and Active [INTERVENTION_3]"
+protocolSection.armsInterventionsModule.armGroups[2].type	"PLACEBO_COMPARATOR"
+protocolSection.armsInterventionsModule.armGroups[2].description	"[INTERVENTION_1] Vehicle cream BID with active [INTERVENTION_3]"
+protocolSection.armsInterventionsModule.armGroups[2].interventionNames	["Drug: [INTERVENTION_1] Vehicle cream", "Device: [INTERVENTION_3]"]
+protocolSection.armsInterventionsModule.armGroups[3].label	"Vehicle and Sham [INTERVENTION_3]"
+protocolSection.armsInterventionsModule.armGroups[3].type	"PLACEBO_COMPARATOR"
+protocolSection.armsInterventionsModule.armGroups[3].description	"[INTERVENTION_1] Vehicle cream BID with sham [INTERVENTION_3]"
+protocolSection.armsInterventionsModule.armGroups[3].interventionNames	["Drug: [INTERVENTION_1] Vehicle cream", "Device: [INTERVENTION_3] [INTERVENTION_3] sham treatment"]
+protocolSection.armsInterventionsModule.interventions[0].type	"DRUG"
+protocolSection.armsInterventionsModule.interventions[0].name	"[INTERVENTION_1]"
+protocolSection.armsInterventionsModule.interventions[1].type	"DRUG"
+protocolSection.armsInterventionsModule.interventions[1].name	"[INTERVENTION_1] Vehicle cream"
+protocolSection.armsInterventionsModule.interventions[2].type	"DEVICE"
+protocolSection.armsInterventionsModule.interventions[2].name	"[INTERVENTION_3]"
+protocolSection.armsInterventionsModule.interventions[3].type	"DEVICE"
+protocolSection.armsInterventionsModule.interventions[3].name	"[INTERVENTION_3] [INTERVENTION_3] sham treatment"

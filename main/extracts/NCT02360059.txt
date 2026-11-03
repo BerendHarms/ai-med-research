@@ -1,0 +1,25 @@
+#judge_outcomes	[]
+protocolSection.identificationModule.briefTitle	"[INTERVENTION_1] for Reduction of Paclitaxel-Related Neuropathy in Patients With Breast Cancer"
+protocolSection.statusModule.overallStatus	"TERMINATED"
+protocolSection.statusModule.whyStopped	"Low Accrual"
+protocolSection.conditionsModule.conditions	["Breast Cancer"]
+protocolSection.designModule.phases	["PHASE2"]
+protocolSection.designModule.designInfo.allocation	"RANDOMIZED"
+protocolSection.designModule.designInfo.primaryPurpose	"TREATMENT"
+protocolSection.designModule.designInfo.maskingInfo.masking	"DOUBLE"
+protocolSection.armsInterventionsModule.armGroups[0].label	"[INTERVENTION_1] Group"
+protocolSection.armsInterventionsModule.armGroups[0].type	"EXPERIMENTAL"
+protocolSection.armsInterventionsModule.armGroups[0].description	"Participants take 1,000 mg [INTERVENTION_1] by mouth twice daily for 12 weeks during Paclitaxel treatment.\n\nAdaptation phase begins 12 days prior to the start of the Paclitaxel therapy. During this phase, study medication dose starts at 500 mg daily for 5 days, followed by 500 mg twice daily for 5 days, followed by the desired dose of 1,000 mg twice daily for 2 days. Participants reach required study medication dose of 2,000 mg daily 2 days prior to commencement of Paclitaxel therapy and continue this dose for remainder of intervention.\n\n[INTERVENTION_3] completed about numbness and/or symptoms about 2 weeks before start of Paclitaxel, 1 -2 days before Paclitaxel, every week while taking Paclitaxel, and at end of study visit. At week 12, questionnaire completed regarding satisfaction with Paclitaxel.\n\nThree [INTERVENTION_4] completed 2 weeks before Paclitaxel, every 3 weeks while taking Paclitaxel, and at end of study visit."
+protocolSection.armsInterventionsModule.armGroups[0].interventionNames	["Drug: [INTERVENTION_1]", "Behavioral: [INTERVENTION_3]", "Other: [INTERVENTION_4]"]
+protocolSection.armsInterventionsModule.armGroups[1].label	"Placebo Group"
+protocolSection.armsInterventionsModule.armGroups[1].type	"PLACEBO_COMPARATOR"
+protocolSection.armsInterventionsModule.armGroups[1].description	"Participants take placebo by mouth twice daily starting 12 days before, and 12 weeks during Paclitaxel treatment.\n\n[INTERVENTION_3] completed about numbness and/or symptoms about 2 weeks before start of Paclitaxel, 1 -2 days before Paclitaxel, every week while taking Paclitaxel, and at end of study visit. At week 12, questionnaire completed regarding satisfaction with Paclitaxel.\n\nThree [INTERVENTION_4] completed 2 weeks before Paclitaxel, every 3 weeks while taking Paclitaxel, and at end of study visit."
+protocolSection.armsInterventionsModule.armGroups[1].interventionNames	["Other: Placebo", "Behavioral: [INTERVENTION_3]", "Other: [INTERVENTION_4]"]
+protocolSection.armsInterventionsModule.interventions[0].type	"DRUG"
+protocolSection.armsInterventionsModule.interventions[0].name	"[INTERVENTION_1]"
+protocolSection.armsInterventionsModule.interventions[1].type	"OTHER"
+protocolSection.armsInterventionsModule.interventions[1].name	"Placebo"
+protocolSection.armsInterventionsModule.interventions[2].type	"BEHAVIORAL"
+protocolSection.armsInterventionsModule.interventions[2].name	"[INTERVENTION_3]"
+protocolSection.armsInterventionsModule.interventions[3].type	"OTHER"
+protocolSection.armsInterventionsModule.interventions[3].name	"[INTERVENTION_4]"

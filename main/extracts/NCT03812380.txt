@@ -1,0 +1,21 @@
+#judge_outcomes	[]
+protocolSection.identificationModule.briefTitle	"Averting Complications of Proton Pump Inhibitor Therapy by [INTERVENTION_1]"
+protocolSection.statusModule.overallStatus	"TERMINATED"
+protocolSection.statusModule.whyStopped	"The study was terminated due to a severe decrease in enrollment over the years 2020 and 2021. The major obstacle which hindered participation of subjects was the COVID-19 pandemic. Research was halted. Remaining study patients were withdrawn."
+protocolSection.conditionsModule.conditions	["Osteoporosis", "Hypomagnesemia"]
+protocolSection.designModule.phases	["PHASE3"]
+protocolSection.designModule.designInfo.allocation	"RANDOMIZED"
+protocolSection.designModule.designInfo.primaryPurpose	"PREVENTION"
+protocolSection.designModule.designInfo.maskingInfo.masking	"QUADRUPLE"
+protocolSection.armsInterventionsModule.armGroups[0].label	"[INTERVENTION_1]"
+protocolSection.armsInterventionsModule.armGroups[0].type	"EXPERIMENTAL"
+protocolSection.armsInterventionsModule.armGroups[0].description	"19 meq or 380 mg [INTERVENTION_1], 10 meq (122 mg) [INTERVENTION_1], and 50 meq total [INTERVENTION_1]; designed to be added to 6 oz water for 1-2 minutes, to be dissolved/suspended before swallowing. Each sachet of [INTERVENTION_1] will contain 400 units of vitamin D."
+protocolSection.armsInterventionsModule.armGroups[0].interventionNames	["Drug: [INTERVENTION_1]"]
+protocolSection.armsInterventionsModule.armGroups[1].label	"Placebo"
+protocolSection.armsInterventionsModule.armGroups[1].type	"PLACEBO_COMPARATOR"
+protocolSection.armsInterventionsModule.armGroups[1].description	"Each sachet of Placebo will contain microcrystalline cellulose, but no [INTERVENTION_1], [INTERVENTION_1] or [INTERVENTION_1]. Placebo will be added to 6 oz water for 1-2 minutes, to be dissolved/suspended before swallowing. The placebo will contain 400 units of vitamin D."
+protocolSection.armsInterventionsModule.armGroups[1].interventionNames	["Other: Placebo"]
+protocolSection.armsInterventionsModule.interventions[0].type	"DRUG"
+protocolSection.armsInterventionsModule.interventions[0].name	"[INTERVENTION_1]"
+protocolSection.armsInterventionsModule.interventions[1].type	"OTHER"
+protocolSection.armsInterventionsModule.interventions[1].name	"Placebo"

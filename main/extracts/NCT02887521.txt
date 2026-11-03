@@ -1,0 +1,27 @@
+#judge_outcomes	[]
+protocolSection.identificationModule.briefTitle	"Pulmonary [INTERVENTION_2] Before Lung Cancer Resection"
+protocolSection.statusModule.overallStatus	"TERMINATED"
+protocolSection.statusModule.whyStopped	"Poor accrual"
+protocolSection.conditionsModule.conditions	["Non-small Cell Lung Cancer (NSCLC)", "Chronic Obstructive Pulmonary Disease (COPD)"]
+protocolSection.designModule.phases	["PHASE3"]
+protocolSection.designModule.designInfo.allocation	"RANDOMIZED"
+protocolSection.designModule.designInfo.primaryPurpose	"SUPPORTIVE_CARE"
+protocolSection.designModule.designInfo.maskingInfo.masking	"SINGLE"
+protocolSection.armsInterventionsModule.armGroups[0].label	"Pulmonary [INTERVENTION_2] (PR)"
+protocolSection.armsInterventionsModule.armGroups[0].type	"EXPERIMENTAL"
+protocolSection.armsInterventionsModule.armGroups[0].description	"Patients will receive 10 in-clinic sessions of preoperative Pulmonary [INTERVENTION_2] (PR) two weeks prior to [INTERVENTION_5]. Patients will receive a Participant Manual demonstrating and explaining the [INTERVENTION_2] process. Patients will also receive a log for recording their efforts and notes for every day until the day of [INTERVENTION_5]. A video recording of the intervention from start to finish will be provided to all patients. The video recording should be played in all 10 sessions at the registering site. The PR sessions will include breathing awareness, upper and lower extremity exercise, instructions for inspiratory muscle training using the PFlex valve, practice at home and goal setting. Patients undergo [INTERVENTION_5] and will be followed until 6 months following [INTERVENTION_5]. Patients complete follow up questionnaires at 3 and 6 months after discharge."
+protocolSection.armsInterventionsModule.armGroups[0].interventionNames	["Other: [INTERVENTION_1]", "Procedure: [INTERVENTION_2]", "Procedure: [INTERVENTION_5]"]
+protocolSection.armsInterventionsModule.armGroups[1].label	"Standard of Care"
+protocolSection.armsInterventionsModule.armGroups[1].type	"ACTIVE_COMPARATOR"
+protocolSection.armsInterventionsModule.armGroups[1].description	"Patients will receive a [INTERVENTION_3] to monitor their daily steps and a pamphlet with exercises plus the standard course of care for patients undergoing lung resection [INTERVENTION_5]. The patients will not be asked to return the [INTERVENTION_3]. The local institutional coordinator will go over the use of the [INTERVENTION_3] and the exercise materials with the patient. The patients will be asked to keep a log of their pre-operative steps and mail the log to the registering site. Patients undergo [INTERVENTION_5] and will be followed until 6 months following [INTERVENTION_5]. Patients complete follow up questionnaires at 3 and 6 months after discharge."
+protocolSection.armsInterventionsModule.armGroups[1].interventionNames	["Device: [INTERVENTION_3]", "Other: [INTERVENTION_1]", "Procedure: [INTERVENTION_5]"]
+protocolSection.armsInterventionsModule.interventions[0].type	"OTHER"
+protocolSection.armsInterventionsModule.interventions[0].name	"[INTERVENTION_1]"
+protocolSection.armsInterventionsModule.interventions[1].type	"PROCEDURE"
+protocolSection.armsInterventionsModule.interventions[1].name	"[INTERVENTION_2]"
+protocolSection.armsInterventionsModule.interventions[2].type	"DEVICE"
+protocolSection.armsInterventionsModule.interventions[2].name	"[INTERVENTION_3]"
+protocolSection.armsInterventionsModule.interventions[3].type	"OTHER"
+protocolSection.armsInterventionsModule.interventions[3].name	"[INTERVENTION_1]"
+protocolSection.armsInterventionsModule.interventions[4].type	"PROCEDURE"
+protocolSection.armsInterventionsModule.interventions[4].name	"[INTERVENTION_5]"

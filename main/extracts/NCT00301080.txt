@@ -1,0 +1,33 @@
+#judge_outcomes	[]
+protocolSection.identificationModule.briefTitle	"[INTERVENTION_1] in the Management of Chemotherapy-Induced Peripheral Neuropathic Pain"
+protocolSection.statusModule.overallStatus	"TERMINATED"
+protocolSection.statusModule.whyStopped	"Funding for the study fell through."
+protocolSection.conditionsModule.conditions	["Neurotoxicity", "Pain", "Breast Cancer"]
+protocolSection.designModule.phases	["PHASE3"]
+protocolSection.designModule.designInfo.allocation	"RANDOMIZED"
+protocolSection.designModule.designInfo.primaryPurpose	"SUPPORTIVE_CARE"
+protocolSection.designModule.designInfo.maskingInfo.masking	"DOUBLE"
+protocolSection.armsInterventionsModule.armGroups[0].label	"Placebo (original version)"
+protocolSection.armsInterventionsModule.armGroups[0].type	"PLACEBO_COMPARATOR"
+protocolSection.armsInterventionsModule.armGroups[0].description	"Placebo administered orally twice per day for 4 weeks."
+protocolSection.armsInterventionsModule.armGroups[0].interventionNames	["Other: Placebo"]
+protocolSection.armsInterventionsModule.armGroups[1].label	"[INTERVENTION_1] 200mg"
+protocolSection.armsInterventionsModule.armGroups[1].type	"ACTIVE_COMPARATOR"
+protocolSection.armsInterventionsModule.armGroups[1].description	"[INTERVENTION_1] administered orally at a dose of 200 mg twice per day for 12 weeks."
+protocolSection.armsInterventionsModule.armGroups[1].interventionNames	["Drug: [INTERVENTION_1]"]
+protocolSection.armsInterventionsModule.armGroups[2].label	"[INTERVENTION_1] 50 mg"
+protocolSection.armsInterventionsModule.armGroups[2].type	"ACTIVE_COMPARATOR"
+protocolSection.armsInterventionsModule.armGroups[2].description	"[INTERVENTION_1] administered orally at a dose of 50 mg twice per day for 12 weeks."
+protocolSection.armsInterventionsModule.armGroups[2].interventionNames	["Drug: [INTERVENTION_1]"]
+protocolSection.armsInterventionsModule.armGroups[3].label	"[INTERVENTION_1] 250mg"
+protocolSection.armsInterventionsModule.armGroups[3].type	"ACTIVE_COMPARATOR"
+protocolSection.armsInterventionsModule.armGroups[3].description	"This was the original active comparator arm (before the design was changed): [INTERVENTION_1] administered orally at a dose of 250 mg twice per day for 4 weeks."
+protocolSection.armsInterventionsModule.armGroups[3].interventionNames	["Drug: [INTERVENTION_1]"]
+protocolSection.armsInterventionsModule.armGroups[4].label	"Placebo (revised version)"
+protocolSection.armsInterventionsModule.armGroups[4].type	"PLACEBO_COMPARATOR"
+protocolSection.armsInterventionsModule.armGroups[4].description	"Placebo administered orally twice per day for 12 weeks."
+protocolSection.armsInterventionsModule.armGroups[4].interventionNames	["Other: Placebo"]
+protocolSection.armsInterventionsModule.interventions[0].type	"DRUG"
+protocolSection.armsInterventionsModule.interventions[0].name	"[INTERVENTION_1]"
+protocolSection.armsInterventionsModule.interventions[1].type	"OTHER"
+protocolSection.armsInterventionsModule.interventions[1].name	"Placebo"

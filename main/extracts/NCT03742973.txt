@@ -1,0 +1,29 @@
+#judge_outcomes	[]
+protocolSection.identificationModule.briefTitle	"A Study of [INTERVENTION_1] ([INTERVENTION_1]) in Participants With Primary Biliary Cholangitis Who do Not Respond or Cannot Take UDCA"
+protocolSection.statusModule.overallStatus	"TERMINATED"
+protocolSection.statusModule.whyStopped	"Study was terminated due to enrollment futility."
+protocolSection.conditionsModule.conditions	["Primary Biliary Cholangitis"]
+protocolSection.designModule.phases	["PHASE2"]
+protocolSection.designModule.designInfo.allocation	"RANDOMIZED"
+protocolSection.designModule.designInfo.primaryPurpose	"TREATMENT"
+protocolSection.designModule.designInfo.maskingInfo.masking	"DOUBLE"
+protocolSection.armsInterventionsModule.armGroups[0].label	"[INTERVENTION_1] Cohort A"
+protocolSection.armsInterventionsModule.armGroups[0].type	"EXPERIMENTAL"
+protocolSection.armsInterventionsModule.armGroups[0].description	"Participants received 2 milligram (mg) of [INTERVENTION_1] tablet orally once a day for 12 weeks. Cohort A is not reported due to protection of personal identifiable information based on enrollment futility."
+protocolSection.armsInterventionsModule.armGroups[0].interventionNames	["Drug: [INTERVENTION_1]"]
+protocolSection.armsInterventionsModule.armGroups[1].label	"Placebo Cohort A"
+protocolSection.armsInterventionsModule.armGroups[1].type	"PLACEBO_COMPARATOR"
+protocolSection.armsInterventionsModule.armGroups[1].description	"Participants received placebo orally once a day for 12 weeks. Cohort A is not reported due to protection of personal identifiable information based on enrollment futility."
+protocolSection.armsInterventionsModule.armGroups[1].interventionNames	["Drug: Placebo"]
+protocolSection.armsInterventionsModule.armGroups[2].label	"[INTERVENTION_1] Cohort B"
+protocolSection.armsInterventionsModule.armGroups[2].type	"EXPERIMENTAL"
+protocolSection.armsInterventionsModule.armGroups[2].description	"Participants received 4 mg of [INTERVENTION_1] orally once a day for 12 weeks. Cohort B was planned, but due to enrollment futility, the strategic decision was made to terminate the study."
+protocolSection.armsInterventionsModule.armGroups[2].interventionNames	["Drug: [INTERVENTION_1]"]
+protocolSection.armsInterventionsModule.armGroups[3].label	"Placebo Cohort B"
+protocolSection.armsInterventionsModule.armGroups[3].type	"PLACEBO_COMPARATOR"
+protocolSection.armsInterventionsModule.armGroups[3].description	"Placebo administered orally. Cohort B was planned, but due enrollment futility, the strategic decision was made to terminate the study."
+protocolSection.armsInterventionsModule.armGroups[3].interventionNames	["Drug: Placebo"]
+protocolSection.armsInterventionsModule.interventions[0].type	"DRUG"
+protocolSection.armsInterventionsModule.interventions[0].name	"[INTERVENTION_1]"
+protocolSection.armsInterventionsModule.interventions[1].type	"DRUG"
+protocolSection.armsInterventionsModule.interventions[1].name	"Placebo"

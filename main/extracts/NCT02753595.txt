@@ -1,0 +1,31 @@
+#judge_outcomes	[]
+protocolSection.identificationModule.briefTitle	"Study of [INTERVENTION_1] in Combination With [INTERVENTION_4] [INTERVENTION_4] [INTERVENTION_4] [INTERVENTION_4] ([INTERVENTION_4]) Versus [INTERVENTION_1] Alone in Subjects With [INTERVENTION_4] Epidermal Growth Factor Receptor 2 (HER2)-Negative, High-Hyaluronan (HA) Metastatic Breast Cancer (MBC)"
+protocolSection.statusModule.overallStatus	"TERMINATED"
+protocolSection.statusModule.whyStopped	"evolving standard of care and difficulties of enrolling participants"
+protocolSection.conditionsModule.conditions	["Metastatic Breast Cancer"]
+protocolSection.designModule.phases	["PHASE1", "PHASE2"]
+protocolSection.designModule.designInfo.allocation	"RANDOMIZED"
+protocolSection.designModule.designInfo.primaryPurpose	"TREATMENT"
+protocolSection.designModule.designInfo.maskingInfo.masking	"NONE"
+protocolSection.armsInterventionsModule.armGroups[0].label	"[INTERVENTION_1] plus [INTERVENTION_4] (Phase 1b)"
+protocolSection.armsInterventionsModule.armGroups[0].type	"EXPERIMENTAL"
+protocolSection.armsInterventionsModule.armGroups[0].description	"Recommended Phase 2 dose (RP2D) will be determined from the below dose levels:\n\n* Dose level 1: [INTERVENTION_4] (3.0 microgram per kilogram (mcg/kg)) followed by [INTERVENTION_1] (1.4 milligrams per square meter (mg/m\\^2)) or\n* Dose level 0: [INTERVENTION_4] (1.6 mcg/kg) followed by [INTERVENTION_1] (1.4 mg/m\\^2) or\n* Dose level -1: [INTERVENTION_4] (1.6 mcg/kg) followed by [INTERVENTION_1] (1.1 mg/m\\^2)\n\nDose level 1 can be selected as the RP2D if no more than 1 out of 6 participants has a DLT; DLT was only observed from the first treatment cycle; otherwise, Dose level 0 will be assessed in a second cohort of 6 subjects and will be selected as the RP2D if no more than 1 subject has a DLT. Otherwise, Dose level - 1 will be assessed in a third cohort of 6 subjects. Upon determination of the RP2D, study Phase 1b Expansion Part will proceed to confirm the RP2D, and thereafter Phase 2 part will proceed."
+protocolSection.armsInterventionsModule.armGroups[0].interventionNames	["Drug: [INTERVENTION_1]", "Other: [INTERVENTION_4]"]
+protocolSection.armsInterventionsModule.armGroups[1].label	"[INTERVENTION_1] plus [INTERVENTION_4] (Phase 2)"
+protocolSection.armsInterventionsModule.armGroups[1].type	"EXPERIMENTAL"
+protocolSection.armsInterventionsModule.armGroups[1].description	"Participants will receive [INTERVENTION_1] and [INTERVENTION_4] at the established RP2D level achieved in the Phase 1b."
+protocolSection.armsInterventionsModule.armGroups[1].interventionNames	["Drug: [INTERVENTION_1]", "Other: [INTERVENTION_5]"]
+protocolSection.armsInterventionsModule.armGroups[2].label	"[INTERVENTION_1] (Phase 2)"
+protocolSection.armsInterventionsModule.armGroups[2].type	"EXPERIMENTAL"
+protocolSection.armsInterventionsModule.armGroups[2].description	"Participants will receive [INTERVENTION_1] at 1.4 mg/m\\^2."
+protocolSection.armsInterventionsModule.armGroups[2].interventionNames	["Drug: [INTERVENTION_1]"]
+protocolSection.armsInterventionsModule.interventions[0].type	"DRUG"
+protocolSection.armsInterventionsModule.interventions[0].name	"[INTERVENTION_1]"
+protocolSection.armsInterventionsModule.interventions[1].type	"DRUG"
+protocolSection.armsInterventionsModule.interventions[1].name	"[INTERVENTION_1]"
+protocolSection.armsInterventionsModule.interventions[2].type	"DRUG"
+protocolSection.armsInterventionsModule.interventions[2].name	"[INTERVENTION_1]"
+protocolSection.armsInterventionsModule.interventions[3].type	"OTHER"
+protocolSection.armsInterventionsModule.interventions[3].name	"[INTERVENTION_4]"
+protocolSection.armsInterventionsModule.interventions[4].type	"OTHER"
+protocolSection.armsInterventionsModule.interventions[4].name	"[INTERVENTION_5]"

@@ -1,0 +1,19 @@
+#judge_outcomes	[]
+protocolSection.identificationModule.briefTitle	"Self-Propelled Versus Standard Percutaneous Endoscopic Gastrojejunostomy([INTERVENTION_1]); RCT"
+protocolSection.statusModule.overallStatus	"TERMINATED"
+protocolSection.statusModule.whyStopped	"Study was terminated prematurely as costs incurred were more than the available funds."
+protocolSection.conditionsModule.conditions	["Feeding Tube"]
+protocolSection.designModule.phases	["PHASE2"]
+protocolSection.designModule.designInfo.allocation	"RANDOMIZED"
+protocolSection.designModule.designInfo.primaryPurpose	"SUPPORTIVE_CARE"
+protocolSection.designModule.designInfo.maskingInfo.masking	"SINGLE"
+protocolSection.armsInterventionsModule.armGroups[0].label	"Self-propelled [INTERVENTION_1] feeding tube"
+protocolSection.armsInterventionsModule.armGroups[0].type	"EXPERIMENTAL"
+protocolSection.armsInterventionsModule.armGroups[0].description	"Patients in this arm will receive self-propelled balloon [INTERVENTION_1] tube."
+protocolSection.armsInterventionsModule.armGroups[0].interventionNames	["Device: [INTERVENTION_1]"]
+protocolSection.armsInterventionsModule.armGroups[1].label	"Standard [INTERVENTION_1] feeding tube"
+protocolSection.armsInterventionsModule.armGroups[1].type	"ACTIVE_COMPARATOR"
+protocolSection.armsInterventionsModule.armGroups[1].description	"Patients in this arm will receive the standard commercially availabel [INTERVENTION_1] tube."
+protocolSection.armsInterventionsModule.armGroups[1].interventionNames	["Device: [INTERVENTION_1]"]
+protocolSection.armsInterventionsModule.interventions[0].type	"DEVICE"
+protocolSection.armsInterventionsModule.interventions[0].name	"[INTERVENTION_1]"

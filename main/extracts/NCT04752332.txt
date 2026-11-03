@@ -1,0 +1,23 @@
+#judge_outcomes	[]
+protocolSection.identificationModule.briefTitle	"A Study of [INTERVENTION_1] ([INTERVENTION_1]) Plus Hormone Therapy in Participants With Early Breast Cancer"
+protocolSection.statusModule.overallStatus	"TERMINATED"
+protocolSection.statusModule.whyStopped	"Study is terminated due to inability to enroll study participants"
+protocolSection.conditionsModule.conditions	["Breast Neoplasms"]
+protocolSection.designModule.phases	["PHASE3"]
+protocolSection.designModule.designInfo.allocation	"RANDOMIZED"
+protocolSection.designModule.designInfo.primaryPurpose	"TREATMENT"
+protocolSection.designModule.designInfo.maskingInfo.masking	"DOUBLE"
+protocolSection.armsInterventionsModule.armGroups[0].label	"150 mg [INTERVENTION_1] + Endocrine Therapy (ET)"
+protocolSection.armsInterventionsModule.armGroups[0].type	"EXPERIMENTAL"
+protocolSection.armsInterventionsModule.armGroups[0].description	"Participants received 150 milligrams (mg) of [INTERVENTION_1] administered twice daily (BID) orally along with standard adjuvant endocrine therapy (ET)."
+protocolSection.armsInterventionsModule.armGroups[0].interventionNames	["Drug: [INTERVENTION_1]", "Drug: Standard Adjuvant ET"]
+protocolSection.armsInterventionsModule.armGroups[1].label	"Placebo + ET"
+protocolSection.armsInterventionsModule.armGroups[1].type	"ACTIVE_COMPARATOR"
+protocolSection.armsInterventionsModule.armGroups[1].description	"Participants received placebo administered BID orally along with standard adjuvant ET."
+protocolSection.armsInterventionsModule.armGroups[1].interventionNames	["Drug: Standard Adjuvant ET", "Drug: Placebo"]
+protocolSection.armsInterventionsModule.interventions[0].type	"DRUG"
+protocolSection.armsInterventionsModule.interventions[0].name	"[INTERVENTION_1]"
+protocolSection.armsInterventionsModule.interventions[1].type	"DRUG"
+protocolSection.armsInterventionsModule.interventions[1].name	"Standard Adjuvant ET"
+protocolSection.armsInterventionsModule.interventions[2].type	"DRUG"
+protocolSection.armsInterventionsModule.interventions[2].name	"Placebo"

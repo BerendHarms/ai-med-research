@@ -1,0 +1,23 @@
+#judge_outcomes	[]
+protocolSection.identificationModule.briefTitle	"[INTERVENTION_1] in Treating Patients With Prostate Cancer"
+protocolSection.statusModule.overallStatus	"TERMINATED"
+protocolSection.statusModule.whyStopped	"Closed due to low accrual"
+protocolSection.conditionsModule.conditions	["Adenocarcinoma of the Prostate", "Recurrent Prostate Cancer", "Stage I Prostate Cancer", "Stage II Prostate Cancer", "Stage III Prostate Cancer"]
+protocolSection.designModule.phases	["PHASE2"]
+protocolSection.designModule.designInfo.allocation	"RANDOMIZED"
+protocolSection.designModule.designInfo.primaryPurpose	"TREATMENT"
+protocolSection.designModule.designInfo.maskingInfo.masking	"DOUBLE"
+protocolSection.armsInterventionsModule.armGroups[0].label	"Arm I"
+protocolSection.armsInterventionsModule.armGroups[0].type	"EXPERIMENTAL"
+protocolSection.armsInterventionsModule.armGroups[0].description	"Patients receive oral [INTERVENTION_1] once daily for 3 months beginning at least 1 month prior to radical prostatectomy."
+protocolSection.armsInterventionsModule.armGroups[0].interventionNames	["Dietary Supplement: [INTERVENTION_1]", "Procedure: [INTERVENTION_3]"]
+protocolSection.armsInterventionsModule.armGroups[1].label	"Arm II"
+protocolSection.armsInterventionsModule.armGroups[1].type	"PLACEBO_COMPARATOR"
+protocolSection.armsInterventionsModule.armGroups[1].description	"Patients receive an oral placebo once daily for 3 months beginning at least 1 month prior to radical prostatectomy."
+protocolSection.armsInterventionsModule.armGroups[1].interventionNames	["Other: placebo", "Procedure: [INTERVENTION_3]"]
+protocolSection.armsInterventionsModule.interventions[0].type	"DIETARY_SUPPLEMENT"
+protocolSection.armsInterventionsModule.interventions[0].name	"[INTERVENTION_1]"
+protocolSection.armsInterventionsModule.interventions[1].type	"OTHER"
+protocolSection.armsInterventionsModule.interventions[1].name	"placebo"
+protocolSection.armsInterventionsModule.interventions[2].type	"PROCEDURE"
+protocolSection.armsInterventionsModule.interventions[2].name	"[INTERVENTION_3]"

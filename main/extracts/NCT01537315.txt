@@ -1,0 +1,41 @@
+#judge_outcomes	[0]
+protocolSection.identificationModule.briefTitle	"[INTERVENTION_1] in Cardiovascular Disease in Patients With Chronic Kidney Disease: A Proof of Concept Study"
+protocolSection.statusModule.overallStatus	"TERMINATED"
+protocolSection.statusModule.whyStopped	"lack of funding"
+protocolSection.conditionsModule.conditions	["Kidney Failure, Chronic", "Cardiovascular Disease", "Arteriosclerosis"]
+protocolSection.designModule.phases	["PHASE2"]
+protocolSection.designModule.designInfo.allocation	"RANDOMIZED"
+protocolSection.designModule.designInfo.primaryPurpose	"TREATMENT"
+protocolSection.designModule.designInfo.maskingInfo.masking	"TRIPLE"
+protocolSection.armsInterventionsModule.armGroups[0].label	"Matching Placebo"
+protocolSection.armsInterventionsModule.armGroups[0].type	"PLACEBO_COMPARATOR"
+protocolSection.armsInterventionsModule.armGroups[0].description	"Patients with cardiovascular disease (CVD) and chronic kidney disease (CKD) will be randomized to either [INTERVENTION_1] (HCQ) or matching placebo in a 3:1 ratio (approximately 39 to HCQ and 13 to placebo)"
+protocolSection.armsInterventionsModule.armGroups[0].interventionNames	["Other: Matching Placebo"]
+protocolSection.armsInterventionsModule.armGroups[1].label	"[INTERVENTION_1]"
+protocolSection.armsInterventionsModule.armGroups[1].type	"EXPERIMENTAL"
+protocolSection.armsInterventionsModule.armGroups[1].description	"Patients with cardiovascular disease (CVD) and chronic kidney disease (CKD) will be randomized to either [INTERVENTION_1] (HCQ) or matching placebo in a 3:1 ratio (approximately 39 to HCQ and 13 to placebo)"
+protocolSection.armsInterventionsModule.armGroups[1].interventionNames	["Drug: [INTERVENTION_1]"]
+protocolSection.armsInterventionsModule.interventions[0].type	"DRUG"
+protocolSection.armsInterventionsModule.interventions[0].name	"[INTERVENTION_1]"
+protocolSection.armsInterventionsModule.interventions[1].type	"OTHER"
+protocolSection.armsInterventionsModule.interventions[1].name	"Matching Placebo"
+resultsSection.outcomeMeasuresModule.outcomeMeasures[0].type	"PRIMARY"
+resultsSection.outcomeMeasuresModule.outcomeMeasures[0].title	"Change From Baseline in Inflammatory Marker, Hs-C Reactive Protein, at 6 Months"
+resultsSection.outcomeMeasuresModule.outcomeMeasures[0].description	"Hs-CRP will be measured at baseline (before study drug) and at end of study (6 months). This marker is measured by ELISA assay from serum."
+resultsSection.outcomeMeasuresModule.outcomeMeasures[0].reportingStatus	"POSTED"
+resultsSection.outcomeMeasuresModule.outcomeMeasures[0].paramType	"MEAN"
+resultsSection.outcomeMeasuresModule.outcomeMeasures[0].dispersionType	"Standard Deviation"
+resultsSection.outcomeMeasuresModule.outcomeMeasures[0].unitOfMeasure	"ng/ml"
+resultsSection.outcomeMeasuresModule.outcomeMeasures[0].timeFrame	"Baseline and 6 months"
+resultsSection.outcomeMeasuresModule.outcomeMeasures[0].groups[0].id	"OG000"
+resultsSection.outcomeMeasuresModule.outcomeMeasures[0].groups[0].title	"Matching Placebo"
+resultsSection.outcomeMeasuresModule.outcomeMeasures[0].groups[0].description	"Patients with cardiovascular disease (CVD) and chronic kidney disease (CKD) will be randomized to either [INTERVENTION_1] (HCQ) or placebo in a 3:1 ratio (approximately 39 to HCQ and 13 to placebo)\n\nPlacebo comparator: matching placebo capsule 200 mg daily for 10 +/- 4 days and thereafter 200 mg twice a day for duration of study, approximately 6 months"
+resultsSection.outcomeMeasuresModule.outcomeMeasures[0].groups[1].id	"OG001"
+resultsSection.outcomeMeasuresModule.outcomeMeasures[0].groups[1].title	"[INTERVENTION_1]"
+resultsSection.outcomeMeasuresModule.outcomeMeasures[0].groups[1].description	"Patients with cardiovascular disease (CVD) and chronic kidney disease (CKD) will be randomized to either [INTERVENTION_1] (HCQ) or matching placebo in a 3:1 ratio (approximately 39 to HCQ and 13 to placebo)\n\n[INTERVENTION_1]: 200 mg capsule daily for 10 +/- 4 days, then 200 mg twice daily till end of study (duration approximately 6 months)"
+resultsSection.outcomeMeasuresModule.outcomeMeasures[0].analyses[0].groupIds	["OG001"]
+resultsSection.outcomeMeasuresModule.outcomeMeasures[0].analyses[0].nonInferiorityType	"SUPERIORITY_OR_OTHER"
+resultsSection.outcomeMeasuresModule.outcomeMeasures[0].analyses[0].testedNonInferiority	false
+resultsSection.outcomeMeasuresModule.outcomeMeasures[0].analyses[0].statisticalMethod	"ANOVA"
+resultsSection.outcomeMeasuresModule.outcomeMeasures[0].analyses[0].pValueComment	"A paired comparison between baseline CRP values with values obtained after #, #, and # months of treatment was conducted, with a p-value of #.## used as the a priori threshold of statistical significance."
+resultsSection.outcomeMeasuresModule.outcomeMeasures[0].analyses[0].ciNumSides	"TWO_SIDED"

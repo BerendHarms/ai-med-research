@@ -1,0 +1,29 @@
+#judge_outcomes	[]
+protocolSection.identificationModule.briefTitle	"[INTERVENTION_1] and [INTERVENTION_2] in Preventing Peripheral Neuropathy Caused by [INTERVENTION_6] in Patients With Breast Cancer"
+protocolSection.statusModule.overallStatus	"TERMINATED"
+protocolSection.statusModule.whyStopped	"lack of accrual"
+protocolSection.conditionsModule.conditions	["Neuropathy", "Pain", "Recurrent Breast Carcinoma", "Stage IV Breast Cancer"]
+protocolSection.designModule.phases	["PHASE3"]
+protocolSection.designModule.designInfo.allocation	"RANDOMIZED"
+protocolSection.designModule.designInfo.primaryPurpose	"SUPPORTIVE_CARE"
+protocolSection.designModule.designInfo.maskingInfo.masking	"DOUBLE"
+protocolSection.armsInterventionsModule.armGroups[0].label	"Arm I ([INTERVENTION_1], [INTERVENTION_2])"
+protocolSection.armsInterventionsModule.armGroups[0].type	"EXPERIMENTAL"
+protocolSection.armsInterventionsModule.armGroups[0].description	"Patients receive [INTERVENTION_1] and [INTERVENTION_2] IV over 30 minutes immediately before and after each [INTERVENTION_6] [INTERVENTION_5]."
+protocolSection.armsInterventionsModule.armGroups[0].interventionNames	["Drug: [INTERVENTION_1]", "Drug: [INTERVENTION_2]", "Other: [INTERVENTION_4]", "Other: [INTERVENTION_5]", "Drug: [INTERVENTION_6]"]
+protocolSection.armsInterventionsModule.armGroups[1].label	"Arm II (placebo)"
+protocolSection.armsInterventionsModule.armGroups[1].type	"PLACEBO_COMPARATOR"
+protocolSection.armsInterventionsModule.armGroups[1].description	"Patients receive placebo IV over 30 minutes immediately before and after each [INTERVENTION_6] [INTERVENTION_5]."
+protocolSection.armsInterventionsModule.armGroups[1].interventionNames	["Other: Placebo", "Other: [INTERVENTION_4]", "Other: [INTERVENTION_5]", "Drug: [INTERVENTION_6]"]
+protocolSection.armsInterventionsModule.interventions[0].type	"DRUG"
+protocolSection.armsInterventionsModule.interventions[0].name	"[INTERVENTION_1]"
+protocolSection.armsInterventionsModule.interventions[1].type	"DRUG"
+protocolSection.armsInterventionsModule.interventions[1].name	"[INTERVENTION_2]"
+protocolSection.armsInterventionsModule.interventions[2].type	"OTHER"
+protocolSection.armsInterventionsModule.interventions[2].name	"Placebo"
+protocolSection.armsInterventionsModule.interventions[3].type	"OTHER"
+protocolSection.armsInterventionsModule.interventions[3].name	"[INTERVENTION_4]"
+protocolSection.armsInterventionsModule.interventions[4].type	"OTHER"
+protocolSection.armsInterventionsModule.interventions[4].name	"[INTERVENTION_5]"
+protocolSection.armsInterventionsModule.interventions[5].type	"DRUG"
+protocolSection.armsInterventionsModule.interventions[5].name	"[INTERVENTION_6]"

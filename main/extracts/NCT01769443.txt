@@ -1,0 +1,20 @@
+#judge_outcomes	[]
+protocolSection.identificationModule.briefTitle	"Safety and Efficacy of Desensitization Therapy in Sensitized Participants Awaiting Heart Transplantation"
+protocolSection.statusModule.overallStatus	"TERMINATED"
+protocolSection.statusModule.whyStopped	"Inability to enroll within funding period"
+protocolSection.conditionsModule.conditions	["Primary Heart Transplant", "Heart Transplantation", "Heart Transplant"]
+protocolSection.designModule.phases	["PHASE2"]
+protocolSection.designModule.designInfo.allocation	"RANDOMIZED"
+protocolSection.designModule.designInfo.primaryPurpose	"TREATMENT"
+protocolSection.designModule.designInfo.maskingInfo.masking	"NONE"
+protocolSection.armsInterventionsModule.armGroups[0].label	"No Desensitization Therapy"
+protocolSection.armsInterventionsModule.armGroups[0].type	"NO_INTERVENTION"
+protocolSection.armsInterventionsModule.armGroups[0].description	"Subject(s) randomized to no desensitization therapy pre-transplant."
+protocolSection.armsInterventionsModule.armGroups[1].label	"Desensitization Therapy"
+protocolSection.armsInterventionsModule.armGroups[1].type	"EXPERIMENTAL"
+protocolSection.armsInterventionsModule.armGroups[1].description	"Subject(s) randomized to desensitization therapy pre-transplant.\n\nDesensitization therapy regimen pre-transplant: [INTERVENTION_2] for 3 consecutive days (treatment days 0, 1 and 2) followed by concomitant [INTERVENTION_1] dosed at 1.3 mg/m\\^2 as a 3 to 5 second bolus intravenous injection on treatment days 0, 3, 7 and 10. The first dose of [INTERVENTION_1] is administered between 4-8 hours after the first [INTERVENTION_2] session is completed and there must be at least 96 hours between the second and third dose of [INTERVENTION_1]."
+protocolSection.armsInterventionsModule.armGroups[1].interventionNames	["Drug: [INTERVENTION_1]", "Procedure: [INTERVENTION_2]"]
+protocolSection.armsInterventionsModule.interventions[0].type	"DRUG"
+protocolSection.armsInterventionsModule.interventions[0].name	"[INTERVENTION_1]"
+protocolSection.armsInterventionsModule.interventions[1].type	"PROCEDURE"
+protocolSection.armsInterventionsModule.interventions[1].name	"[INTERVENTION_2]"

@@ -1,0 +1,41 @@
+#judge_outcomes	[]
+protocolSection.identificationModule.briefTitle	"An Active and Placebo-Controlled Study of [INTERVENTION_1] in Participants With Moderately to Severely Active Crohn's Disease"
+protocolSection.statusModule.overallStatus	"TERMINATED"
+protocolSection.statusModule.whyStopped	"Strategic decision to discontinue the development of [INTERVENTION_1] in inflammatory bowel disease."
+protocolSection.conditionsModule.conditions	["Crohn's Disease", "IBD"]
+protocolSection.designModule.phases	["PHASE2", "PHASE3"]
+protocolSection.designModule.designInfo.allocation	"RANDOMIZED"
+protocolSection.designModule.designInfo.primaryPurpose	"TREATMENT"
+protocolSection.designModule.designInfo.maskingInfo.masking	"TRIPLE"
+protocolSection.armsInterventionsModule.armGroups[0].label	"(Stage 1) [INTERVENTION_2]"
+protocolSection.armsInterventionsModule.armGroups[0].type	"EXPERIMENTAL"
+protocolSection.armsInterventionsModule.armGroups[0].description	"Intravenous [INTERVENTION_1] on Days 1, 29, and 57, followed by subcutaneous [INTERVENTION_1] on Day 85 and every 4 weeks through Week 48"
+protocolSection.armsInterventionsModule.armGroups[0].interventionNames	["Drug: [INTERVENTION_2]"]
+protocolSection.armsInterventionsModule.armGroups[1].label	"(Stage 1) [INTERVENTION_1]"
+protocolSection.armsInterventionsModule.armGroups[1].type	"EXPERIMENTAL"
+protocolSection.armsInterventionsModule.armGroups[1].description	"Intravenous [INTERVENTION_1] on Days 1, 29, and 57, followed by subcutaneous [INTERVENTION_1] on Day 85 and every 4 weeks through Week 48"
+protocolSection.armsInterventionsModule.armGroups[1].interventionNames	["Drug: [INTERVENTION_1]"]
+protocolSection.armsInterventionsModule.armGroups[2].label	"(Stage 1) Placebo"
+protocolSection.armsInterventionsModule.armGroups[2].type	"PLACEBO_COMPARATOR"
+protocolSection.armsInterventionsModule.armGroups[2].description	"Intravenous placebo on Days 1, 29, and 57, followed by subcutaneous placebo on Day 85 and every 4 weeks through Week 48"
+protocolSection.armsInterventionsModule.armGroups[2].interventionNames	["Drug: Placebo"]
+protocolSection.armsInterventionsModule.armGroups[3].label	"(Stage 2) [INTERVENTION_2]"
+protocolSection.armsInterventionsModule.armGroups[3].type	"EXPERIMENTAL"
+protocolSection.armsInterventionsModule.armGroups[3].description	"Intravenous [INTERVENTION_1] on Days 1, 29, and 57, followed by subcutaneous [INTERVENTION_1] on Day 85 and every 4 weeks through Week 48"
+protocolSection.armsInterventionsModule.armGroups[3].interventionNames	["Drug: [INTERVENTION_2]"]
+protocolSection.armsInterventionsModule.armGroups[4].label	"(Stage 2) [INTERVENTION_1]"
+protocolSection.armsInterventionsModule.armGroups[4].type	"EXPERIMENTAL"
+protocolSection.armsInterventionsModule.armGroups[4].description	"Intravenous [INTERVENTION_1] on Days 1, 29, and 57, followed by subcutaneous on Day 85 and every 4 weeks through Week 48"
+protocolSection.armsInterventionsModule.armGroups[4].interventionNames	["Drug: [INTERVENTION_1]"]
+protocolSection.armsInterventionsModule.armGroups[5].label	"(Stage 2) [INTERVENTION_3]"
+protocolSection.armsInterventionsModule.armGroups[5].type	"ACTIVE_COMPARATOR"
+protocolSection.armsInterventionsModule.armGroups[5].description	"Administered subcutaneously on Day 1, Day 15, and Day 29 and every 2 weeks through Week 50"
+protocolSection.armsInterventionsModule.armGroups[5].interventionNames	["Drug: [INTERVENTION_3]"]
+protocolSection.armsInterventionsModule.interventions[0].type	"DRUG"
+protocolSection.armsInterventionsModule.interventions[0].name	"[INTERVENTION_1]"
+protocolSection.armsInterventionsModule.interventions[1].type	"DRUG"
+protocolSection.armsInterventionsModule.interventions[1].name	"[INTERVENTION_2]"
+protocolSection.armsInterventionsModule.interventions[2].type	"DRUG"
+protocolSection.armsInterventionsModule.interventions[2].name	"[INTERVENTION_3]"
+protocolSection.armsInterventionsModule.interventions[3].type	"DRUG"
+protocolSection.armsInterventionsModule.interventions[3].name	"Placebo"

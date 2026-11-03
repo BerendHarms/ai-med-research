@@ -1,0 +1,21 @@
+#judge_outcomes	[]
+protocolSection.identificationModule.briefTitle	"Safety and Efficacy Study of [INTERVENTION_1] Sodium [INTERVENTION_1] (TSC) in Newly Diagnosed Glioblastoma (GBM) Biopsy-Only Subjects"
+protocolSection.statusModule.overallStatus	"TERMINATED"
+protocolSection.statusModule.whyStopped	"Business decision on behalf of the Sponsor."
+protocolSection.conditionsModule.conditions	["Glioblastoma"]
+protocolSection.designModule.phases	["PHASE3"]
+protocolSection.designModule.designInfo.allocation	"RANDOMIZED"
+protocolSection.designModule.designInfo.primaryPurpose	"TREATMENT"
+protocolSection.designModule.designInfo.maskingInfo.masking	"NONE"
+protocolSection.armsInterventionsModule.armGroups[0].label	"[INTERVENTION_1]"
+protocolSection.armsInterventionsModule.armGroups[0].type	"EXPERIMENTAL"
+protocolSection.armsInterventionsModule.armGroups[0].description	"[INTERVENTION_1] Sodium [INTERVENTION_1] plus the Standard of Care (SOC): SOC composed of radiation and temozolomide for 6 weeks followed by 4 weeks of rest followed by six (6) 28-day cycles of temozolomide"
+protocolSection.armsInterventionsModule.armGroups[0].interventionNames	["Drug: [INTERVENTION_1]"]
+protocolSection.armsInterventionsModule.armGroups[1].label	"Standard of Care (SOC)"
+protocolSection.armsInterventionsModule.armGroups[1].type	"ACTIVE_COMPARATOR"
+protocolSection.armsInterventionsModule.armGroups[1].description	"Standard of Care (SOC): SOC composed of radiation and temozolomide for 6 weeks followed by 4 weeks of rest followed by six (6) 28-day cycles of temozolomide"
+protocolSection.armsInterventionsModule.armGroups[1].interventionNames	["Other: Standard of Care (SOC)"]
+protocolSection.armsInterventionsModule.interventions[0].type	"DRUG"
+protocolSection.armsInterventionsModule.interventions[0].name	"[INTERVENTION_1]"
+protocolSection.armsInterventionsModule.interventions[1].type	"OTHER"
+protocolSection.armsInterventionsModule.interventions[1].name	"Standard of Care (SOC)"

@@ -1,0 +1,21 @@
+#judge_outcomes	[]
+protocolSection.identificationModule.briefTitle	"PERT for Treatment of Exocrine Pancreatic Insufficiency in Patients With Unresectable Pancreatic Cancer"
+protocolSection.statusModule.overallStatus	"TERMINATED"
+protocolSection.statusModule.whyStopped	"Study was terminated due to difficulty in recruiting subjects."
+protocolSection.conditionsModule.conditions	["Pancreatic Insufficiency", "Pancreatic Cancer", "Pancreatic Enzyme Abnormality"]
+protocolSection.designModule.phases	["PHASE1", "PHASE2"]
+protocolSection.designModule.designInfo.allocation	"RANDOMIZED"
+protocolSection.designModule.designInfo.primaryPurpose	"TREATMENT"
+protocolSection.designModule.designInfo.maskingInfo.masking	"QUADRUPLE"
+protocolSection.armsInterventionsModule.armGroups[0].label	"Placebo First, then [INTERVENTION_1]"
+protocolSection.armsInterventionsModule.armGroups[0].type	"EXPERIMENTAL"
+protocolSection.armsInterventionsModule.armGroups[0].description	"Placebo oral capsule: 3 capsules taken with or after meals, and 2 capsules taken with or after snacks during 4 weeks in first intervention period, and [INTERVENTION_1] 3 capsules are taken with or after meals (4800 lipase units) and 2 capsules with or after snacks (3200 lipase units) during 4 weeks in second intervention period (after 2 week washout period)."
+protocolSection.armsInterventionsModule.armGroups[0].interventionNames	["Drug: [INTERVENTION_1]", "Drug: Placebo Oral Capsule"]
+protocolSection.armsInterventionsModule.armGroups[1].label	"[INTERVENTION_1] First, then Placebo"
+protocolSection.armsInterventionsModule.armGroups[1].type	"EXPERIMENTAL"
+protocolSection.armsInterventionsModule.armGroups[1].description	"[INTERVENTION_1] 3 capsules are taken with or after meals (4800 lipase units) and 2 capsules with or after snacks (3200 lipase units) during 4 weeks in first intervention period, and Placebo oral capsule: 3 capsules taken with or after meals, and 2 capsules taken with or after snacks during 4 weeks in second intervention period (after 2 week washout period)."
+protocolSection.armsInterventionsModule.armGroups[1].interventionNames	["Drug: [INTERVENTION_1]", "Drug: Placebo Oral Capsule"]
+protocolSection.armsInterventionsModule.interventions[0].type	"DRUG"
+protocolSection.armsInterventionsModule.interventions[0].name	"[INTERVENTION_1]"
+protocolSection.armsInterventionsModule.interventions[1].type	"DRUG"
+protocolSection.armsInterventionsModule.interventions[1].name	"Placebo Oral Capsule"

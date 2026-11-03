@@ -1,0 +1,21 @@
+#judge_outcomes	[]
+protocolSection.identificationModule.briefTitle	"Efficacy and Safety of [INTERVENTION_1] Oral Solution in Children With Epilepsy With Myoclonic-atonic Seizures"
+protocolSection.statusModule.overallStatus	"TERMINATED"
+protocolSection.statusModule.whyStopped	"The study was terminated due to a business decision."
+protocolSection.conditionsModule.conditions	["Seizures Associated With EMAS"]
+protocolSection.designModule.phases	["PHASE3"]
+protocolSection.designModule.designInfo.allocation	"RANDOMIZED"
+protocolSection.designModule.designInfo.primaryPurpose	"TREATMENT"
+protocolSection.designModule.designInfo.maskingInfo.masking	"QUADRUPLE"
+protocolSection.armsInterventionsModule.armGroups[0].label	"[INTERVENTION_1]"
+protocolSection.armsInterventionsModule.armGroups[0].type	"EXPERIMENTAL"
+protocolSection.armsInterventionsModule.armGroups[0].description	"Participants will be initiated on a dose of [INTERVENTION_1] 2.5 milligrams per kilogram (mg/kg) twice a day (BID) (5 mg/kg/day); after 1 week, the dose will be increased to 5 mg/kg BID (10 mg/kg/day). Dose escalation up to a maximum daily dosage of 20 mg/kg/day (in increments of 5 mg/kg/day \\[2.5 mg/kg BID\\] no more rapidly than every 7 days) may occur after Day 15 based on the investigator's assessment of efficacy, safety and tolerability."
+protocolSection.armsInterventionsModule.armGroups[0].interventionNames	["Drug: [INTERVENTION_1]"]
+protocolSection.armsInterventionsModule.armGroups[1].label	"Placebo"
+protocolSection.armsInterventionsModule.armGroups[1].type	"PLACEBO_COMPARATOR"
+protocolSection.armsInterventionsModule.armGroups[1].description	"Participants will receive the matching placebo."
+protocolSection.armsInterventionsModule.armGroups[1].interventionNames	["Drug: Placebo"]
+protocolSection.armsInterventionsModule.interventions[0].type	"DRUG"
+protocolSection.armsInterventionsModule.interventions[0].name	"[INTERVENTION_1]"
+protocolSection.armsInterventionsModule.interventions[1].type	"DRUG"
+protocolSection.armsInterventionsModule.interventions[1].name	"Placebo"

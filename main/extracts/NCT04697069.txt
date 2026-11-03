@@ -1,0 +1,21 @@
+#judge_outcomes	[]
+protocolSection.identificationModule.briefTitle	"A Study to Evaluate of the Efficacy and Safety of [INTERVENTION_1] ([INTERVENTION_1]) in the Treatment of Acneiform Rash"
+protocolSection.statusModule.overallStatus	"TERMINATED"
+protocolSection.statusModule.whyStopped	"Administrative Reason"
+protocolSection.conditionsModule.conditions	["Acneiform Eruptions"]
+protocolSection.designModule.phases	["PHASE2"]
+protocolSection.designModule.designInfo.allocation	"RANDOMIZED"
+protocolSection.designModule.designInfo.primaryPurpose	"TREATMENT"
+protocolSection.designModule.designInfo.maskingInfo.masking	"QUADRUPLE"
+protocolSection.armsInterventionsModule.armGroups[0].label	"[INTERVENTION_1]"
+protocolSection.armsInterventionsModule.armGroups[0].type	"EXPERIMENTAL"
+protocolSection.armsInterventionsModule.armGroups[0].description	"Participants received a starting dose of 400 milligrams (mg) of [INTERVENTION_1] on Day 1 followed by 200 mg [INTERVENTION_1] every 4 weeks (Days 29, 57 and 85) by subcutaneous injection."
+protocolSection.armsInterventionsModule.armGroups[0].interventionNames	["Biological: [INTERVENTION_1]"]
+protocolSection.armsInterventionsModule.armGroups[1].label	"Placebo"
+protocolSection.armsInterventionsModule.armGroups[1].type	"PLACEBO_COMPARATOR"
+protocolSection.armsInterventionsModule.armGroups[1].description	"Participants received [INTERVENTION_1] matching placebo on Day 1 and thereafter, every 4 weeks (Days 29, 57 and 85) by subcutaneous injection."
+protocolSection.armsInterventionsModule.armGroups[1].interventionNames	["Biological: Placebo"]
+protocolSection.armsInterventionsModule.interventions[0].type	"BIOLOGICAL"
+protocolSection.armsInterventionsModule.interventions[0].name	"[INTERVENTION_1]"
+protocolSection.armsInterventionsModule.interventions[1].type	"BIOLOGICAL"
+protocolSection.armsInterventionsModule.interventions[1].name	"Placebo"

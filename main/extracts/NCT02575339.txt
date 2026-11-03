@@ -1,0 +1,27 @@
+#judge_outcomes	[]
+protocolSection.identificationModule.briefTitle	"[INTERVENTION_1] Compared to [INTERVENTION_3] in Advanced or Metastatic Hepatocellular Carcinoma"
+protocolSection.statusModule.overallStatus	"TERMINATED"
+protocolSection.statusModule.whyStopped	"Funder Decision"
+protocolSection.conditionsModule.conditions	["Hepatocellular Carcinoma", "Liver Cancer", "HCC"]
+protocolSection.designModule.phases	["PHASE1", "PHASE2"]
+protocolSection.designModule.designInfo.allocation	"RANDOMIZED"
+protocolSection.designModule.designInfo.primaryPurpose	"TREATMENT"
+protocolSection.designModule.designInfo.maskingInfo.masking	"NONE"
+protocolSection.armsInterventionsModule.armGroups[0].label	"Phase I [INTERVENTION_1] Dose Escalation Study"
+protocolSection.armsInterventionsModule.armGroups[0].type	"EXPERIMENTAL"
+protocolSection.armsInterventionsModule.armGroups[0].description	"Subjects will receive [INTERVENTION_1] orally on days 1, 8, 15 and 22 in successive cohorts.\n\nCohort 1 [INTERVENTION_1] 15mg each week (QW); Cohort 2 [INTERVENTION_1] 20mg QW; Cohort 3 [INTERVENTION_1] 30mg QW"
+protocolSection.armsInterventionsModule.armGroups[0].interventionNames	["Drug: [INTERVENTION_1]"]
+protocolSection.armsInterventionsModule.armGroups[1].label	"Phase II Arm A: [INTERVENTION_1]"
+protocolSection.armsInterventionsModule.armGroups[1].type	"EXPERIMENTAL"
+protocolSection.armsInterventionsModule.armGroups[1].description	"Subjects randomized to experimental arm will receive [INTERVENTION_1] orally at the recommended phase II dose ([INTERVENTION_2]) once weekly."
+protocolSection.armsInterventionsModule.armGroups[1].interventionNames	["Drug: [INTERVENTION_2]"]
+protocolSection.armsInterventionsModule.armGroups[2].label	"Phase II Arm B: [INTERVENTION_3]"
+protocolSection.armsInterventionsModule.armGroups[2].type	"ACTIVE_COMPARATOR"
+protocolSection.armsInterventionsModule.armGroups[2].description	"Subjects randomized to control arm will receive [INTERVENTION_3] 400mg by mouth (PO) twice a day (BID) daily."
+protocolSection.armsInterventionsModule.armGroups[2].interventionNames	["Drug: [INTERVENTION_3]"]
+protocolSection.armsInterventionsModule.interventions[0].type	"DRUG"
+protocolSection.armsInterventionsModule.interventions[0].name	"[INTERVENTION_1]"
+protocolSection.armsInterventionsModule.interventions[1].type	"DRUG"
+protocolSection.armsInterventionsModule.interventions[1].name	"[INTERVENTION_2]"
+protocolSection.armsInterventionsModule.interventions[2].type	"DRUG"
+protocolSection.armsInterventionsModule.interventions[2].name	"[INTERVENTION_3]"

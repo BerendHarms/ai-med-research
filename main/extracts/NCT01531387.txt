@@ -1,0 +1,18 @@
+#judge_outcomes	[]
+protocolSection.identificationModule.briefTitle	"Sparing Conversion to Abnormal TCD (Transcranial Doppler) Elevation (SCATE)"
+protocolSection.statusModule.overallStatus	"TERMINATED"
+protocolSection.statusModule.whyStopped	"inability to reach a satisfactory endpoint with respect to adequate recruitment"
+protocolSection.conditionsModule.conditions	["Sickle Cell Anemia"]
+protocolSection.designModule.phases	["PHASE3"]
+protocolSection.designModule.designInfo.allocation	"RANDOMIZED"
+protocolSection.designModule.designInfo.primaryPurpose	"PREVENTION"
+protocolSection.designModule.designInfo.maskingInfo.masking	"NONE"
+protocolSection.armsInterventionsModule.armGroups[0].label	"Standard Therapy: Observation"
+protocolSection.armsInterventionsModule.armGroups[0].type	"NO_INTERVENTION"
+protocolSection.armsInterventionsModule.armGroups[0].description	"Half of the subjects will be randomized to clinical observation only, which includes monthly visits with clinical evaluations, laboratory tests, and TCD endpoint examinations"
+protocolSection.armsInterventionsModule.armGroups[1].label	"[INTERVENTION_1]"
+protocolSection.armsInterventionsModule.armGroups[1].type	"EXPERIMENTAL"
+protocolSection.armsInterventionsModule.armGroups[1].description	"Half of the subjects will be randomized to [INTERVENTION_1], taken as capsules (300 mg, 400 mg, or 500 mg), or as a liquid formulation (100 mg/mL). [INTERVENTION_1] will be administered once daily by mouth. Subjects will be monitored monthly with clinical evaluations, laboratory tests, and TCD endpoint examinations."
+protocolSection.armsInterventionsModule.armGroups[1].interventionNames	["Drug: [INTERVENTION_1]"]
+protocolSection.armsInterventionsModule.interventions[0].type	"DRUG"
+protocolSection.armsInterventionsModule.interventions[0].name	"[INTERVENTION_1]"

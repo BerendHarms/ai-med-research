@@ -1,0 +1,43 @@
+#judge_outcomes	[0]
+protocolSection.identificationModule.briefTitle	"A Study With [INTERVENTION_1] in Patients With Active Crohn's Disease"
+protocolSection.statusModule.overallStatus	"TERMINATED"
+protocolSection.statusModule.whyStopped	"Terminated due to poor recruitment"
+protocolSection.conditionsModule.conditions	["Crohn´s Disease"]
+protocolSection.designModule.phases	["PHASE3"]
+protocolSection.designModule.designInfo.allocation	"RANDOMIZED"
+protocolSection.designModule.designInfo.primaryPurpose	"TREATMENT"
+protocolSection.designModule.designInfo.maskingInfo.masking	"DOUBLE"
+protocolSection.armsInterventionsModule.armGroups[0].label	"Mesalazine"
+protocolSection.armsInterventionsModule.armGroups[0].type	"EXPERIMENTAL"
+protocolSection.armsInterventionsModule.armGroups[0].description	"Mesalazine (Mesalamine) 2 g sachet; 6 g daily"
+protocolSection.armsInterventionsModule.armGroups[0].interventionNames	["Drug: [INTERVENTION_1]"]
+protocolSection.armsInterventionsModule.armGroups[1].label	"Placebo"
+protocolSection.armsInterventionsModule.armGroups[1].type	"PLACEBO_COMPARATOR"
+protocolSection.armsInterventionsModule.armGroups[1].description	"Placebo to Mesalazine (Mesalamine) 2 g sachet; 6 g daily"
+protocolSection.armsInterventionsModule.armGroups[1].interventionNames	["Drug: Placebo"]
+protocolSection.armsInterventionsModule.interventions[0].type	"DRUG"
+protocolSection.armsInterventionsModule.interventions[0].name	"[INTERVENTION_1]"
+protocolSection.armsInterventionsModule.interventions[1].type	"DRUG"
+protocolSection.armsInterventionsModule.interventions[1].name	"Placebo"
+resultsSection.outcomeMeasuresModule.outcomeMeasures[0].type	"PRIMARY"
+resultsSection.outcomeMeasuresModule.outcomeMeasures[0].title	"Percentage of Crohn's Disease Activity Index (CDAI) Responders at Week 10."
+resultsSection.outcomeMeasuresModule.outcomeMeasures[0].description	"The Crohn's Disease Activity Index (CDAI) is a composite score to quantify symptoms of Crohn's disease. It has a range of 0-600; higher scores are worse. A responder is defined as a participant who achieved a reduction in the CDAI score to \\<150 or a decrease in CDAI score of at least 70."
+resultsSection.outcomeMeasuresModule.outcomeMeasures[0].populationDescription	"The percentage of CDAI responders at Week 10 was analysed for the FAS (treated participants with post-baseline CDAI), Last Observation Carried Forward (LOCF)."
+resultsSection.outcomeMeasuresModule.outcomeMeasures[0].reportingStatus	"POSTED"
+resultsSection.outcomeMeasuresModule.outcomeMeasures[0].paramType	"NUMBER"
+resultsSection.outcomeMeasuresModule.outcomeMeasures[0].unitOfMeasure	"percentage of participants"
+resultsSection.outcomeMeasuresModule.outcomeMeasures[0].timeFrame	"At Week 10, end of treatment"
+resultsSection.outcomeMeasuresModule.outcomeMeasures[0].groups[0].id	"OG000"
+resultsSection.outcomeMeasuresModule.outcomeMeasures[0].groups[0].title	"Mesalazine"
+resultsSection.outcomeMeasuresModule.outcomeMeasures[0].groups[0].description	"Mesalazine (Mesalamine) 2 g sachet; 6 g daily"
+resultsSection.outcomeMeasuresModule.outcomeMeasures[0].groups[1].id	"OG001"
+resultsSection.outcomeMeasuresModule.outcomeMeasures[0].groups[1].title	"Placebo"
+resultsSection.outcomeMeasuresModule.outcomeMeasures[0].groups[1].description	"Placebo to Mesalazine (Mesalamine) 2 g sachet; 6 g daily"
+resultsSection.outcomeMeasuresModule.outcomeMeasures[0].analyses[0].groupIds	["OG000", "OG001"]
+resultsSection.outcomeMeasuresModule.outcomeMeasures[0].analyses[0].groupDescription	"The odds ratio (OR) for Baseline CDAI measures the effect of an increase of one unit on the outcome. The OR \\[##% CI\\] and p-value (likelihood-based) are for [INTERVENTION_#] versus placebo estimated in a logistic regression analysis including TREATMENT and CDAI at baseline as covariates. Power to demonstrate superiority of [INTERVENTION_#] Sachet # g/day over placebo in the primary efficacy analysis was ##% for a planned sample size of ### participants per treatment arm (assuming ##% nonassessable participants)."
+resultsSection.outcomeMeasuresModule.outcomeMeasures[0].analyses[0].nonInferiorityType	"SUPERIORITY_OR_OTHER"
+resultsSection.outcomeMeasuresModule.outcomeMeasures[0].analyses[0].testedNonInferiority	false
+resultsSection.outcomeMeasuresModule.outcomeMeasures[0].analyses[0].statisticalMethod	"Regression, Logistic"
+resultsSection.outcomeMeasuresModule.outcomeMeasures[0].analyses[0].paramType	"Odds Ratio (OR)"
+resultsSection.outcomeMeasuresModule.outcomeMeasures[0].analyses[0].ciPctValue	"95"
+resultsSection.outcomeMeasuresModule.outcomeMeasures[0].analyses[0].ciNumSides	"TWO_SIDED"

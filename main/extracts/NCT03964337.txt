@@ -1,0 +1,21 @@
+#judge_outcomes	[]
+protocolSection.identificationModule.briefTitle	"Immediate [INTERVENTION_2] vs. [INTERVENTION_1] Followed by [INTERVENTION_2] in Men With High-Risk Prostate Cancer"
+protocolSection.statusModule.overallStatus	"TERMINATED"
+protocolSection.statusModule.whyStopped	"Poor accrual."
+protocolSection.conditionsModule.conditions	["Prostate Cancer", "Prostate Cancer Adenocarcinoma", "Non-Metastatic"]
+protocolSection.designModule.phases	["PHASE2"]
+protocolSection.designModule.designInfo.allocation	"RANDOMIZED"
+protocolSection.designModule.designInfo.primaryPurpose	"OTHER"
+protocolSection.designModule.designInfo.maskingInfo.masking	"NONE"
+protocolSection.armsInterventionsModule.armGroups[0].label	"[INTERVENTION_1] Followed by [INTERVENTION_2] (Arm A)"
+protocolSection.armsInterventionsModule.armGroups[0].type	"EXPERIMENTAL"
+protocolSection.armsInterventionsModule.armGroups[0].description	"Experimental group will received [INTERVENTION_1] for 4 weeks, followed by a 2 week drug washout before a [INTERVENTION_2]."
+protocolSection.armsInterventionsModule.armGroups[0].interventionNames	["Drug: [INTERVENTION_1]", "Procedure: [INTERVENTION_2]"]
+protocolSection.armsInterventionsModule.armGroups[1].label	"Immediate [INTERVENTION_2] (Arm B)"
+protocolSection.armsInterventionsModule.armGroups[1].type	"ACTIVE_COMPARATOR"
+protocolSection.armsInterventionsModule.armGroups[1].description	"Control group will receive an immediate [INTERVENTION_2]."
+protocolSection.armsInterventionsModule.armGroups[1].interventionNames	["Procedure: [INTERVENTION_2]"]
+protocolSection.armsInterventionsModule.interventions[0].type	"DRUG"
+protocolSection.armsInterventionsModule.interventions[0].name	"[INTERVENTION_1]"
+protocolSection.armsInterventionsModule.interventions[1].type	"PROCEDURE"
+protocolSection.armsInterventionsModule.interventions[1].name	"[INTERVENTION_2]"

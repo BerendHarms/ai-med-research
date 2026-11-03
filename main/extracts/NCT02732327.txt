@@ -1,0 +1,29 @@
+#judge_outcomes	[]
+protocolSection.identificationModule.briefTitle	"Comparative Study of Ceftazidime-Avibactam Versus Standard of Care as Therapy in Febrile Neutropenic Adults With Cancer"
+protocolSection.statusModule.overallStatus	"TERMINATED"
+protocolSection.statusModule.whyStopped	"No longer aligned with the revised clinical development plan and commercial strategy"
+protocolSection.conditionsModule.conditions	["Neoplasms", "Febrile Neutropenia"]
+protocolSection.designModule.phases	["PHASE2"]
+protocolSection.designModule.designInfo.allocation	"RANDOMIZED"
+protocolSection.designModule.designInfo.primaryPurpose	"TREATMENT"
+protocolSection.designModule.designInfo.maskingInfo.masking	"NONE"
+protocolSection.armsInterventionsModule.armGroups[0].label	"[INTERVENTION_1] + [INTERVENTION_2] or [INTERVENTION_3]"
+protocolSection.armsInterventionsModule.armGroups[0].type	"EXPERIMENTAL"
+protocolSection.armsInterventionsModule.armGroups[0].description	"Ceftazidime-Avibactam ([INTERVENTION_1]) 2.5 mg intravenous (IV) infusion every 8 hours for 5 to 14 days, duration determined by the investigator, plus [INTERVENTION_2] 15 mg/kg IV or [INTERVENTION_3] 600 mg IV every 12 hours. A switch to open-label oral or IV therapy (IV therapy for outpatient or home administration per local standard of care \\[SOC\\]) may be allowed after at least 72 hours (ie, minimum of 9 doses for [INTERVENTION_1]) of inpatient IV study drug."
+protocolSection.armsInterventionsModule.armGroups[0].interventionNames	["Drug: [INTERVENTION_1]", "Drug: [INTERVENTION_2]", "Drug: [INTERVENTION_3]"]
+protocolSection.armsInterventionsModule.armGroups[1].label	"Standard of Care+[INTERVENTION_2] or [INTERVENTION_3]"
+protocolSection.armsInterventionsModule.armGroups[1].type	"ACTIVE_COMPARATOR"
+protocolSection.armsInterventionsModule.armGroups[1].description	"Standard of Care ([INTERVENTION_4] 2 g IV infusion every 8 hours or [INTERVENTION_5] 1 g IV infusion every 8 hours or [INTERVENTION_6] 4.5 g IV infusion every 6 hours for 5 to 14 days, duration determined by the investigator) plus [INTERVENTION_2] 15 mg/kg IV or [INTERVENTION_3] 600 mg IV every 12 hours. A switch to open-label oral or IV therapy (IV therapy for outpatient or home administration per local SOC) may be allowed after at least 72 hours (ie, minimum of 9 doses for SOC therapies, except [INTERVENTION_6], which is a minimum of 12 doses) of inpatient IV study drug."
+protocolSection.armsInterventionsModule.armGroups[1].interventionNames	["Drug: [INTERVENTION_2]", "Drug: [INTERVENTION_3]", "Drug: [INTERVENTION_4]", "Drug: [INTERVENTION_5]", "Drug: [INTERVENTION_6]"]
+protocolSection.armsInterventionsModule.interventions[0].type	"DRUG"
+protocolSection.armsInterventionsModule.interventions[0].name	"[INTERVENTION_1]"
+protocolSection.armsInterventionsModule.interventions[1].type	"DRUG"
+protocolSection.armsInterventionsModule.interventions[1].name	"[INTERVENTION_2]"
+protocolSection.armsInterventionsModule.interventions[2].type	"DRUG"
+protocolSection.armsInterventionsModule.interventions[2].name	"[INTERVENTION_3]"
+protocolSection.armsInterventionsModule.interventions[3].type	"DRUG"
+protocolSection.armsInterventionsModule.interventions[3].name	"[INTERVENTION_4]"
+protocolSection.armsInterventionsModule.interventions[4].type	"DRUG"
+protocolSection.armsInterventionsModule.interventions[4].name	"[INTERVENTION_5]"
+protocolSection.armsInterventionsModule.interventions[5].type	"DRUG"
+protocolSection.armsInterventionsModule.interventions[5].name	"[INTERVENTION_6]"

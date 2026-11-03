@@ -1,0 +1,21 @@
+#judge_outcomes	[]
+protocolSection.identificationModule.briefTitle	"[INTERVENTION_1] and [INTERVENTION_2] in Treating Patients With Hematologic Malignancies"
+protocolSection.statusModule.overallStatus	"TERMINATED"
+protocolSection.statusModule.whyStopped	"low accrual"
+protocolSection.conditionsModule.conditions	["Adult Acute Myeloid Leukemia With 11q23 (MLL) Abnormalities", "Adult Acute Myeloid Leukemia With Del(5q)", "Adult Acute Myeloid Leukemia With Inv(16)(p13;q22)", "Adult Acute Myeloid Leukemia With t(15;17)(q22;q12)", "Adult Acute Myeloid Leukemia With t(16;16)(p13;q22)", "Adult Acute Myeloid Leukemia With t(8;21)(q22;q22)", "Blastic Phase Chronic Myelogenous Leukemia", "Contiguous Stage II Adult Burkitt Lymphoma", "de Novo Myelodysplastic Syndromes", "Noncontiguous Stage II Adult Burkitt Lymphoma", "Previously Treated Myelodysplastic Syndromes", "Recurrent Adult Acute Lymphoblastic Leukemia", "Recurrent Adult Acute Myeloid Leukemia", "Recurrent Adult Burkitt Lymphoma", "Stage I Adult Burkitt Lymphoma", "Stage III Adult Burkitt Lymphoma", "Stage IV Adult Burkitt Lymphoma", "Untreated Adult Acute Lymphoblastic Leukemia", "Untreated Adult Acute Myeloid Leukemia"]
+protocolSection.designModule.phases	["PHASE2"]
+protocolSection.designModule.designInfo.allocation	"RANDOMIZED"
+protocolSection.designModule.designInfo.primaryPurpose	"TREATMENT"
+protocolSection.designModule.designInfo.maskingInfo.masking	"NONE"
+protocolSection.armsInterventionsModule.armGroups[0].label	"Arm I (1.5mg [INTERVENTION_1])"
+protocolSection.armsInterventionsModule.armGroups[0].type	"EXPERIMENTAL"
+protocolSection.armsInterventionsModule.armGroups[0].description	"Patients receive 1.5mg of [INTERVENTION_1] IV over 30 minutes on day 1 and [INTERVENTION_2] PO QD on days 1-6."
+protocolSection.armsInterventionsModule.armGroups[0].interventionNames	["Drug: [INTERVENTION_1]", "Drug: [INTERVENTION_2]"]
+protocolSection.armsInterventionsModule.armGroups[1].label	"Arm II (3 mg [INTERVENTION_1])"
+protocolSection.armsInterventionsModule.armGroups[1].type	"EXPERIMENTAL"
+protocolSection.armsInterventionsModule.armGroups[1].description	"Patients receive 3 mg of [INTERVENTION_1] IV over 30 minutes on day 1 and [INTERVENTION_2] PO QD on days 1-6."
+protocolSection.armsInterventionsModule.armGroups[1].interventionNames	["Drug: [INTERVENTION_1]", "Drug: [INTERVENTION_2]"]
+protocolSection.armsInterventionsModule.interventions[0].type	"DRUG"
+protocolSection.armsInterventionsModule.interventions[0].name	"[INTERVENTION_1]"
+protocolSection.armsInterventionsModule.interventions[1].type	"DRUG"
+protocolSection.armsInterventionsModule.interventions[1].name	"[INTERVENTION_2]"

@@ -1,0 +1,40 @@
+#judge_outcomes	[0]
+protocolSection.identificationModule.briefTitle	"A Multicenter Trial Comparing REMICADE ([INTERVENTION_1]) and Placebo in the Prevention of Recurrence in Crohn's Disease (CD) Patients Undergoing Surgical Resection Who Are at an Increased Risk of Recurrence"
+protocolSection.statusModule.overallStatus	"TERMINATED"
+protocolSection.statusModule.whyStopped	"Study is terminated as per Sponsor's Decision."
+protocolSection.conditionsModule.conditions	["Crohn's Disease"]
+protocolSection.designModule.phases	["PHASE3"]
+protocolSection.designModule.designInfo.allocation	"RANDOMIZED"
+protocolSection.designModule.designInfo.primaryPurpose	"PREVENTION"
+protocolSection.designModule.designInfo.maskingInfo.masking	"QUADRUPLE"
+protocolSection.armsInterventionsModule.armGroups[0].label	"[INTERVENTION_1]"
+protocolSection.armsInterventionsModule.armGroups[0].type	"EXPERIMENTAL"
+protocolSection.armsInterventionsModule.armGroups[0].description	"[INTERVENTION_1] Type=equal unit=mg number=5 form=intravenous infusion route=intravenous use once every 8 weeks"
+protocolSection.armsInterventionsModule.armGroups[0].interventionNames	["Biological: [INTERVENTION_1]"]
+protocolSection.armsInterventionsModule.armGroups[1].label	"Placebo"
+protocolSection.armsInterventionsModule.armGroups[1].type	"PLACEBO_COMPARATOR"
+protocolSection.armsInterventionsModule.armGroups[1].description	"Placebo Type=equal unit=mg number=5 form=intravenous infusion route=intravenous use once every 8 weeks"
+protocolSection.armsInterventionsModule.armGroups[1].interventionNames	["Drug: Placebo"]
+protocolSection.armsInterventionsModule.interventions[0].type	"BIOLOGICAL"
+protocolSection.armsInterventionsModule.interventions[0].name	"[INTERVENTION_1]"
+protocolSection.armsInterventionsModule.interventions[1].type	"DRUG"
+protocolSection.armsInterventionsModule.interventions[1].name	"Placebo"
+resultsSection.outcomeMeasuresModule.outcomeMeasures[0].type	"PRIMARY"
+resultsSection.outcomeMeasuresModule.outcomeMeasures[0].title	"Percentage of Participants With Clinical Recurrence (CR) of Crohn's Disease (CD) Prior to or at Week 76"
+resultsSection.outcomeMeasuresModule.outcomeMeasures[0].description	"CR criteria:1) A \\>=70-point increase from baseline in CDAI score \\[in general, CDAI score ranges from 0 to approximately 600; higher score indicates higher disease activities\\];2)A CDAI score \\>=200;3)Evidence of endoscopic recurrence \\[ileal Rutgeerts score of \\>=i2 at anastomotic site or its equivalent elsewhere in GI tract\\] and 4)A negative stool test for C. difficile toxin (if, in the opinion of the investigator, the participant's symptoms are predominantly diarrheal); or at least 1 of followings:1) developing a new draining external fistula;2)re-opening and draining of a previously existing external fistula;3)developing a new internal fistula;4)developing a new perianal abscess or 5)developing a new intra-abdominal abscess more than 3 months after date of index surgery. In addition, participants who had a treatment failure \\[initiated a prohibited CD medication, had prohibited use of CD medication, or had surgery for CD\\] before or at Week 76 were considered to have clinical recurrence."
+resultsSection.outcomeMeasuresModule.outcomeMeasures[0].populationDescription	"Analysis population included all the participants who were randomly assigned to receive 1 of the study treatments."
+resultsSection.outcomeMeasuresModule.outcomeMeasures[0].reportingStatus	"POSTED"
+resultsSection.outcomeMeasuresModule.outcomeMeasures[0].paramType	"NUMBER"
+resultsSection.outcomeMeasuresModule.outcomeMeasures[0].unitOfMeasure	"percentage of participants"
+resultsSection.outcomeMeasuresModule.outcomeMeasures[0].timeFrame	"Baseline up to Week 76"
+resultsSection.outcomeMeasuresModule.outcomeMeasures[0].groups[0].id	"OG000"
+resultsSection.outcomeMeasuresModule.outcomeMeasures[0].groups[0].title	"Placebo"
+resultsSection.outcomeMeasuresModule.outcomeMeasures[0].groups[0].description	"Participants randomized to receive placebo at Week 0 and then every 8 weeks thereafter through Week 200."
+resultsSection.outcomeMeasuresModule.outcomeMeasures[0].groups[1].id	"OG001"
+resultsSection.outcomeMeasuresModule.outcomeMeasures[0].groups[1].title	"[INTERVENTION_1] 5 mg/kg"
+resultsSection.outcomeMeasuresModule.outcomeMeasures[0].groups[1].description	"Participants randomized to receive [INTERVENTION_1] 5 milligram per kilogram (mg/kg) at Week 0 and then every 8 weeks thereafter through Week 200."
+resultsSection.outcomeMeasuresModule.outcomeMeasures[0].analyses[0].groupIds	["OG000", "OG001"]
+resultsSection.outcomeMeasuresModule.outcomeMeasures[0].analyses[0].nonInferiorityType	"SUPERIORITY_OR_OTHER"
+resultsSection.outcomeMeasuresModule.outcomeMeasures[0].analyses[0].testedNonInferiority	false
+resultsSection.outcomeMeasuresModule.outcomeMeasures[0].analyses[0].statisticalMethod	"Cochran-Mantel-Haenszel chi-square test"
+resultsSection.outcomeMeasuresModule.outcomeMeasures[0].analyses[0].pValueComment	"p-value was based on the Cochran-Mantel-Haenszel chi-square test stratified by the number of risk factors for recurrence of active CD and baseline use of an immunomodulator."

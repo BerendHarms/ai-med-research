@@ -1,0 +1,21 @@
+#judge_outcomes	[]
+protocolSection.identificationModule.briefTitle	"Treating H. Pylori in Parkinson's Patients With Motor Fluctuations"
+protocolSection.statusModule.overallStatus	"TERMINATED"
+protocolSection.statusModule.whyStopped	"Prevalence of H Pylori in the study population was much lower than anticipated"
+protocolSection.conditionsModule.conditions	["Parkinson's Disease", "Helicobacter Infections", "Motor Fluctuations"]
+protocolSection.designModule.phases	["PHASE3"]
+protocolSection.designModule.designInfo.allocation	"RANDOMIZED"
+protocolSection.designModule.designInfo.primaryPurpose	"TREATMENT"
+protocolSection.designModule.designInfo.maskingInfo.masking	"QUADRUPLE"
+protocolSection.armsInterventionsModule.armGroups[0].label	"Active-placebo"
+protocolSection.armsInterventionsModule.armGroups[0].type	"OTHER"
+protocolSection.armsInterventionsModule.armGroups[0].description	"These subject receive treatment with active triple therapy followed by treatment with placebo therapy."
+protocolSection.armsInterventionsModule.armGroups[0].interventionNames	["Drug: [INTERVENTION_1]", "Drug: placebo"]
+protocolSection.armsInterventionsModule.armGroups[1].label	"Placebo-active"
+protocolSection.armsInterventionsModule.armGroups[1].type	"OTHER"
+protocolSection.armsInterventionsModule.armGroups[1].description	"These subject receive treatment with placebo therapy followed by treatment with active triple therapy."
+protocolSection.armsInterventionsModule.armGroups[1].interventionNames	["Drug: [INTERVENTION_1]", "Drug: placebo"]
+protocolSection.armsInterventionsModule.interventions[0].type	"DRUG"
+protocolSection.armsInterventionsModule.interventions[0].name	"[INTERVENTION_1]"
+protocolSection.armsInterventionsModule.interventions[1].type	"DRUG"
+protocolSection.armsInterventionsModule.interventions[1].name	"placebo"

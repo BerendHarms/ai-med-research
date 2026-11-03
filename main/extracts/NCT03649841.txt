@@ -1,0 +1,25 @@
+#judge_outcomes	[]
+protocolSection.identificationModule.briefTitle	"[INTERVENTION_1], [INTERVENTION_2], and [INTERVENTION_3] With or Without Neutron [INTERVENTION_4] in Treating Patients With Prostate [INTERVENTION_4]"
+protocolSection.statusModule.overallStatus	"TERMINATED"
+protocolSection.statusModule.whyStopped	"Terminated due to low accrual."
+protocolSection.conditionsModule.conditions	["Castration-Sensitive Prostate Carcinoma", "Metastatic Malignant Neoplasm in the Bone", "Metastatic Prostate Carcinoma", "Prostate Adenocarcinoma", "Prostate Small Cell Neuroendocrine Carcinoma", "Stage IV Prostate [INTERVENTION_4] AJCC v8", "Stage IVA Prostate [INTERVENTION_4] AJCC v8", "Stage IVB Prostate [INTERVENTION_4] AJCC v8"]
+protocolSection.designModule.phases	["PHASE2"]
+protocolSection.designModule.designInfo.allocation	"RANDOMIZED"
+protocolSection.designModule.designInfo.primaryPurpose	"TREATMENT"
+protocolSection.designModule.designInfo.maskingInfo.masking	"NONE"
+protocolSection.armsInterventionsModule.armGroups[0].label	"Arm I ([INTERVENTION_1], [INTERVENTION_2], [INTERVENTION_3])"
+protocolSection.armsInterventionsModule.armGroups[0].type	"ACTIVE_COMPARATOR"
+protocolSection.armsInterventionsModule.armGroups[0].description	"Patients receive [INTERVENTION_1] per standard of care. Beginning 2 months after start of [INTERVENTION_1], patients also receive [INTERVENTION_2] and [INTERVENTION_3] per standard of care for at least 6 months in the absence of disease progression or unacceptable toxicity."
+protocolSection.armsInterventionsModule.armGroups[0].interventionNames	["Drug: [INTERVENTION_1]", "Drug: [INTERVENTION_2]", "Drug: [INTERVENTION_3]"]
+protocolSection.armsInterventionsModule.armGroups[1].label	"Arm II ([INTERVENTION_1], [INTERVENTION_2], [INTERVENTION_3], [INTERVENTION_4])"
+protocolSection.armsInterventionsModule.armGroups[1].type	"EXPERIMENTAL"
+protocolSection.armsInterventionsModule.armGroups[1].description	"Patients receive [INTERVENTION_1], [INTERVENTION_2], and [INTERVENTION_3] as in Arm I. Beginning 8-10 weeks after starting [INTERVENTION_1] and within 1 week of starting [INTERVENTION_2], patients also undergo 3-5 fractions of neutron [INTERVENTION_4] for 2 weeks in the absence of disease progression or unacceptable toxicity."
+protocolSection.armsInterventionsModule.armGroups[1].interventionNames	["Drug: [INTERVENTION_1]", "Drug: [INTERVENTION_2]", "Drug: [INTERVENTION_3]", "Radiation: [INTERVENTION_4]"]
+protocolSection.armsInterventionsModule.interventions[0].type	"DRUG"
+protocolSection.armsInterventionsModule.interventions[0].name	"[INTERVENTION_1]"
+protocolSection.armsInterventionsModule.interventions[1].type	"DRUG"
+protocolSection.armsInterventionsModule.interventions[1].name	"[INTERVENTION_2]"
+protocolSection.armsInterventionsModule.interventions[2].type	"DRUG"
+protocolSection.armsInterventionsModule.interventions[2].name	"[INTERVENTION_3]"
+protocolSection.armsInterventionsModule.interventions[3].type	"RADIATION"
+protocolSection.armsInterventionsModule.interventions[3].name	"[INTERVENTION_4]"

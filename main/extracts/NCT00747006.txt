@@ -1,0 +1,21 @@
+#judge_outcomes	[]
+protocolSection.identificationModule.briefTitle	"Safety and Efficacy of Technosphere® Insulin [INTERVENTION_1] [INTERVENTION_1] (TI [INTERVENTION_1] [INTERVENTION_1])When an Optimal Dose is Taken With Varied Carbohydrate Intake"
+protocolSection.statusModule.overallStatus	"TERMINATED"
+protocolSection.statusModule.whyStopped	"Business reasons"
+protocolSection.conditionsModule.conditions	["Diabetes Mellitus, Type 2", "Diabetes Mellitus, Type 1"]
+protocolSection.designModule.phases	["PHASE2"]
+protocolSection.designModule.designInfo.allocation	"RANDOMIZED"
+protocolSection.designModule.designInfo.primaryPurpose	"TREATMENT"
+protocolSection.designModule.designInfo.maskingInfo.masking	"NONE"
+protocolSection.armsInterventionsModule.armGroups[0].label	"[INTERVENTION_2]"
+protocolSection.armsInterventionsModule.armGroups[0].type	"EXPERIMENTAL"
+protocolSection.armsInterventionsModule.armGroups[0].description	"Under the [INTERVENTION_2] [INTERVENTION_2], subjects with Type 1 and Type 2 diabetes will have TI [INTERVENTION_1] [INTERVENTION_1] administered prandially during dose optimization visits and meal challenge visits (with meals of varying carbohydrate contents). Subjects with Type 2 diabetes will also use TI [INTERVENTION_1] [INTERVENTION_1] daily at each meal between visits."
+protocolSection.armsInterventionsModule.armGroups[0].interventionNames	["Drug: [INTERVENTION_2]"]
+protocolSection.armsInterventionsModule.armGroups[1].label	"[INTERVENTION_1]"
+protocolSection.armsInterventionsModule.armGroups[1].type	"OTHER"
+protocolSection.armsInterventionsModule.armGroups[1].description	"Under [INTERVENTION_1] 1, TI [INTERVENTION_1] [INTERVENTION_1] will be administered prandially to a new subset of subjects with Type 2 diabetes during TI dose optimization visits and TI meal challenge visits (with meals of varying carbohydrate contents). Subjects will be crossed over to administration of [INTERVENTION_1] 15 minutes before meals during [INTERVENTION_1] dose optimization visits and [INTERVENTION_1] meal challenge visits (with meals of varying carbohydrate contents). Subjects will also use TI [INTERVENTION_1] [INTERVENTION_1] daily at each meal between visits."
+protocolSection.armsInterventionsModule.armGroups[1].interventionNames	["Drug: [INTERVENTION_1]"]
+protocolSection.armsInterventionsModule.interventions[0].type	"DRUG"
+protocolSection.armsInterventionsModule.interventions[0].name	"[INTERVENTION_1]"
+protocolSection.armsInterventionsModule.interventions[1].type	"DRUG"
+protocolSection.armsInterventionsModule.interventions[1].name	"[INTERVENTION_2]"

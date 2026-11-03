@@ -1,0 +1,21 @@
+#judge_outcomes	[]
+protocolSection.identificationModule.briefTitle	"Repeat of: A Study to Evaluate Efficacy and Safety of [INTERVENTION_1] [INTERVENTION_1] SL Tablet Taken at Bedtime in Patients With Fibromyalgia"
+protocolSection.statusModule.overallStatus	"TERMINATED"
+protocolSection.statusModule.whyStopped	"For business reason unrelated to safety or tolerability,Tonix discontinued this study."
+protocolSection.conditionsModule.conditions	["Fibromyalgia", "Myofascial Pain Syndromes", "Muscular Diseases", "Nervous System Diseases", "Neuromuscular Diseases", "Rheumatic Diseases", "Musculoskeletal Diseases"]
+protocolSection.designModule.phases	["PHASE3"]
+protocolSection.designModule.designInfo.allocation	"RANDOMIZED"
+protocolSection.designModule.designInfo.primaryPurpose	"TREATMENT"
+protocolSection.designModule.designInfo.maskingInfo.masking	"QUADRUPLE"
+protocolSection.armsInterventionsModule.armGroups[0].label	"[INTERVENTION_1]"
+protocolSection.armsInterventionsModule.armGroups[0].type	"EXPERIMENTAL"
+protocolSection.armsInterventionsModule.armGroups[0].description	"1 x [INTERVENTION_1] SL 2.8 mg Tablet taken sublingually each day at bedtime for 12 weeks"
+protocolSection.armsInterventionsModule.armGroups[0].interventionNames	["Drug: [INTERVENTION_1]"]
+protocolSection.armsInterventionsModule.armGroups[1].label	"Placebo SL Tablet"
+protocolSection.armsInterventionsModule.armGroups[1].type	"PLACEBO_COMPARATOR"
+protocolSection.armsInterventionsModule.armGroups[1].description	"1 x Placebo Tablet taken sublingually each day at bedtime for 12 weeks"
+protocolSection.armsInterventionsModule.armGroups[1].interventionNames	["Drug: Placebo SL Tablet"]
+protocolSection.armsInterventionsModule.interventions[0].type	"DRUG"
+protocolSection.armsInterventionsModule.interventions[0].name	"[INTERVENTION_1]"
+protocolSection.armsInterventionsModule.interventions[1].type	"DRUG"
+protocolSection.armsInterventionsModule.interventions[1].name	"Placebo SL Tablet"

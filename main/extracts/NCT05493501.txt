@@ -1,0 +1,35 @@
+#judge_outcomes	[]
+protocolSection.identificationModule.briefTitle	"[INTERVENTION_1] With Chemotherapy or Alone Compared With [INTERVENTION_2] in Patients With Epidermal Growth Factor Receptor-Mutant Non-Small Cell Lung Cancer"
+protocolSection.statusModule.overallStatus	"TERMINATED"
+protocolSection.statusModule.whyStopped	"The study is being closed based on corporate changes at EQRx and is not related to any efficacy or safety issues with [INTERVENTION_1]."
+protocolSection.conditionsModule.conditions	["NSCLC"]
+protocolSection.designModule.phases	["PHASE3"]
+protocolSection.designModule.designInfo.allocation	"RANDOMIZED"
+protocolSection.designModule.designInfo.primaryPurpose	"TREATMENT"
+protocolSection.designModule.designInfo.maskingInfo.masking	"NONE"
+protocolSection.armsInterventionsModule.armGroups[0].label	"[INTERVENTION_1]"
+protocolSection.armsInterventionsModule.armGroups[0].type	"EXPERIMENTAL"
+protocolSection.armsInterventionsModule.armGroups[0].interventionNames	["Drug: [INTERVENTION_1]"]
+protocolSection.armsInterventionsModule.armGroups[1].label	"[INTERVENTION_1] + platinum-based doublet chemotherapy"
+protocolSection.armsInterventionsModule.armGroups[1].type	"EXPERIMENTAL"
+protocolSection.armsInterventionsModule.armGroups[1].description	"For adenocarcinoma, either:\n\n* [INTERVENTION_1] + [INTERVENTION_4] with [INTERVENTION_3], or\n* [INTERVENTION_1] + [INTERVENTION_5] with [INTERVENTION_3]\n\nFor squamous cell carcinoma, one of the following:\n\n* [INTERVENTION_1] + [INTERVENTION_4] or [INTERVENTION_5] with [INTERVENTION_6];\n* [INTERVENTION_1] + [INTERVENTION_4] or [INTERVENTION_5] with [INTERVENTION_7]; or\n* [INTERVENTION_1] + [INTERVENTION_4] or [INTERVENTION_5] with [INTERVENTION_8]"
+protocolSection.armsInterventionsModule.armGroups[1].interventionNames	["Drug: [INTERVENTION_1]", "Drug: [INTERVENTION_3]", "Drug: [INTERVENTION_4]", "Drug: [INTERVENTION_5]", "Drug: [INTERVENTION_6]", "Drug: [INTERVENTION_7]", "Drug: [INTERVENTION_8]"]
+protocolSection.armsInterventionsModule.armGroups[2].label	"[INTERVENTION_2]"
+protocolSection.armsInterventionsModule.armGroups[2].type	"ACTIVE_COMPARATOR"
+protocolSection.armsInterventionsModule.armGroups[2].interventionNames	["Drug: [INTERVENTION_2]"]
+protocolSection.armsInterventionsModule.interventions[0].type	"DRUG"
+protocolSection.armsInterventionsModule.interventions[0].name	"[INTERVENTION_1]"
+protocolSection.armsInterventionsModule.interventions[1].type	"DRUG"
+protocolSection.armsInterventionsModule.interventions[1].name	"[INTERVENTION_2]"
+protocolSection.armsInterventionsModule.interventions[2].type	"DRUG"
+protocolSection.armsInterventionsModule.interventions[2].name	"[INTERVENTION_3]"
+protocolSection.armsInterventionsModule.interventions[3].type	"DRUG"
+protocolSection.armsInterventionsModule.interventions[3].name	"[INTERVENTION_4]"
+protocolSection.armsInterventionsModule.interventions[4].type	"DRUG"
+protocolSection.armsInterventionsModule.interventions[4].name	"[INTERVENTION_5]"
+protocolSection.armsInterventionsModule.interventions[5].type	"DRUG"
+protocolSection.armsInterventionsModule.interventions[5].name	"[INTERVENTION_6]"
+protocolSection.armsInterventionsModule.interventions[6].type	"DRUG"
+protocolSection.armsInterventionsModule.interventions[6].name	"[INTERVENTION_7]"
+protocolSection.armsInterventionsModule.interventions[7].type	"DRUG"
+protocolSection.armsInterventionsModule.interventions[7].name	"[INTERVENTION_8]"

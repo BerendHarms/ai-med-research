@@ -1,0 +1,21 @@
+#judge_outcomes	[]
+protocolSection.identificationModule.briefTitle	"The AdAPT Trial; Adenovirus After Allogeneic Pediatric Transplantation"
+protocolSection.statusModule.overallStatus	"TERMINATED"
+protocolSection.statusModule.whyStopped	"terminated due to low enrollment rate"
+protocolSection.conditionsModule.conditions	["Adenovirus"]
+protocolSection.designModule.phases	["PHASE2"]
+protocolSection.designModule.designInfo.allocation	"RANDOMIZED"
+protocolSection.designModule.designInfo.primaryPurpose	"TREATMENT"
+protocolSection.designModule.designInfo.maskingInfo.masking	"NONE"
+protocolSection.armsInterventionsModule.armGroups[0].label	"[INTERVENTION_2]"
+protocolSection.armsInterventionsModule.armGroups[0].type	"EXPERIMENTAL"
+protocolSection.armsInterventionsModule.armGroups[0].description	"[INTERVENTION_2] ([INTERVENTION_2]) for the treatment of adenovirs (AdV) infection in high-risk pediatric allogeneic hematopoietic cell transplant (HCT) recipients.\n\n[INTERVENTION_2] ([INTERVENTION_2]) treatment began no later than 100 days post-transplant and was to continue for a maximum of 16 weeks. [INTERVENTION_2] ([INTERVENTION_2]) was discontinued once AdV viremia was confirmed undetectable.\n\nSubjects who did NOT receive concurrent cyclosporine on Day 1:\n\n* If ≥48kg body weight, one 100mg oral tablet BIW (or 10mL of 10mg/mL oral suspension if unable to take tablets).\n* If \\<48kg body weight, 2mg/kg oral volume of 10mg/mL oral suspension BIW.\n\nSubjects who received cyclosporine on Day 1 (or initiated cyclosporine at any time):\n\n* 1.4mg/kg (maximum of 70mg) oral volume of 10mg/mL oral suspension BIW.\n* 2mg/kg (maximum of 100mg) oral volume of 10mg/mL oral suspension BIW if discontinued cyclosporine."
+protocolSection.armsInterventionsModule.armGroups[0].interventionNames	["Drug: [INTERVENTION_2]"]
+protocolSection.armsInterventionsModule.armGroups[1].label	"Standard of Care"
+protocolSection.armsInterventionsModule.armGroups[1].type	"OTHER"
+protocolSection.armsInterventionsModule.armGroups[1].description	"Local institutional standard of care ([INTERVENTION_1]) (i.e., investigator-assigned therapy) for the treatment of adenovirus infection in high-risk pediatric allogeneic hematopoietic cell transplant (HCT) recipients.\n\nManagement of these subjects was prescribed by the investigator as being in the best interests of the subject and may have included a \"watch-and-wait\" approach, with or without decreased immunosuppression (ergo, no treatment), or treatment administration with other available antivirals, most commonly cidofovir intravenously.\n\nDecisions regarding [INTERVENTION_1], including administration of therapy, dose and regimen of therapy, modification of immunosuppression, and monitoring was the responsibility of the clinical team caring for the subject, according to institutional guidelines, local practices, and applicable guidelines for the management of AdV infection."
+protocolSection.armsInterventionsModule.armGroups[1].interventionNames	["Other: Standard of Care"]
+protocolSection.armsInterventionsModule.interventions[0].type	"OTHER"
+protocolSection.armsInterventionsModule.interventions[0].name	"Standard of Care"
+protocolSection.armsInterventionsModule.interventions[1].type	"DRUG"
+protocolSection.armsInterventionsModule.interventions[1].name	"[INTERVENTION_2]"

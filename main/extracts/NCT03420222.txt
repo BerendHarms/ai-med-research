@@ -1,0 +1,21 @@
+#judge_outcomes	[]
+protocolSection.identificationModule.briefTitle	"Study to Assess the Efficacy, Safety, and Tolerability of [INTERVENTION_1] for the Treatment of Intermittent Explosive Disorder"
+protocolSection.statusModule.overallStatus	"TERMINATED"
+protocolSection.statusModule.whyStopped	"Due to limited enrollment (N=10), this clinical trial was terminated by the Sponsor."
+protocolSection.conditionsModule.conditions	["Intermittent Explosive Disorder"]
+protocolSection.designModule.phases	["PHASE2"]
+protocolSection.designModule.designInfo.allocation	"RANDOMIZED"
+protocolSection.designModule.designInfo.primaryPurpose	"TREATMENT"
+protocolSection.designModule.designInfo.maskingInfo.masking	"TRIPLE"
+protocolSection.armsInterventionsModule.armGroups[0].label	"[INTERVENTION_1]"
+protocolSection.armsInterventionsModule.armGroups[0].type	"EXPERIMENTAL"
+protocolSection.armsInterventionsModule.armGroups[0].description	"Participants were to receive [INTERVENTION_1]-28 (deudextromethorphan hydrobromide \\[d6-DM\\] 28 milligrams \\[mg\\]/quinidine sulfate \\[Q\\] 4.9 mg) once daily (OD) for the first 7 days, followed by [INTERVENTION_1]-28 twice daily (BID) for the next 7 days. Beginning on Day 15, participants were to receive [INTERVENTION_1]-42.63 (d6-DM 42.63 mg/Q 4.9 mg) BID for 10 weeks."
+protocolSection.armsInterventionsModule.armGroups[0].interventionNames	["Drug: [INTERVENTION_1]"]
+protocolSection.armsInterventionsModule.armGroups[1].label	"Placebo"
+protocolSection.armsInterventionsModule.armGroups[1].type	"PLACEBO_COMPARATOR"
+protocolSection.armsInterventionsModule.armGroups[1].description	"Participants were to receive placebo BID for 12 weeks."
+protocolSection.armsInterventionsModule.armGroups[1].interventionNames	["Drug: Placebo"]
+protocolSection.armsInterventionsModule.interventions[0].type	"DRUG"
+protocolSection.armsInterventionsModule.interventions[0].name	"[INTERVENTION_1]"
+protocolSection.armsInterventionsModule.interventions[1].type	"DRUG"
+protocolSection.armsInterventionsModule.interventions[1].name	"Placebo"

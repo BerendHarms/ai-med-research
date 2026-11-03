@@ -1,0 +1,21 @@
+#judge_outcomes	[]
+protocolSection.identificationModule.briefTitle	"A Trial of [INTERVENTION_1] for [INTERVENTION_1] Pre-induction of Cervical Ripening"
+protocolSection.statusModule.overallStatus	"TERMINATED"
+protocolSection.statusModule.whyStopped	"Sponsor declined to provide further funding/product support."
+protocolSection.conditionsModule.conditions	["Induction of Labor Affected Fetus / Newborn"]
+protocolSection.designModule.phases	["PHASE3"]
+protocolSection.designModule.designInfo.allocation	"RANDOMIZED"
+protocolSection.designModule.designInfo.primaryPurpose	"TREATMENT"
+protocolSection.designModule.designInfo.maskingInfo.masking	"NONE"
+protocolSection.armsInterventionsModule.armGroups[0].label	"[INTERVENTION_1] Cervical Ripening"
+protocolSection.armsInterventionsModule.armGroups[0].type	"EXPERIMENTAL"
+protocolSection.armsInterventionsModule.armGroups[0].description	"Patients randomized to the [INTERVENTION_1] cervical ripening arm will come in for a scheduled visit in Labor and Delivery prior to her scheduled induction. A research nurse will examine her and place the [INTERVENTION_1] insert into the posterior vaginal fornix. The patient will be monitored for 2 hours and sent home after a the following are present: (1) reactive non-stress test (NST) (2) category 1 tracing x 2 hours (3) no vaginal bleeding (4) normal maternal vital signes (5) intact bag of water (BOW) and (6) less than 1 contraction every 10 minutes at the time of discharge. The patient will remove the insert the following morning prior to her scheduled induction."
+protocolSection.armsInterventionsModule.armGroups[0].interventionNames	["Drug: [INTERVENTION_1]"]
+protocolSection.armsInterventionsModule.armGroups[1].label	"[INTERVENTION_2] Cervical Ripening"
+protocolSection.armsInterventionsModule.armGroups[1].type	"ACTIVE_COMPARATOR"
+protocolSection.armsInterventionsModule.armGroups[1].description	"The patient will be admitted into the Labor and Delivery unit prior to her scheduled induction. A research nurse will examine her and place the [INTERVENTION_1] insert into the posterior vaginal fornix. The patient will be watched with continuous fetal monitoring for 2 hours. The patient remains hospitalized and the following morning the induction will be started per Intermountain Healthcare protocol."
+protocolSection.armsInterventionsModule.armGroups[1].interventionNames	["Drug: [INTERVENTION_2]"]
+protocolSection.armsInterventionsModule.interventions[0].type	"DRUG"
+protocolSection.armsInterventionsModule.interventions[0].name	"[INTERVENTION_1]"
+protocolSection.armsInterventionsModule.interventions[1].type	"DRUG"
+protocolSection.armsInterventionsModule.interventions[1].name	"[INTERVENTION_2]"

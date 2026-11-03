@@ -1,0 +1,31 @@
+#judge_outcomes	[]
+protocolSection.identificationModule.briefTitle	"BEAM vs. [INTERVENTION_1] ([INTERVENTION_1]®)/BEAM With ASCT for Relapsed DLBCL"
+protocolSection.statusModule.overallStatus	"TERMINATED"
+protocolSection.statusModule.whyStopped	"Withdrawal of sponsor support"
+protocolSection.conditionsModule.conditions	["Recurrent Diffuse Large B-[INTERVENTION_6] Lymphoma", "Refractory Diffuse Large B-[INTERVENTION_6] Lymphoma"]
+protocolSection.designModule.phases	["PHASE3"]
+protocolSection.designModule.designInfo.allocation	"RANDOMIZED"
+protocolSection.designModule.designInfo.primaryPurpose	"TREATMENT"
+protocolSection.designModule.designInfo.maskingInfo.masking	"NONE"
+protocolSection.armsInterventionsModule.armGroups[0].label	"Arm I (ZBEAM)"
+protocolSection.armsInterventionsModule.armGroups[0].type	"EXPERIMENTAL"
+protocolSection.armsInterventionsModule.armGroups[0].description	"Patients receive [INTERVENTION_7] IV on days -21 and -14, and [INTERVENTION_1] IV on day -14. Patients also receive BEAM comprising [INTERVENTION_2] IV over 4 hours on day -6; [INTERVENTION_4] IV over 2 hours BID on days -5 to -2; [INTERVENTION_3] IV over 1 hour BID or QD on days -5 to -2; and [INTERVENTION_5] IV on day -1. Patients then undergo [INTERVENTION_6] on day 0."
+protocolSection.armsInterventionsModule.armGroups[0].interventionNames	["Radiation: [INTERVENTION_1]", "Drug: [INTERVENTION_2]", "Drug: [INTERVENTION_3]", "Drug: [INTERVENTION_4]", "Drug: [INTERVENTION_5]", "Procedure: [INTERVENTION_6]", "Biological: [INTERVENTION_7]"]
+protocolSection.armsInterventionsModule.armGroups[1].label	"Arm II (BEAM)"
+protocolSection.armsInterventionsModule.armGroups[1].type	"ACTIVE_COMPARATOR"
+protocolSection.armsInterventionsModule.armGroups[1].description	"Patients receive BEAM comprising [INTERVENTION_2] IV over 4 hours on day -6; [INTERVENTION_4] IV over 2 hours BID on days -5 to -2; [INTERVENTION_3] IV over 1 hour BID or QD on days -5 to -2; and [INTERVENTION_5] IV on day -1. Patients then undergo [INTERVENTION_6] on day 0."
+protocolSection.armsInterventionsModule.armGroups[1].interventionNames	["Drug: [INTERVENTION_2]", "Drug: [INTERVENTION_3]", "Drug: [INTERVENTION_4]", "Drug: [INTERVENTION_5]", "Procedure: [INTERVENTION_6]"]
+protocolSection.armsInterventionsModule.interventions[0].type	"RADIATION"
+protocolSection.armsInterventionsModule.interventions[0].name	"[INTERVENTION_1]"
+protocolSection.armsInterventionsModule.interventions[1].type	"DRUG"
+protocolSection.armsInterventionsModule.interventions[1].name	"[INTERVENTION_2]"
+protocolSection.armsInterventionsModule.interventions[2].type	"DRUG"
+protocolSection.armsInterventionsModule.interventions[2].name	"[INTERVENTION_3]"
+protocolSection.armsInterventionsModule.interventions[3].type	"DRUG"
+protocolSection.armsInterventionsModule.interventions[3].name	"[INTERVENTION_4]"
+protocolSection.armsInterventionsModule.interventions[4].type	"DRUG"
+protocolSection.armsInterventionsModule.interventions[4].name	"[INTERVENTION_5]"
+protocolSection.armsInterventionsModule.interventions[5].type	"PROCEDURE"
+protocolSection.armsInterventionsModule.interventions[5].name	"[INTERVENTION_6]"
+protocolSection.armsInterventionsModule.interventions[6].type	"BIOLOGICAL"
+protocolSection.armsInterventionsModule.interventions[6].name	"[INTERVENTION_7]"

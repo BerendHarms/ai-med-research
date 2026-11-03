@@ -1,0 +1,25 @@
+#judge_outcomes	[]
+protocolSection.identificationModule.briefTitle	"A Study to Evaluate the Antiviral Activity, Clinical Outcomes, Safety, Tolerability, and Pharmacokinetics of Orally Administered [INTERVENTION_1] ([INTERVENTION_1]) Regimens in Hospitalized Infants and Children Aged 28 Days to 36 Months Infected With Respiratory Syncytial Virus"
+protocolSection.statusModule.overallStatus	"TERMINATED"
+protocolSection.statusModule.whyStopped	"Sponsor Decision"
+protocolSection.conditionsModule.conditions	["Respiratory Syncytial Viruses"]
+protocolSection.designModule.phases	["PHASE2"]
+protocolSection.designModule.designInfo.allocation	"RANDOMIZED"
+protocolSection.designModule.designInfo.primaryPurpose	"TREATMENT"
+protocolSection.designModule.designInfo.maskingInfo.masking	"DOUBLE"
+protocolSection.armsInterventionsModule.armGroups[0].label	"Regimen A (Low-Dose [INTERVENTION_1])"
+protocolSection.armsInterventionsModule.armGroups[0].type	"EXPERIMENTAL"
+protocolSection.armsInterventionsModule.armGroups[0].description	"Participants will receive a single 40 milligram per kilogram (mg/kg) loading dose (LD) (Dose 1) followed by nine 20 mg/kg maintenance doses (MDs) (Doses 2 to 10) of [INTERVENTION_1] twice daily up to Day 5/6."
+protocolSection.armsInterventionsModule.armGroups[0].interventionNames	["Drug: [INTERVENTION_1]"]
+protocolSection.armsInterventionsModule.armGroups[1].label	"Regimen B (High-Dose [INTERVENTION_1])"
+protocolSection.armsInterventionsModule.armGroups[1].type	"EXPERIMENTAL"
+protocolSection.armsInterventionsModule.armGroups[1].description	"Participants will receive a single 60 mg/kg LD (Dose 1) followed by nine 40 mg/kg MDs (Doses 2 to 10) of [INTERVENTION_1] twice daily up to Day 5/6."
+protocolSection.armsInterventionsModule.armGroups[1].interventionNames	["Drug: [INTERVENTION_1]"]
+protocolSection.armsInterventionsModule.armGroups[2].label	"Regimen C (Placebo)"
+protocolSection.armsInterventionsModule.armGroups[2].type	"PLACEBO_COMPARATOR"
+protocolSection.armsInterventionsModule.armGroups[2].description	"Participants will receive either a single 40 mg/kg placebo LD (Dose 1) followed by nine 20 mg/kg maintenance dose (MDs) (Doses 2 to 10) of placebo twice daily or single 60 mg/kg placebo LD (Dose 1) followed by nine 40 mg/kg placebo MDs (Doses 2 to 10), twice daily up to Day 5/6."
+protocolSection.armsInterventionsModule.armGroups[2].interventionNames	["Drug: Placebo"]
+protocolSection.armsInterventionsModule.interventions[0].type	"DRUG"
+protocolSection.armsInterventionsModule.interventions[0].name	"[INTERVENTION_1]"
+protocolSection.armsInterventionsModule.interventions[1].type	"DRUG"
+protocolSection.armsInterventionsModule.interventions[1].name	"Placebo"

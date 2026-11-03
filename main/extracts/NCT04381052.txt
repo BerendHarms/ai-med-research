@@ -1,0 +1,21 @@
+#judge_outcomes	[]
+protocolSection.identificationModule.briefTitle	"Study for the Use of the IL-6 Inhibitor [INTERVENTION_1] in Patients With Life-threatening COVID-19 Infection"
+protocolSection.statusModule.overallStatus	"TERMINATED"
+protocolSection.statusModule.whyStopped	"Study terminated due to poor enrollment. Data was not analyzed or disclosed due to subject confidentiality being an issue (n=1)."
+protocolSection.conditionsModule.conditions	["COVID-19"]
+protocolSection.designModule.phases	["PHASE2"]
+protocolSection.designModule.designInfo.allocation	"RANDOMIZED"
+protocolSection.designModule.designInfo.primaryPurpose	"TREATMENT"
+protocolSection.designModule.designInfo.maskingInfo.masking	"DOUBLE"
+protocolSection.armsInterventionsModule.armGroups[0].label	"[INTERVENTION_1] 25 mg"
+protocolSection.armsInterventionsModule.armGroups[0].type	"EXPERIMENTAL"
+protocolSection.armsInterventionsModule.armGroups[0].description	"The first dose will be administered as soon as possible after the patient is enrolled and randomized into the [INTERVENTION_1] 25 mg arm. The route of administration will be intravenous. Each dose will be administered as an infusion that is run over 30 minutes. Serum C-reactive protein (CRP) will be evaluated at baseline and on days 1 and 2 following [INTERVENTION_1] administration. If the CRP does not decrease by 50% within 36-48 hours after the first dose, a second dose of 25 mg [INTERVENTION_1] will be given no later than day 3."
+protocolSection.armsInterventionsModule.armGroups[0].interventionNames	["Drug: [INTERVENTION_1]"]
+protocolSection.armsInterventionsModule.armGroups[1].label	"Placebo"
+protocolSection.armsInterventionsModule.armGroups[1].type	"PLACEBO_COMPARATOR"
+protocolSection.armsInterventionsModule.armGroups[1].description	"The first dose will be administered as soon as possible after the patient is enrolled and randomized into the Placebo arm. The route of administration will be intravenous. Each dose will be administered as an infusion that is run over 30 minutes. Serum CRP will be evaluated at baseline and on days 1 and 2 following [INTERVENTION_1] administration. If the CRP does not decrease by 50% within 36-48 hours after the first dose, a second dose of placebo will be given no later than day 3."
+protocolSection.armsInterventionsModule.armGroups[1].interventionNames	["Other: Placebo"]
+protocolSection.armsInterventionsModule.interventions[0].type	"DRUG"
+protocolSection.armsInterventionsModule.interventions[0].name	"[INTERVENTION_1]"
+protocolSection.armsInterventionsModule.interventions[1].type	"OTHER"
+protocolSection.armsInterventionsModule.interventions[1].name	"Placebo"

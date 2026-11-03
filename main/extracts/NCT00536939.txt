@@ -1,0 +1,25 @@
+#judge_outcomes	[]
+protocolSection.identificationModule.briefTitle	"Trial of [INTERVENTION_3], [INTERVENTION_2], and [INTERVENTION_1] Versus [INTERVENTION_3], [INTERVENTION_2] and Placebo for Breast Cancer"
+protocolSection.statusModule.overallStatus	"TERMINATED"
+protocolSection.statusModule.whyStopped	"Study has been terminated due to slow enrollment"
+protocolSection.conditionsModule.conditions	["Breast Cancer"]
+protocolSection.designModule.phases	["PHASE2"]
+protocolSection.designModule.designInfo.allocation	"RANDOMIZED"
+protocolSection.designModule.designInfo.primaryPurpose	"TREATMENT"
+protocolSection.designModule.designInfo.maskingInfo.masking	"DOUBLE"
+protocolSection.armsInterventionsModule.armGroups[0].label	"[INTERVENTION_1] + [INTERVENTION_2] + [INTERVENTION_3]"
+protocolSection.armsInterventionsModule.armGroups[0].type	"EXPERIMENTAL"
+protocolSection.armsInterventionsModule.armGroups[0].description	"Participants randomized to this arm (Arm A) will receive [INTERVENTION_1], [INTERVENTION_3] and [INTERVENTION_2] until disease progression.\n\nPrior to randomization, a safety lead-in will be conducted in 6 participants who will be treated according to Arm A for 2 cycles (1 cycle = 28 days). Only after an acceptable safety analysis of the safety lead-in, will other participants be randomized to Phase 2 (either Arm A or Arm B). In Phase 2, participants from the safety lead-in will continue treatment according to [INTERVENTION_1] + [INTERVENTION_2] + [INTERVENTION_3] (Arm A)."
+protocolSection.armsInterventionsModule.armGroups[0].interventionNames	["Drug: [INTERVENTION_1]", "Drug: [INTERVENTION_2]", "Drug: [INTERVENTION_3]"]
+protocolSection.armsInterventionsModule.armGroups[1].label	"[INTERVENTION_2] + [INTERVENTION_3] + Placebo"
+protocolSection.armsInterventionsModule.armGroups[1].type	"PLACEBO_COMPARATOR"
+protocolSection.armsInterventionsModule.armGroups[1].description	"Participants randomized to this arm (Arm B) will receive [INTERVENTION_2], [INTERVENTION_3] and placebo until disease progression."
+protocolSection.armsInterventionsModule.armGroups[1].interventionNames	["Drug: [INTERVENTION_2]", "Drug: [INTERVENTION_3]", "Drug: Placebo"]
+protocolSection.armsInterventionsModule.interventions[0].type	"DRUG"
+protocolSection.armsInterventionsModule.interventions[0].name	"[INTERVENTION_1]"
+protocolSection.armsInterventionsModule.interventions[1].type	"DRUG"
+protocolSection.armsInterventionsModule.interventions[1].name	"[INTERVENTION_2]"
+protocolSection.armsInterventionsModule.interventions[2].type	"DRUG"
+protocolSection.armsInterventionsModule.interventions[2].name	"[INTERVENTION_3]"
+protocolSection.armsInterventionsModule.interventions[3].type	"DRUG"
+protocolSection.armsInterventionsModule.interventions[3].name	"Placebo"

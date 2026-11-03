@@ -1,0 +1,21 @@
+#judge_outcomes	[]
+protocolSection.identificationModule.briefTitle	"The Rapid Study: Randomized Phase II Study To Expedite Allogeneic [INTERVENTION_1] With Immediate Haploidentical Plus [INTERVENTION_2] Cord [INTERVENTION_2] Search Versus Matched [INTERVENTION_2] [INTERVENTION_2] Search For AML And High-Risk MDS Patients"
+protocolSection.statusModule.overallStatus	"TERMINATED"
+protocolSection.statusModule.whyStopped	"Poor accrual"
+protocolSection.conditionsModule.conditions	["Acute Myeloid Leukemia (AML)", "Myelodysplastic Syndrome (MDS)"]
+protocolSection.designModule.phases	["PHASE2"]
+protocolSection.designModule.designInfo.allocation	"RANDOMIZED"
+protocolSection.designModule.designInfo.primaryPurpose	"TREATMENT"
+protocolSection.designModule.designInfo.maskingInfo.masking	"NONE"
+protocolSection.armsInterventionsModule.armGroups[0].label	"[INTERVENTION_1] Search"
+protocolSection.armsInterventionsModule.armGroups[0].type	"OTHER"
+protocolSection.armsInterventionsModule.armGroups[0].description	"If subject meets the inclusion criteria and consents, will undergo a [INTERVENTION_1]."
+protocolSection.armsInterventionsModule.armGroups[0].interventionNames	["Biological: [INTERVENTION_1]"]
+protocolSection.armsInterventionsModule.armGroups[1].label	"Matched [INTERVENTION_2] [INTERVENTION_2] Search (MUD)"
+protocolSection.armsInterventionsModule.armGroups[1].type	"OTHER"
+protocolSection.armsInterventionsModule.armGroups[1].description	"If subject meets the inclusion criteria and consents, will undergo a MUD [INTERVENTION_1]."
+protocolSection.armsInterventionsModule.armGroups[1].interventionNames	["Procedure: [INTERVENTION_2]"]
+protocolSection.armsInterventionsModule.interventions[0].type	"BIOLOGICAL"
+protocolSection.armsInterventionsModule.interventions[0].name	"[INTERVENTION_1]"
+protocolSection.armsInterventionsModule.interventions[1].type	"PROCEDURE"
+protocolSection.armsInterventionsModule.interventions[1].name	"[INTERVENTION_2]"

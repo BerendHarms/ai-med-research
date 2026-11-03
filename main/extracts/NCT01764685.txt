@@ -1,0 +1,23 @@
+#judge_outcomes	[]
+protocolSection.identificationModule.briefTitle	"[INTERVENTION_1] to Reduce Heavy Drinking in HIV-Positive Heavy Drinkers"
+protocolSection.statusModule.overallStatus	"TERMINATED"
+protocolSection.statusModule.whyStopped	"We terminated the study due to problems recruiting alcoholic subjects with HIV."
+protocolSection.conditionsModule.conditions	["Heavy Drinking", "HIV", "Alcohol Dependence"]
+protocolSection.designModule.phases	["PHASE2"]
+protocolSection.designModule.designInfo.allocation	"RANDOMIZED"
+protocolSection.designModule.designInfo.primaryPurpose	"TREATMENT"
+protocolSection.designModule.designInfo.maskingInfo.masking	"DOUBLE"
+protocolSection.armsInterventionsModule.armGroups[0].label	"[INTERVENTION_1] + [INTERVENTION_2]"
+protocolSection.armsInterventionsModule.armGroups[0].type	"EXPERIMENTAL"
+protocolSection.armsInterventionsModule.armGroups[0].description	"[INTERVENTION_1] titrated up to 150 mg/day over 5 weeks then maintained for 6 weeks + [INTERVENTION_2] sessions for 15-25 minutes per study visit"
+protocolSection.armsInterventionsModule.armGroups[0].interventionNames	["Drug: [INTERVENTION_1]", "Behavioral: [INTERVENTION_2]"]
+protocolSection.armsInterventionsModule.armGroups[1].label	"Placebo Pill + [INTERVENTION_2]"
+protocolSection.armsInterventionsModule.armGroups[1].type	"PLACEBO_COMPARATOR"
+protocolSection.armsInterventionsModule.armGroups[1].description	"Sugar pill with dosing schedule matched to intervention group + [INTERVENTION_2] sessions for 15-25 minutes per study visit"
+protocolSection.armsInterventionsModule.armGroups[1].interventionNames	["Behavioral: [INTERVENTION_2]", "Drug: Placebo"]
+protocolSection.armsInterventionsModule.interventions[0].type	"DRUG"
+protocolSection.armsInterventionsModule.interventions[0].name	"[INTERVENTION_1]"
+protocolSection.armsInterventionsModule.interventions[1].type	"BEHAVIORAL"
+protocolSection.armsInterventionsModule.interventions[1].name	"[INTERVENTION_2]"
+protocolSection.armsInterventionsModule.interventions[2].type	"DRUG"
+protocolSection.armsInterventionsModule.interventions[2].name	"Placebo"

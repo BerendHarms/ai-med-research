@@ -1,0 +1,55 @@
+#judge_outcomes	[0]
+protocolSection.identificationModule.briefTitle	"Efficacy and Safety of [INTERVENTION_2] Used in Combination With Metformin in Participants With Hypertension and Diabetes"
+protocolSection.statusModule.overallStatus	"TERMINATED"
+protocolSection.statusModule.whyStopped	"Business Decision; No Safety Or Efficacy Concerns. (See below)"
+protocolSection.conditionsModule.conditions	["Hypertension", "Diabetes"]
+protocolSection.designModule.phases	["PHASE3"]
+protocolSection.designModule.designInfo.allocation	"RANDOMIZED"
+protocolSection.designModule.designInfo.primaryPurpose	"TREATMENT"
+protocolSection.designModule.designInfo.maskingInfo.masking	"QUADRUPLE"
+protocolSection.armsInterventionsModule.armGroups[0].label	"Placebo QD"
+protocolSection.armsInterventionsModule.armGroups[0].type	"PLACEBO_COMPARATOR"
+protocolSection.armsInterventionsModule.armGroups[0].description	"[INTERVENTION_2] placebo-matching tablets, orally, once daily for up to 24 weeks."
+protocolSection.armsInterventionsModule.armGroups[0].interventionNames	["Drug: Placebo"]
+protocolSection.armsInterventionsModule.armGroups[1].label	"[INTERVENTION_2] 40 mg QD"
+protocolSection.armsInterventionsModule.armGroups[1].type	"EXPERIMENTAL"
+protocolSection.armsInterventionsModule.armGroups[1].description	"[INTERVENTION_2] 40 mg, tablets, orally, once daily for up to 24 weeks."
+protocolSection.armsInterventionsModule.armGroups[1].interventionNames	["Drug: [INTERVENTION_2]"]
+protocolSection.armsInterventionsModule.armGroups[2].label	"[INTERVENTION_2] 80 mg QD"
+protocolSection.armsInterventionsModule.armGroups[2].type	"EXPERIMENTAL"
+protocolSection.armsInterventionsModule.armGroups[2].description	"[INTERVENTION_2] 80 mg, tablets, orally, once daily for up to 24 weeks."
+protocolSection.armsInterventionsModule.armGroups[2].interventionNames	["Drug: [INTERVENTION_2]"]
+protocolSection.armsInterventionsModule.interventions[0].type	"DRUG"
+protocolSection.armsInterventionsModule.interventions[0].name	"Placebo"
+protocolSection.armsInterventionsModule.interventions[1].type	"DRUG"
+protocolSection.armsInterventionsModule.interventions[1].name	"[INTERVENTION_2]"
+protocolSection.armsInterventionsModule.interventions[2].type	"DRUG"
+protocolSection.armsInterventionsModule.interventions[2].name	"[INTERVENTION_2]"
+resultsSection.outcomeMeasuresModule.outcomeMeasures[0].type	"PRIMARY"
+resultsSection.outcomeMeasuresModule.outcomeMeasures[0].title	"Change From Baseline in Trough Sitting Clinic Systolic Blood Pressure"
+resultsSection.outcomeMeasuresModule.outcomeMeasures[0].description	"The change in trough systolic blood pressure measured at week 8 relative to baseline. The trough is the average of the non-missing values of the 3 serial trough sitting systolic blood pressure measurements."
+resultsSection.outcomeMeasuresModule.outcomeMeasures[0].populationDescription	"The full analysis set included all randomized participants who took at least 1 dose of double-blind study medication. Missing values were imputed using last observation carried forward."
+resultsSection.outcomeMeasuresModule.outcomeMeasures[0].reportingStatus	"POSTED"
+resultsSection.outcomeMeasuresModule.outcomeMeasures[0].paramType	"LEAST_SQUARES_MEAN"
+resultsSection.outcomeMeasuresModule.outcomeMeasures[0].dispersionType	"Standard Error"
+resultsSection.outcomeMeasuresModule.outcomeMeasures[0].unitOfMeasure	"mm Hg"
+resultsSection.outcomeMeasuresModule.outcomeMeasures[0].timeFrame	"Baseline and Week 8"
+resultsSection.outcomeMeasuresModule.outcomeMeasures[0].groups[0].id	"OG000"
+resultsSection.outcomeMeasuresModule.outcomeMeasures[0].groups[0].title	"Placebo QD"
+resultsSection.outcomeMeasuresModule.outcomeMeasures[0].groups[0].description	"[INTERVENTION_2] placebo-matching tablets, orally, once daily for up to 24 weeks."
+resultsSection.outcomeMeasuresModule.outcomeMeasures[0].groups[1].id	"OG001"
+resultsSection.outcomeMeasuresModule.outcomeMeasures[0].groups[1].title	"[INTERVENTION_2] 40 mg QD"
+resultsSection.outcomeMeasuresModule.outcomeMeasures[0].groups[1].description	"[INTERVENTION_2] 40 mg, tablets, orally, once daily for up to 24 weeks."
+resultsSection.outcomeMeasuresModule.outcomeMeasures[0].groups[2].id	"OG002"
+resultsSection.outcomeMeasuresModule.outcomeMeasures[0].groups[2].title	"[INTERVENTION_2] 80 mg QD"
+resultsSection.outcomeMeasuresModule.outcomeMeasures[0].groups[2].description	"[INTERVENTION_2] 80 mg, tablets, orally, once daily for up to 24 weeks."
+resultsSection.outcomeMeasuresModule.outcomeMeasures[0].analyses[0].groupIds	["OG000", "OG002"]
+resultsSection.outcomeMeasuresModule.outcomeMeasures[0].analyses[0].nonInferiorityType	"SUPERIORITY_OR_OTHER"
+resultsSection.outcomeMeasuresModule.outcomeMeasures[0].analyses[0].testedNonInferiority	false
+resultsSection.outcomeMeasuresModule.outcomeMeasures[0].analyses[0].statisticalMethod	"ANCOVA"
+resultsSection.outcomeMeasuresModule.outcomeMeasures[0].analyses[0].pValueComment	"Sequential testing was used to control for multiple comparisons. [INTERVENTION_#] ## mg was first compared to placebo and if p-value ≤#.## then azilsartaon [INTERVENTION_#] ## mg was compared to placebo."
+resultsSection.outcomeMeasuresModule.outcomeMeasures[0].analyses[1].groupIds	["OG000", "OG001"]
+resultsSection.outcomeMeasuresModule.outcomeMeasures[0].analyses[1].nonInferiorityType	"SUPERIORITY_OR_OTHER"
+resultsSection.outcomeMeasuresModule.outcomeMeasures[0].analyses[1].testedNonInferiority	false
+resultsSection.outcomeMeasuresModule.outcomeMeasures[0].analyses[1].statisticalMethod	"ANCOVA"
+resultsSection.outcomeMeasuresModule.outcomeMeasures[0].analyses[1].pValueComment	"Sequential testing was used to control for multiple comparisons. [INTERVENTION_#] ## mg was first compared to placebo and if p-value ≤#.## then azilsartaon [INTERVENTION_#] ## mg was compared to placebo."

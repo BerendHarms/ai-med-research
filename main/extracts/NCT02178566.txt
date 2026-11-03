@@ -1,0 +1,19 @@
+#judge_outcomes	[]
+protocolSection.identificationModule.briefTitle	"Pulmonary Rehab in Chronic Obstructive Pulmonary Disease (COPD): Response to [INTERVENTION_1]"
+protocolSection.statusModule.overallStatus	"TERMINATED"
+protocolSection.statusModule.whyStopped	"Unable to enroll"
+protocolSection.conditionsModule.conditions	["Chronic Obstructive Pulmonary Disease (COPD)"]
+protocolSection.designModule.phases	["PHASE2"]
+protocolSection.designModule.designInfo.allocation	"RANDOMIZED"
+protocolSection.designModule.designInfo.primaryPurpose	"TREATMENT"
+protocolSection.designModule.designInfo.maskingInfo.masking	"TRIPLE"
+protocolSection.armsInterventionsModule.armGroups[0].label	"[INTERVENTION_1] Placebo"
+protocolSection.armsInterventionsModule.armGroups[0].type	"PLACEBO_COMPARATOR"
+protocolSection.armsInterventionsModule.armGroups[0].description	"A dose of placebo resembling [INTERVENTION_1] will be administered to all study participants in the placebo comparator arm prior to each of their Pulmonary Rehab sessions. A dose of [INTERVENTION_1] albuterol will be administered prior to each [INTERVENTION_1] agent. Vitals signs will be taken prior to administering the dose and no medication will be given if the systolic blood pressure in \\< 85 mm Hg. Three puffs of [INTERVENTION_1] trepostinil dose will be administered each time to all patients ."
+protocolSection.armsInterventionsModule.armGroups[0].interventionNames	["Drug: [INTERVENTION_1]"]
+protocolSection.armsInterventionsModule.armGroups[1].label	"[INTERVENTION_1]"
+protocolSection.armsInterventionsModule.armGroups[1].type	"ACTIVE_COMPARATOR"
+protocolSection.armsInterventionsModule.armGroups[1].description	"A dose of [INTERVENTION_1] will be administered to all study participants prior to each of their Pulmonary Rehab sessions. A dose of [INTERVENTION_1] albuterol will be administered prior to each [INTERVENTION_1] agent. Vitals signs will be taken prior to administering the dose and no medication will be given if the systolic blood pressure in \\< 85 mm Hg. Three puffs of [INTERVENTION_1] dose will be administered each time to all patients ."
+protocolSection.armsInterventionsModule.armGroups[1].interventionNames	["Drug: [INTERVENTION_1]"]
+protocolSection.armsInterventionsModule.interventions[0].type	"DRUG"
+protocolSection.armsInterventionsModule.interventions[0].name	"[INTERVENTION_1]"

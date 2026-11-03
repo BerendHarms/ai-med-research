@@ -1,0 +1,23 @@
+#judge_outcomes	[]
+protocolSection.identificationModule.briefTitle	"[INTERVENTION_1] [INTERVENTION_1], CD40 Agonist [INTERVENTION_2], and Stereotactic Radiotherapy"
+protocolSection.statusModule.overallStatus	"TERMINATED"
+protocolSection.statusModule.whyStopped	"Low accrual"
+protocolSection.conditionsModule.conditions	["Non Small Cell Lung Cancer", "Lung Cancer"]
+protocolSection.designModule.phases	["PHASE1", "PHASE2"]
+protocolSection.designModule.designInfo.allocation	"RANDOMIZED"
+protocolSection.designModule.designInfo.primaryPurpose	"TREATMENT"
+protocolSection.designModule.designInfo.maskingInfo.masking	"NONE"
+protocolSection.armsInterventionsModule.armGroups[0].label	"[INTERVENTION_1], [INTERVENTION_2], and [INTERVENTION_3]"
+protocolSection.armsInterventionsModule.armGroups[0].type	"EXPERIMENTAL"
+protocolSection.armsInterventionsModule.armGroups[0].description	"Subjects on either study arm with limited disease will receive [INTERVENTION_3] to all evident sites of active disease. Subjects on Arm 1 with extensive disease will initially receive [INTERVENTION_3] to a single site of disease but may receive additional \"cycles\" of [INTERVENTION_1] [INTERVENTION_1], [INTERVENTION_2] [INTERVENTION_2], and [INTERVENTION_3] at later time points."
+protocolSection.armsInterventionsModule.armGroups[0].interventionNames	["Drug: [INTERVENTION_1]", "Biological: [INTERVENTION_2]", "Radiation: [INTERVENTION_3]"]
+protocolSection.armsInterventionsModule.armGroups[1].label	"Standard care"
+protocolSection.armsInterventionsModule.armGroups[1].type	"ACTIVE_COMPARATOR"
+protocolSection.armsInterventionsModule.armGroups[1].description	"Subjects on either study arm with limited disease will receive [INTERVENTION_3] to all evident sites of active disease.Subjects on Arm 2 with extensive disease are expected to receive some form of standard systemic therapy (e.g., docetaxel). Subjects on Arm 2 with limited disease may also receive standard systemic therapy following completion of [INTERVENTION_3] to all sites of evident disease, at the discretion of the treating physicians."
+protocolSection.armsInterventionsModule.armGroups[1].interventionNames	["Radiation: [INTERVENTION_3]"]
+protocolSection.armsInterventionsModule.interventions[0].type	"DRUG"
+protocolSection.armsInterventionsModule.interventions[0].name	"[INTERVENTION_1]"
+protocolSection.armsInterventionsModule.interventions[1].type	"BIOLOGICAL"
+protocolSection.armsInterventionsModule.interventions[1].name	"[INTERVENTION_2]"
+protocolSection.armsInterventionsModule.interventions[2].type	"RADIATION"
+protocolSection.armsInterventionsModule.interventions[2].name	"[INTERVENTION_3]"

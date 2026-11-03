@@ -1,0 +1,33 @@
+#judge_outcomes	[]
+protocolSection.identificationModule.briefTitle	"A Study of [INTERVENTION_1] Compared to [INTERVENTION_1]/[INTERVENTION_4] in Pediatric Patients With Hypertension (0954A-327)"
+protocolSection.statusModule.overallStatus	"TERMINATED"
+protocolSection.statusModule.whyStopped	"Achieving site readiness and enrolling the trial within a reasonable time"
+protocolSection.conditionsModule.conditions	["Hypertension"]
+protocolSection.designModule.phases	["PHASE3"]
+protocolSection.designModule.designInfo.allocation	"RANDOMIZED"
+protocolSection.designModule.designInfo.primaryPurpose	"TREATMENT"
+protocolSection.designModule.designInfo.maskingInfo.masking	"DOUBLE"
+protocolSection.armsInterventionsModule.armGroups[0].label	"[INTERVENTION_1] 50 mg"
+protocolSection.armsInterventionsModule.armGroups[0].type	"ACTIVE_COMPARATOR"
+protocolSection.armsInterventionsModule.armGroups[0].description	"[INTERVENTION_1] 50 mg tablet, oral, once daily for 4 weeks. Participant also will be co-administered placebo for [INTERVENTION_1] 50 mg/[INTERVENTION_1] ([INTERVENTION_4]) 12.5 mg once daily for 4 weeks"
+protocolSection.armsInterventionsModule.armGroups[0].interventionNames	["Drug: [INTERVENTION_2]", "Drug: Placebo for [INTERVENTION_1]/[INTERVENTION_4]"]
+protocolSection.armsInterventionsModule.armGroups[1].label	"[INTERVENTION_1] 100 mg"
+protocolSection.armsInterventionsModule.armGroups[1].type	"ACTIVE_COMPARATOR"
+protocolSection.armsInterventionsModule.armGroups[1].description	"[INTERVENTION_1] 100 mg tablet, oral, once daily for 4 weeks. Participant also will be co-administered placebo for [INTERVENTION_1] 100 mg/[INTERVENTION_1] ([INTERVENTION_4]) 12.5 mg once daily for 4 weeks"
+protocolSection.armsInterventionsModule.armGroups[1].interventionNames	["Drug: [INTERVENTION_2]", "Drug: Placebo for [INTERVENTION_1]/[INTERVENTION_4]"]
+protocolSection.armsInterventionsModule.armGroups[2].label	"[INTERVENTION_1] 50 mg/[INTERVENTION_4] 12.5 mg"
+protocolSection.armsInterventionsModule.armGroups[2].type	"EXPERIMENTAL"
+protocolSection.armsInterventionsModule.armGroups[2].description	"[INTERVENTION_1] 50 mg/[INTERVENTION_1] ([INTERVENTION_4]) 12.5 mg tablet, oral, once daily for 4 weeks. Participant also will be co-administered placebo for [INTERVENTION_1] 50 mg once daily for 4 weeks"
+protocolSection.armsInterventionsModule.armGroups[2].interventionNames	["Drug: [INTERVENTION_1]", "Drug: Placebo for [INTERVENTION_1]"]
+protocolSection.armsInterventionsModule.armGroups[3].label	"[INTERVENTION_1] 100 mg/[INTERVENTION_4] 12.5 mg"
+protocolSection.armsInterventionsModule.armGroups[3].type	"EXPERIMENTAL"
+protocolSection.armsInterventionsModule.armGroups[3].description	"[INTERVENTION_1] 100 mg/[INTERVENTION_1] ([INTERVENTION_4]) 12.5 mg tablet, oral, once daily for 4 weeks. Participant also will be co-administered placebo for [INTERVENTION_1] 100 mg once daily for 4 weeks"
+protocolSection.armsInterventionsModule.armGroups[3].interventionNames	["Drug: [INTERVENTION_1]", "Drug: Placebo for [INTERVENTION_1]"]
+protocolSection.armsInterventionsModule.interventions[0].type	"DRUG"
+protocolSection.armsInterventionsModule.interventions[0].name	"[INTERVENTION_1]"
+protocolSection.armsInterventionsModule.interventions[1].type	"DRUG"
+protocolSection.armsInterventionsModule.interventions[1].name	"[INTERVENTION_2]"
+protocolSection.armsInterventionsModule.interventions[2].type	"DRUG"
+protocolSection.armsInterventionsModule.interventions[2].name	"Placebo for [INTERVENTION_1]"
+protocolSection.armsInterventionsModule.interventions[3].type	"DRUG"
+protocolSection.armsInterventionsModule.interventions[3].name	"Placebo for [INTERVENTION_1]/[INTERVENTION_4]"

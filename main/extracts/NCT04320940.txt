@@ -1,0 +1,32 @@
+#judge_outcomes	[0]
+protocolSection.identificationModule.briefTitle	"Efficacy and Safety of Intravenous [INTERVENTION_1] in Neonatal Seizures"
+protocolSection.statusModule.overallStatus	"TERMINATED"
+protocolSection.statusModule.whyStopped	"Insufficient participant recruitment hindered the study's progress, preventing robust data collection and compromising statistical power"
+protocolSection.conditionsModule.conditions	["Epilepsy, Benign Neonatal"]
+protocolSection.designModule.phases	["PHASE3"]
+protocolSection.designModule.designInfo.allocation	"RANDOMIZED"
+protocolSection.designModule.designInfo.primaryPurpose	"TREATMENT"
+protocolSection.designModule.designInfo.maskingInfo.masking	"QUADRUPLE"
+protocolSection.armsInterventionsModule.armGroups[0].label	"[INTERVENTION_1] 20mg"
+protocolSection.armsInterventionsModule.armGroups[0].type	"ACTIVE_COMPARATOR"
+protocolSection.armsInterventionsModule.armGroups[0].description	"Following confirmation of seizure criteria and randomization, subjects will receive [INTERVENTION_1] 20 mg/kg (first/initial dose) followed by 20 mg/kg (if required)."
+protocolSection.armsInterventionsModule.armGroups[0].interventionNames	["Drug: [INTERVENTION_1]"]
+protocolSection.armsInterventionsModule.armGroups[1].label	"[INTERVENTION_1] 40mg"
+protocolSection.armsInterventionsModule.armGroups[1].type	"ACTIVE_COMPARATOR"
+protocolSection.armsInterventionsModule.armGroups[1].description	"Following confirmation of seizure criteria and randomization, subjects will receive [INTERVENTION_1] 40 mg/kg (first/initial dose) followed by 10 mg/kg (if required)."
+protocolSection.armsInterventionsModule.armGroups[1].interventionNames	["Drug: [INTERVENTION_1]"]
+protocolSection.armsInterventionsModule.interventions[0].type	"DRUG"
+protocolSection.armsInterventionsModule.interventions[0].name	"[INTERVENTION_1]"
+resultsSection.outcomeMeasuresModule.outcomeMeasures[0].type	"PRIMARY"
+resultsSection.outcomeMeasuresModule.outcomeMeasures[0].title	"Neonates Who do Not Require Additional Seizure Treatment After the First Dose of [INTERVENTION_1]."
+resultsSection.outcomeMeasuresModule.outcomeMeasures[0].description	"Percent of neonates who do not require additional seizure treatment after the first dose of [INTERVENTION_1] during the first 24 hours after treatment."
+resultsSection.outcomeMeasuresModule.outcomeMeasures[0].reportingStatus	"POSTED"
+resultsSection.outcomeMeasuresModule.outcomeMeasures[0].paramType	"COUNT_OF_PARTICIPANTS"
+resultsSection.outcomeMeasuresModule.outcomeMeasures[0].unitOfMeasure	"Participants"
+resultsSection.outcomeMeasuresModule.outcomeMeasures[0].timeFrame	"24 hours"
+resultsSection.outcomeMeasuresModule.outcomeMeasures[0].groups[0].id	"OG000"
+resultsSection.outcomeMeasuresModule.outcomeMeasures[0].groups[0].title	"[INTERVENTION_1] 20mg"
+resultsSection.outcomeMeasuresModule.outcomeMeasures[0].groups[0].description	"Following confirmation of seizure criteria and randomization, subjects will receive [INTERVENTION_1] 20 mg/kg (first/initial dose) followed by 20 mg/kg (if required).\n\n[INTERVENTION_1]: The initial dose will be administered intravenously over a 30-minute period. The time period between the first and second dose of [INTERVENTION_1] cannot occur within 30 minutes of the end of the first dose."
+resultsSection.outcomeMeasuresModule.outcomeMeasures[0].groups[1].id	"OG001"
+resultsSection.outcomeMeasuresModule.outcomeMeasures[0].groups[1].title	"[INTERVENTION_1] 40mg"
+resultsSection.outcomeMeasuresModule.outcomeMeasures[0].groups[1].description	"Following confirmation of seizure criteria and randomization, subjects will receive [INTERVENTION_1] 40 mg/kg (first/initial dose) followed by 10 mg/kg (if required).\n\n[INTERVENTION_1]: The initial dose will be administered intravenously over a 30-minute period. The time period between the first and second dose of [INTERVENTION_1] cannot occur within 30 minutes of the end of the first dose."

@@ -1,0 +1,18 @@
+#judge_outcomes	[]
+protocolSection.identificationModule.briefTitle	"Preemptive Strike With [INTERVENTION_1] in Multiple Myeloma Patients"
+protocolSection.statusModule.overallStatus	"TERMINATED"
+protocolSection.statusModule.whyStopped	"Due to poor accrual"
+protocolSection.conditionsModule.conditions	["Multiple Myeloma"]
+protocolSection.designModule.phases	["PHASE3"]
+protocolSection.designModule.designInfo.allocation	"RANDOMIZED"
+protocolSection.designModule.designInfo.primaryPurpose	"TREATMENT"
+protocolSection.designModule.designInfo.maskingInfo.masking	"NONE"
+protocolSection.armsInterventionsModule.armGroups[0].label	"[INTERVENTION_1]/Treatment Arm"
+protocolSection.armsInterventionsModule.armGroups[0].type	"ACTIVE_COMPARATOR"
+protocolSection.armsInterventionsModule.armGroups[0].description	"[INTERVENTION_1] Maintenance Year 1 - [INTERVENTION_1] days 1, 4, 8, 11 every 28 days Year 2 - [INTERVENTION_1] days 1, 4, 8, 11 every 2 months Year 3 - [INTERVENTION_1] days 1, 4, 8, 11 every 3 months"
+protocolSection.armsInterventionsModule.armGroups[0].interventionNames	["Drug: [INTERVENTION_1]"]
+protocolSection.armsInterventionsModule.armGroups[1].label	"Observation Arm (watchful waiting)"
+protocolSection.armsInterventionsModule.armGroups[1].type	"NO_INTERVENTION"
+protocolSection.armsInterventionsModule.armGroups[1].description	"monitor myeloma parameters every 3-6 months"
+protocolSection.armsInterventionsModule.interventions[0].type	"DRUG"
+protocolSection.armsInterventionsModule.interventions[0].name	"[INTERVENTION_1]"

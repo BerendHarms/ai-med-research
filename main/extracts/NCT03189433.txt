@@ -1,0 +1,18 @@
+#judge_outcomes	[]
+protocolSection.identificationModule.briefTitle	"Efficacy and Safety Study of [INTERVENTION_1] as Adjuvant Treatment in Subjects With Psychostimulant Drug-Induced Toxicity (PDIT)"
+protocolSection.statusModule.overallStatus	"TERMINATED"
+protocolSection.statusModule.whyStopped	"Limited enrollment"
+protocolSection.conditionsModule.conditions	["Drug Toxicity Psychotropic Agents Psychostimulants"]
+protocolSection.designModule.phases	["PHASE2"]
+protocolSection.designModule.designInfo.allocation	"RANDOMIZED"
+protocolSection.designModule.designInfo.primaryPurpose	"TREATMENT"
+protocolSection.designModule.designInfo.maskingInfo.masking	"NONE"
+protocolSection.armsInterventionsModule.armGroups[0].label	"[INTERVENTION_1] + Standard of Care"
+protocolSection.armsInterventionsModule.armGroups[0].type	"ACTIVE_COMPARATOR"
+protocolSection.armsInterventionsModule.armGroups[0].description	"[INTERVENTION_1] ([INTERVENTION_1] sodium) 50 mg/mL suspension to be administered as a rapid IV push of 2.5 mg/kg, added to Standard of Care (SOC). SOC is defined as efficient body cooling by physical methods and supportive measures \\[ice packs, evaporative cooling(application of room temperature water via mist with use of a fan\\], benzodiazepines to ameliorate shivering, IV fluids, respiratory support, and other treatments deemed necessary to treat complications or comorbidities\\]. Administer a single dose of [INTERVENTION_1]. If a subject does not show an adequate clinical response within 10 - 30 minutes post-dose, a second IV bolus dose of 2.5 mg/kg may be administered."
+protocolSection.armsInterventionsModule.armGroups[0].interventionNames	["Drug: [INTERVENTION_1]"]
+protocolSection.armsInterventionsModule.armGroups[1].label	"Standard of Care only (SOC)"
+protocolSection.armsInterventionsModule.armGroups[1].type	"NO_INTERVENTION"
+protocolSection.armsInterventionsModule.armGroups[1].description	"Standard of Care is defined as efficient body cooling by physical methods and supportive methods and supportive measures\\[ice packs, evaporative cooling (application of room temperature water via mist with use of a fan\\], benzodiazepines to ameliorate shivering, IV fluids, respiratory support, and other treatments deemed necessary to treat complications or comorbidities\\]."
+protocolSection.armsInterventionsModule.interventions[0].type	"DRUG"
+protocolSection.armsInterventionsModule.interventions[0].name	"[INTERVENTION_1]"

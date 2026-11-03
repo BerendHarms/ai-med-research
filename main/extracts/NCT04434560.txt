@@ -1,0 +1,20 @@
+#judge_outcomes	[]
+protocolSection.identificationModule.briefTitle	"Neoadjuvant Immunotherapy in Brain Metastases"
+protocolSection.statusModule.overallStatus	"TERMINATED"
+protocolSection.statusModule.whyStopped	"Poor enrollment"
+protocolSection.conditionsModule.conditions	["Brain Metastases, Adult"]
+protocolSection.designModule.phases	["PHASE2"]
+protocolSection.designModule.designInfo.allocation	"RANDOMIZED"
+protocolSection.designModule.designInfo.primaryPurpose	"TREATMENT"
+protocolSection.designModule.designInfo.maskingInfo.masking	"NONE"
+protocolSection.armsInterventionsModule.armGroups[0].label	"Standard of Care (no neoadjuvant immunotherapy)"
+protocolSection.armsInterventionsModule.armGroups[0].type	"NO_INTERVENTION"
+protocolSection.armsInterventionsModule.armGroups[0].description	"Patients will proceed to surgical resection with no [INTERVENTION_1]/[INTERVENTION_2] given prior to surgery."
+protocolSection.armsInterventionsModule.armGroups[1].label	"Neoadjuvant Immunotherapy"
+protocolSection.armsInterventionsModule.armGroups[1].type	"EXPERIMENTAL"
+protocolSection.armsInterventionsModule.armGroups[1].description	"Patients will receive a single dose of neoadjuvant [INTERVENTION_1] and [INTERVENTION_2] 7 days (± 3 days) prior to surgical resection."
+protocolSection.armsInterventionsModule.armGroups[1].interventionNames	["Drug: [INTERVENTION_1]", "Drug: [INTERVENTION_2]"]
+protocolSection.armsInterventionsModule.interventions[0].type	"DRUG"
+protocolSection.armsInterventionsModule.interventions[0].name	"[INTERVENTION_1]"
+protocolSection.armsInterventionsModule.interventions[1].type	"DRUG"
+protocolSection.armsInterventionsModule.interventions[1].name	"[INTERVENTION_2]"

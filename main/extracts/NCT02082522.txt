@@ -1,0 +1,23 @@
+#judge_outcomes	[]
+protocolSection.identificationModule.briefTitle	"Efficacy and Safety Study of PDT Using Photofrin in Unresectable Advanced Perihilar Cholangiocarcinoma (OPUS)"
+protocolSection.statusModule.overallStatus	"TERMINATED"
+protocolSection.statusModule.whyStopped	"Accrual rate remaining too low"
+protocolSection.conditionsModule.conditions	["Hilar Cholangiocarcinoma"]
+protocolSection.designModule.phases	["PHASE3"]
+protocolSection.designModule.designInfo.allocation	"RANDOMIZED"
+protocolSection.designModule.designInfo.primaryPurpose	"TREATMENT"
+protocolSection.designModule.designInfo.maskingInfo.masking	"SINGLE"
+protocolSection.armsInterventionsModule.armGroups[0].label	"[INTERVENTION_1] plus SMC"
+protocolSection.armsInterventionsModule.armGroups[0].type	"EXPERIMENTAL"
+protocolSection.armsInterventionsModule.armGroups[0].description	"[INTERVENTION_1] therapy (PDT) involves the i.v. injection of Photofrin followed by the illumination of the tumor using a fiber optic device. Two days after the injection, a laser light (180 J/cm(2)) will be applied to the tumor. A second light application will be given 96-120 hours after Photofrin injection if PDT could not initially be performed on all sides of the tumor. Post illumination, all patients will undergo [INTERVENTION_2] as part of standard medical care procedure. Up to 3 additional courses of PDT using a light dose of 120 J/cm(2) may be given at 3-month intervals. Standard Medical Care (SMC) is defined as [INTERVENTION_2] plus [INTERVENTION_3]."
+protocolSection.armsInterventionsModule.armGroups[0].interventionNames	["Drug: [INTERVENTION_1]", "Procedure: [INTERVENTION_2]", "Drug: [INTERVENTION_3]"]
+protocolSection.armsInterventionsModule.armGroups[1].label	"Standard Medical Care (SMC)"
+protocolSection.armsInterventionsModule.armGroups[1].type	"ACTIVE_COMPARATOR"
+protocolSection.armsInterventionsModule.armGroups[1].description	"Standard Medical Care (SMC) is defined as [INTERVENTION_2] plus [INTERVENTION_3]. The [INTERVENTION_3] will comprise [INTERVENTION_3] (1 000 mg/m(2)) followed by [INTERVENTION_3] (25 mg/m(2)), each administered on days 1 and 8 every 3 weeks (21 day-cycle) for four cycles. An additional 12 weeks of the same [INTERVENTION_3] may be administered if there is no disease progression or intolerable toxicity."
+protocolSection.armsInterventionsModule.armGroups[1].interventionNames	["Procedure: [INTERVENTION_2]", "Drug: [INTERVENTION_3]"]
+protocolSection.armsInterventionsModule.interventions[0].type	"DRUG"
+protocolSection.armsInterventionsModule.interventions[0].name	"[INTERVENTION_1]"
+protocolSection.armsInterventionsModule.interventions[1].type	"PROCEDURE"
+protocolSection.armsInterventionsModule.interventions[1].name	"[INTERVENTION_2]"
+protocolSection.armsInterventionsModule.interventions[2].type	"DRUG"
+protocolSection.armsInterventionsModule.interventions[2].name	"[INTERVENTION_3]"

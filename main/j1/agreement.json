@@ -1,0 +1,1282 @@
+{
+ "items": 3498,
+ "fields": {
+  "J1.category": {
+   "n": 3498,
+   "agreement": 0.9614065180102916,
+   "kappa": 0.948558756285956
+  },
+  "J1.subtype": {
+   "n": 3498,
+   "agreement": 0.9848484848484849,
+   "kappa": 0.9627917749098465
+  }
+ },
+ "confusion_category_A_B": {
+  "'ENROLLMENT' / 'ENROLLMENT'": 1002,
+  "'OTHER' / 'UNCLEAR'": 24,
+  "'DATA_LINKED' / 'DATA_LINKED'": 1040,
+  "'BUSINESS_FUNDING' / 'BUSINESS_FUNDING'": 837,
+  "'UNCLEAR' / 'UNCLEAR'": 122,
+  "'MIXED' / 'MIXED'": 68,
+  "'OTHER' / 'DATA_LINKED'": 27,
+  "'OTHER' / 'OTHER'": 294,
+  "'ENROLLMENT' / 'OTHER'": 3,
+  "'ENROLLMENT' / 'MIXED'": 5,
+  "'UNCLEAR' / 'DATA_LINKED'": 1,
+  "'MIXED' / 'DATA_LINKED'": 1,
+  "'OTHER' / 'BUSINESS_FUNDING'": 13,
+  "'BUSINESS_FUNDING' / 'DATA_LINKED'": 16,
+  "'ENROLLMENT' / 'DATA_LINKED'": 11,
+  "'BUSINESS_FUNDING' / 'OTHER'": 8,
+  "'UNCLEAR' / 'BUSINESS_FUNDING'": 6,
+  "'DATA_LINKED' / 'OTHER'": 2,
+  "'DATA_LINKED' / 'ENROLLMENT'": 2,
+  "'UNCLEAR' / 'ENROLLMENT'": 2,
+  "'MIXED' / 'ENROLLMENT'": 3,
+  "'DATA_LINKED' / 'UNCLEAR'": 3,
+  "'UNCLEAR' / 'OTHER'": 4,
+  "'OTHER' / 'ENROLLMENT'": 2,
+  "'BUSINESS_FUNDING' / 'UNCLEAR'": 1,
+  "'MIXED' / 'BUSINESS_FUNDING'": 1
+ },
+ "verification_errors": {
+  "A": {
+   "NCT00517868": [
+    "quote not found: 'FDA recalled the heparin used in the trial'"
+   ]
+  },
+  "B": {},
+  "A_files": [],
+  "B_files": []
+ },
+ "disagreements": {
+  "NCT00003645": [
+   {
+    "field": "J1.category",
+    "A": "OTHER",
+    "B": "UNCLEAR"
+   }
+  ],
+  "NCT00078897": [
+   {
+    "field": "J1.category",
+    "A": "OTHER",
+    "B": "UNCLEAR"
+   }
+  ],
+  "NCT00089414": [
+   {
+    "field": "J1.category",
+    "A": "OTHER",
+    "B": "DATA_LINKED"
+   }
+  ],
+  "NCT00263211": [
+   {
+    "field": "J1.category",
+    "A": "ENROLLMENT",
+    "B": "OTHER"
+   }
+  ],
+  "NCT00293202": [
+   {
+    "field": "J1.category",
+    "A": "ENROLLMENT",
+    "B": "MIXED"
+   }
+  ],
+  "NCT00294723": [
+   {
+    "field": "J1.category",
+    "A": "ENROLLMENT",
+    "B": "OTHER"
+   }
+  ],
+  "NCT00436748": [
+   {
+    "field": "J1.category",
+    "A": "OTHER",
+    "B": "DATA_LINKED"
+   }
+  ],
+  "NCT00448864": [
+   {
+    "field": "J1.category",
+    "A": "OTHER",
+    "B": "DATA_LINKED"
+   }
+  ],
+  "NCT03462563": [
+   {
+    "field": "J1.category",
+    "A": "UNCLEAR",
+    "B": "DATA_LINKED"
+   }
+  ],
+  "NCT03550313": [
+   {
+    "field": "J1.category",
+    "A": "OTHER",
+    "B": "DATA_LINKED"
+   }
+  ],
+  "NCT03638466": [
+   {
+    "field": "J1.subtype",
+    "A": "FUNDING",
+    "B": "EXPLICIT_BUSINESS"
+   }
+  ],
+  "NCT03895853": [
+   {
+    "field": "J1.category",
+    "A": "OTHER",
+    "B": "UNCLEAR"
+   }
+  ],
+  "NCT04019288": [
+   {
+    "field": "J1.category",
+    "A": "OTHER",
+    "B": "UNCLEAR"
+   }
+  ],
+  "NCT04067492": [
+   {
+    "field": "J1.category",
+    "A": "MIXED",
+    "B": "DATA_LINKED"
+   }
+  ],
+  "NCT04099888": [
+   {
+    "field": "J1.category",
+    "A": "OTHER",
+    "B": "DATA_LINKED"
+   }
+  ],
+  "NCT04103814": [
+   {
+    "field": "J1.category",
+    "A": "OTHER",
+    "B": "BUSINESS_FUNDING"
+   },
+   {
+    "field": "J1.subtype",
+    "A": null,
+    "B": "FUNDING"
+   }
+  ],
+  "NCT04130919": [
+   {
+    "field": "J1.category",
+    "A": "BUSINESS_FUNDING",
+    "B": "DATA_LINKED"
+   },
+   {
+    "field": "J1.subtype",
+    "A": "EXPLICIT_BUSINESS",
+    "B": null
+   }
+  ],
+  "NCT04148352": [
+   {
+    "field": "J1.category",
+    "A": "OTHER",
+    "B": "BUSINESS_FUNDING"
+   },
+   {
+    "field": "J1.subtype",
+    "A": null,
+    "B": "FUNDING"
+   }
+  ],
+  "NCT04243837": [
+   {
+    "field": "J1.category",
+    "A": "BUSINESS_FUNDING",
+    "B": "DATA_LINKED"
+   },
+   {
+    "field": "J1.subtype",
+    "A": "EXPLICIT_BUSINESS",
+    "B": null
+   }
+  ],
+  "NCT04318444": [
+   {
+    "field": "J1.category",
+    "A": "OTHER",
+    "B": "UNCLEAR"
+   }
+  ],
+  "NCT04322682": [
+   {
+    "field": "J1.category",
+    "A": "OTHER",
+    "B": "BUSINESS_FUNDING"
+   },
+   {
+    "field": "J1.subtype",
+    "A": null,
+    "B": "FUNDING"
+   }
+  ],
+  "NCT04341727": [
+   {
+    "field": "J1.category",
+    "A": "ENROLLMENT",
+    "B": "DATA_LINKED"
+   }
+  ],
+  "NCT04353037": [
+   {
+    "field": "J1.category",
+    "A": "ENROLLMENT",
+    "B": "DATA_LINKED"
+   }
+  ],
+  "NCT04354428": [
+   {
+    "field": "J1.category",
+    "A": "OTHER",
+    "B": "DATA_LINKED"
+   }
+  ],
+  "NCT04369742": [
+   {
+    "field": "J1.category",
+    "A": "OTHER",
+    "B": "UNCLEAR"
+   }
+  ],
+  "NCT04421378": [
+   {
+    "field": "J1.category",
+    "A": "BUSINESS_FUNDING",
+    "B": "DATA_LINKED"
+   },
+   {
+    "field": "J1.subtype",
+    "A": "EXPLICIT_BUSINESS",
+    "B": null
+   }
+  ],
+  "NCT04431206": [
+   {
+    "field": "J1.category",
+    "A": "OTHER",
+    "B": "DATA_LINKED"
+   }
+  ],
+  "NCT04498273": [
+   {
+    "field": "J1.category",
+    "A": "OTHER",
+    "B": "DATA_LINKED"
+   }
+  ],
+  "NCT04520607": [
+   {
+    "field": "J1.category",
+    "A": "OTHER",
+    "B": "BUSINESS_FUNDING"
+   },
+   {
+    "field": "J1.subtype",
+    "A": null,
+    "B": "UNSPECIFIED_SPONSOR_DECISION"
+   }
+  ],
+  "NCT04530747": [
+   {
+    "field": "J1.category",
+    "A": "OTHER",
+    "B": "DATA_LINKED"
+   }
+  ],
+  "NCT04553406": [
+   {
+    "field": "J1.category",
+    "A": "BUSINESS_FUNDING",
+    "B": "DATA_LINKED"
+   },
+   {
+    "field": "J1.subtype",
+    "A": "EXPLICIT_BUSINESS",
+    "B": null
+   }
+  ],
+  "NCT04594694": [
+   {
+    "field": "J1.category",
+    "A": "BUSINESS_FUNDING",
+    "B": "DATA_LINKED"
+   },
+   {
+    "field": "J1.subtype",
+    "A": "EXPLICIT_BUSINESS",
+    "B": null
+   }
+  ],
+  "NCT04613453": [
+   {
+    "field": "J1.category",
+    "A": "ENROLLMENT",
+    "B": "DATA_LINKED"
+   }
+  ],
+  "NCT04649060": [
+   {
+    "field": "J1.category",
+    "A": "BUSINESS_FUNDING",
+    "B": "DATA_LINKED"
+   },
+   {
+    "field": "J1.subtype",
+    "A": "FUNDING",
+    "B": null
+   }
+  ],
+  "NCT04688931": [
+   {
+    "field": "J1.category",
+    "A": "BUSINESS_FUNDING",
+    "B": "OTHER"
+   },
+   {
+    "field": "J1.subtype",
+    "A": "EXPLICIT_BUSINESS",
+    "B": null
+   }
+  ],
+  "NCT04697056": [
+   {
+    "field": "J1.category",
+    "A": "OTHER",
+    "B": "BUSINESS_FUNDING"
+   },
+   {
+    "field": "J1.subtype",
+    "A": null,
+    "B": "UNSPECIFIED_SPONSOR_DECISION"
+   }
+  ],
+  "NCT04697069": [
+   {
+    "field": "J1.category",
+    "A": "OTHER",
+    "B": "BUSINESS_FUNDING"
+   },
+   {
+    "field": "J1.subtype",
+    "A": null,
+    "B": "UNSPECIFIED_SPONSOR_DECISION"
+   }
+  ],
+  "NCT04699461": [
+   {
+    "field": "J1.category",
+    "A": "OTHER",
+    "B": "BUSINESS_FUNDING"
+   },
+   {
+    "field": "J1.subtype",
+    "A": null,
+    "B": "UNSPECIFIED_SPONSOR_DECISION"
+   }
+  ],
+  "NCT04784143": [
+   {
+    "field": "J1.category",
+    "A": "OTHER",
+    "B": "BUSINESS_FUNDING"
+   },
+   {
+    "field": "J1.subtype",
+    "A": null,
+    "B": "UNSPECIFIED_SPONSOR_DECISION"
+   }
+  ],
+  "NCT04794803": [
+   {
+    "field": "J1.category",
+    "A": "BUSINESS_FUNDING",
+    "B": "OTHER"
+   },
+   {
+    "field": "J1.subtype",
+    "A": "EXPLICIT_BUSINESS",
+    "B": null
+   }
+  ],
+  "NCT04824794": [
+   {
+    "field": "J1.category",
+    "A": "BUSINESS_FUNDING",
+    "B": "DATA_LINKED"
+   },
+   {
+    "field": "J1.subtype",
+    "A": "EXPLICIT_BUSINESS",
+    "B": null
+   }
+  ],
+  "NCT04902040": [
+   {
+    "field": "J1.category",
+    "A": "OTHER",
+    "B": "UNCLEAR"
+   }
+  ],
+  "NCT04949256": [
+   {
+    "field": "J1.category",
+    "A": "UNCLEAR",
+    "B": "BUSINESS_FUNDING"
+   },
+   {
+    "field": "J1.subtype",
+    "A": null,
+    "B": "EXPLICIT_BUSINESS"
+   }
+  ],
+  "NCT05011513": [
+   {
+    "field": "J1.category",
+    "A": "ENROLLMENT",
+    "B": "DATA_LINKED"
+   }
+  ],
+  "NCT05036681": [
+   {
+    "field": "J1.category",
+    "A": "OTHER",
+    "B": "UNCLEAR"
+   }
+  ],
+  "NCT05053035": [
+   {
+    "field": "J1.category",
+    "A": "BUSINESS_FUNDING",
+    "B": "OTHER"
+   },
+   {
+    "field": "J1.subtype",
+    "A": "EXPLICIT_BUSINESS",
+    "B": null
+   }
+  ],
+  "NCT05114460": [
+   {
+    "field": "J1.category",
+    "A": "DATA_LINKED",
+    "B": "OTHER"
+   }
+  ],
+  "NCT05251233": [
+   {
+    "field": "J1.category",
+    "A": "OTHER",
+    "B": "UNCLEAR"
+   }
+  ],
+  "NCT05251909": [
+   {
+    "field": "J1.category",
+    "A": "OTHER",
+    "B": "DATA_LINKED"
+   }
+  ],
+  "NCT05276401": [
+   {
+    "field": "J1.category",
+    "A": "OTHER",
+    "B": "DATA_LINKED"
+   }
+  ],
+  "NCT05366855": [
+   {
+    "field": "J1.category",
+    "A": "UNCLEAR",
+    "B": "BUSINESS_FUNDING"
+   },
+   {
+    "field": "J1.subtype",
+    "A": null,
+    "B": "UNSPECIFIED_SPONSOR_DECISION"
+   }
+  ],
+  "NCT05574335": [
+   {
+    "field": "J1.category",
+    "A": "BUSINESS_FUNDING",
+    "B": "DATA_LINKED"
+   },
+   {
+    "field": "J1.subtype",
+    "A": "EXPLICIT_BUSINESS",
+    "B": null
+   }
+  ],
+  "NCT05610969": [
+   {
+    "field": "J1.category",
+    "A": "OTHER",
+    "B": "BUSINESS_FUNDING"
+   },
+   {
+    "field": "J1.subtype",
+    "A": null,
+    "B": "FUNDING"
+   }
+  ],
+  "NCT05918029": [
+   {
+    "field": "J1.category",
+    "A": "DATA_LINKED",
+    "B": "ENROLLMENT"
+   }
+  ],
+  "NCT06096181": [
+   {
+    "field": "J1.category",
+    "A": "OTHER",
+    "B": "DATA_LINKED"
+   }
+  ],
+  "NCT06121375": [
+   {
+    "field": "J1.category",
+    "A": "BUSINESS_FUNDING",
+    "B": "DATA_LINKED"
+   },
+   {
+    "field": "J1.subtype",
+    "A": "EXPLICIT_BUSINESS",
+    "B": null
+   }
+  ],
+  "NCT06267001": [
+   {
+    "field": "J1.category",
+    "A": "BUSINESS_FUNDING",
+    "B": "DATA_LINKED"
+   },
+   {
+    "field": "J1.subtype",
+    "A": "EXPLICIT_BUSINESS",
+    "B": null
+   }
+  ],
+  "NCT06365437": [
+   {
+    "field": "J1.category",
+    "A": "BUSINESS_FUNDING",
+    "B": "DATA_LINKED"
+   },
+   {
+    "field": "J1.subtype",
+    "A": "UNSPECIFIED_SPONSOR_DECISION",
+    "B": null
+   }
+  ],
+  "NCT00476996": [
+   {
+    "field": "J1.category",
+    "A": "OTHER",
+    "B": "DATA_LINKED"
+   }
+  ],
+  "NCT00483041": [
+   {
+    "field": "J1.category",
+    "A": "OTHER",
+    "B": "BUSINESS_FUNDING"
+   },
+   {
+    "field": "J1.subtype",
+    "A": null,
+    "B": "EXPLICIT_BUSINESS"
+   }
+  ],
+  "NCT00515086": [
+   {
+    "field": "J1.category",
+    "A": "ENROLLMENT",
+    "B": "DATA_LINKED"
+   }
+  ],
+  "NCT00517868": [],
+  "NCT00534209": [
+   {
+    "field": "J1.category",
+    "A": "OTHER",
+    "B": "UNCLEAR"
+   }
+  ],
+  "NCT00550862": [
+   {
+    "field": "J1.category",
+    "A": "OTHER",
+    "B": "BUSINESS_FUNDING"
+   },
+   {
+    "field": "J1.subtype",
+    "A": null,
+    "B": "UNSPECIFIED_SPONSOR_DECISION"
+   }
+  ],
+  "NCT00590538": [
+   {
+    "field": "J1.category",
+    "A": "OTHER",
+    "B": "UNCLEAR"
+   }
+  ],
+  "NCT00590720": [
+   {
+    "field": "J1.category",
+    "A": "OTHER",
+    "B": "BUSINESS_FUNDING"
+   },
+   {
+    "field": "J1.subtype",
+    "A": null,
+    "B": "EXPLICIT_BUSINESS"
+   }
+  ],
+  "NCT00642694": [
+   {
+    "field": "J1.category",
+    "A": "UNCLEAR",
+    "B": "BUSINESS_FUNDING"
+   },
+   {
+    "field": "J1.subtype",
+    "A": null,
+    "B": "UNSPECIFIED_SPONSOR_DECISION"
+   }
+  ],
+  "NCT00669903": [
+   {
+    "field": "J1.category",
+    "A": "BUSINESS_FUNDING",
+    "B": "DATA_LINKED"
+   },
+   {
+    "field": "J1.subtype",
+    "A": "EXPLICIT_BUSINESS",
+    "B": null
+   }
+  ],
+  "NCT00670046": [
+   {
+    "field": "J1.category",
+    "A": "OTHER",
+    "B": "UNCLEAR"
+   }
+  ],
+  "NCT00706914": [
+   {
+    "field": "J1.category",
+    "A": "OTHER",
+    "B": "DATA_LINKED"
+   }
+  ],
+  "NCT00706992": [
+   {
+    "field": "J1.category",
+    "A": "UNCLEAR",
+    "B": "ENROLLMENT"
+   }
+  ],
+  "NCT00738972": [
+   {
+    "field": "J1.category",
+    "A": "UNCLEAR",
+    "B": "ENROLLMENT"
+   }
+  ],
+  "NCT00745615": [
+   {
+    "field": "J1.category",
+    "A": "BUSINESS_FUNDING",
+    "B": "DATA_LINKED"
+   },
+   {
+    "field": "J1.subtype",
+    "A": "EXPLICIT_BUSINESS",
+    "B": null
+   }
+  ],
+  "NCT00748189": [
+   {
+    "field": "J1.category",
+    "A": "OTHER",
+    "B": "DATA_LINKED"
+   }
+  ],
+  "NCT00767338": [
+   {
+    "field": "J1.category",
+    "A": "ENROLLMENT",
+    "B": "DATA_LINKED"
+   }
+  ],
+  "NCT00835328": [
+   {
+    "field": "J1.category",
+    "A": "BUSINESS_FUNDING",
+    "B": "OTHER"
+   },
+   {
+    "field": "J1.subtype",
+    "A": "EXPLICIT_BUSINESS",
+    "B": null
+   }
+  ],
+  "NCT00899431": [
+   {
+    "field": "J1.category",
+    "A": "OTHER",
+    "B": "UNCLEAR"
+   }
+  ],
+  "NCT00899678": [
+   {
+    "field": "J1.category",
+    "A": "OTHER",
+    "B": "DATA_LINKED"
+   }
+  ],
+  "NCT00932152": [
+   {
+    "field": "J1.category",
+    "A": "MIXED",
+    "B": "ENROLLMENT"
+   }
+  ],
+  "NCT00949117": [
+   {
+    "field": "J1.category",
+    "A": "ENROLLMENT",
+    "B": "DATA_LINKED"
+   }
+  ],
+  "NCT01018810": [
+   {
+    "field": "J1.category",
+    "A": "BUSINESS_FUNDING",
+    "B": "OTHER"
+   },
+   {
+    "field": "J1.subtype",
+    "A": "EXPLICIT_BUSINESS",
+    "B": null
+   }
+  ],
+  "NCT01032291": [
+   {
+    "field": "J1.category",
+    "A": "BUSINESS_FUNDING",
+    "B": "DATA_LINKED"
+   },
+   {
+    "field": "J1.subtype",
+    "A": "EXPLICIT_BUSINESS",
+    "B": null
+   }
+  ],
+  "NCT01040208": [
+   {
+    "field": "J1.category",
+    "A": "UNCLEAR",
+    "B": "BUSINESS_FUNDING"
+   },
+   {
+    "field": "J1.subtype",
+    "A": null,
+    "B": "UNSPECIFIED_SPONSOR_DECISION"
+   }
+  ],
+  "NCT01123161": [
+   {
+    "field": "J1.category",
+    "A": "DATA_LINKED",
+    "B": "UNCLEAR"
+   }
+  ],
+  "NCT01166724": [
+   {
+    "field": "J1.category",
+    "A": "UNCLEAR",
+    "B": "BUSINESS_FUNDING"
+   },
+   {
+    "field": "J1.subtype",
+    "A": null,
+    "B": "UNSPECIFIED_SPONSOR_DECISION"
+   }
+  ],
+  "NCT01199133": [
+   {
+    "field": "J1.category",
+    "A": "OTHER",
+    "B": "DATA_LINKED"
+   }
+  ],
+  "NCT01214174": [
+   {
+    "field": "J1.category",
+    "A": "UNCLEAR",
+    "B": "OTHER"
+   }
+  ],
+  "NCT01218009": [
+   {
+    "field": "J1.category",
+    "A": "UNCLEAR",
+    "B": "OTHER"
+   }
+  ],
+  "NCT01255163": [
+   {
+    "field": "J1.subtype",
+    "A": "UNSPECIFIED_SPONSOR_DECISION",
+    "B": "FUNDING"
+   }
+  ],
+  "NCT01271907": [
+   {
+    "field": "J1.subtype",
+    "A": "EXPLICIT_BUSINESS",
+    "B": "UNSPECIFIED_SPONSOR_DECISION"
+   }
+  ],
+  "NCT01278745": [
+   {
+    "field": "J1.category",
+    "A": "ENROLLMENT",
+    "B": "MIXED"
+   }
+  ],
+  "NCT01348607": [
+   {
+    "field": "J1.category",
+    "A": "DATA_LINKED",
+    "B": "ENROLLMENT"
+   }
+  ],
+  "NCT01413750": [
+   {
+    "field": "J1.category",
+    "A": "UNCLEAR",
+    "B": "BUSINESS_FUNDING"
+   },
+   {
+    "field": "J1.subtype",
+    "A": null,
+    "B": "UNSPECIFIED_SPONSOR_DECISION"
+   }
+  ],
+  "NCT01426555": [
+   {
+    "field": "J1.category",
+    "A": "OTHER",
+    "B": "UNCLEAR"
+   }
+  ],
+  "NCT01473758": [
+   {
+    "field": "J1.subtype",
+    "A": "EXPLICIT_BUSINESS",
+    "B": "UNSPECIFIED_SPONSOR_DECISION"
+   }
+  ],
+  "NCT01474122": [
+   {
+    "field": "J1.subtype",
+    "A": "EXPLICIT_BUSINESS",
+    "B": "UNSPECIFIED_SPONSOR_DECISION"
+   }
+  ],
+  "NCT01499667": [
+   {
+    "field": "J1.category",
+    "A": "OTHER",
+    "B": "DATA_LINKED"
+   }
+  ],
+  "NCT01526408": [
+   {
+    "field": "J1.category",
+    "A": "OTHER",
+    "B": "BUSINESS_FUNDING"
+   },
+   {
+    "field": "J1.subtype",
+    "A": null,
+    "B": "EXPLICIT_BUSINESS"
+   }
+  ],
+  "NCT01565148": [
+   {
+    "field": "J1.category",
+    "A": "OTHER",
+    "B": "DATA_LINKED"
+   }
+  ],
+  "NCT01582152": [
+   {
+    "field": "J1.category",
+    "A": "BUSINESS_FUNDING",
+    "B": "OTHER"
+   },
+   {
+    "field": "J1.subtype",
+    "A": "EXPLICIT_BUSINESS",
+    "B": null
+   }
+  ],
+  "NCT01601626": [
+   {
+    "field": "J1.category",
+    "A": "UNCLEAR",
+    "B": "OTHER"
+   }
+  ],
+  "NCT01602315": [
+   {
+    "field": "J1.category",
+    "A": "MIXED",
+    "B": "ENROLLMENT"
+   }
+  ],
+  "NCT01631630": [
+   {
+    "field": "J1.category",
+    "A": "ENROLLMENT",
+    "B": "OTHER"
+   }
+  ],
+  "NCT01633060": [
+   {
+    "field": "J1.category",
+    "A": "BUSINESS_FUNDING",
+    "B": "DATA_LINKED"
+   },
+   {
+    "field": "J1.subtype",
+    "A": "EXPLICIT_BUSINESS",
+    "B": null
+   }
+  ],
+  "NCT01636466": [
+   {
+    "field": "J1.category",
+    "A": "UNCLEAR",
+    "B": "OTHER"
+   }
+  ],
+  "NCT01682512": [
+   {
+    "field": "J1.category",
+    "A": "BUSINESS_FUNDING",
+    "B": "OTHER"
+   },
+   {
+    "field": "J1.subtype",
+    "A": "EXPLICIT_BUSINESS",
+    "B": null
+   }
+  ],
+  "NCT01703260": [
+   {
+    "field": "J1.subtype",
+    "A": "EXPLICIT_BUSINESS",
+    "B": "UNSPECIFIED_SPONSOR_DECISION"
+   }
+  ],
+  "NCT01769443": [
+   {
+    "field": "J1.category",
+    "A": "ENROLLMENT",
+    "B": "MIXED"
+   }
+  ],
+  "NCT01801358": [
+   {
+    "field": "J1.category",
+    "A": "OTHER",
+    "B": "UNCLEAR"
+   }
+  ],
+  "NCT01921751": [
+   {
+    "field": "J1.category",
+    "A": "OTHER",
+    "B": "ENROLLMENT"
+   }
+  ],
+  "NCT02075047": [
+   {
+    "field": "J1.category",
+    "A": "OTHER",
+    "B": "DATA_LINKED"
+   }
+  ],
+  "NCT02115048": [
+   {
+    "field": "J1.category",
+    "A": "OTHER",
+    "B": "UNCLEAR"
+   }
+  ],
+  "NCT02170025": [
+   {
+    "field": "J1.category",
+    "A": "OTHER",
+    "B": "UNCLEAR"
+   }
+  ],
+  "NCT02193490": [
+   {
+    "field": "J1.category",
+    "A": "MIXED",
+    "B": "ENROLLMENT"
+   }
+  ],
+  "NCT02208063": [
+   {
+    "field": "J1.category",
+    "A": "DATA_LINKED",
+    "B": "UNCLEAR"
+   }
+  ],
+  "NCT02303405": [
+   {
+    "field": "J1.category",
+    "A": "OTHER",
+    "B": "UNCLEAR"
+   }
+  ],
+  "NCT02366663": [
+   {
+    "field": "J1.subtype",
+    "A": "UNSPECIFIED_SPONSOR_DECISION",
+    "B": "FUNDING"
+   }
+  ],
+  "NCT02393378": [
+   {
+    "field": "J1.category",
+    "A": "BUSINESS_FUNDING",
+    "B": "DATA_LINKED"
+   },
+   {
+    "field": "J1.subtype",
+    "A": "EXPLICIT_BUSINESS",
+    "B": null
+   }
+  ],
+  "NCT02410382": [
+   {
+    "field": "J1.category",
+    "A": "OTHER",
+    "B": "DATA_LINKED"
+   }
+  ],
+  "NCT02489500": [
+   {
+    "field": "J1.category",
+    "A": "OTHER",
+    "B": "DATA_LINKED"
+   }
+  ],
+  "NCT02503501": [
+   {
+    "field": "J1.category",
+    "A": "DATA_LINKED",
+    "B": "UNCLEAR"
+   }
+  ],
+  "NCT02516423": [
+   {
+    "field": "J1.category",
+    "A": "ENROLLMENT",
+    "B": "DATA_LINKED"
+   }
+  ],
+  "NCT02519842": [
+   {
+    "field": "J1.category",
+    "A": "BUSINESS_FUNDING",
+    "B": "OTHER"
+   },
+   {
+    "field": "J1.subtype",
+    "A": "EXPLICIT_BUSINESS",
+    "B": null
+   }
+  ],
+  "NCT02614703": [
+   {
+    "field": "J1.category",
+    "A": "OTHER",
+    "B": "ENROLLMENT"
+   }
+  ],
+  "NCT02620384": [
+   {
+    "field": "J1.category",
+    "A": "ENROLLMENT",
+    "B": "MIXED"
+   }
+  ],
+  "NCT02663908": [
+   {
+    "field": "J1.category",
+    "A": "ENROLLMENT",
+    "B": "DATA_LINKED"
+   }
+  ],
+  "NCT02688764": [
+   {
+    "field": "J1.category",
+    "A": "DATA_LINKED",
+    "B": "OTHER"
+   }
+  ],
+  "NCT02732015": [
+   {
+    "field": "J1.category",
+    "A": "OTHER",
+    "B": "UNCLEAR"
+   }
+  ],
+  "NCT02735343": [
+   {
+    "field": "J1.category",
+    "A": "OTHER",
+    "B": "DATA_LINKED"
+   }
+  ],
+  "NCT02740114": [
+   {
+    "field": "J1.category",
+    "A": "OTHER",
+    "B": "UNCLEAR"
+   }
+  ],
+  "NCT02768558": [
+   {
+    "field": "J1.category",
+    "A": "OTHER",
+    "B": "DATA_LINKED"
+   }
+  ],
+  "NCT02780700": [
+   {
+    "field": "J1.category",
+    "A": "BUSINESS_FUNDING",
+    "B": "UNCLEAR"
+   },
+   {
+    "field": "J1.subtype",
+    "A": "EXPLICIT_BUSINESS",
+    "B": null
+   }
+  ],
+  "NCT02825849": [
+   {
+    "field": "J1.category",
+    "A": "ENROLLMENT",
+    "B": "DATA_LINKED"
+   }
+  ],
+  "NCT02940223": [
+   {
+    "field": "J1.category",
+    "A": "OTHER",
+    "B": "UNCLEAR"
+   }
+  ],
+  "NCT02949947": [
+   {
+    "field": "J1.category",
+    "A": "OTHER",
+    "B": "UNCLEAR"
+   }
+  ],
+  "NCT02953093": [
+   {
+    "field": "J1.category",
+    "A": "MIXED",
+    "B": "BUSINESS_FUNDING"
+   },
+   {
+    "field": "J1.subtype",
+    "A": null,
+    "B": "FUNDING"
+   }
+  ],
+  "NCT03029104": [
+   {
+    "field": "J1.category",
+    "A": "OTHER",
+    "B": "DATA_LINKED"
+   }
+  ],
+  "NCT03081117": [
+   {
+    "field": "J1.category",
+    "A": "ENROLLMENT",
+    "B": "DATA_LINKED"
+   }
+  ],
+  "NCT03165747": [
+   {
+    "field": "J1.category",
+    "A": "OTHER",
+    "B": "UNCLEAR"
+   }
+  ],
+  "NCT03179995": [
+   {
+    "field": "J1.subtype",
+    "A": "FUNDING",
+    "B": "UNSPECIFIED_SPONSOR_DECISION"
+   }
+  ],
+  "NCT03261193": [
+   {
+    "field": "J1.category",
+    "A": "ENROLLMENT",
+    "B": "MIXED"
+   }
+  ],
+  "NCT03292653": [
+   {
+    "field": "J1.category",
+    "A": "OTHER",
+    "B": "DATA_LINKED"
+   }
+  ],
+  "NCT03311269": [
+   {
+    "field": "J1.category",
+    "A": "OTHER",
+    "B": "UNCLEAR"
+   }
+  ],
+  "NCT03338920": [
+   {
+    "field": "J1.category",
+    "A": "OTHER",
+    "B": "DATA_LINKED"
+   }
+  ]
+ }
+}

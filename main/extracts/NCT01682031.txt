@@ -1,0 +1,27 @@
+#judge_outcomes	[]
+protocolSection.identificationModule.briefTitle	"[INTERVENTION_1] in Reducing Mucositis in Patients With Locally Advanced Head and Neck Cancer Who Are Receiving [INTERVENTION_3] and [INTERVENTION_4]"
+protocolSection.statusModule.overallStatus	"TERMINATED"
+protocolSection.statusModule.whyStopped	"Due to a lack of funding"
+protocolSection.conditionsModule.conditions	["Chemotherapeutic Agent Toxicity", "Mucositis", "Radiation Toxicity", "Stage III Squamous Cell Carcinoma of the Hypopharynx", "Stage III Squamous Cell Carcinoma of the Larynx", "Stage III Squamous Cell Carcinoma of the Lip and Oral Cavity", "Stage III Squamous Cell Carcinoma of the Nasopharynx", "Stage III Squamous Cell Carcinoma of the Oropharynx", "Stage III Squamous Cell Carcinoma of the Paranasal Sinus and Nasal Cavity", "Stage IV Squamous Cell Carcinoma of the Hypopharynx", "Stage IV Squamous Cell Carcinoma of the Larynx", "Stage IV Squamous Cell Carcinoma of the Lip and Oral Cavity", "Stage IV Squamous Cell Carcinoma of the Nasopharynx", "Stage IV Squamous Cell Carcinoma of the Oropharynx", "Stage IV Squamous Cell Carcinoma of the Paranasal Sinus and Nasal Cavity", "Xerostomia"]
+protocolSection.designModule.phases	["PHASE2"]
+protocolSection.designModule.designInfo.allocation	"RANDOMIZED"
+protocolSection.designModule.designInfo.primaryPurpose	"SUPPORTIVE_CARE"
+protocolSection.designModule.designInfo.maskingInfo.masking	"DOUBLE"
+protocolSection.armsInterventionsModule.armGroups[0].label	"Arm I (placebo, [INTERVENTION_3], and [INTERVENTION_4])"
+protocolSection.armsInterventionsModule.armGroups[0].type	"PLACEBO_COMPARATOR"
+protocolSection.armsInterventionsModule.armGroups[0].description	"Patients receive placebo PO twice daily in week 1 and then once daily in weeks 2-11. Patients also receive [INTERVENTION_3] IV over 3 hours once in weeks 2, 5, and 8 and undergo [INTERVENTION_4] 5 days a week in weeks 2-8."
+protocolSection.armsInterventionsModule.armGroups[0].interventionNames	["Other: placebo", "Drug: [INTERVENTION_3]", "Radiation: [INTERVENTION_4]", "Procedure: [INTERVENTION_5]"]
+protocolSection.armsInterventionsModule.armGroups[1].label	"Arm II ([INTERVENTION_1], [INTERVENTION_3], and [INTERVENTION_4])"
+protocolSection.armsInterventionsModule.armGroups[1].type	"EXPERIMENTAL"
+protocolSection.armsInterventionsModule.armGroups[1].description	"Patients receive [INTERVENTION_1] PO twice daily in week 1 and then once daily in weeks 2-11. Patients also receive [INTERVENTION_3] and undergo [INTERVENTION_4] as in arm I."
+protocolSection.armsInterventionsModule.armGroups[1].interventionNames	["Dietary Supplement: [INTERVENTION_1]", "Drug: [INTERVENTION_3]", "Radiation: [INTERVENTION_4]", "Procedure: [INTERVENTION_5]"]
+protocolSection.armsInterventionsModule.interventions[0].type	"DIETARY_SUPPLEMENT"
+protocolSection.armsInterventionsModule.interventions[0].name	"[INTERVENTION_1]"
+protocolSection.armsInterventionsModule.interventions[1].type	"OTHER"
+protocolSection.armsInterventionsModule.interventions[1].name	"placebo"
+protocolSection.armsInterventionsModule.interventions[2].type	"DRUG"
+protocolSection.armsInterventionsModule.interventions[2].name	"[INTERVENTION_3]"
+protocolSection.armsInterventionsModule.interventions[3].type	"RADIATION"
+protocolSection.armsInterventionsModule.interventions[3].name	"[INTERVENTION_4]"
+protocolSection.armsInterventionsModule.interventions[4].type	"PROCEDURE"
+protocolSection.armsInterventionsModule.interventions[4].name	"[INTERVENTION_5]"

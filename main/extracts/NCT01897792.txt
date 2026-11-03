@@ -1,0 +1,25 @@
+#judge_outcomes	[]
+protocolSection.identificationModule.briefTitle	"Effect of Antioxidant Vitamins on Coagulopathy and Nosocomial Pneumonia After Severe Trauma"
+protocolSection.statusModule.overallStatus	"TERMINATED"
+protocolSection.statusModule.whyStopped	"Inability to recruit patients that meet inclusion criteria."
+protocolSection.conditionsModule.conditions	["Coagulopathy", "Nosocomial Pneumonia"]
+protocolSection.designModule.phases	["PHASE2"]
+protocolSection.designModule.designInfo.allocation	"RANDOMIZED"
+protocolSection.designModule.designInfo.primaryPurpose	"PREVENTION"
+protocolSection.designModule.designInfo.maskingInfo.masking	"DOUBLE"
+protocolSection.armsInterventionsModule.armGroups[0].label	"Vitamins C and E"
+protocolSection.armsInterventionsModule.armGroups[0].type	"EXPERIMENTAL"
+protocolSection.armsInterventionsModule.armGroups[0].description	"[INTERVENTION_1] (1,000 mg i.v.) and [INTERVENTION_2] (1,000 IU p.o. via the naso-gastric tube) administered every 8 hours starting within one hour after admission to the Emergency department for up to 5 days or until discharge from the ICU, whichever comes first."
+protocolSection.armsInterventionsModule.armGroups[0].interventionNames	["Dietary Supplement: [INTERVENTION_1]", "Dietary Supplement: [INTERVENTION_2]"]
+protocolSection.armsInterventionsModule.armGroups[1].label	"0.9% saline and sugar pill"
+protocolSection.armsInterventionsModule.armGroups[1].type	"PLACEBO_COMPARATOR"
+protocolSection.armsInterventionsModule.armGroups[1].description	"100 ml of 0.9% saline (for i.v. [INTERVENTION_1]) and a p.o. placebo (sugar pill for the p.o. [INTERVENTION_2]) administered every 8 hours starting within one hour after admission to the Emergency department for up to 5 days or until discharge from the ICU, whichever comes first."
+protocolSection.armsInterventionsModule.armGroups[1].interventionNames	["Dietary Supplement: Saline (for [INTERVENTION_1])", "Drug: Placebo (for [INTERVENTION_2])"]
+protocolSection.armsInterventionsModule.interventions[0].type	"DIETARY_SUPPLEMENT"
+protocolSection.armsInterventionsModule.interventions[0].name	"[INTERVENTION_1]"
+protocolSection.armsInterventionsModule.interventions[1].type	"DIETARY_SUPPLEMENT"
+protocolSection.armsInterventionsModule.interventions[1].name	"[INTERVENTION_2]"
+protocolSection.armsInterventionsModule.interventions[2].type	"DIETARY_SUPPLEMENT"
+protocolSection.armsInterventionsModule.interventions[2].name	"Saline (for [INTERVENTION_1])"
+protocolSection.armsInterventionsModule.interventions[3].type	"DRUG"
+protocolSection.armsInterventionsModule.interventions[3].name	"Placebo (for [INTERVENTION_2])"

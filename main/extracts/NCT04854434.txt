@@ -1,0 +1,29 @@
+#judge_outcomes	[]
+protocolSection.identificationModule.briefTitle	"A Study to Evaluate the Safety and Efficacy of [INTERVENTION_1] With or Without [INTERVENTION_2] Versus Standard of Care in Previously Treated Metastatic Colorectal Cancer With RAS Mutations"
+protocolSection.statusModule.overallStatus	"TERMINATED"
+protocolSection.statusModule.whyStopped	"Sponsor decision"
+protocolSection.conditionsModule.conditions	["Metastatic Colorectal Cancer"]
+protocolSection.designModule.phases	["PHASE2"]
+protocolSection.designModule.designInfo.allocation	"RANDOMIZED"
+protocolSection.designModule.designInfo.primaryPurpose	"TREATMENT"
+protocolSection.designModule.designInfo.maskingInfo.masking	"NONE"
+protocolSection.armsInterventionsModule.armGroups[0].label	"Arm A: [INTERVENTION_1] 80 mg"
+protocolSection.armsInterventionsModule.armGroups[0].type	"EXPERIMENTAL"
+protocolSection.armsInterventionsModule.armGroups[0].description	"Participants received a single dose of [INTERVENTION_1] 80 mg (4 tablets of 20 mg) orally QW on Day 1 of each week of a 42-day cycle (i.e., on Days 1, 8, 15, 22, 29, and 36 of each 42-day cycle) until PD, intolerable toxicity, or withdrawal from the study (maximum exposure: 33 weeks)."
+protocolSection.armsInterventionsModule.armGroups[0].interventionNames	["Drug: [INTERVENTION_1]"]
+protocolSection.armsInterventionsModule.armGroups[1].label	"Arm B: [INTERVENTION_1] 80 mg and [INTERVENTION_2] 400 mg"
+protocolSection.armsInterventionsModule.armGroups[1].type	"EXPERIMENTAL"
+protocolSection.armsInterventionsModule.armGroups[1].description	"Participants received a single dose of [INTERVENTION_1] 80 mg (4 tablets of 20 mg) orally QW on Day 1 of each week of a 42-day cycle (i.e., on Days 1, 8, 15, 22, 29, and 36 of each 42-day cycle) in combination with [INTERVENTION_2] 400 mg IV once every 6 weeks of each 42-day cycle until PD, intolerable toxicity, or withdrawal from the study (maximum exposure: 30 weeks)."
+protocolSection.armsInterventionsModule.armGroups[1].interventionNames	["Drug: [INTERVENTION_1]", "Drug: [INTERVENTION_2]"]
+protocolSection.armsInterventionsModule.armGroups[2].label	"Arm C: Standard of care (SOC)"
+protocolSection.armsInterventionsModule.armGroups[2].type	"ACTIVE_COMPARATOR"
+protocolSection.armsInterventionsModule.armGroups[2].description	"Participants received combination of [INTERVENTION_3] and [INTERVENTION_4] 35 mg/m\\^2/dose tablets orally BID (maximum 80 mg per dose) as SOC on Days 1 through 5 and Days 8 through 12 of each 28-day cycle until PD, intolerable toxicity, or withdrawal from the study (maximum exposure: 11 weeks)."
+protocolSection.armsInterventionsModule.armGroups[2].interventionNames	["Drug: [INTERVENTION_3]", "Drug: [INTERVENTION_4]"]
+protocolSection.armsInterventionsModule.interventions[0].type	"DRUG"
+protocolSection.armsInterventionsModule.interventions[0].name	"[INTERVENTION_1]"
+protocolSection.armsInterventionsModule.interventions[1].type	"DRUG"
+protocolSection.armsInterventionsModule.interventions[1].name	"[INTERVENTION_2]"
+protocolSection.armsInterventionsModule.interventions[2].type	"DRUG"
+protocolSection.armsInterventionsModule.interventions[2].name	"[INTERVENTION_3]"
+protocolSection.armsInterventionsModule.interventions[3].type	"DRUG"
+protocolSection.armsInterventionsModule.interventions[3].name	"[INTERVENTION_4]"

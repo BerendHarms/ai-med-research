@@ -1,0 +1,32 @@
+#judge_outcomes	[0]
+protocolSection.identificationModule.briefTitle	"A Phase 2 Study of Intravitreal [INTERVENTION_1] in Diabetic Macular Edema"
+protocolSection.statusModule.overallStatus	"TERMINATED"
+protocolSection.statusModule.whyStopped	"The trial was stopped early due to insufficient study drug supply and study funding constraints"
+protocolSection.conditionsModule.conditions	["Diabetic Macular Edema", "Diabetic Retinopathy"]
+protocolSection.designModule.phases	["PHASE2"]
+protocolSection.designModule.designInfo.allocation	"RANDOMIZED"
+protocolSection.designModule.designInfo.primaryPurpose	"TREATMENT"
+protocolSection.designModule.designInfo.maskingInfo.masking	"DOUBLE"
+protocolSection.armsInterventionsModule.armGroups[0].label	"Low dose [INTERVENTION_1]"
+protocolSection.armsInterventionsModule.armGroups[0].type	"EXPERIMENTAL"
+protocolSection.armsInterventionsModule.armGroups[0].description	"Three intravitreal injections at 1.0 milligram per eye each 28 days apart will be administered to the study eye. Participants will be followed for 84 days total."
+protocolSection.armsInterventionsModule.armGroups[0].interventionNames	["Drug: [INTERVENTION_1]"]
+protocolSection.armsInterventionsModule.armGroups[1].label	"High dose [INTERVENTION_1]"
+protocolSection.armsInterventionsModule.armGroups[1].type	"EXPERIMENTAL"
+protocolSection.armsInterventionsModule.armGroups[1].description	"Two intravitreal injections at 2.0 milligrams per eye 56 days apart will be administered to the study eye. Participants will be followed for 84 days total."
+protocolSection.armsInterventionsModule.armGroups[1].interventionNames	["Drug: [INTERVENTION_1]"]
+protocolSection.armsInterventionsModule.interventions[0].type	"DRUG"
+protocolSection.armsInterventionsModule.interventions[0].name	"[INTERVENTION_1]"
+resultsSection.outcomeMeasuresModule.outcomeMeasures[0].type	"PRIMARY"
+resultsSection.outcomeMeasuresModule.outcomeMeasures[0].title	"Incidence of Serious Adverse Events"
+resultsSection.outcomeMeasuresModule.outcomeMeasures[0].description	"Number of participants with any evidence of serious adverse events as assessed by ocular examination"
+resultsSection.outcomeMeasuresModule.outcomeMeasures[0].reportingStatus	"POSTED"
+resultsSection.outcomeMeasuresModule.outcomeMeasures[0].paramType	"COUNT_OF_PARTICIPANTS"
+resultsSection.outcomeMeasuresModule.outcomeMeasures[0].unitOfMeasure	"Participants"
+resultsSection.outcomeMeasuresModule.outcomeMeasures[0].timeFrame	"3 months"
+resultsSection.outcomeMeasuresModule.outcomeMeasures[0].groups[0].id	"OG000"
+resultsSection.outcomeMeasuresModule.outcomeMeasures[0].groups[0].title	"Low Dose [INTERVENTION_1]"
+resultsSection.outcomeMeasuresModule.outcomeMeasures[0].groups[0].description	"Three intravitreal injections at 1.0 milligram per eye each 28 days apart will be administered to the study eye. Participants will be followed for 84 days total.\n\n[INTERVENTION_1]: An intravitreal injection of 50 microliters at the doses described will be given. Visual acuity, optical coherence tomography thickness and vascular perfusion will be evaluated for an effect of the drug."
+resultsSection.outcomeMeasuresModule.outcomeMeasures[0].groups[1].id	"OG001"
+resultsSection.outcomeMeasuresModule.outcomeMeasures[0].groups[1].title	"High Dose [INTERVENTION_1]"
+resultsSection.outcomeMeasuresModule.outcomeMeasures[0].groups[1].description	"Two intravitreal injections at 2.0 milligrams per eye 56 days apart will be administered to the study eye. Participants will be followed for 84 days total.\n\n[INTERVENTION_1]: An intravitreal injection of 50 microliters at the doses described will be given. Visual acuity, optical coherence tomography thickness and vascular perfusion will be evaluated for an effect of the drug."

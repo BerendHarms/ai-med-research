@@ -1,0 +1,43 @@
+#judge_outcomes	[0]
+protocolSection.identificationModule.briefTitle	"A Phase II Study to Assess the Efficacy and Safety of [INTERVENTION_1] ([INTERVENTION_1]) in Mid Follicular Phase for Controlled Ovarian Stimulation (COS) in Advanced Reproductive Age"
+protocolSection.statusModule.overallStatus	"TERMINATED"
+protocolSection.statusModule.whyStopped	"Trial was terminated due to low recruitment rate"
+protocolSection.conditionsModule.conditions	["Infertility", "Ovulation Induction"]
+protocolSection.designModule.phases	["PHASE2"]
+protocolSection.designModule.designInfo.allocation	"RANDOMIZED"
+protocolSection.designModule.designInfo.primaryPurpose	"TREATMENT"
+protocolSection.designModule.designInfo.maskingInfo.masking	"NONE"
+protocolSection.armsInterventionsModule.armGroups[0].label	"[INTERVENTION_1]"
+protocolSection.armsInterventionsModule.armGroups[0].type	"EXPERIMENTAL"
+protocolSection.armsInterventionsModule.armGroups[0].interventionNames	["Drug: [INTERVENTION_1]", "Drug: [INTERVENTION_3]", "Drug: [INTERVENTION_4]"]
+protocolSection.armsInterventionsModule.armGroups[1].label	"[INTERVENTION_1]"
+protocolSection.armsInterventionsModule.armGroups[1].type	"ACTIVE_COMPARATOR"
+protocolSection.armsInterventionsModule.armGroups[1].interventionNames	["Drug: [INTERVENTION_1]", "Drug: [INTERVENTION_3]", "Drug: [INTERVENTION_4]"]
+protocolSection.armsInterventionsModule.interventions[0].type	"DRUG"
+protocolSection.armsInterventionsModule.interventions[0].name	"[INTERVENTION_1]"
+protocolSection.armsInterventionsModule.interventions[1].type	"DRUG"
+protocolSection.armsInterventionsModule.interventions[1].name	"[INTERVENTION_1]"
+protocolSection.armsInterventionsModule.interventions[2].type	"DRUG"
+protocolSection.armsInterventionsModule.interventions[2].name	"[INTERVENTION_3]"
+protocolSection.armsInterventionsModule.interventions[3].type	"DRUG"
+protocolSection.armsInterventionsModule.interventions[3].name	"[INTERVENTION_4]"
+resultsSection.outcomeMeasuresModule.outcomeMeasures[0].type	"PRIMARY"
+resultsSection.outcomeMeasuresModule.outcomeMeasures[0].title	"Number of Oocytes Retrieved"
+resultsSection.outcomeMeasuresModule.outcomeMeasures[0].description	"Number of oocytes retrieved per reporting group on the day of ovum pick-up (OPU) (34-38 hours post [INTERVENTION_3] day) was calculated. Oocyte retrieval is a technique used in in-vitro fertilization (IVF) in order to remove oocytes from the ovary of the female participant, enabling fertilization outside the body."
+resultsSection.outcomeMeasuresModule.outcomeMeasures[0].populationDescription	"Intention to treat (ITT) population included all randomized participants who had received at least 1 dose of the study medication. \"N\" (number of participants analyzed) signifies those participants who underwent ovum pick up."
+resultsSection.outcomeMeasuresModule.outcomeMeasures[0].reportingStatus	"POSTED"
+resultsSection.outcomeMeasuresModule.outcomeMeasures[0].paramType	"MEAN"
+resultsSection.outcomeMeasuresModule.outcomeMeasures[0].dispersionType	"Standard Deviation"
+resultsSection.outcomeMeasuresModule.outcomeMeasures[0].unitOfMeasure	"oocytes"
+resultsSection.outcomeMeasuresModule.outcomeMeasures[0].timeFrame	"Ovum pick-up (OPU) day (34-38 hours post [INTERVENTION_3] day [end of stimulation cycle {approximately 9 days}])"
+resultsSection.outcomeMeasuresModule.outcomeMeasures[0].groups[0].id	"OG000"
+resultsSection.outcomeMeasuresModule.outcomeMeasures[0].groups[0].title	"[INTERVENTION_1] + [INTERVENTION_1]"
+resultsSection.outcomeMeasuresModule.outcomeMeasures[0].groups[0].description	"[INTERVENTION_3] [INTERVENTION_3] follicle stimulating hormone ([INTERVENTION_1]) injection administered subcutaneously once daily from Day 1 of stimulation period (S1) at a starting dose of 300-450 international units (IU) and then dose adjusted depending on the ovarian response till [INTERVENTION_3] [INTERVENTION_3] chorionic gonadotropin ([INTERVENTION_3]) administration day. [INTERVENTION_3] [INTERVENTION_3] luteinizing hormone ([INTERVENTION_1], [INTERVENTION_1], [INTERVENTION_1]) injection administered subcutaneously once daily at a constant dose of 150 IU in the afternoon and gonadotropin releasing hormone ([INTERVENTION_4]) antagonists injection administered subcutaneously once daily at a dose of 0.25 milligram (mg)/day in the morning, depending on the follicular growth (when the lead follicle is greater than 14 millimeter \\[mm\\] in size), along with [INTERVENTION_1] treatment as a separate injection till [INTERVENTION_3] administration day. On [INTERVENTION_3] day 250-500 microgram of [INTERVENTION_3] was administered subcutaneously once."
+resultsSection.outcomeMeasuresModule.outcomeMeasures[0].groups[1].id	"OG001"
+resultsSection.outcomeMeasuresModule.outcomeMeasures[0].groups[1].title	"[INTERVENTION_1]"
+resultsSection.outcomeMeasuresModule.outcomeMeasures[0].groups[1].description	"[INTERVENTION_3] [INTERVENTION_3] follicle stimulating hormone ([INTERVENTION_1]) injection administered subcutaneously once daily from S1 at a staring dose of 300-450 IU and then dose adjusted depending on the ovarian response till [INTERVENTION_3] administration day. Gonadotropin releasing hormone ([INTERVENTION_4]) antagonists injection administered subcutaneously once daily at a dose of 0.25 mg/day in the morning, depending on the follicular growth (when the lead follicle is greater than 14 mm in size), along with [INTERVENTION_1] treatment as a separate injection till [INTERVENTION_3] administration day. On [INTERVENTION_3] day 250-500 microgram of [INTERVENTION_3] was administered subcutaneously once."
+resultsSection.outcomeMeasuresModule.outcomeMeasures[0].analyses[0].groupIds	["OG000", "OG001"]
+resultsSection.outcomeMeasuresModule.outcomeMeasures[0].analyses[0].nonInferiorityType	"SUPERIORITY_OR_OTHER"
+resultsSection.outcomeMeasuresModule.outcomeMeasures[0].analyses[0].testedNonInferiority	false
+resultsSection.outcomeMeasuresModule.outcomeMeasures[0].analyses[0].statisticalMethod	"Wilcoxon two sample test"
+resultsSection.outcomeMeasuresModule.outcomeMeasures[0].analyses[0].ciPctValue	"95"

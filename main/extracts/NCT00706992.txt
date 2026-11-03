@@ -1,0 +1,47 @@
+#judge_outcomes	[]
+protocolSection.identificationModule.briefTitle	"[INTERVENTION_4] F5 [INTERVENTION_4] to Treat High-Risk Melanoma Patients"
+protocolSection.statusModule.overallStatus	"TERMINATED"
+protocolSection.statusModule.whyStopped	"\\<11 subjects were enrolled to each Arm"
+protocolSection.conditionsModule.conditions	["Melanoma"]
+protocolSection.designModule.phases	["PHASE2"]
+protocolSection.designModule.designInfo.allocation	"RANDOMIZED"
+protocolSection.designModule.designInfo.primaryPurpose	"TREATMENT"
+protocolSection.designModule.designInfo.maskingInfo.masking	"NONE"
+protocolSection.armsInterventionsModule.armGroups[0].label	"Arm I - Adj-4 A2 F5 cells"
+protocolSection.armsInterventionsModule.armGroups[0].type	"EXPERIMENTAL"
+protocolSection.armsInterventionsModule.armGroups[0].description	"Patients receive [INTERVENTION_4] F5 TCR-transduced [INTERVENTION_4] [INTERVENTION_4] [INTERVENTION_4] (PBLs) intravenously (IV) over 20-30 minutes on day 0. 1 x 10e9 to 5 x 10e10 IV."
+protocolSection.armsInterventionsModule.armGroups[0].interventionNames	["Biological: [INTERVENTION_4]"]
+protocolSection.armsInterventionsModule.armGroups[1].label	"Arm II-Adj-4 A2 F5 cells + [INTERVENTION_2](27L) Peptide"
+protocolSection.armsInterventionsModule.armGroups[1].type	"EXPERIMENTAL"
+protocolSection.armsInterventionsModule.armGroups[1].description	"Patients receive [INTERVENTION_4] F5 TCR-transduced PBLs as in arm I and [INTERVENTION_2] emulsified in Montanide ISA-51 subcutaneously (SC) on days 0 and 30. 1 x 10e9 to 5 x 10e10 IV + 1.0 mg peptide subcutaneously."
+protocolSection.armsInterventionsModule.armGroups[1].interventionNames	["Biological: [INTERVENTION_2]", "Biological: [INTERVENTION_4]", "Biological: [INTERVENTION_5]"]
+protocolSection.armsInterventionsModule.armGroups[2].label	"Arm III-Adj-4 A2 F5 cells + SQ IL-2"
+protocolSection.armsInterventionsModule.armGroups[2].type	"EXPERIMENTAL"
+protocolSection.armsInterventionsModule.armGroups[2].description	"Patients receive [INTERVENTION_4] F5 TCR-transduced PBLs as in arm I and [INTERVENTION_3] SC on days 0-4. 1 x 10e9 to 5 x 10e10 IV + IL-2 (based on body weight) 125,000 IU/kg/day subcutaneously."
+protocolSection.armsInterventionsModule.armGroups[2].interventionNames	["Biological: [INTERVENTION_3]", "Biological: [INTERVENTION_4]"]
+protocolSection.armsInterventionsModule.armGroups[3].label	"Arm IV-Adj-4 A2 F5 cells + [INTERVENTION_2](27L) Peptide+SQ IL-2"
+protocolSection.armsInterventionsModule.armGroups[3].type	"EXPERIMENTAL"
+protocolSection.armsInterventionsModule.armGroups[3].description	"Patients receive [INTERVENTION_4] F5 TCR-transduced PBLs as in arm I, [INTERVENTION_2] emulsified in Montanide ISA-51 as in arm II, and [INTERVENTION_3] as in arm III. 1 x 10e9 to 5 x 10e10 IV + 1.0 mg peptide subcutaneously + IL-2 (based on body weight) 125,000 IU/kg/day subcutaneously."
+protocolSection.armsInterventionsModule.armGroups[3].interventionNames	["Biological: [INTERVENTION_2]", "Biological: [INTERVENTION_3]", "Biological: [INTERVENTION_4]", "Biological: [INTERVENTION_5]"]
+protocolSection.armsInterventionsModule.armGroups[4].label	"Arm V-Adj-4 A2 F5 cells + [INTERVENTION_1]:26-35(27L) Vaccine"
+protocolSection.armsInterventionsModule.armGroups[4].type	"EXPERIMENTAL"
+protocolSection.armsInterventionsModule.armGroups[4].description	"Patients receive [INTERVENTION_4] F5 TCR-transduced PBLs IV over 20-30 minutes on day 0, and [INTERVENTION_1] SC on days 0 and 14. 1 x 10e9 to 5 x 10e10 IV + ALVAC vaccine 0.5 ml containing target dose of 10e7 CCID50 (with a range of approximately 10\\^6.4 to 10\\^7.9/mL subcutaneously (total of 4 x 10e7 CCID50/2 mL)."
+protocolSection.armsInterventionsModule.armGroups[4].interventionNames	["Biological: [INTERVENTION_1]", "Biological: [INTERVENTION_4]"]
+protocolSection.armsInterventionsModule.armGroups[5].label	"Arm VI-Adj-4 A2 F5 cells + [INTERVENTION_1] + SQ IL-2"
+protocolSection.armsInterventionsModule.armGroups[5].type	"EXPERIMENTAL"
+protocolSection.armsInterventionsModule.armGroups[5].description	"Patients receive [INTERVENTION_4] F5 TCR-transduced PBLs and [INTERVENTION_1] as in arm V, and low-dose [INTERVENTION_3] SC on days 0-4. 1 x 10e9 to 5 x 10e10 IV + ALVAC vaccine 0.5 ml containing target dose of 10e7 CCID50 (with a range of approximately 10\\^6.4 to 10\\^7.9/mL subcutaneously (total of 4 x 10e7 CCID50/2 mL)+ 125,000 IU/kg/day subcutaneously."
+protocolSection.armsInterventionsModule.armGroups[5].interventionNames	["Biological: [INTERVENTION_1]", "Biological: [INTERVENTION_4]"]
+protocolSection.armsInterventionsModule.armGroups[6].label	"Arm VII-Adj-4 A2 [INTERVENTION_1]:26-35(27L) Vaccine"
+protocolSection.armsInterventionsModule.armGroups[6].type	"EXPERIMENTAL"
+protocolSection.armsInterventionsModule.armGroups[6].description	"Patients receive [INTERVENTION_1] SC on days 0 and 14. ALVAC vaccine 0.5 ml containing target dose of 10e7 CCID50 (with a range of approximately 10\\^6.4 to 10\\^7.9/mL subcutaneously (total of 4 x 10e7 CCID50/2 mL)."
+protocolSection.armsInterventionsModule.armGroups[6].interventionNames	["Biological: [INTERVENTION_1]", "Biological: [INTERVENTION_3]", "Biological: [INTERVENTION_4]"]
+protocolSection.armsInterventionsModule.interventions[0].type	"BIOLOGICAL"
+protocolSection.armsInterventionsModule.interventions[0].name	"[INTERVENTION_1]"
+protocolSection.armsInterventionsModule.interventions[1].type	"BIOLOGICAL"
+protocolSection.armsInterventionsModule.interventions[1].name	"[INTERVENTION_2]"
+protocolSection.armsInterventionsModule.interventions[2].type	"BIOLOGICAL"
+protocolSection.armsInterventionsModule.interventions[2].name	"[INTERVENTION_3]"
+protocolSection.armsInterventionsModule.interventions[3].type	"BIOLOGICAL"
+protocolSection.armsInterventionsModule.interventions[3].name	"[INTERVENTION_4]"
+protocolSection.armsInterventionsModule.interventions[4].type	"BIOLOGICAL"
+protocolSection.armsInterventionsModule.interventions[4].name	"[INTERVENTION_5]"

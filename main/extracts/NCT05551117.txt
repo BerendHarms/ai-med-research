@@ -1,0 +1,35 @@
+#judge_outcomes	[]
+protocolSection.identificationModule.briefTitle	"A Study of [INTERVENTION_3] in Participants With Metastatic Castration Resistant Prostate Cancer and Other Solid Tumors"
+protocolSection.statusModule.overallStatus	"TERMINATED"
+protocolSection.statusModule.whyStopped	"Business reasons"
+protocolSection.conditionsModule.conditions	["Castration-Resistant Prostatic Cancer", "Androgen-Independent Prostatic Cancer", "Androgen-Insensitive Prostatic Cancer", "Androgen-Resistant Prostatic Cancer", "Hormone Refractory Prostatic Cancer", "Anal Cancer", "Anal Neoplasm", "Carcinoma, Squamous Cell of Head and Neck", "Head and Neck Squamous Cell Carcinoma", "Laryngeal Squamous Cell Carcinoma", "Oral Squamous Cell Carcinoma", "Malignant Melanoma", "Melanoma", "Non-small Cell Lung Cancer", "Non-small Cell Carcinoma", "Small-cell Lung Cancer", "Small Cell Carcinoma"]
+protocolSection.designModule.phases	["PHASE2"]
+protocolSection.designModule.designInfo.allocation	"RANDOMIZED"
+protocolSection.designModule.designInfo.primaryPurpose	"TREATMENT"
+protocolSection.designModule.designInfo.maskingInfo.masking	"NONE"
+protocolSection.armsInterventionsModule.armGroups[0].label	"Part 1: [INTERVENTION_1] 2.0 mg (Arm A)"
+protocolSection.armsInterventionsModule.armGroups[0].type	"EXPERIMENTAL"
+protocolSection.armsInterventionsModule.armGroups[0].description	"[INTERVENTION_1] 2.0 mg/kg every 4 weeks"
+protocolSection.armsInterventionsModule.armGroups[0].interventionNames	["Biological: [INTERVENTION_1]"]
+protocolSection.armsInterventionsModule.armGroups[1].label	"Part 1: [INTERVENTION_1] 2.7 mg (Arm B)"
+protocolSection.armsInterventionsModule.armGroups[1].type	"EXPERIMENTAL"
+protocolSection.armsInterventionsModule.armGroups[1].description	"[INTERVENTION_1] 2.7 mg/kg every 4 weeks"
+protocolSection.armsInterventionsModule.armGroups[1].interventionNames	["Biological: [INTERVENTION_2]"]
+protocolSection.armsInterventionsModule.armGroups[2].label	"Part 2"
+protocolSection.armsInterventionsModule.armGroups[2].type	"EXPERIMENTAL"
+protocolSection.armsInterventionsModule.armGroups[2].description	"[INTERVENTION_1] 2.7 mg/kg every 4 weeks"
+protocolSection.armsInterventionsModule.armGroups[2].interventionNames	["Biological: [INTERVENTION_3]"]
+protocolSection.armsInterventionsModule.armGroups[3].label	"Part 1: Control Arm"
+protocolSection.armsInterventionsModule.armGroups[3].type	"ACTIVE_COMPARATOR"
+protocolSection.armsInterventionsModule.armGroups[3].description	"Patients are administered [INTERVENTION_4] or [INTERVENTION_5]"
+protocolSection.armsInterventionsModule.armGroups[3].interventionNames	["Drug: [INTERVENTION_4]", "Drug: [INTERVENTION_5]"]
+protocolSection.armsInterventionsModule.interventions[0].type	"BIOLOGICAL"
+protocolSection.armsInterventionsModule.interventions[0].name	"[INTERVENTION_1]"
+protocolSection.armsInterventionsModule.interventions[1].type	"BIOLOGICAL"
+protocolSection.armsInterventionsModule.interventions[1].name	"[INTERVENTION_2]"
+protocolSection.armsInterventionsModule.interventions[2].type	"BIOLOGICAL"
+protocolSection.armsInterventionsModule.interventions[2].name	"[INTERVENTION_3]"
+protocolSection.armsInterventionsModule.interventions[3].type	"DRUG"
+protocolSection.armsInterventionsModule.interventions[3].name	"[INTERVENTION_4]"
+protocolSection.armsInterventionsModule.interventions[4].type	"DRUG"
+protocolSection.armsInterventionsModule.interventions[4].name	"[INTERVENTION_5]"

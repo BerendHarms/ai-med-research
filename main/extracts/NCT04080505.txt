@@ -1,0 +1,18 @@
+#judge_outcomes	[]
+protocolSection.identificationModule.briefTitle	"Does [INTERVENTION_1] [INTERVENTION_1] ([INTERVENTION_1]) Reduce Vascularity in Graves' Thyroidectomy?"
+protocolSection.statusModule.overallStatus	"TERMINATED"
+protocolSection.statusModule.whyStopped	"Low enrollment"
+protocolSection.conditionsModule.conditions	["Graves Disease"]
+protocolSection.designModule.phases	["PHASE3"]
+protocolSection.designModule.designInfo.allocation	"RANDOMIZED"
+protocolSection.designModule.designInfo.primaryPurpose	"OTHER"
+protocolSection.designModule.designInfo.maskingInfo.masking	"NONE"
+protocolSection.armsInterventionsModule.armGroups[0].label	"[INTERVENTION_1] ([INTERVENTION_1] [INTERVENTION_1])"
+protocolSection.armsInterventionsModule.armGroups[0].type	"ACTIVE_COMPARATOR"
+protocolSection.armsInterventionsModule.armGroups[0].description	"Participants randomized to receive 7 days of pre-operative [INTERVENTION_1]"
+protocolSection.armsInterventionsModule.armGroups[0].interventionNames	["Drug: [INTERVENTION_1]- [INTERVENTION_1] [INTERVENTION_1]"]
+protocolSection.armsInterventionsModule.armGroups[1].label	"NO [INTERVENTION_1]"
+protocolSection.armsInterventionsModule.armGroups[1].type	"NO_INTERVENTION"
+protocolSection.armsInterventionsModule.armGroups[1].description	"Participants randomized to not receive any drug pre-operative"
+protocolSection.armsInterventionsModule.interventions[0].type	"DRUG"
+protocolSection.armsInterventionsModule.interventions[0].name	"[INTERVENTION_1]- [INTERVENTION_1] [INTERVENTION_1]"

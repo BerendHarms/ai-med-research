@@ -1,0 +1,33 @@
+#judge_outcomes	[]
+protocolSection.identificationModule.briefTitle	"Evaluation of Full Versus [INTERVENTION_2] Doses of COVID-19 Vaccines Given as a Booster in Adults in Australia - Mongolia, Indonesia, Australia Coronavirus (MIACoV)."
+protocolSection.statusModule.overallStatus	"TERMINATED"
+protocolSection.statusModule.whyStopped	"Due to the small number of participants"
+protocolSection.conditionsModule.conditions	["COVID-19"]
+protocolSection.designModule.phases	["PHASE3"]
+protocolSection.designModule.designInfo.allocation	"RANDOMIZED"
+protocolSection.designModule.designInfo.primaryPurpose	"PREVENTION"
+protocolSection.designModule.designInfo.maskingInfo.masking	"DOUBLE"
+protocolSection.armsInterventionsModule.armGroups[0].label	"Standard [INTERVENTION_1] booster group"
+protocolSection.armsInterventionsModule.armGroups[0].type	"ACTIVE_COMPARATOR"
+protocolSection.armsInterventionsModule.armGroups[0].description	"Received two doses of AstraZeneca or [INTERVENTION_1] as primary COVID-19 vaccine"
+protocolSection.armsInterventionsModule.armGroups[0].interventionNames	["Biological: [INTERVENTION_1] - Standard dose"]
+protocolSection.armsInterventionsModule.armGroups[1].label	"[INTERVENTION_2] [INTERVENTION_1] booster group"
+protocolSection.armsInterventionsModule.armGroups[1].type	"EXPERIMENTAL"
+protocolSection.armsInterventionsModule.armGroups[1].description	"Received two doses of AstraZeneca or [INTERVENTION_1] as primary COVID-19 vaccine"
+protocolSection.armsInterventionsModule.armGroups[1].interventionNames	["Biological: [INTERVENTION_1] - [INTERVENTION_2] dose"]
+protocolSection.armsInterventionsModule.armGroups[2].label	"Standard [INTERVENTION_3] booster group"
+protocolSection.armsInterventionsModule.armGroups[2].type	"ACTIVE_COMPARATOR"
+protocolSection.armsInterventionsModule.armGroups[2].description	"Received two doses of AstraZeneca or [INTERVENTION_1] as primary COVID-19 vaccine"
+protocolSection.armsInterventionsModule.armGroups[2].interventionNames	["Biological: [INTERVENTION_3] - standard dose"]
+protocolSection.armsInterventionsModule.armGroups[3].label	"[INTERVENTION_2] [INTERVENTION_3] booster group"
+protocolSection.armsInterventionsModule.armGroups[3].type	"EXPERIMENTAL"
+protocolSection.armsInterventionsModule.armGroups[3].description	"Received two doses of AstraZeneca or [INTERVENTION_1] as primary COVID-19 vaccine"
+protocolSection.armsInterventionsModule.armGroups[3].interventionNames	["Biological: [INTERVENTION_3] - [INTERVENTION_2] dose"]
+protocolSection.armsInterventionsModule.interventions[0].type	"BIOLOGICAL"
+protocolSection.armsInterventionsModule.interventions[0].name	"[INTERVENTION_1] - Standard dose"
+protocolSection.armsInterventionsModule.interventions[1].type	"BIOLOGICAL"
+protocolSection.armsInterventionsModule.interventions[1].name	"[INTERVENTION_1] - [INTERVENTION_2] dose"
+protocolSection.armsInterventionsModule.interventions[2].type	"BIOLOGICAL"
+protocolSection.armsInterventionsModule.interventions[2].name	"[INTERVENTION_3] - standard dose"
+protocolSection.armsInterventionsModule.interventions[3].type	"BIOLOGICAL"
+protocolSection.armsInterventionsModule.interventions[3].name	"[INTERVENTION_3] - [INTERVENTION_2] dose"

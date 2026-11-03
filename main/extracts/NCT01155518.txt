@@ -1,0 +1,39 @@
+#judge_outcomes	[]
+protocolSection.identificationModule.briefTitle	"Hypogonadism in Young Men With Type 2 Diabetes"
+protocolSection.statusModule.overallStatus	"TERMINATED"
+protocolSection.statusModule.whyStopped	"lack of funding"
+protocolSection.conditionsModule.conditions	["Hypogonadotropic Hypogonadism", "Type 2 Diabetes"]
+protocolSection.designModule.phases	["PHASE2"]
+protocolSection.designModule.designInfo.allocation	"RANDOMIZED"
+protocolSection.designModule.designInfo.primaryPurpose	"TREATMENT"
+protocolSection.designModule.designInfo.maskingInfo.masking	"SINGLE"
+protocolSection.armsInterventionsModule.armGroups[0].label	"[INTERVENTION_1]"
+protocolSection.armsInterventionsModule.armGroups[0].type	"EXPERIMENTAL"
+protocolSection.armsInterventionsModule.armGroups[0].description	"intramuscular injections every 2 weeks"
+protocolSection.armsInterventionsModule.armGroups[0].interventionNames	["Drug: [INTERVENTION_1]"]
+protocolSection.armsInterventionsModule.armGroups[1].label	"[INTERVENTION_2]"
+protocolSection.armsInterventionsModule.armGroups[1].type	"EXPERIMENTAL"
+protocolSection.armsInterventionsModule.armGroups[1].description	"oral drug thrice a week"
+protocolSection.armsInterventionsModule.armGroups[1].interventionNames	["Drug: [INTERVENTION_2]"]
+protocolSection.armsInterventionsModule.armGroups[2].label	"placebo for [INTERVENTION_1]"
+protocolSection.armsInterventionsModule.armGroups[2].type	"PLACEBO_COMPARATOR"
+protocolSection.armsInterventionsModule.armGroups[2].description	"placebo for [INTERVENTION_1] arm"
+protocolSection.armsInterventionsModule.armGroups[2].interventionNames	["Drug: placebo"]
+protocolSection.armsInterventionsModule.armGroups[3].label	"placebo for [INTERVENTION_2]"
+protocolSection.armsInterventionsModule.armGroups[3].type	"PLACEBO_COMPARATOR"
+protocolSection.armsInterventionsModule.armGroups[3].description	"oral placebo for [INTERVENTION_2] arm"
+protocolSection.armsInterventionsModule.armGroups[3].interventionNames	["Drug: placebo"]
+protocolSection.armsInterventionsModule.armGroups[4].label	"eugonadal obese"
+protocolSection.armsInterventionsModule.armGroups[4].type	"NO_INTERVENTION"
+protocolSection.armsInterventionsModule.armGroups[4].description	"obese men with normal [INTERVENTION_1] level"
+protocolSection.armsInterventionsModule.armGroups[5].label	"lean"
+protocolSection.armsInterventionsModule.armGroups[5].type	"NO_INTERVENTION"
+protocolSection.armsInterventionsModule.armGroups[5].description	"healthy lean men (control)"
+protocolSection.armsInterventionsModule.interventions[0].type	"DRUG"
+protocolSection.armsInterventionsModule.interventions[0].name	"[INTERVENTION_1]"
+protocolSection.armsInterventionsModule.interventions[1].type	"DRUG"
+protocolSection.armsInterventionsModule.interventions[1].name	"[INTERVENTION_2]"
+protocolSection.armsInterventionsModule.interventions[2].type	"DRUG"
+protocolSection.armsInterventionsModule.interventions[2].name	"placebo"
+protocolSection.armsInterventionsModule.interventions[3].type	"DRUG"
+protocolSection.armsInterventionsModule.interventions[3].name	"placebo"

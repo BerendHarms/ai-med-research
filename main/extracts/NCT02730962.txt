@@ -1,0 +1,27 @@
+#judge_outcomes	[]
+protocolSection.identificationModule.briefTitle	"Interventional Bioremediation of [INTERVENTION_5] in Metabolic Syndrome"
+protocolSection.statusModule.overallStatus	"TERMINATED"
+protocolSection.statusModule.whyStopped	"Delays in IND approval caused a lack of funding to conduct the trial."
+protocolSection.conditionsModule.conditions	["Pre-Diabetes"]
+protocolSection.designModule.phases	["PHASE2"]
+protocolSection.designModule.designInfo.allocation	"RANDOMIZED"
+protocolSection.designModule.designInfo.primaryPurpose	"TREATMENT"
+protocolSection.designModule.designInfo.maskingInfo.masking	"DOUBLE"
+protocolSection.armsInterventionsModule.armGroups[0].label	"Antibiotics prior to FMT"
+protocolSection.armsInterventionsModule.armGroups[0].type	"EXPERIMENTAL"
+protocolSection.armsInterventionsModule.armGroups[0].description	"One week prior to FMT, a course of three oral antibiotics are taken: [INTERVENTION_1] 500mg, [INTERVENTION_3] 1000mg, and [INTERVENTION_4] 300mg."
+protocolSection.armsInterventionsModule.armGroups[0].interventionNames	["Drug: [INTERVENTION_1]", "Drug: [INTERVENTION_3]", "Drug: [INTERVENTION_4]", "Procedure: [INTERVENTION_5]"]
+protocolSection.armsInterventionsModule.armGroups[1].label	"Placebo prior to FMT"
+protocolSection.armsInterventionsModule.armGroups[1].type	"PLACEBO_COMPARATOR"
+protocolSection.armsInterventionsModule.armGroups[1].description	"One week prior to FMT, a course of three sugar pills identical to each antibiotic."
+protocolSection.armsInterventionsModule.armGroups[1].interventionNames	["Other: Placebo", "Procedure: [INTERVENTION_5]"]
+protocolSection.armsInterventionsModule.interventions[0].type	"DRUG"
+protocolSection.armsInterventionsModule.interventions[0].name	"[INTERVENTION_1]"
+protocolSection.armsInterventionsModule.interventions[1].type	"OTHER"
+protocolSection.armsInterventionsModule.interventions[1].name	"Placebo"
+protocolSection.armsInterventionsModule.interventions[2].type	"DRUG"
+protocolSection.armsInterventionsModule.interventions[2].name	"[INTERVENTION_3]"
+protocolSection.armsInterventionsModule.interventions[3].type	"DRUG"
+protocolSection.armsInterventionsModule.interventions[3].name	"[INTERVENTION_4]"
+protocolSection.armsInterventionsModule.interventions[4].type	"PROCEDURE"
+protocolSection.armsInterventionsModule.interventions[4].name	"[INTERVENTION_5]"

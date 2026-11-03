@@ -1,0 +1,21 @@
+#judge_outcomes	[]
+protocolSection.identificationModule.briefTitle	"Randomized Trial for Pain Management in Low-grade Subarachnoid Hemorrhage"
+protocolSection.statusModule.overallStatus	"TERMINATED"
+protocolSection.statusModule.whyStopped	"Inclusion criteria were too strict and therefore we were not able to recruit more patients."
+protocolSection.conditionsModule.conditions	["Headaches Associated With Subarachnoid Hemorrhage (SAH)"]
+protocolSection.designModule.phases	["PHASE2", "PHASE3"]
+protocolSection.designModule.designInfo.allocation	"RANDOMIZED"
+protocolSection.designModule.designInfo.primaryPurpose	"TREATMENT"
+protocolSection.designModule.designInfo.maskingInfo.masking	"NONE"
+protocolSection.armsInterventionsModule.armGroups[0].label	"Control group / Standard of Care"
+protocolSection.armsInterventionsModule.armGroups[0].type	"ACTIVE_COMPARATOR"
+protocolSection.armsInterventionsModule.armGroups[0].description	"* IV [INTERVENTION_1] [INTERVENTION_2] 25-50 mcg every 1-2 hrs as needed for pain\n* ([INTERVENTION_2] dose can be titrated up in 25 mcg increments if necessary)\n* Maximum dose of 100 mcg/hr"
+protocolSection.armsInterventionsModule.armGroups[0].interventionNames	["Drug: Standard IV [INTERVENTION_1] [INTERVENTION_2]"]
+protocolSection.armsInterventionsModule.armGroups[1].label	"Low dose IV [INTERVENTION_1] PCA"
+protocolSection.armsInterventionsModule.armGroups[1].type	"ACTIVE_COMPARATOR"
+protocolSection.armsInterventionsModule.armGroups[1].description	"* Initially: 10 mcg demand dose every 12 minutes\n* No initial [INTERVENTION_2] and no continuous infusion\n* Demand dose increased 10 mcg every 12 minutes if necessary\n* Maximum dose of 100 mcg/hr"
+protocolSection.armsInterventionsModule.armGroups[1].interventionNames	["Drug: [INTERVENTION_1]"]
+protocolSection.armsInterventionsModule.interventions[0].type	"DRUG"
+protocolSection.armsInterventionsModule.interventions[0].name	"[INTERVENTION_1]"
+protocolSection.armsInterventionsModule.interventions[1].type	"DRUG"
+protocolSection.armsInterventionsModule.interventions[1].name	"Standard IV [INTERVENTION_1] [INTERVENTION_2]"

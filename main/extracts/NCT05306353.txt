@@ -1,0 +1,27 @@
+#judge_outcomes	[]
+protocolSection.identificationModule.briefTitle	"CD40L Antagonism in Rheumatoid Arthritis (RA)"
+protocolSection.statusModule.overallStatus	"TERMINATED"
+protocolSection.statusModule.whyStopped	"The study is being closed early due to insufficient participant enrollment across study sites."
+protocolSection.conditionsModule.conditions	["Rheumatoid Arthritis"]
+protocolSection.designModule.phases	["PHASE2"]
+protocolSection.designModule.designInfo.allocation	"RANDOMIZED"
+protocolSection.designModule.designInfo.primaryPurpose	"TREATMENT"
+protocolSection.designModule.designInfo.maskingInfo.masking	"DOUBLE"
+protocolSection.armsInterventionsModule.armGroups[0].label	"[INTERVENTION_1] Placebo with [INTERVENTION_2]"
+protocolSection.armsInterventionsModule.armGroups[0].type	"PLACEBO_COMPARATOR"
+protocolSection.armsInterventionsModule.armGroups[0].description	"Participants will receive [INTERVENTION_1] placebo in a blinded fashion intravenously at weeks 0, 2, 4, 8, and 12 and continue all background disease-modifying RA therapy, including the [INTERVENTION_2], through the study period [INTERVENTION_1] placebo consists of 0.9% normal saline in 250mL bags."
+protocolSection.armsInterventionsModule.armGroups[0].interventionNames	["Drug: Placebo for [INTERVENTION_1]"]
+protocolSection.armsInterventionsModule.armGroups[1].label	"[INTERVENTION_2]"
+protocolSection.armsInterventionsModule.armGroups[1].type	"EXPERIMENTAL"
+protocolSection.armsInterventionsModule.armGroups[1].description	"Participants will receive [INTERVENTION_1] in a blinded fashion intravenously at a dose of 1500 mg at weeks 0, 2, 4, 8, and 12 and continue all background disease-modifying RA therapy, including the [INTERVENTION_2], through the study period"
+protocolSection.armsInterventionsModule.armGroups[1].interventionNames	["Drug: [INTERVENTION_2]"]
+protocolSection.armsInterventionsModule.armGroups[2].label	"[INTERVENTION_3]"
+protocolSection.armsInterventionsModule.armGroups[2].type	"EXPERIMENTAL"
+protocolSection.armsInterventionsModule.armGroups[2].description	"Participants will stop [INTERVENTION_2] after randomization to this arm, and receive [INTERVENTION_1] in an evaluator-blinded fashion intravenously at a dose of 1500 mg at weeks 0, 2, 4, 8, and 12 while maintaining all other background disease-modifying RA therapy (e.g., methotrexate, hydroxychloroquine, etc.) through the study period. This arm is evaluator blinded (not aware of treatment status), with the participant aware of treatment status but evaluator is not, due to not using a [INTERVENTION_2] placebo for this study"
+protocolSection.armsInterventionsModule.armGroups[2].interventionNames	["Drug: [INTERVENTION_3]"]
+protocolSection.armsInterventionsModule.interventions[0].type	"DRUG"
+protocolSection.armsInterventionsModule.interventions[0].name	"Placebo for [INTERVENTION_1]"
+protocolSection.armsInterventionsModule.interventions[1].type	"DRUG"
+protocolSection.armsInterventionsModule.interventions[1].name	"[INTERVENTION_2]"
+protocolSection.armsInterventionsModule.interventions[2].type	"DRUG"
+protocolSection.armsInterventionsModule.interventions[2].name	"[INTERVENTION_3]"

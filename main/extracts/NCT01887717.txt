@@ -1,0 +1,21 @@
+#judge_outcomes	[]
+protocolSection.identificationModule.briefTitle	"Efficacy Evaluation of TheraSphere to Treat Inoperable Liver Cancer With Blockage of the Portal Vein"
+protocolSection.statusModule.overallStatus	"TERMINATED"
+protocolSection.statusModule.whyStopped	"Poor Accrual."
+protocolSection.conditionsModule.conditions	["Hepatocellular Carcinoma"]
+protocolSection.designModule.phases	["PHASE3"]
+protocolSection.designModule.designInfo.allocation	"RANDOMIZED"
+protocolSection.designModule.designInfo.primaryPurpose	"TREATMENT"
+protocolSection.designModule.designInfo.maskingInfo.masking	"NONE"
+protocolSection.armsInterventionsModule.armGroups[0].label	"TheraSphere"
+protocolSection.armsInterventionsModule.armGroups[0].type	"EXPERIMENTAL"
+protocolSection.armsInterventionsModule.armGroups[0].description	"Participants will receive TheraSphere at a dose consistent with the approved product label to the treated lobe of the liver. TheraSphere will be administered through the hepatic artery. The target dose will be 120 Gy + 10%. Dose reduction to a minimum dose of 80 Gy + 10% will be permitted to manage radiation exposure to the lungs. Re-treatment of the same participant/lobe with further cycles of TheraSphere will be permitted if a treatable progression is detected during follow-up evaluations. Any re-treatment will take place at least 28 days after the previous TheraSphere treatment administered to that lobe. Participants can receive a subsequent TheraSphere administration in the absence of radiological progression criteria at the Investigator's discretion. A maximum of 3 TheraSphere administrations will be permitted."
+protocolSection.armsInterventionsModule.armGroups[0].interventionNames	["Device: [INTERVENTION_1]"]
+protocolSection.armsInterventionsModule.armGroups[1].label	"[INTERVENTION_2]"
+protocolSection.armsInterventionsModule.armGroups[1].type	"ACTIVE_COMPARATOR"
+protocolSection.armsInterventionsModule.armGroups[1].description	"Participants will receive [INTERVENTION_2], oral tablets, 400 milligrams (mg) twice daily in accordance with the package insert. Treatment is to continue until the participant is no longer clinically benefiting from therapy or until unacceptable toxicity occurs. Medically appropriate dose adjustments and drug holidays due to adverse events (AEs) and toxicity will be allowed."
+protocolSection.armsInterventionsModule.armGroups[1].interventionNames	["Drug: [INTERVENTION_2]"]
+protocolSection.armsInterventionsModule.interventions[0].type	"DEVICE"
+protocolSection.armsInterventionsModule.interventions[0].name	"[INTERVENTION_1]"
+protocolSection.armsInterventionsModule.interventions[1].type	"DRUG"
+protocolSection.armsInterventionsModule.interventions[1].name	"[INTERVENTION_2]"

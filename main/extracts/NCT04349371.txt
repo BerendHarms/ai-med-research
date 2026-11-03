@@ -1,0 +1,21 @@
+#judge_outcomes	[]
+protocolSection.identificationModule.briefTitle	"Saved From COVID-19 - [INTERVENTION_1] ([INTERVENTION_1]) Prophylaxis for Health Care Workers at Risk for COVID"
+protocolSection.statusModule.overallStatus	"TERMINATED"
+protocolSection.statusModule.whyStopped	"Low enrollment."
+protocolSection.conditionsModule.conditions	["COVID", "Coronavirus Infection"]
+protocolSection.designModule.phases	["PHASE2"]
+protocolSection.designModule.designInfo.allocation	"RANDOMIZED"
+protocolSection.designModule.designInfo.primaryPurpose	"PREVENTION"
+protocolSection.designModule.designInfo.maskingInfo.masking	"QUADRUPLE"
+protocolSection.armsInterventionsModule.armGroups[0].label	"[INTERVENTION_1] group"
+protocolSection.armsInterventionsModule.armGroups[0].type	"EXPERIMENTAL"
+protocolSection.armsInterventionsModule.armGroups[0].description	"Participants will receive [INTERVENTION_1] supply for 3 months. Patients will receive a supply of 36 -- 250 mg tabs or placebo that will last 3 months (enough for taking two tabs of 250mg for every day for one week and then two tabs of 250mg for 1 day a week thereafter for study duration of 3 months). Subjects with severe GI intolerance can take 1 tablet of 250mg daily for the first week and 1 tablet per week for the remainder of the 3 month study duration. Patients will attend 1 in person visits (month 0) and an additional visit during month 3 if possible with the physician where they will be evaluated for safety assessments including vital signs, physical exams, blood collection, and assessment of endpoints. During month 1, 2, and 3 participants will be followed up regarding concomitant medications and adverse events over the phone call."
+protocolSection.armsInterventionsModule.armGroups[0].interventionNames	["Drug: [INTERVENTION_1]"]
+protocolSection.armsInterventionsModule.armGroups[1].label	"Placebo group"
+protocolSection.armsInterventionsModule.armGroups[1].type	"PLACEBO_COMPARATOR"
+protocolSection.armsInterventionsModule.armGroups[1].description	"Participants will receive placebo supply for 3 months. Patients will attend 1 in person visits (month 0) and an additional visit during month 3 if possible with the physician where they will be evaluated for safety assessments including vital signs, physical exams, blood collection, and assessment of endpoints. During month 1, 2, and 3 participants will be followed up regarding concomitant medications and adverse events over the phone call."
+protocolSection.armsInterventionsModule.armGroups[1].interventionNames	["Drug: Placebo oral tablet"]
+protocolSection.armsInterventionsModule.interventions[0].type	"DRUG"
+protocolSection.armsInterventionsModule.interventions[0].name	"[INTERVENTION_1]"
+protocolSection.armsInterventionsModule.interventions[1].type	"DRUG"
+protocolSection.armsInterventionsModule.interventions[1].name	"Placebo oral tablet"

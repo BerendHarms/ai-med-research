@@ -1,0 +1,29 @@
+#judge_outcomes	[]
+protocolSection.identificationModule.briefTitle	"Efficacy and Safety of [INTERVENTION_2] (Secukinumab) in Patients With Relapsing Multiple Sclerosis"
+protocolSection.statusModule.overallStatus	"TERMINATED"
+protocolSection.statusModule.whyStopped	"Study terminated early based upon development of another anti-IL17 fully human monoclonal antibody with better potential for treating MS patients"
+protocolSection.conditionsModule.conditions	["Multiple Sclerosis"]
+protocolSection.designModule.phases	["PHASE2"]
+protocolSection.designModule.designInfo.allocation	"RANDOMIZED"
+protocolSection.designModule.designInfo.primaryPurpose	"TREATMENT"
+protocolSection.designModule.designInfo.maskingInfo.masking	"TRIPLE"
+protocolSection.armsInterventionsModule.armGroups[0].label	"[INTERVENTION_2] low dose"
+protocolSection.armsInterventionsModule.armGroups[0].type	"EXPERIMENTAL"
+protocolSection.armsInterventionsModule.armGroups[0].description	"[INTERVENTION_2] will be administered intravenously. Approximately 65 patients will be randomized to [INTERVENTION_2] low dose in Stage 1. An additional 40 patients may be randomized to this group if it is one of the two selected dose groups to be expanded for Stage 2 following an Interim Analysis."
+protocolSection.armsInterventionsModule.armGroups[0].interventionNames	["Drug: [INTERVENTION_2]"]
+protocolSection.armsInterventionsModule.armGroups[1].label	"Placebo"
+protocolSection.armsInterventionsModule.armGroups[1].type	"PLACEBO_COMPARATOR"
+protocolSection.armsInterventionsModule.armGroups[1].description	"Matching placebo will be administered intravenously. Approximately 105 patients will be randomized to placebo (65 in Stage 1 and 40 in Stage 2)."
+protocolSection.armsInterventionsModule.armGroups[1].interventionNames	["Drug: Placebo"]
+protocolSection.armsInterventionsModule.armGroups[2].label	"[INTERVENTION_2] middle dose"
+protocolSection.armsInterventionsModule.armGroups[2].type	"EXPERIMENTAL"
+protocolSection.armsInterventionsModule.armGroups[2].description	"[INTERVENTION_2] will be administered intravenously. Approximately 65 patients will be randomized to [INTERVENTION_2] middle dose in Stage 1. An additional 40 patients may be randomized to this group if it is one of the two selected dose groups to be expanded for Stage 2 following an Interim Analysis"
+protocolSection.armsInterventionsModule.armGroups[2].interventionNames	["Drug: [INTERVENTION_2]"]
+protocolSection.armsInterventionsModule.armGroups[3].label	"[INTERVENTION_2] high dose"
+protocolSection.armsInterventionsModule.armGroups[3].type	"EXPERIMENTAL"
+protocolSection.armsInterventionsModule.armGroups[3].description	"[INTERVENTION_2] will be administered intravenously. Approximately 65 patients will be randomized to [INTERVENTION_2] high dose in Stage 1. An additional 40 patients may be randomized to this group if it is one of the two selected dose groups to be expanded for Stage 2 following an Interim Analysis."
+protocolSection.armsInterventionsModule.armGroups[3].interventionNames	["Drug: [INTERVENTION_2]"]
+protocolSection.armsInterventionsModule.interventions[0].type	"DRUG"
+protocolSection.armsInterventionsModule.interventions[0].name	"Placebo"
+protocolSection.armsInterventionsModule.interventions[1].type	"DRUG"
+protocolSection.armsInterventionsModule.interventions[1].name	"[INTERVENTION_2]"

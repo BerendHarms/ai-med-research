@@ -1,0 +1,18 @@
+#judge_outcomes	[]
+protocolSection.identificationModule.briefTitle	"Study of [INTERVENTION_1] Versus Observation on Bone Mineral Density and Incidence of Micrometastasis in Women Undergoing Pelvic Radiation for Cervical Cancer"
+protocolSection.statusModule.overallStatus	"TERMINATED"
+protocolSection.statusModule.whyStopped	"Lack of enrollment"
+protocolSection.conditionsModule.conditions	["Uterine Cervical Neoplasms"]
+protocolSection.designModule.phases	["PHASE2"]
+protocolSection.designModule.designInfo.allocation	"RANDOMIZED"
+protocolSection.designModule.designInfo.primaryPurpose	"TREATMENT"
+protocolSection.designModule.designInfo.maskingInfo.masking	"NONE"
+protocolSection.armsInterventionsModule.armGroups[0].label	"Arm 1 (No [INTERVENTION_1])"
+protocolSection.armsInterventionsModule.armGroups[0].type	"NO_INTERVENTION"
+protocolSection.armsInterventionsModule.armGroups[0].description	"Women will complete their standard chemoradiation treatment protocol and end of treatment PET scan at about 3 months from completion of radiation. All interventions on this arm are standard of care."
+protocolSection.armsInterventionsModule.armGroups[1].label	"Arm 2 ([INTERVENTION_1])"
+protocolSection.armsInterventionsModule.armGroups[1].type	"EXPERIMENTAL"
+protocolSection.armsInterventionsModule.armGroups[1].description	"Women will complete their standard chemoradiation treatment protocol and end of treatment PET scan at about 3 months from completion of radiation. Women randomized to [INTERVENTION_1] will receive 4 mg intravenously (IV) with their first dose chemotherapy and 3, 6 and 9 months after completion of radiation (total of 4 doses) along with scheduled follow-up dual-energy X-ray absorptiometry (DEXA) and biomarker studies."
+protocolSection.armsInterventionsModule.armGroups[1].interventionNames	["Drug: [INTERVENTION_1]"]
+protocolSection.armsInterventionsModule.interventions[0].type	"DRUG"
+protocolSection.armsInterventionsModule.interventions[0].name	"[INTERVENTION_1]"

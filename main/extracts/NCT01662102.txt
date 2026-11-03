@@ -1,0 +1,21 @@
+#judge_outcomes	[]
+protocolSection.identificationModule.briefTitle	"[INTERVENTION_2] or [INTERVENTION_1] - Efficacy Trial of Therapeutic Alternatives (RoZetta)"
+protocolSection.statusModule.overallStatus	"TERMINATED"
+protocolSection.statusModule.whyStopped	"Sponsor decision"
+protocolSection.conditionsModule.conditions	["Follicular Lymphoma"]
+protocolSection.designModule.phases	["PHASE3"]
+protocolSection.designModule.designInfo.allocation	"RANDOMIZED"
+protocolSection.designModule.designInfo.primaryPurpose	"TREATMENT"
+protocolSection.designModule.designInfo.maskingInfo.masking	"NONE"
+protocolSection.armsInterventionsModule.armGroups[0].label	"[INTERVENTION_1] Regimen Consolidation (Group A)"
+protocolSection.armsInterventionsModule.armGroups[0].type	"EXPERIMENTAL"
+protocolSection.armsInterventionsModule.armGroups[0].description	"[INTERVENTION_1] administered 8 to 12 weeks after the last chemotherapy infusion. Each participant randomized to this treatment group was to receive a therapeutic dose of 14.8 MBq/kg (0.4 mCi/kg of total body weight) of [INTERVENTION_1] (maximum 1,184 MBq or 32 mCi). Participants with a pre-treatment platelet count between 100 and 149 x10\\^9/L were to receive 0.3 mCi/Kg [INTERVENTION_1]. (Body weight ≤80 kg: 14.8 MBq \\[0.4 mCi\\] yttrium-90/kg and Body weight \\>80 kg: 1,184 MBq \\[32 mCi\\] maximum dose).\n\nThe [INTERVENTION_1] regimen is as follows: Day 1 [INTERVENTION_2] (250 mg/m\\^2); Day 7,8, or 9 [INTERVENTION_2] (250 mg/m\\^2) followed by [INTERVENTION_1] within 4 hours of the end of the [INTERVENTION_2] infusion. (Maximum duration of study was up to approximately 2.7 months)."
+protocolSection.armsInterventionsModule.armGroups[0].interventionNames	["Drug: [INTERVENTION_1]", "Drug: [INTERVENTION_2]"]
+protocolSection.armsInterventionsModule.armGroups[1].label	"[INTERVENTION_2] Maintenance (Group B)"
+protocolSection.armsInterventionsModule.armGroups[1].type	"ACTIVE_COMPARATOR"
+protocolSection.armsInterventionsModule.armGroups[1].description	"Participants were to receive 375 mg/m\\^2 of [INTERVENTION_2], administered by intravenous (I.V.) infusion every 8 weeks, starting 8 to 12 weeks after the last R-chemotherapy cycle. (Maximum duration of study was up to approximately 2.7 months)."
+protocolSection.armsInterventionsModule.armGroups[1].interventionNames	["Drug: [INTERVENTION_2]"]
+protocolSection.armsInterventionsModule.interventions[0].type	"DRUG"
+protocolSection.armsInterventionsModule.interventions[0].name	"[INTERVENTION_1]"
+protocolSection.armsInterventionsModule.interventions[1].type	"DRUG"
+protocolSection.armsInterventionsModule.interventions[1].name	"[INTERVENTION_2]"

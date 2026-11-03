@@ -1,0 +1,21 @@
+#judge_outcomes	[]
+protocolSection.identificationModule.briefTitle	"[INTERVENTION_1] for Management of Inflammation in Knee Osteoarthritis"
+protocolSection.statusModule.overallStatus	"TERMINATED"
+protocolSection.statusModule.whyStopped	"There are not enough eligible patients at our institution to complete this study."
+protocolSection.conditionsModule.conditions	["Osteoarthritis, Knee", "Osteoarthritis Knees Both", "Joint Inflammation"]
+protocolSection.designModule.phases	["PHASE2", "PHASE3"]
+protocolSection.designModule.designInfo.allocation	"RANDOMIZED"
+protocolSection.designModule.designInfo.primaryPurpose	"TREATMENT"
+protocolSection.designModule.designInfo.maskingInfo.masking	"TRIPLE"
+protocolSection.armsInterventionsModule.armGroups[0].label	"Control: Placebo Group"
+protocolSection.armsInterventionsModule.armGroups[0].type	"PLACEBO_COMPARATOR"
+protocolSection.armsInterventionsModule.armGroups[0].description	"Patients will receive a 6 week daily oral supply of placebo, identical in appearance to the [INTERVENTION_1] supplement."
+protocolSection.armsInterventionsModule.armGroups[0].interventionNames	["Other: Placebo"]
+protocolSection.armsInterventionsModule.armGroups[1].label	"Experimental: [INTERVENTION_1] Supplementation Group"
+protocolSection.armsInterventionsModule.armGroups[1].type	"ACTIVE_COMPARATOR"
+protocolSection.armsInterventionsModule.armGroups[1].description	"Patients will receive a 6 week daily oral supply of 12 mg [INTERVENTION_1] supplement."
+protocolSection.armsInterventionsModule.armGroups[1].interventionNames	["Drug: [INTERVENTION_1]"]
+protocolSection.armsInterventionsModule.interventions[0].type	"DRUG"
+protocolSection.armsInterventionsModule.interventions[0].name	"[INTERVENTION_1]"
+protocolSection.armsInterventionsModule.interventions[1].type	"OTHER"
+protocolSection.armsInterventionsModule.interventions[1].name	"Placebo"

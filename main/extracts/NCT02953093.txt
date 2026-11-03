@@ -1,0 +1,21 @@
+#judge_outcomes	[]
+protocolSection.identificationModule.briefTitle	"Study of [INTERVENTION_1] in Longevity"
+protocolSection.statusModule.overallStatus	"TERMINATED"
+protocolSection.statusModule.whyStopped	"Upon review it was determined that the study terminated early due to lack of funding. Study never reached enrollment target and was administratively closed out by the Albert Einstein College of Medicine IRB."
+protocolSection.conditionsModule.conditions	["Aging"]
+protocolSection.designModule.phases	["PHASE2"]
+protocolSection.designModule.designInfo.allocation	"RANDOMIZED"
+protocolSection.designModule.designInfo.primaryPurpose	"TREATMENT"
+protocolSection.designModule.designInfo.maskingInfo.masking	"QUADRUPLE"
+protocolSection.armsInterventionsModule.armGroups[0].label	"[INTERVENTION_1] first"
+protocolSection.armsInterventionsModule.armGroups[0].type	"OTHER"
+protocolSection.armsInterventionsModule.armGroups[0].description	"Participants will take [INTERVENTION_1] three times daily for 10 weeks (titration over 4 weeks, maintenance 6 weeks). After a two week washout, participants will take placebo three times daily for a total of 10 weeks (titration over 4 weeks, maintenance 6 weeks)."
+protocolSection.armsInterventionsModule.armGroups[0].interventionNames	["Drug: [INTERVENTION_1]", "Other: Placebo"]
+protocolSection.armsInterventionsModule.armGroups[1].label	"Placebo first"
+protocolSection.armsInterventionsModule.armGroups[1].type	"OTHER"
+protocolSection.armsInterventionsModule.armGroups[1].description	"Participants will take placebo three times daily for 10 weeks (titration over 4 weeks, maintenance 6 weeks). After a two week washout, participants will take [INTERVENTION_1] three times daily for a total of 10 weeks (titration over 4 weeks, maintenance 6 weeks)."
+protocolSection.armsInterventionsModule.armGroups[1].interventionNames	["Drug: [INTERVENTION_1]", "Other: Placebo"]
+protocolSection.armsInterventionsModule.interventions[0].type	"DRUG"
+protocolSection.armsInterventionsModule.interventions[0].name	"[INTERVENTION_1]"
+protocolSection.armsInterventionsModule.interventions[1].type	"OTHER"
+protocolSection.armsInterventionsModule.interventions[1].name	"Placebo"

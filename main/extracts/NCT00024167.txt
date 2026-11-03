@@ -1,0 +1,41 @@
+#judge_outcomes	[]
+protocolSection.identificationModule.briefTitle	"Chemotherapy With or Without [INTERVENTION_7] in Treating Patients With Prostate Cancer"
+protocolSection.statusModule.overallStatus	"TERMINATED"
+protocolSection.statusModule.whyStopped	"Terminated due to slow accrual"
+protocolSection.conditionsModule.conditions	["Prostate Cancer"]
+protocolSection.designModule.phases	["PHASE3"]
+protocolSection.designModule.designInfo.allocation	"RANDOMIZED"
+protocolSection.designModule.designInfo.primaryPurpose	"TREATMENT"
+protocolSection.designModule.designInfo.maskingInfo.masking	"NONE"
+protocolSection.armsInterventionsModule.armGroups[0].label	"Induction regimen A"
+protocolSection.armsInterventionsModule.armGroups[0].type	"EXPERIMENTAL"
+protocolSection.armsInterventionsModule.armGroups[0].description	"[INTERVENTION_2] IV over 24 hours day 1; Oral [INTERVENTION_4] 3 x daily on days 1-7 of weeks 1, 3, and 5; [INTERVENTION_6] IV over 30 minutes Day 1, oral [INTERVENTION_3] 3 x daily on Days 1-7 of weeks 2, 4, and 6."
+protocolSection.armsInterventionsModule.armGroups[0].interventionNames	["Drug: [INTERVENTION_2]", "Drug: [INTERVENTION_3]", "Drug: [INTERVENTION_4]", "Drug: [INTERVENTION_6]"]
+protocolSection.armsInterventionsModule.armGroups[1].label	"Induction regimen B"
+protocolSection.armsInterventionsModule.armGroups[1].type	"EXPERIMENTAL"
+protocolSection.armsInterventionsModule.armGroups[1].description	"Oral [INTERVENTION_5] 2 x daily on days 1-21 (days 1-14 of course 5 only) and [INTERVENTION_1] IV over 1 hour Day 1."
+protocolSection.armsInterventionsModule.armGroups[1].interventionNames	["Drug: [INTERVENTION_1]", "Drug: [INTERVENTION_5]", "Drug: [INTERVENTION_8]"]
+protocolSection.armsInterventionsModule.armGroups[2].label	"Consolidation arm I"
+protocolSection.armsInterventionsModule.armGroups[2].type	"EXPERIMENTAL"
+protocolSection.armsInterventionsModule.armGroups[2].description	"[INTERVENTION_2] IV over 24 hours once weekly for 6 weeks + [INTERVENTION_7] IV once at beginning of chemotherapy."
+protocolSection.armsInterventionsModule.armGroups[2].interventionNames	["Drug: [INTERVENTION_2]", "Radiation: [INTERVENTION_7]"]
+protocolSection.armsInterventionsModule.armGroups[3].label	"Consolidation arm II"
+protocolSection.armsInterventionsModule.armGroups[3].type	"EXPERIMENTAL"
+protocolSection.armsInterventionsModule.armGroups[3].description	"[INTERVENTION_2] as in Consolidation arm I."
+protocolSection.armsInterventionsModule.armGroups[3].interventionNames	["Drug: [INTERVENTION_2]"]
+protocolSection.armsInterventionsModule.interventions[0].type	"DRUG"
+protocolSection.armsInterventionsModule.interventions[0].name	"[INTERVENTION_1]"
+protocolSection.armsInterventionsModule.interventions[1].type	"DRUG"
+protocolSection.armsInterventionsModule.interventions[1].name	"[INTERVENTION_2]"
+protocolSection.armsInterventionsModule.interventions[2].type	"DRUG"
+protocolSection.armsInterventionsModule.interventions[2].name	"[INTERVENTION_3]"
+protocolSection.armsInterventionsModule.interventions[3].type	"DRUG"
+protocolSection.armsInterventionsModule.interventions[3].name	"[INTERVENTION_4]"
+protocolSection.armsInterventionsModule.interventions[4].type	"DRUG"
+protocolSection.armsInterventionsModule.interventions[4].name	"[INTERVENTION_5]"
+protocolSection.armsInterventionsModule.interventions[5].type	"DRUG"
+protocolSection.armsInterventionsModule.interventions[5].name	"[INTERVENTION_6]"
+protocolSection.armsInterventionsModule.interventions[6].type	"RADIATION"
+protocolSection.armsInterventionsModule.interventions[6].name	"[INTERVENTION_7]"
+protocolSection.armsInterventionsModule.interventions[7].type	"DRUG"
+protocolSection.armsInterventionsModule.interventions[7].name	"[INTERVENTION_8]"

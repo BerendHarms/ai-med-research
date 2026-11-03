@@ -1,0 +1,27 @@
+#judge_outcomes	[]
+protocolSection.identificationModule.briefTitle	"[INTERVENTION_1] Versus Standard Care in Cervical Cancer Patients"
+protocolSection.statusModule.overallStatus	"TERMINATED"
+protocolSection.statusModule.whyStopped	"Two participants enrolled, both inevaluable."
+protocolSection.conditionsModule.conditions	["Cervical Cancer"]
+protocolSection.designModule.phases	["PHASE3"]
+protocolSection.designModule.designInfo.allocation	"RANDOMIZED"
+protocolSection.designModule.designInfo.primaryPurpose	"TREATMENT"
+protocolSection.designModule.designInfo.maskingInfo.masking	"NONE"
+protocolSection.armsInterventionsModule.armGroups[0].label	"[INTERVENTION_2]"
+protocolSection.armsInterventionsModule.armGroups[0].type	"EXPERIMENTAL"
+protocolSection.armsInterventionsModule.armGroups[0].description	"[INTERVENTION_2] - a direct magnified inspection of cervix"
+protocolSection.armsInterventionsModule.armGroups[0].interventionNames	["Procedure: [INTERVENTION_2]"]
+protocolSection.armsInterventionsModule.armGroups[1].label	"[INTERVENTION_2] + [INTERVENTION_1]"
+protocolSection.armsInterventionsModule.armGroups[1].type	"EXPERIMENTAL"
+protocolSection.armsInterventionsModule.armGroups[1].description	"[INTERVENTION_2] - a direct magnified inspection of cervix + [INTERVENTION_1] - electromagnetic [INTERVENTION_1] which analyzes [INTERVENTION_1] from a sample."
+protocolSection.armsInterventionsModule.armGroups[1].interventionNames	["Procedure: [INTERVENTION_1]", "Procedure: [INTERVENTION_2]"]
+protocolSection.armsInterventionsModule.armGroups[2].label	"[INTERVENTION_2] + [INTERVENTION_3]"
+protocolSection.armsInterventionsModule.armGroups[2].type	"EXPERIMENTAL"
+protocolSection.armsInterventionsModule.armGroups[2].description	"[INTERVENTION_2] - a direct magnified inspection of cervix + [INTERVENTION_3] electrosurgical [INTERVENTION_3] procedure ([INTERVENTION_3]) - thin, low-voltage electrified wire [INTERVENTION_3] to cuts out cervix abnormal tissue."
+protocolSection.armsInterventionsModule.armGroups[2].interventionNames	["Procedure: [INTERVENTION_2]", "Procedure: [INTERVENTION_3]"]
+protocolSection.armsInterventionsModule.interventions[0].type	"PROCEDURE"
+protocolSection.armsInterventionsModule.interventions[0].name	"[INTERVENTION_1]"
+protocolSection.armsInterventionsModule.interventions[1].type	"PROCEDURE"
+protocolSection.armsInterventionsModule.interventions[1].name	"[INTERVENTION_2]"
+protocolSection.armsInterventionsModule.interventions[2].type	"PROCEDURE"
+protocolSection.armsInterventionsModule.interventions[2].name	"[INTERVENTION_3]"

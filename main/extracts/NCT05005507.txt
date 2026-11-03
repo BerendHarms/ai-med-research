@@ -1,0 +1,31 @@
+#judge_outcomes	[]
+protocolSection.identificationModule.briefTitle	"A Study of [INTERVENTION_1], Pegylated Interferon Alpha-2a and Nucleos(t)Ide Analogs in Participants With Chronic Hepatitis B Virus Infection"
+protocolSection.statusModule.overallStatus	"TERMINATED"
+protocolSection.statusModule.whyStopped	"A strategic decision was made to not further execute the study. This decision was not based on a safety concern."
+protocolSection.conditionsModule.conditions	["Hepatitis B, Chronic"]
+protocolSection.designModule.phases	["PHASE2"]
+protocolSection.designModule.designInfo.allocation	"RANDOMIZED"
+protocolSection.designModule.designInfo.primaryPurpose	"TREATMENT"
+protocolSection.designModule.designInfo.maskingInfo.masking	"NONE"
+protocolSection.armsInterventionsModule.armGroups[0].label	"Arm 1: [INTERVENTION_1] + nucleos(t)ide analog (NA) + pegylated interferon alpha-2a ([INTERVENTION_2])"
+protocolSection.armsInterventionsModule.armGroups[0].type	"EXPERIMENTAL"
+protocolSection.armsInterventionsModule.armGroups[0].description	"Participants will receive [INTERVENTION_1] subcutaneous (SC) injection once every 4 weeks for 24 weeks plus NA treatment (either entecavir \\[[INTERVENTION_5]\\], [INTERVENTION_3] or [INTERVENTION_3] alafenamide \\[[INTERVENTION_4]\\] tablets orally) once daily for 24 weeks plus [INTERVENTION_2] SC injection once weekly for 24 weeks."
+protocolSection.armsInterventionsModule.armGroups[0].interventionNames	["Drug: [INTERVENTION_1]", "Drug: [INTERVENTION_2]", "Drug: [INTERVENTION_3]", "Drug: [INTERVENTION_4]", "Drug: [INTERVENTION_5]"]
+protocolSection.armsInterventionsModule.armGroups[1].label	"Arm 2: [INTERVENTION_1] + NA + [INTERVENTION_2]"
+protocolSection.armsInterventionsModule.armGroups[1].type	"EXPERIMENTAL"
+protocolSection.armsInterventionsModule.armGroups[1].description	"Participants will receive [INTERVENTION_1] SC injection once every 4 weeks for 24 weeks plus NA treatment (either [INTERVENTION_5], [INTERVENTION_3], or [INTERVENTION_4] tablets orally) once daily for 24 weeks plus [INTERVENTION_2] SC injection once weekly from Week 12 till Week 24."
+protocolSection.armsInterventionsModule.armGroups[1].interventionNames	["Drug: [INTERVENTION_1]", "Drug: [INTERVENTION_2]", "Drug: [INTERVENTION_3]", "Drug: [INTERVENTION_4]", "Drug: [INTERVENTION_5]"]
+protocolSection.armsInterventionsModule.armGroups[2].label	"Arm 3: [INTERVENTION_1] + NA + [INTERVENTION_2]"
+protocolSection.armsInterventionsModule.armGroups[2].type	"EXPERIMENTAL"
+protocolSection.armsInterventionsModule.armGroups[2].description	"Participants will receive [INTERVENTION_1] SC injection once every 4 weeks for 24 weeks plus NA treatment (either [INTERVENTION_5], [INTERVENTION_3] or [INTERVENTION_4] tablets orally) once daily for 24 weeks plus [INTERVENTION_2] SC injection once weekly from baseline till Week 12."
+protocolSection.armsInterventionsModule.armGroups[2].interventionNames	["Drug: [INTERVENTION_1]", "Drug: [INTERVENTION_2]", "Drug: [INTERVENTION_3]", "Drug: [INTERVENTION_4]", "Drug: [INTERVENTION_5]"]
+protocolSection.armsInterventionsModule.interventions[0].type	"DRUG"
+protocolSection.armsInterventionsModule.interventions[0].name	"[INTERVENTION_1]"
+protocolSection.armsInterventionsModule.interventions[1].type	"DRUG"
+protocolSection.armsInterventionsModule.interventions[1].name	"[INTERVENTION_2]"
+protocolSection.armsInterventionsModule.interventions[2].type	"DRUG"
+protocolSection.armsInterventionsModule.interventions[2].name	"[INTERVENTION_3]"
+protocolSection.armsInterventionsModule.interventions[3].type	"DRUG"
+protocolSection.armsInterventionsModule.interventions[3].name	"[INTERVENTION_4]"
+protocolSection.armsInterventionsModule.interventions[4].type	"DRUG"
+protocolSection.armsInterventionsModule.interventions[4].name	"[INTERVENTION_5]"

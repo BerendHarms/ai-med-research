@@ -1,0 +1,43 @@
+#judge_outcomes	[]
+protocolSection.identificationModule.briefTitle	"Infusion of Umbilical Cord Versus Bone Marrow Derived Mesenchymal Stem Cells to Evaluate Cytokine Suppression."
+protocolSection.statusModule.overallStatus	"TERMINATED"
+protocolSection.statusModule.whyStopped	"COVID-19 Pandemic and lack of funding"
+protocolSection.conditionsModule.conditions	["Endothelial Dysfunction", "Metabolic Syndrome", "Chronic Inflammation"]
+protocolSection.designModule.phases	["PHASE1", "PHASE2"]
+protocolSection.designModule.designInfo.allocation	"RANDOMIZED"
+protocolSection.designModule.designInfo.primaryPurpose	"TREATMENT"
+protocolSection.designModule.designInfo.maskingInfo.masking	"QUADRUPLE"
+protocolSection.armsInterventionsModule.armGroups[0].label	"Pilot Phase: Group 1 ([INTERVENTION_1] - 20 million)"
+protocolSection.armsInterventionsModule.armGroups[0].type	"EXPERIMENTAL"
+protocolSection.armsInterventionsModule.armGroups[0].description	"Three (3) subjects will be treated with a single administration of 2 x 10\\^7 (20 million) [INTERVENTION_1] delivered via peripheral intravenous infusion."
+protocolSection.armsInterventionsModule.armGroups[0].interventionNames	["Biological: [INTERVENTION_1]"]
+protocolSection.armsInterventionsModule.armGroups[1].label	"Pilot Phase: Group 3 ([INTERVENTION_1] - 100 million)"
+protocolSection.armsInterventionsModule.armGroups[1].type	"EXPERIMENTAL"
+protocolSection.armsInterventionsModule.armGroups[1].description	"Three (3) subjects will be treated with a single IV administration of 1 x 10\\^8 (100 million) [INTERVENTION_1] delivered via peripheral intravenous infusion."
+protocolSection.armsInterventionsModule.armGroups[1].interventionNames	["Biological: [INTERVENTION_1]"]
+protocolSection.armsInterventionsModule.armGroups[2].label	"Pilot Phase: Group 2 ([INTERVENTION_2] - 20 million)"
+protocolSection.armsInterventionsModule.armGroups[2].type	"EXPERIMENTAL"
+protocolSection.armsInterventionsModule.armGroups[2].description	"Three (3) subjects will be treated with a single IV administration of 2 x 10\\^7 (20 million) [INTERVENTION_2] delivered via peripheral intravenous infusion."
+protocolSection.armsInterventionsModule.armGroups[2].interventionNames	["Biological: [INTERVENTION_2]"]
+protocolSection.armsInterventionsModule.armGroups[3].label	"Pilot Phase: Group 4 ([INTERVENTION_2] -100 million)"
+protocolSection.armsInterventionsModule.armGroups[3].type	"EXPERIMENTAL"
+protocolSection.armsInterventionsModule.armGroups[3].description	"Three (3) subjects will be treated with a single IV administration of 1 x 10\\^8 (100 million) [INTERVENTION_2] delivered via peripheral intravenous infusion."
+protocolSection.armsInterventionsModule.armGroups[3].interventionNames	["Biological: [INTERVENTION_2]"]
+protocolSection.armsInterventionsModule.armGroups[4].label	"Group A ([INTERVENTION_1] - 100 million)"
+protocolSection.armsInterventionsModule.armGroups[4].type	"EXPERIMENTAL"
+protocolSection.armsInterventionsModule.armGroups[4].description	"Participants randomized to receive a single administration of 1 x 10\\^8 (100 million) [INTERVENTION_1] delivered via peripheral intravenous infusion."
+protocolSection.armsInterventionsModule.armGroups[4].interventionNames	["Biological: [INTERVENTION_1]"]
+protocolSection.armsInterventionsModule.armGroups[5].label	"Group B ([INTERVENTION_2] - 100 million)"
+protocolSection.armsInterventionsModule.armGroups[5].type	"EXPERIMENTAL"
+protocolSection.armsInterventionsModule.armGroups[5].description	"Participants randomized to receive a single administration of 1 x 10\\^8 (100 million) BMMSC delivered via peripheral intravenous infusion."
+protocolSection.armsInterventionsModule.armGroups[5].interventionNames	["Biological: [INTERVENTION_2]"]
+protocolSection.armsInterventionsModule.armGroups[6].label	"Group C (Placebo)"
+protocolSection.armsInterventionsModule.armGroups[6].type	"PLACEBO_COMPARATOR"
+protocolSection.armsInterventionsModule.armGroups[6].description	"Participants randomized to receive a single administration of placebo via peripheral intravenous infusion."
+protocolSection.armsInterventionsModule.armGroups[6].interventionNames	["Other: Placebo"]
+protocolSection.armsInterventionsModule.interventions[0].type	"BIOLOGICAL"
+protocolSection.armsInterventionsModule.interventions[0].name	"[INTERVENTION_1]"
+protocolSection.armsInterventionsModule.interventions[1].type	"BIOLOGICAL"
+protocolSection.armsInterventionsModule.interventions[1].name	"[INTERVENTION_2]"
+protocolSection.armsInterventionsModule.interventions[2].type	"OTHER"
+protocolSection.armsInterventionsModule.interventions[2].name	"Placebo"

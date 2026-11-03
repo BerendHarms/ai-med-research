@@ -1,0 +1,21 @@
+#judge_outcomes	[]
+protocolSection.identificationModule.briefTitle	"[INTERVENTION_1] in Treating Hypoglycemia"
+protocolSection.statusModule.overallStatus	"TERMINATED"
+protocolSection.statusModule.whyStopped	"Slow subject enrollment, unable to complete trial in a timely manner"
+protocolSection.conditionsModule.conditions	["Type1 Diabetes Mellitus", "Hypoglycemia Unawareness"]
+protocolSection.designModule.phases	["PHASE2"]
+protocolSection.designModule.designInfo.allocation	"RANDOMIZED"
+protocolSection.designModule.designInfo.primaryPurpose	"TREATMENT"
+protocolSection.designModule.designInfo.maskingInfo.masking	"QUADRUPLE"
+protocolSection.armsInterventionsModule.armGroups[0].label	"[INTERVENTION_1]"
+protocolSection.armsInterventionsModule.armGroups[0].type	"EXPERIMENTAL"
+protocolSection.armsInterventionsModule.armGroups[0].description	"Participants will be initiated on 25 mg [INTERVENTION_1] daily for two weeks during the Titration Period. [INTERVENTION_1] dose will be increased to 50 mg daily for 8 weeks during the Intervention Period. Finally, the dose of [INTERVENTION_1] will be reduced to 25 mg daily during the two week Taper Period."
+protocolSection.armsInterventionsModule.armGroups[0].interventionNames	["Drug: [INTERVENTION_1]"]
+protocolSection.armsInterventionsModule.armGroups[1].label	"Placebo"
+protocolSection.armsInterventionsModule.armGroups[1].type	"PLACEBO_COMPARATOR"
+protocolSection.armsInterventionsModule.armGroups[1].description	"Participants will be initiated on a daily Placebo capsule matching the 25 mg [INTERVENTION_1] during the Titration Period. The daily dose will be changed to the Placebo capsule matching the 50 mg [INTERVENTION_1] for 8 weeks during the Intervention Period. Finally, the daily dose will be changed back to the Placebo capsule matching the 25 mg [INTERVENTION_1] during the two week Taper period."
+protocolSection.armsInterventionsModule.armGroups[1].interventionNames	["Drug: Placebo"]
+protocolSection.armsInterventionsModule.interventions[0].type	"DRUG"
+protocolSection.armsInterventionsModule.interventions[0].name	"[INTERVENTION_1]"
+protocolSection.armsInterventionsModule.interventions[1].type	"DRUG"
+protocolSection.armsInterventionsModule.interventions[1].name	"Placebo"

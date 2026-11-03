@@ -1,0 +1,25 @@
+#judge_outcomes	[]
+protocolSection.identificationModule.briefTitle	"[INTERVENTION_1] in Treating Patients Who Are Undergoing Surgery for Recurrent or Progressive Glioblastoma Multiforme"
+protocolSection.statusModule.overallStatus	"TERMINATED"
+protocolSection.statusModule.whyStopped	"due to poor accrual"
+protocolSection.conditionsModule.conditions	["Adult Giant Cell Glioblastoma", "Adult Glioblastoma", "Adult Gliosarcoma", "Recurrent Adult Brain Tumor"]
+protocolSection.designModule.phases	["PHASE2"]
+protocolSection.designModule.designInfo.allocation	"RANDOMIZED"
+protocolSection.designModule.designInfo.primaryPurpose	"TREATMENT"
+protocolSection.designModule.designInfo.maskingInfo.masking	"NONE"
+protocolSection.armsInterventionsModule.armGroups[0].label	"Group I (high-dose [INTERVENTION_1]) 2000mg"
+protocolSection.armsInterventionsModule.armGroups[0].type	"EXPERIMENTAL"
+protocolSection.armsInterventionsModule.armGroups[0].description	"Preoperative Treatment: Patients receive high-dose [INTERVENTION_1] IV over 1 hour on days -8, -4, and -1. (High dose 2000mg)\n\nResection: All patients undergo tumor resection on day 0.\n\nPostoperative Treatment: Beginning within 2 weeks after surgery, all patients receive high-dose [INTERVENTION_1] IV over 1 hour twice weekly for 4 weeks. Treatment repeats every 4 weeks for up to 24 courses in the absence of disease progression or unacceptable toxicity."
+protocolSection.armsInterventionsModule.armGroups[0].interventionNames	["Drug: [INTERVENTION_1]", "Procedure: [INTERVENTION_2]", "Other: [INTERVENTION_3]", "Other: [INTERVENTION_4]"]
+protocolSection.armsInterventionsModule.armGroups[1].label	"Group II (low-dose [INTERVENTION_1]) 500mg"
+protocolSection.armsInterventionsModule.armGroups[1].type	"EXPERIMENTAL"
+protocolSection.armsInterventionsModule.armGroups[1].description	"Preoperative Treatment: Patients receive low-dose [INTERVENTION_1] IV over 1 hour on days -8, -4, and -1. (500mg)\n\nResection: All patients undergo tumor resection on day 0.\n\nPostoperative Treatment: Beginning within 2 weeks after surgery, all patients receive high-dose [INTERVENTION_1] IV over 1 hour twice weekly for 4 weeks. Treatment repeats every 4 weeks for up to 24 courses in the absence of disease progression or unacceptable toxicity"
+protocolSection.armsInterventionsModule.armGroups[1].interventionNames	["Drug: [INTERVENTION_1]", "Procedure: [INTERVENTION_2]", "Other: [INTERVENTION_3]", "Other: [INTERVENTION_4]"]
+protocolSection.armsInterventionsModule.interventions[0].type	"DRUG"
+protocolSection.armsInterventionsModule.interventions[0].name	"[INTERVENTION_1]"
+protocolSection.armsInterventionsModule.interventions[1].type	"PROCEDURE"
+protocolSection.armsInterventionsModule.interventions[1].name	"[INTERVENTION_2]"
+protocolSection.armsInterventionsModule.interventions[2].type	"OTHER"
+protocolSection.armsInterventionsModule.interventions[2].name	"[INTERVENTION_3]"
+protocolSection.armsInterventionsModule.interventions[3].type	"OTHER"
+protocolSection.armsInterventionsModule.interventions[3].name	"[INTERVENTION_4]"

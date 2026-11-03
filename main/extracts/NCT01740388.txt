@@ -1,0 +1,21 @@
+#judge_outcomes	[]
+protocolSection.identificationModule.briefTitle	"Clinical and Microbial Efficacy of [INTERVENTION_1] Ophthalmic Suspension, 0.6% in the Treatment of Bacterial Conjunctivitis"
+protocolSection.statusModule.overallStatus	"TERMINATED"
+protocolSection.statusModule.whyStopped	"Strategic business decision"
+protocolSection.conditionsModule.conditions	["Bacterial Conjunctivitis"]
+protocolSection.designModule.phases	["PHASE3"]
+protocolSection.designModule.designInfo.allocation	"RANDOMIZED"
+protocolSection.designModule.designInfo.primaryPurpose	"TREATMENT"
+protocolSection.designModule.designInfo.maskingInfo.masking	"DOUBLE"
+protocolSection.armsInterventionsModule.armGroups[0].label	"[INTERVENTION_1]"
+protocolSection.armsInterventionsModule.armGroups[0].type	"EXPERIMENTAL"
+protocolSection.armsInterventionsModule.armGroups[0].description	"[INTERVENTION_1] ophthalmic suspension 0.6% administered 2 times daily (BID) for 3 days to participants with a clinical diagnosis of bacterial conjunctivitis"
+protocolSection.armsInterventionsModule.armGroups[0].interventionNames	["Drug: [INTERVENTION_1]"]
+protocolSection.armsInterventionsModule.armGroups[1].label	"Vehicle"
+protocolSection.armsInterventionsModule.armGroups[1].type	"PLACEBO_COMPARATOR"
+protocolSection.armsInterventionsModule.armGroups[1].description	"vehicle of [INTERVENTION_1] ophthalmic suspension administered 2 times daily (BID) for 3 days to participants with a clinical diagnosis of bacterial conjunctivitis"
+protocolSection.armsInterventionsModule.armGroups[1].interventionNames	["Drug: Vehicle"]
+protocolSection.armsInterventionsModule.interventions[0].type	"DRUG"
+protocolSection.armsInterventionsModule.interventions[0].name	"[INTERVENTION_1]"
+protocolSection.armsInterventionsModule.interventions[1].type	"DRUG"
+protocolSection.armsInterventionsModule.interventions[1].name	"Vehicle"

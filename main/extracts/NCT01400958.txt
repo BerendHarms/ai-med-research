@@ -1,0 +1,21 @@
+#judge_outcomes	[]
+protocolSection.identificationModule.briefTitle	"Nuvigil or Placebo in Newly Diagnosed Malignant Glioma"
+protocolSection.statusModule.overallStatus	"TERMINATED"
+protocolSection.statusModule.whyStopped	"Slow Accrual, Initiating Principal Investigator (PI) left Moffitt"
+protocolSection.conditionsModule.conditions	["Malignant Glioma"]
+protocolSection.designModule.phases	["PHASE2"]
+protocolSection.designModule.designInfo.allocation	"RANDOMIZED"
+protocolSection.designModule.designInfo.primaryPurpose	"SUPPORTIVE_CARE"
+protocolSection.designModule.designInfo.maskingInfo.masking	"QUADRUPLE"
+protocolSection.armsInterventionsModule.armGroups[0].label	"A: [INTERVENTION_1]"
+protocolSection.armsInterventionsModule.armGroups[0].type	"ACTIVE_COMPARATOR"
+protocolSection.armsInterventionsModule.armGroups[0].description	"Study evaluation times correspond to standard follow-up evaluations for newly diagnosed malignant glioma patients. After 6 weeks of concurrent External Beam Radiation Therapy (EBRT) and Temozolomide (TMZ), there is typically a 4 week treatment break prior to the start of the 6 monthly cycles of TMZ. No further placebo or [INTERVENTION_1] will be given after the 6 week treatment regimen. Thus, study evaluations will occur at baseline (Week 0), immediately after completion of EBRT, TMZ, and [INTERVENTION_1] or placebo (Week 7), at the end of the 4 week washout period (Week 10), after the first 2 cycles of TMZ (Week 18), and after the 6th cycle of TMZ (Week 34)."
+protocolSection.armsInterventionsModule.armGroups[0].interventionNames	["Drug: [INTERVENTION_1]"]
+protocolSection.armsInterventionsModule.armGroups[1].label	"B: Placebo"
+protocolSection.armsInterventionsModule.armGroups[1].type	"PLACEBO_COMPARATOR"
+protocolSection.armsInterventionsModule.armGroups[1].description	"Study evaluation times correspond to standard follow-up evaluations for newly diagnosed malignant glioma patients. After 6 weeks of concurrent EBRT and TMZ, there is typically a 4 week treatment break prior to the start of the 6 monthly cycles of TMZ. No further placebo or [INTERVENTION_1] will be given after the 6 week treatment regimen. Thus, study evaluations will occur at baseline (Week 0), immediately after completion of EBRT, TMZ, and [INTERVENTION_1] or placebo (Week 7), at the end of the 4 week washout period (Week 10), after the first 2 cycles of TMZ (Week 18), and after the 6th cycle of TMZ (Week 34)."
+protocolSection.armsInterventionsModule.armGroups[1].interventionNames	["Drug: Placebo"]
+protocolSection.armsInterventionsModule.interventions[0].type	"DRUG"
+protocolSection.armsInterventionsModule.interventions[0].name	"[INTERVENTION_1]"
+protocolSection.armsInterventionsModule.interventions[1].type	"DRUG"
+protocolSection.armsInterventionsModule.interventions[1].name	"Placebo"

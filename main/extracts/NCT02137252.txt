@@ -1,0 +1,21 @@
+#judge_outcomes	[]
+protocolSection.identificationModule.briefTitle	"[INTERVENTION_1] RCT for Treatment-Emergent Fatigue in Patients Receiving Radiation Therapy for Breast Cancer"
+protocolSection.statusModule.overallStatus	"TERMINATED"
+protocolSection.statusModule.whyStopped	"no enough patients"
+protocolSection.conditionsModule.conditions	["Invasive Breast Cancer (Stage I-III)", "Ductal Carcinoma in Situ", "Lobular Carcinoma in Situ", "Lobular Carcinoma", "Fatigue Related to Cancer Treatment"]
+protocolSection.designModule.phases	["PHASE2"]
+protocolSection.designModule.designInfo.allocation	"RANDOMIZED"
+protocolSection.designModule.designInfo.primaryPurpose	"SUPPORTIVE_CARE"
+protocolSection.designModule.designInfo.maskingInfo.masking	"DOUBLE"
+protocolSection.armsInterventionsModule.armGroups[0].label	"[INTERVENTION_1]"
+protocolSection.armsInterventionsModule.armGroups[0].type	"EXPERIMENTAL"
+protocolSection.armsInterventionsModule.armGroups[0].description	"The treatment schedule includes a daily dose of [INTERVENTION_1] for 5 weeks. Treatment will be initiated at 25 mg/day during the first week to improve tolerability. The dose will be escalated to 50 mg/day after one week barring significant early improvement in fatigue or adverse events precluding dose escalation, and participants will continue to take 50 mg/day (or 25 mg/day if dose is not escalated) for 4 weeks to complete a 5-week treatment period."
+protocolSection.armsInterventionsModule.armGroups[0].interventionNames	["Drug: [INTERVENTION_1]"]
+protocolSection.armsInterventionsModule.armGroups[1].label	"[INTERVENTION_2]"
+protocolSection.armsInterventionsModule.armGroups[1].type	"PLACEBO_COMPARATOR"
+protocolSection.armsInterventionsModule.armGroups[1].description	"The treatment schedule includes a daily dose of equivalent placebo for 5 weeks. Treatment will be initiated at 25 mg/day during the first week to improve tolerability. The dose will be escalated to 50 mg/day after one week barring significant early improvement in fatigue or adverse events precluding dose escalation, and participants will continue to take 50 mg/day (or 25 mg/day if dose is not escalated) for 4 weeks to complete a 5-week treatment period."
+protocolSection.armsInterventionsModule.armGroups[1].interventionNames	["Drug: [INTERVENTION_2]"]
+protocolSection.armsInterventionsModule.interventions[0].type	"DRUG"
+protocolSection.armsInterventionsModule.interventions[0].name	"[INTERVENTION_1]"
+protocolSection.armsInterventionsModule.interventions[1].type	"DRUG"
+protocolSection.armsInterventionsModule.interventions[1].name	"[INTERVENTION_2]"

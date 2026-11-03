@@ -1,0 +1,40 @@
+#judge_outcomes	[0]
+protocolSection.identificationModule.briefTitle	"Initial Treatment of Patients With Immune Thrombocytopenic Purpura"
+protocolSection.statusModule.overallStatus	"TERMINATED"
+protocolSection.statusModule.whyStopped	"The study was closed due to accrual futility there were only a total of 8 subjects enrolled."
+protocolSection.conditionsModule.conditions	["Immune Thrombocytopenic Purpura"]
+protocolSection.designModule.phases	["PHASE3"]
+protocolSection.designModule.designInfo.allocation	"RANDOMIZED"
+protocolSection.designModule.designInfo.primaryPurpose	"TREATMENT"
+protocolSection.designModule.designInfo.maskingInfo.masking	"QUADRUPLE"
+protocolSection.armsInterventionsModule.armGroups[0].label	"High dose pulse [INTERVENTION_1]"
+protocolSection.armsInterventionsModule.armGroups[0].type	"EXPERIMENTAL"
+protocolSection.armsInterventionsModule.armGroups[0].interventionNames	["Drug: [INTERVENTION_1]"]
+protocolSection.armsInterventionsModule.armGroups[1].label	"Standard [INTERVENTION_2] therapy"
+protocolSection.armsInterventionsModule.armGroups[1].type	"ACTIVE_COMPARATOR"
+protocolSection.armsInterventionsModule.armGroups[1].interventionNames	["Drug: [INTERVENTION_2]"]
+protocolSection.armsInterventionsModule.interventions[0].type	"DRUG"
+protocolSection.armsInterventionsModule.interventions[0].name	"[INTERVENTION_1]"
+protocolSection.armsInterventionsModule.interventions[1].type	"DRUG"
+protocolSection.armsInterventionsModule.interventions[1].name	"[INTERVENTION_2]"
+resultsSection.outcomeMeasuresModule.outcomeMeasures[0].type	"PRIMARY"
+resultsSection.outcomeMeasuresModule.outcomeMeasures[0].title	"The Percentage of Patients in Each Treatment Arm Who Remain Free of All ITP Therapy With a Platelet Count ≥ 50,000/μl From 60 Days Through 365 Days After Study Entry."
+resultsSection.outcomeMeasuresModule.outcomeMeasures[0].reportingStatus	"POSTED"
+resultsSection.outcomeMeasuresModule.outcomeMeasures[0].paramType	"NUMBER"
+resultsSection.outcomeMeasuresModule.outcomeMeasures[0].unitOfMeasure	"percentage of subjects"
+resultsSection.outcomeMeasuresModule.outcomeMeasures[0].timeFrame	"From 60 days through 365 days after study entry."
+resultsSection.outcomeMeasuresModule.outcomeMeasures[0].groups[0].id	"OG000"
+resultsSection.outcomeMeasuresModule.outcomeMeasures[0].groups[0].title	"High Dose Pulse [INTERVENTION_1]"
+resultsSection.outcomeMeasuresModule.outcomeMeasures[0].groups[0].description	"[INTERVENTION_1] : The dose for [INTERVENTION_1] is 30 mg/day for patients \\< 60 kg and 40 mg/day for patients \\> 60 kg. The patient will be dosed on days 1-4, 15-18 and 29-32. On the remaining days during the treatment phase of the study, the patient will receive placebo capsules."
+resultsSection.outcomeMeasuresModule.outcomeMeasures[0].groups[1].id	"OG001"
+resultsSection.outcomeMeasuresModule.outcomeMeasures[0].groups[1].title	"Standard [INTERVENTION_2] Therapy"
+resultsSection.outcomeMeasuresModule.outcomeMeasures[0].groups[1].description	"[INTERVENTION_2] : [INTERVENTION_2] will be administered to study patients at a dose of 60 mg/day for patients less than 60 kg and 80 mg/day for patients \\> 60 kg for 21 days. The following schedule for tapering of [INTERVENTION_2] will be used: after three weeks of treatment at either 60 mg/day (for patients \\< 60 kg) or 80 mg/day (for patients ≥ 60 kg), the dose will be reduced to 40 mg/day for 1 week, then 20 mg/day for 1 week, then 10 mg/day for 1 week, then 5 mg/day for 1 week and then stopped. Placebo capsules will be added as necessary during the treatment phase of the study, to maintain blinding."
+resultsSection.outcomeMeasuresModule.outcomeMeasures[0].analyses[0].groupIds	["OG000", "OG001"]
+resultsSection.outcomeMeasuresModule.outcomeMeasures[0].analyses[0].groupDescription	"Four subjects were not included in this analysis because not enough data was available to assess the primary outcome at the time the study was terminated."
+resultsSection.outcomeMeasuresModule.outcomeMeasures[0].analyses[0].nonInferiorityType	"SUPERIORITY_OR_OTHER"
+resultsSection.outcomeMeasuresModule.outcomeMeasures[0].analyses[0].testedNonInferiority	false
+resultsSection.outcomeMeasuresModule.outcomeMeasures[0].analyses[0].statisticalMethod	"Fisher Exact"
+resultsSection.outcomeMeasuresModule.outcomeMeasures[0].analyses[0].paramType	"Difference of proportions"
+resultsSection.outcomeMeasuresModule.outcomeMeasures[0].analyses[0].ciPctValue	"95"
+resultsSection.outcomeMeasuresModule.outcomeMeasures[0].analyses[0].ciNumSides	"TWO_SIDED"
+resultsSection.outcomeMeasuresModule.outcomeMeasures[0].analyses[0].estimateComment	"The estimated value is the proportion of success in the high dose pulse [INTERVENTION_#] group minus the proportion of success in the standard [INTERVENTION_#] group."

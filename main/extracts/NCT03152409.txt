@@ -1,0 +1,21 @@
+#judge_outcomes	[]
+protocolSection.identificationModule.briefTitle	"[INTERVENTION_1] Augmentation in Depression"
+protocolSection.statusModule.overallStatus	"TERMINATED"
+protocolSection.statusModule.whyStopped	"Inadequate resources to complete the study"
+protocolSection.conditionsModule.conditions	["Depression", "Depressive Disorder", "Major Depressive Disorder", "Treatment Resistant Depression"]
+protocolSection.designModule.phases	["PHASE2"]
+protocolSection.designModule.designInfo.allocation	"RANDOMIZED"
+protocolSection.designModule.designInfo.primaryPurpose	"TREATMENT"
+protocolSection.designModule.designInfo.maskingInfo.masking	"DOUBLE"
+protocolSection.armsInterventionsModule.armGroups[0].label	"[INTERVENTION_1] augmentation to treatment"
+protocolSection.armsInterventionsModule.armGroups[0].type	"ACTIVE_COMPARATOR"
+protocolSection.armsInterventionsModule.armGroups[0].description	"Participants who meet inclusion criteria for the study and are randomized to the active treatment arm will be given pills for the ensuing 8 weeks, consisting of a daily dose of [INTERVENTION_1] 325 mg to be taken every evening before bed."
+protocolSection.armsInterventionsModule.armGroups[0].interventionNames	["Drug: [INTERVENTION_1]"]
+protocolSection.armsInterventionsModule.armGroups[1].label	"Placebo augmentation to treatment"
+protocolSection.armsInterventionsModule.armGroups[1].type	"PLACEBO_COMPARATOR"
+protocolSection.armsInterventionsModule.armGroups[1].description	"Participants randomized to the placebo arm will receive a placebo oral tablet of the same size, shape, and color as the [INTERVENTION_1] tablet. Participants will be instructed to take their pills in the evening before bed."
+protocolSection.armsInterventionsModule.armGroups[1].interventionNames	["Drug: Placebo Oral Tablet"]
+protocolSection.armsInterventionsModule.interventions[0].type	"DRUG"
+protocolSection.armsInterventionsModule.interventions[0].name	"[INTERVENTION_1]"
+protocolSection.armsInterventionsModule.interventions[1].type	"DRUG"
+protocolSection.armsInterventionsModule.interventions[1].name	"Placebo Oral Tablet"

@@ -1,0 +1,29 @@
+#judge_outcomes	[]
+protocolSection.identificationModule.briefTitle	"[INTERVENTION_6], [INTERVENTION_3], and Standard Chemotherapy in Treating Patients With Small Cell Lung Cancer"
+protocolSection.statusModule.overallStatus	"TERMINATED"
+protocolSection.statusModule.whyStopped	"Inadequate accrual rate"
+protocolSection.conditionsModule.conditions	["Extensive Stage Lung Small Cell Carcinoma"]
+protocolSection.designModule.phases	["PHASE2"]
+protocolSection.designModule.designInfo.allocation	"RANDOMIZED"
+protocolSection.designModule.designInfo.primaryPurpose	"TREATMENT"
+protocolSection.designModule.designInfo.maskingInfo.masking	"NONE"
+protocolSection.armsInterventionsModule.armGroups[0].label	"Arm I (chemotherapy, [INTERVENTION_3], [INTERVENTION_6])"
+protocolSection.armsInterventionsModule.armGroups[0].type	"EXPERIMENTAL"
+protocolSection.armsInterventionsModule.armGroups[0].description	"Patients receive [INTERVENTION_1] IV over 60 minutes or [INTERVENTION_4] IV over 60 minutes on day 1 and [INTERVENTION_5] IV over 60 minutes on days 1, 2, and 3. Treatment repeats every 21 days for up to 4 cycles in the absence of disease progression or unacceptable toxicity.\n\nPatients in Arm I who have stable disease, partial, or a complete response are randomized to receive maintenance therapy or no maintenance therapy. Patients in Arm II are assigned to receive maintenance therapy.\n\nMAINTENANCE THERAPY: Patients receive [INTERVENTION_3] PO QD and [INTERVENTION_6] PO BID on days 1-28.\n\nNO MAINTENANCE THERAPY: Patients are eligible to crossover to receive treatment with [INTERVENTION_3] and [INTERVENTION_6] upon disease progression at the treating investigator's discretion."
+protocolSection.armsInterventionsModule.armGroups[0].interventionNames	["Drug: [INTERVENTION_1]", "Drug: [INTERVENTION_2]", "Drug: [INTERVENTION_3]", "Drug: [INTERVENTION_4]", "Drug: [INTERVENTION_5]", "Drug: [INTERVENTION_6]"]
+protocolSection.armsInterventionsModule.armGroups[1].label	"Arm II (chemotherapy, [INTERVENTION_3], [INTERVENTION_6])"
+protocolSection.armsInterventionsModule.armGroups[1].type	"EXPERIMENTAL"
+protocolSection.armsInterventionsModule.armGroups[1].description	"Patients receive treatment as in Arm I and also receive [INTERVENTION_3] PO QD on days 1-21. Treatment repeats every 21 days for up to 4 cycles in the absence of disease progression or unacceptable toxicity.\n\nMAINTENANCE THERAPY: Patients receive [INTERVENTION_3] PO QD and [INTERVENTION_6] PO BID on days 1-28."
+protocolSection.armsInterventionsModule.armGroups[1].interventionNames	["Drug: [INTERVENTION_1]", "Drug: [INTERVENTION_2]", "Drug: [INTERVENTION_3]", "Drug: [INTERVENTION_4]", "Drug: [INTERVENTION_5]", "Drug: [INTERVENTION_6]"]
+protocolSection.armsInterventionsModule.interventions[0].type	"DRUG"
+protocolSection.armsInterventionsModule.interventions[0].name	"[INTERVENTION_1]"
+protocolSection.armsInterventionsModule.interventions[1].type	"DRUG"
+protocolSection.armsInterventionsModule.interventions[1].name	"[INTERVENTION_2]"
+protocolSection.armsInterventionsModule.interventions[2].type	"DRUG"
+protocolSection.armsInterventionsModule.interventions[2].name	"[INTERVENTION_3]"
+protocolSection.armsInterventionsModule.interventions[3].type	"DRUG"
+protocolSection.armsInterventionsModule.interventions[3].name	"[INTERVENTION_4]"
+protocolSection.armsInterventionsModule.interventions[4].type	"DRUG"
+protocolSection.armsInterventionsModule.interventions[4].name	"[INTERVENTION_5]"
+protocolSection.armsInterventionsModule.interventions[5].type	"DRUG"
+protocolSection.armsInterventionsModule.interventions[5].name	"[INTERVENTION_6]"

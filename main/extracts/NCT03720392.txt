@@ -1,0 +1,21 @@
+#judge_outcomes	[]
+protocolSection.identificationModule.briefTitle	"Fecal Microbiota Transplantation ([INTERVENTION_1]) in Recipients After Allogeneic Hematopoietic Cell Transplantation (HCT)"
+protocolSection.statusModule.overallStatus	"TERMINATED"
+protocolSection.statusModule.whyStopped	"Terminated due to sponsor decision"
+protocolSection.conditionsModule.conditions	["Allogeneic Hematopoietic Cell Transplantation (HCT)"]
+protocolSection.designModule.phases	["PHASE2"]
+protocolSection.designModule.designInfo.allocation	"RANDOMIZED"
+protocolSection.designModule.designInfo.primaryPurpose	"TREATMENT"
+protocolSection.designModule.designInfo.maskingInfo.masking	"DOUBLE"
+protocolSection.armsInterventionsModule.armGroups[0].label	"[INTERVENTION_1] Capsules"
+protocolSection.armsInterventionsModule.armGroups[0].type	"EXPERIMENTAL"
+protocolSection.armsInterventionsModule.armGroups[0].description	"* Two doses of [INTERVENTION_1]: one standard dose starting within four (4) days from the start of the conditioning regimen prior to HCT and one non-standard dose starting within 4 weeks after engraftment after HCT.\n* A standard dose of oral [INTERVENTION_1] is 15 capsules per day for two consecutive days,"
+protocolSection.armsInterventionsModule.armGroups[0].interventionNames	["Drug: [INTERVENTION_1]"]
+protocolSection.armsInterventionsModule.armGroups[1].label	"Placebo Capsules"
+protocolSection.armsInterventionsModule.armGroups[1].type	"PLACEBO_COMPARATOR"
+protocolSection.armsInterventionsModule.armGroups[1].description	"* Two doses of placebo, instead of [INTERVENTION_1]: one starting within four (4) days from the start of the conditioning regimen prior to HCT and the second one starting within 4 weeks after engraftment after HCT.\n* A standard dose of oral Placebo is 15 capsules per day for two consecutive days,"
+protocolSection.armsInterventionsModule.armGroups[1].interventionNames	["Drug: Placebo"]
+protocolSection.armsInterventionsModule.interventions[0].type	"DRUG"
+protocolSection.armsInterventionsModule.interventions[0].name	"[INTERVENTION_1]"
+protocolSection.armsInterventionsModule.interventions[1].type	"DRUG"
+protocolSection.armsInterventionsModule.interventions[1].name	"Placebo"

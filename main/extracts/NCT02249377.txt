@@ -1,0 +1,21 @@
+#judge_outcomes	[]
+protocolSection.identificationModule.briefTitle	"PRP vs [INTERVENTION_2] in Baker's Cyst"
+protocolSection.statusModule.overallStatus	"TERMINATED"
+protocolSection.statusModule.whyStopped	"Lack of funding"
+protocolSection.conditionsModule.conditions	["Baker's Cyst"]
+protocolSection.designModule.phases	["PHASE3"]
+protocolSection.designModule.designInfo.allocation	"RANDOMIZED"
+protocolSection.designModule.designInfo.primaryPurpose	"TREATMENT"
+protocolSection.designModule.designInfo.maskingInfo.masking	"NONE"
+protocolSection.armsInterventionsModule.armGroups[0].label	"[INTERVENTION_1] Group"
+protocolSection.armsInterventionsModule.armGroups[0].type	"EXPERIMENTAL"
+protocolSection.armsInterventionsModule.armGroups[0].description	"Patients will be asked to stop taking any type of anti-inflammatory medication from 7 days before the procedure to 2 weeks after and fasting for 3 hours before the procedure. At the moment of the procedure, the radiology team will draw 60ml of venous blood from the patient, the blood will be processed with different components of the PRP kit and centrifuged in the SmartPrep PRP machine, to obtain the PRP. The patient is then scanned prone using a linear 14 or 9 megahertz (MHz) transducer. A 20 Gauge spinal needle is usually employed for purposes of aspiration. Sterile saline will be used to confirm needle placement in the cyst in lieu of lidocaine and then inject the PRP by the radiologist."
+protocolSection.armsInterventionsModule.armGroups[0].interventionNames	["Other: [INTERVENTION_1]"]
+protocolSection.armsInterventionsModule.armGroups[1].label	"[INTERVENTION_2] group:"
+protocolSection.armsInterventionsModule.armGroups[1].type	"ACTIVE_COMPARATOR"
+protocolSection.armsInterventionsModule.armGroups[1].description	"Patients will be asked to stop taking any kind of anti-inflammatory medication from 7 days before the procedure to 2 weeks after but fasting in this group won't be required. An ultrasound guided aspiration and triamcinolone (40 mg) diluted with lidocaine without epinephrine and ropivacaine will be used to anesthetize the tissues down to the cyst (including within the cyst for steroid injections). A compression bandage will be placed locally for 7 days. Investigators will monitor any side effect from the injection and treat the patients per standard care - this can include prescription of analgesics."
+protocolSection.armsInterventionsModule.armGroups[1].interventionNames	["Drug: [INTERVENTION_2]"]
+protocolSection.armsInterventionsModule.interventions[0].type	"OTHER"
+protocolSection.armsInterventionsModule.interventions[0].name	"[INTERVENTION_1]"
+protocolSection.armsInterventionsModule.interventions[1].type	"DRUG"
+protocolSection.armsInterventionsModule.interventions[1].name	"[INTERVENTION_2]"

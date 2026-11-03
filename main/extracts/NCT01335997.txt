@@ -1,0 +1,27 @@
+#judge_outcomes	[]
+protocolSection.identificationModule.briefTitle	"Efficacy and Safety of Extended-Release [INTERVENTION_1]/ [INTERVENTION_1]/[INTERVENTION_2] Tablets in Participants With Hypercholesterolemia or Mixed Dyslipidemia ([INTERVENTION_1]-143)"
+protocolSection.statusModule.overallStatus	"TERMINATED"
+protocolSection.statusModule.whyStopped	"Business Reasons"
+protocolSection.conditionsModule.conditions	["Primary Hypercholesterolemia", "Mixed Dyslipidemia"]
+protocolSection.designModule.phases	["PHASE3"]
+protocolSection.designModule.designInfo.allocation	"RANDOMIZED"
+protocolSection.designModule.designInfo.primaryPurpose	"TREATMENT"
+protocolSection.designModule.designInfo.maskingInfo.masking	"DOUBLE"
+protocolSection.armsInterventionsModule.armGroups[0].label	"ERN/[INTERVENTION_1]/SIM → ERN/[INTERVENTION_1]+SIM"
+protocolSection.armsInterventionsModule.armGroups[0].type	"EXPERIMENTAL"
+protocolSection.armsInterventionsModule.armGroups[0].description	"Weeks 0-4 (Period 1): Participants will take ERN/[INTERVENTION_1]/SIM 1 g/10 mg and [INTERVENTION_5] placebo tablets daily; Weeks 5-12 (Period 2): Participants will be advanced to ERN/[INTERVENTION_1]/SIM 2 g/20 mg and [INTERVENTION_5] placebo tablets daily; Weeks 13-20 (Period III): Participants will crossover to ERN/[INTERVENTION_1] 2 g + SIM 20 mg coadministration treatment."
+protocolSection.armsInterventionsModule.armGroups[0].interventionNames	["Drug: [INTERVENTION_1]", "Drug: [INTERVENTION_2]", "Drug: [INTERVENTION_3]", "Drug: Placebo [INTERVENTION_4]", "Drug: [INTERVENTION_5] placebo"]
+protocolSection.armsInterventionsModule.armGroups[1].label	"ERN/[INTERVENTION_1]+SIM → ERN/[INTERVENTION_1]/SIM"
+protocolSection.armsInterventionsModule.armGroups[1].type	"ACTIVE_COMPARATOR"
+protocolSection.armsInterventionsModule.armGroups[1].description	"Weeks 0-4 (Period I): Participants will take ERN/[INTERVENTION_1] co-administered with SIM (ERN/[INTERVENTION_1] 1g + SIM 10 mg tablets) daily; Weeks 5-12 (Period II): Participants will be advanced to ERN/[INTERVENTION_1] 2 g + SIM 20 mg daily; Weeks 13-20 (Period III): Participants will crossover to the ERN/[INTERVENTION_1]/SIM 2 g/20 mg combination treatment and [INTERVENTION_5] placebo tablets."
+protocolSection.armsInterventionsModule.armGroups[1].interventionNames	["Drug: [INTERVENTION_1]", "Drug: [INTERVENTION_2]", "Drug: [INTERVENTION_3]", "Drug: Placebo [INTERVENTION_4]", "Drug: [INTERVENTION_5] placebo"]
+protocolSection.armsInterventionsModule.interventions[0].type	"DRUG"
+protocolSection.armsInterventionsModule.interventions[0].name	"[INTERVENTION_1]"
+protocolSection.armsInterventionsModule.interventions[1].type	"DRUG"
+protocolSection.armsInterventionsModule.interventions[1].name	"[INTERVENTION_2]"
+protocolSection.armsInterventionsModule.interventions[2].type	"DRUG"
+protocolSection.armsInterventionsModule.interventions[2].name	"[INTERVENTION_3]"
+protocolSection.armsInterventionsModule.interventions[3].type	"DRUG"
+protocolSection.armsInterventionsModule.interventions[3].name	"Placebo [INTERVENTION_4]"
+protocolSection.armsInterventionsModule.interventions[4].type	"DRUG"
+protocolSection.armsInterventionsModule.interventions[4].name	"[INTERVENTION_5] placebo"

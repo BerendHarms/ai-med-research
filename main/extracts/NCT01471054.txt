@@ -1,0 +1,21 @@
+#judge_outcomes	[]
+protocolSection.identificationModule.briefTitle	"[INTERVENTION_1] for Treatment of Macular Edema After Plaque Radiotherapy of Uveal Melanoma"
+protocolSection.statusModule.overallStatus	"TERMINATED"
+protocolSection.statusModule.whyStopped	"Could not enroll enough patients."
+protocolSection.conditionsModule.conditions	["Macular Edema", "Cystoid Macular Edema", "Uveal Melanoma", "Radiation Maculopathy", "Radiation Retinopathy"]
+protocolSection.designModule.phases	["PHASE2"]
+protocolSection.designModule.designInfo.allocation	"RANDOMIZED"
+protocolSection.designModule.designInfo.primaryPurpose	"TREATMENT"
+protocolSection.designModule.designInfo.maskingInfo.masking	"NONE"
+protocolSection.armsInterventionsModule.armGroups[0].label	"[INTERVENTION_1]"
+protocolSection.armsInterventionsModule.armGroups[0].type	"EXPERIMENTAL"
+protocolSection.armsInterventionsModule.armGroups[0].description	"Patients will be followed at 1 week after [INTERVENTION_1] insertion (0.7 mg) and then at 1,2, 3,4, 5, and 6 months. Following the 6-month visit, patients will be seen every 2 months. At each visit patients will be checked for side effects of treatment, measurement of best-corrected visual acuity (BCVA), complete eye examination, fundus photography, and optical coherence tomography. Fluorescein angiography will be repeated at 6 and 12 months. Each eye in the [INTERVENTION_1] group can have a maximum total of three [INTERVENTION_1] insertions at minimum of 4-month intervals in the first year after enrolling into the study."
+protocolSection.armsInterventionsModule.armGroups[0].interventionNames	["Drug: [INTERVENTION_1]"]
+protocolSection.armsInterventionsModule.armGroups[1].label	"[INTERVENTION_2]"
+protocolSection.armsInterventionsModule.armGroups[1].type	"ACTIVE_COMPARATOR"
+protocolSection.armsInterventionsModule.armGroups[1].description	"Patients will be followed at 1 week after the initial [INTERVENTION_2] injection and then at 1,2, 3,4, 5, and 6 months after [INTERVENTION_1]. Following the 6-month visit, the patients will be examined every 4-8 weeks depending on the status of their macular edema. At each visit patients will be checked for side effects of treatment, measurement of BCVA, complete eye examination, fundus photography, and optical coherence tomography. Fluorescein angiography will be repeated at 6 and 12 months. Eyes in the [INTERVENTION_2] group can have a maximum total of twelve (12) [INTERVENTION_2] injections at minimum of 4-week intervals in the first year after enrolling into the study."
+protocolSection.armsInterventionsModule.armGroups[1].interventionNames	["Drug: [INTERVENTION_2]"]
+protocolSection.armsInterventionsModule.interventions[0].type	"DRUG"
+protocolSection.armsInterventionsModule.interventions[0].name	"[INTERVENTION_1]"
+protocolSection.armsInterventionsModule.interventions[1].type	"DRUG"
+protocolSection.armsInterventionsModule.interventions[1].name	"[INTERVENTION_2]"

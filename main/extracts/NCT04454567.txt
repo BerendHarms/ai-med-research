@@ -1,0 +1,23 @@
+#judge_outcomes	[]
+protocolSection.identificationModule.briefTitle	"A Study Evaluating Treatment Intensification With [INTERVENTION_1] in Participants With Chronic Hepatitis B Infection on [INTERVENTION_3](t)Ide [INTERVENTION_3] [INTERVENTION_3] Inhibitors"
+protocolSection.statusModule.overallStatus	"TERMINATED"
+protocolSection.statusModule.whyStopped	"Study stopped due to a change in the Sponsor's overall development strategy from treatment of chronic disease to finite, curative treatments, and is based partially on the advice and feedback from experts and regulators."
+protocolSection.conditionsModule.conditions	["Chronic Hepatitis B"]
+protocolSection.designModule.phases	["PHASE2"]
+protocolSection.designModule.designInfo.allocation	"RANDOMIZED"
+protocolSection.designModule.designInfo.primaryPurpose	"TREATMENT"
+protocolSection.designModule.designInfo.maskingInfo.masking	"DOUBLE"
+protocolSection.armsInterventionsModule.armGroups[0].label	"[INTERVENTION_1] + SOC [INTERVENTION_3]"
+protocolSection.armsInterventionsModule.armGroups[0].type	"EXPERIMENTAL"
+protocolSection.armsInterventionsModule.armGroups[0].description	"Participants with chronic hepatitis B virus (HBV) infection with partial virologic suppression on [INTERVENTION_3] alone will receive [INTERVENTION_1] 300 mg once daily plus standard of care (SOC) [INTERVENTION_3] for 96 weeks, followed by SOC [INTERVENTION_3] alone for an additional 24 weeks (120 weeks total)."
+protocolSection.armsInterventionsModule.armGroups[0].interventionNames	["Drug: [INTERVENTION_1]", "Drug: [INTERVENTION_3]"]
+protocolSection.armsInterventionsModule.armGroups[1].label	"Placebo + SOC [INTERVENTION_3]"
+protocolSection.armsInterventionsModule.armGroups[1].type	"PLACEBO_COMPARATOR"
+protocolSection.armsInterventionsModule.armGroups[1].description	"Participants with chronic HBV infection with partial virologic suppression on [INTERVENTION_3] alone will receive placebo to [INTERVENTION_1] once daily plus SOC [INTERVENTION_3] for 48 weeks, followed by [INTERVENTION_1] 300 mg once daily plus SOC [INTERVENTION_3] for Weeks 48 to 96, followed by SOC [INTERVENTION_3] alone for Weeks 96 to 120."
+protocolSection.armsInterventionsModule.armGroups[1].interventionNames	["Drug: [INTERVENTION_1]", "Drug: Placebo", "Drug: [INTERVENTION_3]"]
+protocolSection.armsInterventionsModule.interventions[0].type	"DRUG"
+protocolSection.armsInterventionsModule.interventions[0].name	"[INTERVENTION_1]"
+protocolSection.armsInterventionsModule.interventions[1].type	"DRUG"
+protocolSection.armsInterventionsModule.interventions[1].name	"Placebo"
+protocolSection.armsInterventionsModule.interventions[2].type	"DRUG"
+protocolSection.armsInterventionsModule.interventions[2].name	"[INTERVENTION_3]"

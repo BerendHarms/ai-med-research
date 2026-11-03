@@ -1,0 +1,98 @@
+#judge_outcomes	[0]
+protocolSection.identificationModule.briefTitle	"Efficacy and Safety of [INTERVENTION_1] Sublingual as Adjunctive Therapy for Maintenance Treatment of Bipolar I Disorder"
+protocolSection.statusModule.overallStatus	"TERMINATED"
+protocolSection.statusModule.whyStopped	"Business Decision; No Safety Concerns."
+protocolSection.conditionsModule.conditions	["Bipolar Disorder"]
+protocolSection.designModule.phases	["PHASE3"]
+protocolSection.designModule.designInfo.allocation	"RANDOMIZED"
+protocolSection.designModule.designInfo.primaryPurpose	"TREATMENT"
+protocolSection.designModule.designInfo.maskingInfo.masking	"QUADRUPLE"
+protocolSection.armsInterventionsModule.armGroups[0].label	"Placebo"
+protocolSection.armsInterventionsModule.armGroups[0].type	"PLACEBO_COMPARATOR"
+protocolSection.armsInterventionsModule.armGroups[0].description	"[INTERVENTION_1] placebo-matching, tablets, sublingual (SL) \\[dissolved under the tongue\\], once daily, every night at bedtime for up to 9 months."
+protocolSection.armsInterventionsModule.armGroups[0].interventionNames	["Drug: Placebo"]
+protocolSection.armsInterventionsModule.armGroups[1].label	"[INTERVENTION_1] 0.1 mg"
+protocolSection.armsInterventionsModule.armGroups[1].type	"EXPERIMENTAL"
+protocolSection.armsInterventionsModule.armGroups[1].description	"[INTERVENTION_1] 0.1 mg, tablets, sublingual, once daily, every night at bedtime for up to 9 months."
+protocolSection.armsInterventionsModule.armGroups[1].interventionNames	["Drug: [INTERVENTION_1]"]
+protocolSection.armsInterventionsModule.armGroups[2].label	"[INTERVENTION_1] 0.4 mg"
+protocolSection.armsInterventionsModule.armGroups[2].type	"EXPERIMENTAL"
+protocolSection.armsInterventionsModule.armGroups[2].description	"[INTERVENTION_1] 0.4 mg, tablets, sublingual, once daily, every night at bedtime for up to 9 months."
+protocolSection.armsInterventionsModule.armGroups[2].interventionNames	["Drug: [INTERVENTION_1]"]
+protocolSection.armsInterventionsModule.armGroups[3].label	"[INTERVENTION_1] 0.8 mg"
+protocolSection.armsInterventionsModule.armGroups[3].type	"EXPERIMENTAL"
+protocolSection.armsInterventionsModule.armGroups[3].description	"[INTERVENTION_1] 0.8 mg, tablets, sublingual, once daily, every night at bedtime for up to 9 months."
+protocolSection.armsInterventionsModule.armGroups[3].interventionNames	["Drug: [INTERVENTION_1]"]
+protocolSection.armsInterventionsModule.interventions[0].type	"DRUG"
+protocolSection.armsInterventionsModule.interventions[0].name	"[INTERVENTION_1]"
+protocolSection.armsInterventionsModule.interventions[1].type	"DRUG"
+protocolSection.armsInterventionsModule.interventions[1].name	"Placebo"
+resultsSection.outcomeMeasuresModule.outcomeMeasures[0].type	"PRIMARY"
+resultsSection.outcomeMeasuresModule.outcomeMeasures[0].title	"Time From Randomization to Any Relapse"
+resultsSection.outcomeMeasuresModule.outcomeMeasures[0].description	"The time from randomization to relapse over 12 months double-blind treatment period as determined by the Principal Investigator (PI) or defined by any of the following criteria: depression \\[Montgomery-Åsberg Depression Rating Scale (MADRS) score ≥16\\]; mania/hypomania \\[Young Mania Rating Scale (YMRS) total score ≥14\\]; mixed episode \\[MADRS score ≥16 and YMRS total score ≥16\\]; or, whether participant receives psychiatric hospitalization for bipolar disorder, electroconvulsive therapy (ECT) or any psychotropic medication change prescribed for the treatment of depression, mania/hypomania or mixed episodes."
+resultsSection.outcomeMeasuresModule.outcomeMeasures[0].populationDescription	"Full Analysis Set included all randomized participants who received at least 1 dose of study drug and had at least one valid post-baseline value for assessment of primary efficacy. Participants without relapse were censored."
+resultsSection.outcomeMeasuresModule.outcomeMeasures[0].reportingStatus	"POSTED"
+resultsSection.outcomeMeasuresModule.outcomeMeasures[0].paramType	"MEAN"
+resultsSection.outcomeMeasuresModule.outcomeMeasures[0].dispersionType	"Standard Error"
+resultsSection.outcomeMeasuresModule.outcomeMeasures[0].unitOfMeasure	"Days"
+resultsSection.outcomeMeasuresModule.outcomeMeasures[0].timeFrame	"Randomization to Month 12 double-blind treatment period"
+resultsSection.outcomeMeasuresModule.outcomeMeasures[0].groups[0].id	"OG000"
+resultsSection.outcomeMeasuresModule.outcomeMeasures[0].groups[0].title	"Placebo"
+resultsSection.outcomeMeasuresModule.outcomeMeasures[0].groups[0].description	"[INTERVENTION_1] placebo-matching, tablets, sublingual (SL) \\[dissolved under the tongue\\], once daily, every night at bedtime for up to 9 months."
+resultsSection.outcomeMeasuresModule.outcomeMeasures[0].groups[1].id	"OG001"
+resultsSection.outcomeMeasuresModule.outcomeMeasures[0].groups[1].title	"[INTERVENTION_1] 0.1 mg"
+resultsSection.outcomeMeasuresModule.outcomeMeasures[0].groups[1].description	"[INTERVENTION_1] 0.1 mg, tablets, sublingual, once daily, every night at bedtime for up to 9 months."
+resultsSection.outcomeMeasuresModule.outcomeMeasures[0].groups[2].id	"OG002"
+resultsSection.outcomeMeasuresModule.outcomeMeasures[0].groups[2].title	"[INTERVENTION_1] 0.4 mg"
+resultsSection.outcomeMeasuresModule.outcomeMeasures[0].groups[2].description	"[INTERVENTION_1] 0.4 mg, tablets, sublingual, once daily, every night at bedtime for up to 9 months."
+resultsSection.outcomeMeasuresModule.outcomeMeasures[0].groups[3].id	"OG003"
+resultsSection.outcomeMeasuresModule.outcomeMeasures[0].groups[3].title	"[INTERVENTION_1] 0.8 mg"
+resultsSection.outcomeMeasuresModule.outcomeMeasures[0].groups[3].description	"[INTERVENTION_1] 0.8 mg, tablets, sublingual, once daily, every night at bedtime for up to 9 months."
+resultsSection.outcomeMeasuresModule.outcomeMeasures[0].analyses[0].groupIds	["OG000", "OG001"]
+resultsSection.outcomeMeasuresModule.outcomeMeasures[0].analyses[0].nonInferiorityType	"SUPERIORITY_OR_OTHER"
+resultsSection.outcomeMeasuresModule.outcomeMeasures[0].analyses[0].testedNonInferiority	false
+resultsSection.outcomeMeasuresModule.outcomeMeasures[0].analyses[0].statisticalMethod	"Log Rank"
+resultsSection.outcomeMeasuresModule.outcomeMeasures[0].analyses[0].paramType	"Hazard Ratio (HR)"
+resultsSection.outcomeMeasuresModule.outcomeMeasures[0].analyses[0].ciPctValue	"98.3"
+resultsSection.outcomeMeasuresModule.outcomeMeasures[0].analyses[0].ciNumSides	"TWO_SIDED"
+resultsSection.outcomeMeasuresModule.outcomeMeasures[0].analyses[0].estimateComment	"Cox proportional hazards model with only treatment in the model."
+resultsSection.outcomeMeasuresModule.outcomeMeasures[0].analyses[1].groupIds	["OG000", "OG002"]
+resultsSection.outcomeMeasuresModule.outcomeMeasures[0].analyses[1].nonInferiorityType	"SUPERIORITY_OR_OTHER"
+resultsSection.outcomeMeasuresModule.outcomeMeasures[0].analyses[1].testedNonInferiority	false
+resultsSection.outcomeMeasuresModule.outcomeMeasures[0].analyses[1].statisticalMethod	"Log Rank"
+resultsSection.outcomeMeasuresModule.outcomeMeasures[0].analyses[1].paramType	"Hazard Ratio (HR)"
+resultsSection.outcomeMeasuresModule.outcomeMeasures[0].analyses[1].ciPctValue	"98.3"
+resultsSection.outcomeMeasuresModule.outcomeMeasures[0].analyses[1].ciNumSides	"TWO_SIDED"
+resultsSection.outcomeMeasuresModule.outcomeMeasures[0].analyses[1].estimateComment	"Cox proportional hazards model with only treatment in the model."
+resultsSection.outcomeMeasuresModule.outcomeMeasures[0].analyses[2].groupIds	["OG000", "OG003"]
+resultsSection.outcomeMeasuresModule.outcomeMeasures[0].analyses[2].nonInferiorityType	"SUPERIORITY_OR_OTHER"
+resultsSection.outcomeMeasuresModule.outcomeMeasures[0].analyses[2].testedNonInferiority	false
+resultsSection.outcomeMeasuresModule.outcomeMeasures[0].analyses[2].statisticalMethod	"Log Rank"
+resultsSection.outcomeMeasuresModule.outcomeMeasures[0].analyses[2].paramType	"Hazard Ratio (HR)"
+resultsSection.outcomeMeasuresModule.outcomeMeasures[0].analyses[2].ciPctValue	"98.3"
+resultsSection.outcomeMeasuresModule.outcomeMeasures[0].analyses[2].ciNumSides	"TWO_SIDED"
+resultsSection.outcomeMeasuresModule.outcomeMeasures[0].analyses[2].estimateComment	"Cox proportional hazards model with only treatment in the model."
+resultsSection.outcomeMeasuresModule.outcomeMeasures[0].analyses[3].groupIds	["OG000", "OG001"]
+resultsSection.outcomeMeasuresModule.outcomeMeasures[0].analyses[3].nonInferiorityType	"SUPERIORITY_OR_OTHER"
+resultsSection.outcomeMeasuresModule.outcomeMeasures[0].analyses[3].testedNonInferiority	false
+resultsSection.outcomeMeasuresModule.outcomeMeasures[0].analyses[3].statisticalMethod	"Log Rank"
+resultsSection.outcomeMeasuresModule.outcomeMeasures[0].analyses[3].paramType	"Hazard Ratio (HR)"
+resultsSection.outcomeMeasuresModule.outcomeMeasures[0].analyses[3].ciPctValue	"98.3"
+resultsSection.outcomeMeasuresModule.outcomeMeasures[0].analyses[3].ciNumSides	"TWO_SIDED"
+resultsSection.outcomeMeasuresModule.outcomeMeasures[0].analyses[3].estimateComment	"Cox proportional hazards model with treatment, pooled center, age, gender, and baseline MADRS score in the model."
+resultsSection.outcomeMeasuresModule.outcomeMeasures[0].analyses[4].groupIds	["OG000", "OG002"]
+resultsSection.outcomeMeasuresModule.outcomeMeasures[0].analyses[4].nonInferiorityType	"SUPERIORITY_OR_OTHER"
+resultsSection.outcomeMeasuresModule.outcomeMeasures[0].analyses[4].testedNonInferiority	false
+resultsSection.outcomeMeasuresModule.outcomeMeasures[0].analyses[4].statisticalMethod	"Log Rank"
+resultsSection.outcomeMeasuresModule.outcomeMeasures[0].analyses[4].paramType	"Hazard Ratio (HR)"
+resultsSection.outcomeMeasuresModule.outcomeMeasures[0].analyses[4].ciPctValue	"98.3"
+resultsSection.outcomeMeasuresModule.outcomeMeasures[0].analyses[4].ciNumSides	"TWO_SIDED"
+resultsSection.outcomeMeasuresModule.outcomeMeasures[0].analyses[4].estimateComment	"Cox proportional hazards model with treatment, pooled center, age, gender, and baseline MADRS score in the model."
+resultsSection.outcomeMeasuresModule.outcomeMeasures[0].analyses[5].groupIds	["OG000", "OG003"]
+resultsSection.outcomeMeasuresModule.outcomeMeasures[0].analyses[5].nonInferiorityType	"SUPERIORITY_OR_OTHER"
+resultsSection.outcomeMeasuresModule.outcomeMeasures[0].analyses[5].testedNonInferiority	false
+resultsSection.outcomeMeasuresModule.outcomeMeasures[0].analyses[5].statisticalMethod	"Log Rank"
+resultsSection.outcomeMeasuresModule.outcomeMeasures[0].analyses[5].paramType	"Hazard Ratio (HR)"
+resultsSection.outcomeMeasuresModule.outcomeMeasures[0].analyses[5].ciPctValue	"98.3"
+resultsSection.outcomeMeasuresModule.outcomeMeasures[0].analyses[5].ciNumSides	"TWO_SIDED"
+resultsSection.outcomeMeasuresModule.outcomeMeasures[0].analyses[5].estimateComment	"Cox proportional hazards model with treatment, pooled center, age, gender, and baseline MADRS score in the model."

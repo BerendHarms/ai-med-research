@@ -1,0 +1,25 @@
+#judge_outcomes	[]
+protocolSection.identificationModule.briefTitle	"TIGER-3: Open Label, Multicenter Study of [INTERVENTION_1] ([INTERVENTION_1]) Mono Therapy Versus Single-agent Cytotoxic Chemotherapy in Patients With Mutant EGFR NSCLC Who Have Failed at Least One Previous EGFR-Directed TKI and Platinum-doublet Chemotherapy"
+protocolSection.statusModule.overallStatus	"TERMINATED"
+protocolSection.statusModule.whyStopped	"Sponsor discontinued development of [INTERVENTION_1] for NSCLC"
+protocolSection.conditionsModule.conditions	["Non-small Cell Lung Cancer"]
+protocolSection.designModule.phases	["PHASE3"]
+protocolSection.designModule.designInfo.allocation	"RANDOMIZED"
+protocolSection.designModule.designInfo.primaryPurpose	"TREATMENT"
+protocolSection.designModule.designInfo.maskingInfo.masking	"NONE"
+protocolSection.armsInterventionsModule.armGroups[0].label	"[INTERVENTION_1] Monotherapy (500 mg BID)"
+protocolSection.armsInterventionsModule.armGroups[0].type	"EXPERIMENTAL"
+protocolSection.armsInterventionsModule.armGroups[0].description	"Daily oral [INTERVENTION_1] at 500 mg BID with 8 oz (240 mL) of water and with a meal or within 30 minutes after a meal. Treatment with [INTERVENTION_1] is continuous and each cycle will comprise of 21 days."
+protocolSection.armsInterventionsModule.armGroups[0].interventionNames	["Drug: [INTERVENTION_1]"]
+protocolSection.armsInterventionsModule.armGroups[1].label	"[INTERVENTION_1] Monotherapy (625 mg BID)"
+protocolSection.armsInterventionsModule.armGroups[1].type	"EXPERIMENTAL"
+protocolSection.armsInterventionsModule.armGroups[1].description	"Daily oral [INTERVENTION_1] at 625 mg BID with 8 oz (240 mL) of water and with a meal or within 30 minutes after a meal. Treatment with [INTERVENTION_1] is continuous and each cycle will comprise of 21 days."
+protocolSection.armsInterventionsModule.armGroups[1].interventionNames	["Drug: [INTERVENTION_1]"]
+protocolSection.armsInterventionsModule.armGroups[2].label	"[INTERVENTION_2]"
+protocolSection.armsInterventionsModule.armGroups[2].type	"ACTIVE_COMPARATOR"
+protocolSection.armsInterventionsModule.armGroups[2].description	"[INTERVENTION_2]\n\n500 mg/m2 [INTERVENTION_2] given intravenously on Day 1 of each 21-day cycle.\n\n[INTERVENTION_2]\n\n1250 mg/m2 [INTERVENTION_2] given intravenously on Day 1 and 8 of each 21-day cycle.\n\n[INTERVENTION_2]\n\n75 mg/m2 [INTERVENTION_2] (60 mg/m2 for patients residing in East-Asian territories) given intravenously on Day 1 of each 21-day cycle.\n\nor 35 mg/m2 [INTERVENTION_2] given intravenously on a weekly basis as part of a continuous 21-day cycle; i.e. dosing will be on Days 1, 8, and 15 of each 21-day cycle.\n\n[INTERVENTION_2]\n\n80 mg/m2 [INTERVENTION_2] given intravenously on a weekly basis as part of a continuous 21-day cycle; i.e. dosing will be on Days 1, 8, and 15 of each 21-day cycle."
+protocolSection.armsInterventionsModule.armGroups[2].interventionNames	["Drug: [INTERVENTION_2]"]
+protocolSection.armsInterventionsModule.interventions[0].type	"DRUG"
+protocolSection.armsInterventionsModule.interventions[0].name	"[INTERVENTION_1]"
+protocolSection.armsInterventionsModule.interventions[1].type	"DRUG"
+protocolSection.armsInterventionsModule.interventions[1].name	"[INTERVENTION_2]"

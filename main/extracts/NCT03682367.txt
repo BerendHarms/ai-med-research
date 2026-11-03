@@ -1,0 +1,21 @@
+#judge_outcomes	[]
+protocolSection.identificationModule.briefTitle	"Perioperative Analgesia Using [INTERVENTION_1] in Head and Neck Cancer Surgery"
+protocolSection.statusModule.overallStatus	"TERMINATED"
+protocolSection.statusModule.whyStopped	"Poor Recruitment"
+protocolSection.conditionsModule.conditions	["Cancer of Head and Neck", "Narcotic Use"]
+protocolSection.designModule.phases	["PHASE3"]
+protocolSection.designModule.designInfo.allocation	"RANDOMIZED"
+protocolSection.designModule.designInfo.primaryPurpose	"SUPPORTIVE_CARE"
+protocolSection.designModule.designInfo.maskingInfo.masking	"TRIPLE"
+protocolSection.armsInterventionsModule.armGroups[0].label	"Control"
+protocolSection.armsInterventionsModule.armGroups[0].type	"PLACEBO_COMPARATOR"
+protocolSection.armsInterventionsModule.armGroups[0].description	"Standard of care use of perioperative analgesia with acetaminophen and opioids that is supplemented with placebo solution. Participants will then be discharged after surgery with postoperative acetaminophen, opioids, and placebo."
+protocolSection.armsInterventionsModule.armGroups[0].interventionNames	["Drug: Placebo - [INTERVENTION_2]"]
+protocolSection.armsInterventionsModule.armGroups[1].label	"Intervention"
+protocolSection.armsInterventionsModule.armGroups[1].type	"EXPERIMENTAL"
+protocolSection.armsInterventionsModule.armGroups[1].description	"Interventional use of perioperative analgesia with acetaminophen and opioids that is supplemented with [INTERVENTION_1] solution. Participants will then be discharged after surgery with postoperative acetaminophen, opioids, and [INTERVENTION_1]."
+protocolSection.armsInterventionsModule.armGroups[1].interventionNames	["Drug: [INTERVENTION_1]"]
+protocolSection.armsInterventionsModule.interventions[0].type	"DRUG"
+protocolSection.armsInterventionsModule.interventions[0].name	"[INTERVENTION_1]"
+protocolSection.armsInterventionsModule.interventions[1].type	"DRUG"
+protocolSection.armsInterventionsModule.interventions[1].name	"Placebo - [INTERVENTION_2]"

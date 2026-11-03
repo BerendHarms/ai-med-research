@@ -1,0 +1,27 @@
+#judge_outcomes	[]
+protocolSection.identificationModule.briefTitle	"A Study to Determine the Activity of [INTERVENTION_1] ([INTERVENTION_1]) in Participants With Relapsed Osteosarcoma or Ewing's Sarcoma ([INTERVENTION_1]-002/P04720)"
+protocolSection.statusModule.overallStatus	"TERMINATED"
+protocolSection.statusModule.whyStopped	"The study was prematurely terminated for strategic reasons, not for a safety concern."
+protocolSection.conditionsModule.conditions	["Osteosarcoma", "Sarcoma, Ewing's", "Peripheral Neuroectodermal Tumor"]
+protocolSection.designModule.phases	["PHASE2"]
+protocolSection.designModule.designInfo.allocation	"RANDOMIZED"
+protocolSection.designModule.designInfo.primaryPurpose	"TREATMENT"
+protocolSection.designModule.designInfo.maskingInfo.masking	"DOUBLE"
+protocolSection.armsInterventionsModule.armGroups[0].label	"Group 1: 0.3 mg/kg"
+protocolSection.armsInterventionsModule.armGroups[0].type	"EXPERIMENTAL"
+protocolSection.armsInterventionsModule.armGroups[0].description	"Participants received [INTERVENTION_1] 0.3 mg/kg intravenously (IV) as a single dose on Day 1, followed by surgery on Day 10 to 14, and four weeks later, resumption of [INTERVENTION_1] 0.3 mg/kg on the same calendar day (± 3 days) once every 2 weeks until disease recurrence or up to 1 year of dosing. This group comprised participants with resectable osteosarcoma that relapsed within 6 months of prior definitive treatment (eg surgical metastasectomy) and having at least one prior chemotherapy regimen containing a platinum agent and doxorubicin."
+protocolSection.armsInterventionsModule.armGroups[0].interventionNames	["Biological: [INTERVENTION_1]"]
+protocolSection.armsInterventionsModule.armGroups[1].label	"Group 1: 10 mg/kg"
+protocolSection.armsInterventionsModule.armGroups[1].type	"EXPERIMENTAL"
+protocolSection.armsInterventionsModule.armGroups[1].description	"Participants who received [INTERVENTION_1] 10 mg/kg IV as a single dose on Day 1, followed by surgery on Day 10 to 14, and four weeks later, resumption of [INTERVENTION_1] 10 mg/kg on the same calendar day (± 3 days) once every 2 weeks until disease recurrence or up to 1 year of dosing. This group comprised participants with resectable osteosarcoma that relapsed within 6 months of prior definitive treatment (eg surgical metastasectomy) and having at least one prior chemotherapy regimen containing a platinum agent and doxorubicin."
+protocolSection.armsInterventionsModule.armGroups[1].interventionNames	["Biological: [INTERVENTION_1]"]
+protocolSection.armsInterventionsModule.armGroups[2].label	"Group 2: 10 mg/kg"
+protocolSection.armsInterventionsModule.armGroups[2].type	"EXPERIMENTAL"
+protocolSection.armsInterventionsModule.armGroups[2].description	"Participants received [INTERVENTION_1] 10 mg/kg IV biweekly until disease recurrence or up to 1 year of dosing. This group comprised participants with relapsed and unresectable osteosarcoma refractory to prior chemotherapy with a platinum- and doxorubicin-containing regimen."
+protocolSection.armsInterventionsModule.armGroups[2].interventionNames	["Biological: [INTERVENTION_1]"]
+protocolSection.armsInterventionsModule.armGroups[3].label	"Group 3: 10 mg/kg"
+protocolSection.armsInterventionsModule.armGroups[3].type	"EXPERIMENTAL"
+protocolSection.armsInterventionsModule.armGroups[3].description	"Participants received [INTERVENTION_1] 10 mg/kg IV biweekly until disease recurrence or up to 1 year of dosing. This group comprised participants with Ewing sarcoma refractory to prior treatment with at least 3 of the following agents: ifosfamide, etoposide, cyclophosphamide, doxorubicin, or vincristine."
+protocolSection.armsInterventionsModule.armGroups[3].interventionNames	["Biological: [INTERVENTION_1]"]
+protocolSection.armsInterventionsModule.interventions[0].type	"BIOLOGICAL"
+protocolSection.armsInterventionsModule.interventions[0].name	"[INTERVENTION_1]"

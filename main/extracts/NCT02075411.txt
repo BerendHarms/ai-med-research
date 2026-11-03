@@ -1,0 +1,33 @@
+#judge_outcomes	[]
+protocolSection.identificationModule.briefTitle	"Opioid Use in Single Shot [INTERVENTION_1] [INTERVENTION_1] vs [INTERVENTION_3] [INTERVENTION_3] [INTERVENTION_1] Infusion in Anterior Cruciate Ligament (ACL) [INTERVENTION_1]"
+protocolSection.statusModule.overallStatus	"TERMINATED"
+protocolSection.statusModule.whyStopped	"Difficult to enroll, parents/subjects prefer to choose type of anesthetic [INTERVENTION_1]."
+protocolSection.conditionsModule.conditions	["Injury of Anterior Cruciate Ligament"]
+protocolSection.designModule.phases	["PHASE3"]
+protocolSection.designModule.designInfo.allocation	"RANDOMIZED"
+protocolSection.designModule.designInfo.primaryPurpose	"TREATMENT"
+protocolSection.designModule.designInfo.maskingInfo.masking	"SINGLE"
+protocolSection.armsInterventionsModule.armGroups[0].label	"Males Single shot [INTERVENTION_3] [INTERVENTION_1] [INTERVENTION_1]"
+protocolSection.armsInterventionsModule.armGroups[0].type	"ACTIVE_COMPARATOR"
+protocolSection.armsInterventionsModule.armGroups[0].description	"a single injection [INTERVENTION_3] [INTERVENTION_1] [INTERVENTION_1] (FS/SS) of the femoral and [INTERVENTION_1] nerves, Femoral [INTERVENTION_1] - 0.25% [INTERVENTION_1] (0.5 ml/kg, max 40 ml). The [INTERVENTION_1] [INTERVENTION_1] will be performed using 0.125% [INTERVENTION_1] (0.5 ml/kg, max 20 ml)."
+protocolSection.armsInterventionsModule.armGroups[0].interventionNames	["Drug: [INTERVENTION_1]"]
+protocolSection.armsInterventionsModule.armGroups[1].label	"Females Single shot [INTERVENTION_3] [INTERVENTION_1] [INTERVENTION_1]"
+protocolSection.armsInterventionsModule.armGroups[1].type	"ACTIVE_COMPARATOR"
+protocolSection.armsInterventionsModule.armGroups[1].description	"a single injection [INTERVENTION_3] [INTERVENTION_1] [INTERVENTION_1] (FS/SS) of the femoral and [INTERVENTION_1] nerves, Femoral [INTERVENTION_1] - 0.25% [INTERVENTION_1] (0.5 ml/kg, max 40 ml). The [INTERVENTION_1] [INTERVENTION_1] will be performed using 0.125% [INTERVENTION_1] (0.5 ml/kg, max 20 ml)."
+protocolSection.armsInterventionsModule.armGroups[1].interventionNames	["Drug: [INTERVENTION_1]"]
+protocolSection.armsInterventionsModule.armGroups[2].label	"Males [INTERVENTION_3] [INTERVENTION_3] neural infusion"
+protocolSection.armsInterventionsModule.armGroups[2].type	"ACTIVE_COMPARATOR"
+protocolSection.armsInterventionsModule.armGroups[2].description	"The placement of a femoral [INTERVENTION_3] [INTERVENTION_3] [INTERVENTION_1] infusion [INTERVENTION_3] (CPNI) and 0.25% [INTERVENTION_1] (0.5 ml/kg, max 20 ml) will be injected under ultrasound guidance."
+protocolSection.armsInterventionsModule.armGroups[2].interventionNames	["Device: [INTERVENTION_3]"]
+protocolSection.armsInterventionsModule.armGroups[3].label	"Females [INTERVENTION_3] [INTERVENTION_3] neural infusion"
+protocolSection.armsInterventionsModule.armGroups[3].type	"ACTIVE_COMPARATOR"
+protocolSection.armsInterventionsModule.armGroups[3].description	"The placement of a femoral [INTERVENTION_3] [INTERVENTION_3] [INTERVENTION_1] infusion [INTERVENTION_3] (CPNI) and 0.25% [INTERVENTION_1] (0.5 ml/kg, max 20 ml) will be injected under ultrasound guidance."
+protocolSection.armsInterventionsModule.armGroups[3].interventionNames	["Device: [INTERVENTION_3]"]
+protocolSection.armsInterventionsModule.interventions[0].type	"DRUG"
+protocolSection.armsInterventionsModule.interventions[0].name	"[INTERVENTION_1]"
+protocolSection.armsInterventionsModule.interventions[1].type	"DRUG"
+protocolSection.armsInterventionsModule.interventions[1].name	"[INTERVENTION_1]"
+protocolSection.armsInterventionsModule.interventions[2].type	"DEVICE"
+protocolSection.armsInterventionsModule.interventions[2].name	"[INTERVENTION_3]"
+protocolSection.armsInterventionsModule.interventions[3].type	"DEVICE"
+protocolSection.armsInterventionsModule.interventions[3].name	"[INTERVENTION_3]"

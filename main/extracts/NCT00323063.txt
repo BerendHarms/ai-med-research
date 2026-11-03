@@ -1,0 +1,38 @@
+#judge_outcomes	[0]
+protocolSection.identificationModule.briefTitle	"[INTERVENTION_1] +/- [INTERVENTION_2], Patients w/Previously Treated Metastatic Breast Cancer"
+protocolSection.statusModule.overallStatus	"TERMINATED"
+protocolSection.statusModule.whyStopped	"Slow accrual"
+protocolSection.conditionsModule.conditions	["Breast Cancer"]
+protocolSection.designModule.phases	["PHASE2"]
+protocolSection.designModule.designInfo.allocation	"RANDOMIZED"
+protocolSection.designModule.designInfo.primaryPurpose	"TREATMENT"
+protocolSection.designModule.designInfo.maskingInfo.masking	"NONE"
+protocolSection.armsInterventionsModule.armGroups[0].label	"Arm I ([INTERVENTION_1])"
+protocolSection.armsInterventionsModule.armGroups[0].type	"ACTIVE_COMPARATOR"
+protocolSection.armsInterventionsModule.armGroups[0].description	"Patients receive [INTERVENTION_1] IV on days 3 and 10."
+protocolSection.armsInterventionsModule.armGroups[0].interventionNames	["Drug: [INTERVENTION_1]"]
+protocolSection.armsInterventionsModule.armGroups[1].label	"Arm II ([INTERVENTION_1] + [INTERVENTION_2])"
+protocolSection.armsInterventionsModule.armGroups[1].type	"EXPERIMENTAL"
+protocolSection.armsInterventionsModule.armGroups[1].description	"Patients receive [INTERVENTION_1] IV on days 3 and 10 and oral [INTERVENTION_2] once daily on days 1-5 and 8-12."
+protocolSection.armsInterventionsModule.armGroups[1].interventionNames	["Drug: [INTERVENTION_1]", "Drug: [INTERVENTION_2]"]
+protocolSection.armsInterventionsModule.interventions[0].type	"DRUG"
+protocolSection.armsInterventionsModule.interventions[0].name	"[INTERVENTION_1]"
+protocolSection.armsInterventionsModule.interventions[1].type	"DRUG"
+protocolSection.armsInterventionsModule.interventions[1].name	"[INTERVENTION_2]"
+resultsSection.outcomeMeasuresModule.outcomeMeasures[0].type	"PRIMARY"
+resultsSection.outcomeMeasuresModule.outcomeMeasures[0].title	"Time to Progression"
+resultsSection.outcomeMeasuresModule.outcomeMeasures[0].description	"Sample size of 40 patients per group was needed to detect an 8 month increase in time to progression with the combination (80% power, alpha =.05, 2-sided)."
+resultsSection.outcomeMeasuresModule.outcomeMeasures[0].reportingStatus	"POSTED"
+resultsSection.outcomeMeasuresModule.outcomeMeasures[0].paramType	"MEDIAN"
+resultsSection.outcomeMeasuresModule.outcomeMeasures[0].dispersionType	"95% Confidence Interval"
+resultsSection.outcomeMeasuresModule.outcomeMeasures[0].unitOfMeasure	"months"
+resultsSection.outcomeMeasuresModule.outcomeMeasures[0].timeFrame	"5 years"
+resultsSection.outcomeMeasuresModule.outcomeMeasures[0].groups[0].id	"OG000"
+resultsSection.outcomeMeasuresModule.outcomeMeasures[0].groups[0].title	"Arm I ([INTERVENTION_1])"
+resultsSection.outcomeMeasuresModule.outcomeMeasures[0].groups[0].description	"Patients receive [INTERVENTION_1] IV on days 3 and 10.\n\n[INTERVENTION_1]: Given IV"
+resultsSection.outcomeMeasuresModule.outcomeMeasures[0].groups[1].id	"OG001"
+resultsSection.outcomeMeasuresModule.outcomeMeasures[0].groups[1].title	"Arm II ([INTERVENTION_1] + [INTERVENTION_2])"
+resultsSection.outcomeMeasuresModule.outcomeMeasures[0].groups[1].description	"Patients receive [INTERVENTION_1] IV on days 3 and 10 and oral [INTERVENTION_2] once daily on days 1-5 and 8-12.\n\n[INTERVENTION_1]: Given IV\n\n[INTERVENTION_2]: Given orally"
+resultsSection.outcomeMeasuresModule.outcomeMeasures[0].analyses[0].groupIds	["OG000", "OG001"]
+resultsSection.outcomeMeasuresModule.outcomeMeasures[0].analyses[0].nonInferiorityType	"OTHER"
+resultsSection.outcomeMeasuresModule.outcomeMeasures[0].analyses[0].statisticalMethod	"Log Rank"

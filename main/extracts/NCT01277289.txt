@@ -1,0 +1,33 @@
+#judge_outcomes	[0]
+protocolSection.identificationModule.briefTitle	"Intra-erythrocyte [INTERVENTION_1] Versus Placebo in Patients With Steroid-dependent Crohn's Disease"
+protocolSection.statusModule.overallStatus	"TERMINATED"
+protocolSection.statusModule.whyStopped	"due to the difficulty to enroll suitable patients"
+protocolSection.conditionsModule.conditions	["Crohn's Disease"]
+protocolSection.designModule.phases	["PHASE3"]
+protocolSection.designModule.designInfo.allocation	"RANDOMIZED"
+protocolSection.designModule.designInfo.primaryPurpose	"TREATMENT"
+protocolSection.designModule.designInfo.maskingInfo.masking	"TRIPLE"
+protocolSection.armsInterventionsModule.armGroups[0].label	"[INTERVENTION_1]"
+protocolSection.armsInterventionsModule.armGroups[0].type	"EXPERIMENTAL"
+protocolSection.armsInterventionsModule.armGroups[0].description	"[INTERVENTION_1] ([INTERVENTION_1] sodium phosphate)is administered as intra-erythrocyte drug at monthly interval"
+protocolSection.armsInterventionsModule.armGroups[0].interventionNames	["Drug: [INTERVENTION_1]"]
+protocolSection.armsInterventionsModule.armGroups[1].label	"Placebo"
+protocolSection.armsInterventionsModule.armGroups[1].type	"PLACEBO_COMPARATOR"
+protocolSection.armsInterventionsModule.armGroups[1].description	"placebo comparator (sodium chloride instead of [INTERVENTION_1] sodium phosphate) is administered in infusion at monthly interval."
+protocolSection.armsInterventionsModule.armGroups[1].interventionNames	["Drug: [INTERVENTION_1]"]
+protocolSection.armsInterventionsModule.interventions[0].type	"DRUG"
+protocolSection.armsInterventionsModule.interventions[0].name	"[INTERVENTION_1]"
+resultsSection.outcomeMeasuresModule.outcomeMeasures[0].type	"PRIMARY"
+resultsSection.outcomeMeasuresModule.outcomeMeasures[0].title	"Percentage of Patients Maintaining Steroids-free Clinical Remission (CDAI<150) Without Surgery for 12 Months"
+resultsSection.outcomeMeasuresModule.outcomeMeasures[0].description	"Clinical remission was defined as a Crohn's Disease Activity Index (CDAI) \\< 150. A therapy failure was considered to have occurred in patients with a CDAI score over 150 for \\> 2 weeks and/or the need for systemic steroids (with / without surgery). Hence, the higher the index, the worse the outcome."
+resultsSection.outcomeMeasuresModule.outcomeMeasures[0].populationDescription	"Safety population, defined as all randomized patients who took at least one dose of the study medication."
+resultsSection.outcomeMeasuresModule.outcomeMeasures[0].reportingStatus	"POSTED"
+resultsSection.outcomeMeasuresModule.outcomeMeasures[0].paramType	"COUNT_OF_PARTICIPANTS"
+resultsSection.outcomeMeasuresModule.outcomeMeasures[0].unitOfMeasure	"Participants"
+resultsSection.outcomeMeasuresModule.outcomeMeasures[0].timeFrame	"after 12 months"
+resultsSection.outcomeMeasuresModule.outcomeMeasures[0].groups[0].id	"OG000"
+resultsSection.outcomeMeasuresModule.outcomeMeasures[0].groups[0].title	"[INTERVENTION_1]"
+resultsSection.outcomeMeasuresModule.outcomeMeasures[0].groups[0].description	"[INTERVENTION_1] ([INTERVENTION_1] sodium phosphate)is administered as intra-erythrocyte drug at monthly interval\n\n[INTERVENTION_1]: 500 mg/20 ml encapsulated in erythrocytes, every month for 12 months"
+resultsSection.outcomeMeasuresModule.outcomeMeasures[0].groups[1].id	"OG001"
+resultsSection.outcomeMeasuresModule.outcomeMeasures[0].groups[1].title	"Placebo"
+resultsSection.outcomeMeasuresModule.outcomeMeasures[0].groups[1].description	"placebo comparator (sodium chloride instead of [INTERVENTION_1] sodium phosphate) is administered in infusion at monthly interval.\n\n[INTERVENTION_1]: 500 mg/20 ml encapsulated in erythrocytes, every month for 12 months"

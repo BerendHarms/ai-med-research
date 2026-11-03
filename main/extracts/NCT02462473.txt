@@ -1,0 +1,31 @@
+#judge_outcomes	[]
+protocolSection.identificationModule.briefTitle	"A Study to Assess the Clinical Utility of Antipsychotic Medication Levels in Plasma as Determined by Liquid Chromatography-Tandem Mass Spectrometry"
+protocolSection.statusModule.overallStatus	"TERMINATED"
+protocolSection.statusModule.whyStopped	"Due to poor enrollment sponsor terminated early after enrolling 9 in Cohort 1 and no enrollment in Cohorts 2 and 3."
+protocolSection.conditionsModule.conditions	["Schizophrenia", "Schizoaffective Disorder"]
+protocolSection.designModule.phases	["PHASE2"]
+protocolSection.designModule.designInfo.allocation	"RANDOMIZED"
+protocolSection.designModule.designInfo.primaryPurpose	"TREATMENT"
+protocolSection.designModule.designInfo.maskingInfo.masking	"NONE"
+protocolSection.armsInterventionsModule.armGroups[0].label	"Cohort 1"
+protocolSection.armsInterventionsModule.armGroups[0].type	"EXPERIMENTAL"
+protocolSection.armsInterventionsModule.armGroups[0].description	"Participants will receive treatment as usual (TAU) which include one or more of the 5 antipsychotic medications ([INTERVENTION_1], [INTERVENTION_2], [INTERVENTION_3], [INTERVENTION_4], and [INTERVENTION_5]) for 12 weeks as determined by the treating clinician and the antipsychotic medication plasma level (AMPL) results will not be available to the clinicians until all participants in this cohort at a given site have completed their study participation."
+protocolSection.armsInterventionsModule.armGroups[0].interventionNames	["Drug: [INTERVENTION_1]", "Drug: [INTERVENTION_2]", "Drug: [INTERVENTION_3]", "Drug: [INTERVENTION_4]", "Drug: [INTERVENTION_5]"]
+protocolSection.armsInterventionsModule.armGroups[1].label	"Cohort 2"
+protocolSection.armsInterventionsModule.armGroups[1].type	"EXPERIMENTAL"
+protocolSection.armsInterventionsModule.armGroups[1].description	"Participants will receive treatment as usual (TAU) which include one or more of the 5 antipsychotic medications ([INTERVENTION_1], [INTERVENTION_2], [INTERVENTION_3], [INTERVENTION_4], and [INTERVENTION_5]) for 12 weeks as determined by the treating clinician and the antipsychotic medication plasma level (AMPL) results will be provided to the clinician as they become available."
+protocolSection.armsInterventionsModule.armGroups[1].interventionNames	["Drug: [INTERVENTION_1]", "Drug: [INTERVENTION_2]", "Drug: [INTERVENTION_3]", "Drug: [INTERVENTION_4]", "Drug: [INTERVENTION_5]"]
+protocolSection.armsInterventionsModule.armGroups[2].label	"Cohort 3"
+protocolSection.armsInterventionsModule.armGroups[2].type	"EXPERIMENTAL"
+protocolSection.armsInterventionsModule.armGroups[2].description	"Participants will receive treatment as usual (TAU) which include one or more of the 5 antipsychotic medications ([INTERVENTION_1], [INTERVENTION_2], [INTERVENTION_3], [INTERVENTION_4], and [INTERVENTION_5]) for 12 weeks as determined by the treating clinician and the antipsychotic medication plasma level (AMPL) results will not be available to the clinicians until all participants in cohorts 2 and 3 at a given site have completed participation in the active assessment phase."
+protocolSection.armsInterventionsModule.armGroups[2].interventionNames	["Drug: [INTERVENTION_1]", "Drug: [INTERVENTION_2]", "Drug: [INTERVENTION_3]", "Drug: [INTERVENTION_4]", "Drug: [INTERVENTION_5]"]
+protocolSection.armsInterventionsModule.interventions[0].type	"DRUG"
+protocolSection.armsInterventionsModule.interventions[0].name	"[INTERVENTION_1]"
+protocolSection.armsInterventionsModule.interventions[1].type	"DRUG"
+protocolSection.armsInterventionsModule.interventions[1].name	"[INTERVENTION_2]"
+protocolSection.armsInterventionsModule.interventions[2].type	"DRUG"
+protocolSection.armsInterventionsModule.interventions[2].name	"[INTERVENTION_3]"
+protocolSection.armsInterventionsModule.interventions[3].type	"DRUG"
+protocolSection.armsInterventionsModule.interventions[3].name	"[INTERVENTION_4]"
+protocolSection.armsInterventionsModule.interventions[4].type	"DRUG"
+protocolSection.armsInterventionsModule.interventions[4].name	"[INTERVENTION_5]"

@@ -1,0 +1,37 @@
+#judge_outcomes	[]
+protocolSection.identificationModule.briefTitle	"[INTERVENTION_3] or Placebo Plus Ipi Plus Nivo in Mel Brain Mets"
+protocolSection.statusModule.overallStatus	"TERMINATED"
+protocolSection.statusModule.whyStopped	"Due to poor enrollment"
+protocolSection.conditionsModule.conditions	["Melanoma", "Metastatic Melanoma"]
+protocolSection.designModule.phases	["PHASE2"]
+protocolSection.designModule.designInfo.allocation	"RANDOMIZED"
+protocolSection.designModule.designInfo.primaryPurpose	"TREATMENT"
+protocolSection.designModule.designInfo.maskingInfo.masking	"DOUBLE"
+protocolSection.armsInterventionsModule.armGroups[0].label	"[INTERVENTION_1] + [INTERVENTION_2] + [INTERVENTION_3] [Phase I dose level 1]"
+protocolSection.armsInterventionsModule.armGroups[0].type	"EXPERIMENTAL"
+protocolSection.armsInterventionsModule.armGroups[0].description	"Phase I dose level 1 participants received [INTERVENTION_2] 1 mg/kg and [INTERVENTION_1] 3 mg/kg intravenously (IV) on day 1 of each 21-day cycle and the original starting [INTERVENTION_3] dose of 140 mg orally in the morning as well as 280 mg orally in the evening every day of each 21-day cycle. Participants were treated until disease progression or unacceptable toxicity."
+protocolSection.armsInterventionsModule.armGroups[0].interventionNames	["Drug: [INTERVENTION_1]", "Drug: [INTERVENTION_2]", "Drug: [INTERVENTION_3]"]
+protocolSection.armsInterventionsModule.armGroups[1].label	"[INTERVENTION_1] + [INTERVENTION_2] + [INTERVENTION_3] [Phase II]"
+protocolSection.armsInterventionsModule.armGroups[1].type	"EXPERIMENTAL"
+protocolSection.armsInterventionsModule.armGroups[1].description	"Participants will be randomly assigned and receive:\n\n12 Week Induction Phase: [INTERVENTION_2] at pre-determined dose followed by [INTERVENTION_1] at predetermined dose every 3 weeks, with 21 consecutive days defined as a treatment cycle. [INTERVENTION_3] self-administered at a predetermined dose orally twice a day\n\n36 Week Maintenance Phase: [INTERVENTION_2] will be administered every 4 weeks, with 28 consecutive days defined as a treatment cycle. [INTERVENTION_3] self administered at a predetermined dose orally twice a day. No [INTERVENTION_1] will be given in the maintenance phase."
+protocolSection.armsInterventionsModule.armGroups[1].interventionNames	["Drug: [INTERVENTION_1]", "Drug: [INTERVENTION_2]", "Drug: [INTERVENTION_3]"]
+protocolSection.armsInterventionsModule.armGroups[2].label	"[INTERVENTION_1] + [INTERVENTION_2] + Placebo [Phase II]"
+protocolSection.armsInterventionsModule.armGroups[2].type	"EXPERIMENTAL"
+protocolSection.armsInterventionsModule.armGroups[2].description	"Participants will be randomly assigned and receive:\n\n12 Week Induction Phase: [INTERVENTION_2] at pre-determined dose followed by [INTERVENTION_1] at predetermined dose every 3 weeks, with 21 consecutive days defined as a treatment cycle. Placebo self-administered at a predetermined dose orally twice a day\n\n36 Week Maintenance Phase: [INTERVENTION_2] will be administered every 4 weeks, with 28 consecutive days defined as a treatment cycle. Placebo self administered at a predetermined dose orally twice a day. No [INTERVENTION_1] will be given in the maintenance phase."
+protocolSection.armsInterventionsModule.armGroups[2].interventionNames	["Drug: [INTERVENTION_1]", "Drug: [INTERVENTION_2]", "Drug: Placebo"]
+protocolSection.armsInterventionsModule.armGroups[3].label	"[INTERVENTION_1] + [INTERVENTION_2] + [INTERVENTION_3] [Phase I dose level 2]"
+protocolSection.armsInterventionsModule.armGroups[3].type	"EXPERIMENTAL"
+protocolSection.armsInterventionsModule.armGroups[3].description	"Phase I dose level 2 participants received [INTERVENTION_2] 1 mg/kg and [INTERVENTION_1] 3 mg/kg intravenously (IV) on day 1 of each 21-day cycle and [INTERVENTION_3] 140 mg twice per day orally. Participants were treated until disease progression or unacceptable toxicity."
+protocolSection.armsInterventionsModule.armGroups[3].interventionNames	["Drug: [INTERVENTION_1]", "Drug: [INTERVENTION_2]", "Drug: [INTERVENTION_3]"]
+protocolSection.armsInterventionsModule.armGroups[4].label	"[INTERVENTION_1] + [INTERVENTION_2] + [INTERVENTION_3] [Phase I dose level 3]"
+protocolSection.armsInterventionsModule.armGroups[4].type	"EXPERIMENTAL"
+protocolSection.armsInterventionsModule.armGroups[4].description	"Phase I dose level 3 participants received [INTERVENTION_2] 1 mg/kg and [INTERVENTION_1] 3 mg/kg intravenously (IV) on day 1 of each 21-day cycle and [INTERVENTION_3] 140 mg/day orally. Participants were treated until disease progression or unacceptable toxicity."
+protocolSection.armsInterventionsModule.armGroups[4].interventionNames	["Drug: [INTERVENTION_1]", "Drug: [INTERVENTION_2]", "Drug: [INTERVENTION_3]"]
+protocolSection.armsInterventionsModule.interventions[0].type	"DRUG"
+protocolSection.armsInterventionsModule.interventions[0].name	"[INTERVENTION_1]"
+protocolSection.armsInterventionsModule.interventions[1].type	"DRUG"
+protocolSection.armsInterventionsModule.interventions[1].name	"[INTERVENTION_2]"
+protocolSection.armsInterventionsModule.interventions[2].type	"DRUG"
+protocolSection.armsInterventionsModule.interventions[2].name	"[INTERVENTION_3]"
+protocolSection.armsInterventionsModule.interventions[3].type	"DRUG"
+protocolSection.armsInterventionsModule.interventions[3].name	"Placebo"

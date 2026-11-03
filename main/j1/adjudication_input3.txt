@@ -1,0 +1,335 @@
+## NCT01499667
+whyStopped: "Based on recent publications, determination of natalizumub washout period was no longer relevant."
+A: {"category": "OTHER", "subtype": null, "evidence": {"path": "whyStopped", "quote": "no longer relevant"}}
+B: {"category": "DATA_LINKED", "subtype": null, "evidence": {"path": "whyStopped", "quote": "recent publications, determination of natalizumub washout period was no longer relevant"}}
+disagree: [{"field": "J1.category", "A": "OTHER", "B": "DATA_LINKED"}]
+verification errors: A [] B []
+
+## NCT01526408
+whyStopped: "HRI no longer conducting research."
+A: {"category": "OTHER", "subtype": null, "evidence": {"path": "whyStopped", "quote": "HRI no longer conducting research"}}
+B: {"category": "BUSINESS_FUNDING", "subtype": "EXPLICIT_BUSINESS", "evidence": {"path": "whyStopped", "quote": "HRI no longer conducting research."}}
+disagree: [{"field": "J1.category", "A": "OTHER", "B": "BUSINESS_FUNDING"}, {"field": "J1.subtype", "A": null, "B": "EXPLICIT_BUSINESS"}]
+verification errors: A [] B []
+
+## NCT01565148
+whyStopped: "Patient's disease progressed and Vision Dropped which led to exit from the study"
+A: {"category": "OTHER", "subtype": null, "evidence": {"path": "whyStopped", "quote": "Patient's disease progressed and Vision Dropped"}}
+B: {"category": "DATA_LINKED", "subtype": null, "evidence": {"path": "whyStopped", "quote": "Patient's disease progressed and Vision Dropped"}}
+disagree: [{"field": "J1.category", "A": "OTHER", "B": "DATA_LINKED"}]
+verification errors: A [] B []
+
+## NCT01582152
+whyStopped: "Phase 2 part of the trial will no longer continue since the protocol competes with another TPI287 protocol in outside institution supported by the sponsor."
+A: {"category": "BUSINESS_FUNDING", "subtype": "EXPLICIT_BUSINESS", "evidence": {"path": "whyStopped", "quote": "competes with another TPI287 protocol"}}
+B: {"category": "OTHER", "subtype": null, "evidence": {"path": "whyStopped", "quote": "the protocol competes with another TPI287 protocol in outside institution"}}
+disagree: [{"field": "J1.category", "A": "BUSINESS_FUNDING", "B": "OTHER"}, {"field": "J1.subtype", "A": "EXPLICIT_BUSINESS", "B": null}]
+verification errors: A [] B []
+
+## NCT01601626
+whyStopped: "The study was stopped early due to feasibility concerns."
+A: {"category": "UNCLEAR", "subtype": null, "evidence": {"path": "whyStopped", "quote": "stopped early due to feasibility concerns"}}
+B: {"category": "OTHER", "subtype": null, "evidence": {"path": "whyStopped", "quote": "stopped early due to feasibility concerns"}}
+disagree: [{"field": "J1.category", "A": "UNCLEAR", "B": "OTHER"}]
+verification errors: A [] B []
+
+## NCT01602315
+whyStopped: "early termination due to Sponsor decision (slow recruitment)"
+A: {"category": "MIXED", "subtype": null, "evidence": {"path": "whyStopped", "quote": "Sponsor decision (slow recruitment)"}}
+B: {"category": "ENROLLMENT", "subtype": null, "evidence": {"path": "whyStopped", "quote": "due to Sponsor decision (slow recruitment)"}}
+disagree: [{"field": "J1.category", "A": "MIXED", "B": "ENROLLMENT"}]
+verification errors: A [] B []
+
+## NCT01631630
+whyStopped: "The study was closed to recruitment due to feasibility problems."
+A: {"category": "ENROLLMENT", "subtype": null, "evidence": {"path": "whyStopped", "quote": "closed to recruitment due to feasibility problems"}}
+B: {"category": "OTHER", "subtype": null, "evidence": {"path": "whyStopped", "quote": "closed to recruitment due to feasibility problems"}}
+disagree: [{"field": "J1.category", "A": "ENROLLMENT", "B": "OTHER"}]
+verification errors: A [] B []
+
+## NCT01633060
+whyStopped: "Novartis decided not to pursue further development of buparlisib program (assessment of moderate PFS benefit with know, but manageable, buparlisib profile)."
+A: {"category": "BUSINESS_FUNDING", "subtype": "EXPLICIT_BUSINESS", "evidence": {"path": "whyStopped", "quote": "decided not to pursue further development of buparlisib program"}}
+B: {"category": "DATA_LINKED", "subtype": null, "evidence": {"path": "whyStopped", "quote": "assessment of moderate PFS benefit"}}
+disagree: [{"field": "J1.category", "A": "BUSINESS_FUNDING", "B": "DATA_LINKED"}, {"field": "J1.subtype", "A": "EXPLICIT_BUSINESS", "B": null}]
+verification errors: A [] B []
+
+## NCT01636466
+whyStopped: "Feasibility"
+A: {"category": "UNCLEAR", "subtype": null, "evidence": {"path": "whyStopped", "quote": "Feasibility"}}
+B: {"category": "OTHER", "subtype": null, "evidence": {"path": "whyStopped", "quote": "Feasibility"}}
+disagree: [{"field": "J1.category", "A": "UNCLEAR", "B": "OTHER"}]
+verification errors: A [] B []
+
+## NCT01682512
+whyStopped: "substance discontinued"
+A: {"category": "BUSINESS_FUNDING", "subtype": "EXPLICIT_BUSINESS", "evidence": {"path": "whyStopped", "quote": "substance discontinued"}}
+B: {"category": "OTHER", "subtype": null, "evidence": {"path": "whyStopped", "quote": "substance discontinued"}}
+disagree: [{"field": "J1.category", "A": "BUSINESS_FUNDING", "B": "OTHER"}, {"field": "J1.subtype", "A": "EXPLICIT_BUSINESS", "B": null}]
+verification errors: A [] B []
+
+## NCT01703260
+whyStopped: "Company decision; No safety or efficacy concerns (see detailed description)"
+A: {"category": "BUSINESS_FUNDING", "subtype": "EXPLICIT_BUSINESS", "evidence": {"path": "whyStopped", "quote": "Company decision; No safety or efficacy concerns"}}
+B: {"category": "BUSINESS_FUNDING", "subtype": "UNSPECIFIED_SPONSOR_DECISION", "evidence": {"path": "whyStopped", "quote": "Company decision; No safety or efficacy concerns"}}
+disagree: [{"field": "J1.subtype", "A": "EXPLICIT_BUSINESS", "B": "UNSPECIFIED_SPONSOR_DECISION"}]
+verification errors: A [] B []
+
+## NCT01769443
+whyStopped: "Inability to enroll within funding period"
+A: {"category": "ENROLLMENT", "subtype": null, "evidence": {"path": "whyStopped", "quote": "Inability to enroll within funding period"}}
+B: {"category": "MIXED", "subtype": null, "evidence": {"path": "whyStopped", "quote": "Inability to enroll within funding period"}}
+disagree: [{"field": "J1.category", "A": "ENROLLMENT", "B": "MIXED"}]
+verification errors: A [] B []
+
+## NCT01801358
+whyStopped: "The trial was terminated for scientific reasons."
+A: {"category": "OTHER", "subtype": null, "evidence": {"path": "whyStopped", "quote": "terminated for scientific reasons"}}
+B: {"category": "UNCLEAR", "subtype": null, "evidence": {"path": "whyStopped", "quote": "The trial was terminated for scientific reasons"}}
+disagree: [{"field": "J1.category", "A": "OTHER", "B": "UNCLEAR"}]
+verification errors: A [] B []
+
+## NCT01921751
+whyStopped: "Trial would not be completed in a reasonable timeframe per CTEP guidelines"
+A: {"category": "OTHER", "subtype": null, "evidence": {"path": "whyStopped", "quote": "would not be completed in a reasonable timeframe"}}
+B: {"category": "ENROLLMENT", "subtype": null, "evidence": {"path": "whyStopped", "quote": "would not be completed in a reasonable timeframe"}}
+disagree: [{"field": "J1.category", "A": "OTHER", "B": "ENROLLMENT"}]
+verification errors: A [] B []
+
+## NCT02075047
+whyStopped: "Based on recent input from FDA, the pre-specified final analysis will be performed at the current enrollment using a re-estimation of the sample size."
+A: {"category": "OTHER", "subtype": null, "evidence": {"path": "whyStopped", "quote": "Based on recent input from FDA"}}
+B: {"category": "DATA_LINKED", "subtype": null, "evidence": {"path": "whyStopped", "quote": "Based on recent input from FDA"}}
+disagree: [{"field": "J1.category", "A": "OTHER", "B": "DATA_LINKED"}]
+verification errors: A [] B []
+
+## NCT02115048
+whyStopped: "Study was completed as per amended protocol. Protocol was amended to close enrollment earlier than initially planned (study continued as per plan)."
+A: {"category": "OTHER", "subtype": null, "evidence": {"path": "whyStopped", "quote": "Study was completed as per amended protocol"}}
+B: {"category": "UNCLEAR", "subtype": null, "evidence": {"path": "whyStopped", "quote": "close enrollment earlier than initially planned"}}
+disagree: [{"field": "J1.category", "A": "OTHER", "B": "UNCLEAR"}]
+verification errors: A [] B []
+
+## NCT02170025
+whyStopped: "Study was terminated after completion of Part 1, because Part 2 was no longer appropriate."
+A: {"category": "OTHER", "subtype": null, "evidence": {"path": "whyStopped", "quote": "Part 2 was no longer appropriate"}}
+B: {"category": "UNCLEAR", "subtype": null, "evidence": {"path": "whyStopped", "quote": "because Part 2 was no longer appropriate"}}
+disagree: [{"field": "J1.category", "A": "OTHER", "B": "UNCLEAR"}]
+verification errors: A [] B []
+
+## NCT02193490
+whyStopped: "Sponsor ceased sponsorship and terminated the research citing slow accrual of subjects in this clinical trial."
+A: {"category": "MIXED", "subtype": null, "evidence": {"path": "whyStopped", "quote": "Sponsor ceased sponsorship and terminated the research citing slow accrual"}}
+B: {"category": "ENROLLMENT", "subtype": null, "evidence": {"path": "whyStopped", "quote": "Sponsor ceased sponsorship and terminated the research citing slow accrual"}}
+disagree: [{"field": "J1.category", "A": "MIXED", "B": "ENROLLMENT"}]
+verification errors: A [] B []
+
+## NCT02208063
+whyStopped: "Halted due to lack of statistical power. No safety concerns identified."
+A: {"category": "DATA_LINKED", "subtype": null, "evidence": {"path": "whyStopped", "quote": "Halted due to lack of statistical power"}}
+B: {"category": "UNCLEAR", "subtype": null, "evidence": {"path": "whyStopped", "quote": "Halted due to lack of statistical power"}}
+disagree: [{"field": "J1.category", "A": "DATA_LINKED", "B": "UNCLEAR"}]
+verification errors: A [] B []
+
+## NCT02303405
+whyStopped: "Investigator decision"
+A: {"category": "OTHER", "subtype": null, "evidence": {"path": "whyStopped", "quote": "Investigator decision"}}
+B: {"category": "UNCLEAR", "subtype": null, "evidence": {"path": "whyStopped", "quote": "Investigator decision"}}
+disagree: [{"field": "J1.category", "A": "OTHER", "B": "UNCLEAR"}]
+verification errors: A [] B []
+
+## NCT02366663
+whyStopped: "Withdrawal of sponsor support"
+A: {"category": "BUSINESS_FUNDING", "subtype": "UNSPECIFIED_SPONSOR_DECISION", "evidence": {"path": "whyStopped", "quote": "Withdrawal of sponsor support"}}
+B: {"category": "BUSINESS_FUNDING", "subtype": "FUNDING", "evidence": {"path": "whyStopped", "quote": "Withdrawal of sponsor support"}}
+disagree: [{"field": "J1.subtype", "A": "UNSPECIFIED_SPONSOR_DECISION", "B": "FUNDING"}]
+verification errors: A [] B []
+
+## NCT02393378
+whyStopped: "Strategic decision - to understand data from psoriasis study - NCT02129777 and wait for results of formal proof of concept study - NCT02379091."
+A: {"category": "BUSINESS_FUNDING", "subtype": "EXPLICIT_BUSINESS", "evidence": {"path": "whyStopped", "quote": "Strategic decision"}}
+B: {"category": "DATA_LINKED", "subtype": null, "evidence": {"path": "whyStopped", "quote": "Strategic decision - to understand data from psoriasis study"}}
+disagree: [{"field": "J1.category", "A": "BUSINESS_FUNDING", "B": "DATA_LINKED"}, {"field": "J1.subtype", "A": "EXPLICIT_BUSINESS", "B": null}]
+verification errors: A [] B []
+
+## NCT02410382
+whyStopped: "IRB suspension, did not resume"
+A: {"category": "OTHER", "subtype": null, "evidence": {"path": "whyStopped", "quote": "IRB suspension, did not resume"}}
+B: {"category": "DATA_LINKED", "subtype": null, "evidence": {"path": "whyStopped", "quote": "IRB suspension, did not resume"}}
+disagree: [{"field": "J1.category", "A": "OTHER", "B": "DATA_LINKED"}]
+verification errors: A [] B []
+
+## NCT02489500
+whyStopped: "Enrollment held for toxicity evaluation; then closed due to competing trial"
+A: {"category": "OTHER", "subtype": null, "evidence": {"path": "whyStopped", "quote": "then closed due to competing trial"}}
+B: {"category": "DATA_LINKED", "subtype": null, "evidence": {"path": "whyStopped", "quote": "Enrollment held for toxicity evaluation"}}
+disagree: [{"field": "J1.category", "A": "OTHER", "B": "DATA_LINKED"}]
+verification errors: A [] B []
+
+## NCT02503501
+whyStopped: "Study will not have power to show a difference between groups."
+A: {"category": "DATA_LINKED", "subtype": null, "evidence": {"path": "whyStopped", "quote": "Study will not have power to show a difference"}}
+B: {"category": "UNCLEAR", "subtype": null, "evidence": {"path": "whyStopped", "quote": "Study will not have power to show a difference between groups"}}
+disagree: [{"field": "J1.category", "A": "DATA_LINKED", "B": "UNCLEAR"}]
+verification errors: A [] B []
+
+## NCT02516423
+whyStopped: "DSMB recommendation due to slow accrual"
+A: {"category": "ENROLLMENT", "subtype": null, "evidence": {"path": "whyStopped", "quote": "DSMB recommendation due to slow accrual"}}
+B: {"category": "DATA_LINKED", "subtype": null, "evidence": {"path": "whyStopped", "quote": "DSMB recommendation due to slow accrual"}}
+disagree: [{"field": "J1.category", "A": "ENROLLMENT", "B": "DATA_LINKED"}]
+verification errors: A [] B []
+
+## NCT02519842
+whyStopped: "Further data are no longer required to support an application for use in pediatric patients. The decision to terminate was not based on any new safety findings"
+A: {"category": "BUSINESS_FUNDING", "subtype": "EXPLICIT_BUSINESS", "evidence": {"path": "whyStopped", "quote": "Further data are no longer required to support an application"}}
+B: {"category": "OTHER", "subtype": null, "evidence": {"path": "whyStopped", "quote": "Further data are no longer required to support an application"}}
+disagree: [{"field": "J1.category", "A": "BUSINESS_FUNDING", "B": "OTHER"}, {"field": "J1.subtype", "A": "EXPLICIT_BUSINESS", "B": null}]
+verification errors: A [] B []
+
+## NCT02614703
+whyStopped: "Sample was under-powered"
+A: {"category": "OTHER", "subtype": null, "evidence": {"path": "whyStopped", "quote": "Sample was under-powered"}}
+B: {"category": "ENROLLMENT", "subtype": null, "evidence": {"path": "whyStopped", "quote": "Sample was under-powered"}}
+disagree: [{"field": "J1.category", "A": "OTHER", "B": "ENROLLMENT"}]
+verification errors: A [] B []
+
+## NCT02620384
+whyStopped: "Limited resources available to met accrual goal."
+A: {"category": "ENROLLMENT", "subtype": null, "evidence": {"path": "whyStopped", "quote": "Limited resources available to met accrual goal."}}
+B: {"category": "MIXED", "subtype": null, "evidence": {"path": "whyStopped", "quote": "Limited resources available to met accrual goal."}}
+disagree: [{"field": "J1.category", "A": "ENROLLMENT", "B": "MIXED"}]
+verification errors: A [] B []
+
+## NCT02663908
+whyStopped: "Recruitment rate; a lower than anticipated observed cardiovascular event rate. The Sponsor decision to stop the trial was not based on any safety concerns or any knowledge of the results, or influenced by issues imposed by the COVID-19 pandemic."
+A: {"category": "ENROLLMENT", "subtype": null, "evidence": {"path": "whyStopped", "quote": "Recruitment rate"}}
+B: {"category": "DATA_LINKED", "subtype": null, "evidence": {"path": "whyStopped", "quote": "a lower than anticipated observed cardiovascular event rate"}}
+disagree: [{"field": "J1.category", "A": "ENROLLMENT", "B": "DATA_LINKED"}]
+verification errors: A [] B []
+
+## NCT02688764
+whyStopped: "The study was prematurely ended due to the modification of study requirements by the US Food and Drug Administration and the European Medicines Agency"
+A: {"category": "DATA_LINKED", "subtype": null, "evidence": {"path": "whyStopped", "quote": "modification of study requirements by the US Food and Drug Administration"}}
+B: {"category": "OTHER", "subtype": null, "evidence": {"path": "whyStopped", "quote": "modification of study requirements by the US Food and Drug Administration"}}
+disagree: [{"field": "J1.category", "A": "DATA_LINKED", "B": "OTHER"}]
+verification errors: A [] B []
+
+## NCT02732015
+whyStopped: "Terminated per PI's request"
+A: {"category": "OTHER", "subtype": null, "evidence": {"path": "whyStopped", "quote": "Terminated per PI's request"}}
+B: {"category": "UNCLEAR", "subtype": null, "evidence": {"path": "whyStopped", "quote": "Terminated per PI's request"}}
+disagree: [{"field": "J1.category", "A": "OTHER", "B": "UNCLEAR"}]
+verification errors: A [] B []
+
+## NCT02735343
+whyStopped: "study goals met"
+A: {"category": "OTHER", "subtype": null, "evidence": {"path": "whyStopped", "quote": "study goals met"}}
+B: {"category": "DATA_LINKED", "subtype": null, "evidence": {"path": "whyStopped", "quote": "study goals met"}}
+disagree: [{"field": "J1.category", "A": "OTHER", "B": "DATA_LINKED"}]
+verification errors: A [] B []
+
+## NCT02740114
+whyStopped: "Per PIs request"
+A: {"category": "OTHER", "subtype": null, "evidence": {"path": "whyStopped", "quote": "Per PIs request"}}
+B: {"category": "UNCLEAR", "subtype": null, "evidence": {"path": "whyStopped", "quote": "Per PIs request"}}
+disagree: [{"field": "J1.category", "A": "OTHER", "B": "UNCLEAR"}]
+verification errors: A [] B []
+
+## NCT02768558
+whyStopped: "Another treatment found efficacious"
+A: {"category": "OTHER", "subtype": null, "evidence": {"path": "whyStopped", "quote": "Another treatment found efficacious"}}
+B: {"category": "DATA_LINKED", "subtype": null, "evidence": {"path": "whyStopped", "quote": "Another treatment found efficacious"}}
+disagree: [{"field": "J1.category", "A": "OTHER", "B": "DATA_LINKED"}]
+verification errors: A [] B []
+
+## NCT02780700
+whyStopped: "Substance discontinued"
+A: {"category": "BUSINESS_FUNDING", "subtype": "EXPLICIT_BUSINESS", "evidence": {"path": "whyStopped", "quote": "Substance discontinued"}}
+B: {"category": "UNCLEAR", "subtype": null, "evidence": {"path": "whyStopped", "quote": "Substance discontinued"}}
+disagree: [{"field": "J1.category", "A": "BUSINESS_FUNDING", "B": "UNCLEAR"}, {"field": "J1.subtype", "A": "EXPLICIT_BUSINESS", "B": null}]
+verification errors: A [] B []
+
+## NCT02825849
+whyStopped: "Low recruitment and competing studies have published."
+A: {"category": "ENROLLMENT", "subtype": null, "evidence": {"path": "whyStopped", "quote": "Low recruitment and competing studies have published."}}
+B: {"category": "DATA_LINKED", "subtype": null, "evidence": {"path": "whyStopped", "quote": "Low recruitment and competing studies have published."}}
+disagree: [{"field": "J1.category", "A": "ENROLLMENT", "B": "DATA_LINKED"}]
+verification errors: A [] B []
+
+## NCT02940223
+whyStopped: "PI is requesting termination (closure) of this study."
+A: {"category": "OTHER", "subtype": null, "evidence": {"path": "whyStopped", "quote": "PI is requesting termination"}}
+B: {"category": "UNCLEAR", "subtype": null, "evidence": {"path": "whyStopped", "quote": "PI is requesting termination (closure) of this study."}}
+disagree: [{"field": "J1.category", "A": "OTHER", "B": "UNCLEAR"}]
+verification errors: A [] B []
+
+## NCT02949947
+whyStopped: "Terminated per PI's request"
+A: {"category": "OTHER", "subtype": null, "evidence": {"path": "whyStopped", "quote": "Terminated per PI's request"}}
+B: {"category": "UNCLEAR", "subtype": null, "evidence": {"path": "whyStopped", "quote": "Terminated per PI's request"}}
+disagree: [{"field": "J1.category", "A": "OTHER", "B": "UNCLEAR"}]
+verification errors: A [] B []
+
+## NCT02953093
+whyStopped: "Upon review it was determined that the study terminated early due to lack of funding. Study never reached enrollment target and was administratively closed out by the Albert Einstein College of Medicine IRB."
+A: {"category": "MIXED", "subtype": null, "evidence": {"path": "whyStopped", "quote": "terminated early due to lack of funding. Study never reached enrollment target"}}
+B: {"category": "BUSINESS_FUNDING", "subtype": "FUNDING", "evidence": {"path": "whyStopped", "quote": "the study terminated early due to lack of funding."}}
+disagree: [{"field": "J1.category", "A": "MIXED", "B": "BUSINESS_FUNDING"}, {"field": "J1.subtype", "A": null, "B": "FUNDING"}]
+verification errors: A [] B []
+
+## NCT03029104
+whyStopped: "Sufficient clinical results obtained to support study endpoints."
+A: {"category": "OTHER", "subtype": null, "evidence": {"path": "whyStopped", "quote": "Sufficient clinical results obtained to support study endpoints."}}
+B: {"category": "DATA_LINKED", "subtype": null, "evidence": {"path": "whyStopped", "quote": "Sufficient clinical results obtained to support study endpoints."}}
+disagree: [{"field": "J1.category", "A": "OTHER", "B": "DATA_LINKED"}]
+verification errors: A [] B []
+
+## NCT03081117
+whyStopped: "On 3/15/2020 study visits were suspended due to COVID-19 pandemic. With safety concerns surrounding COVID-19 and difficulty recruiting, the investigators decided to close enrollment 10/16/2020 after interim data were reviewed by the DSMB and NIH."
+A: {"category": "ENROLLMENT", "subtype": null, "evidence": {"path": "whyStopped", "quote": "difficulty recruiting"}}
+B: {"category": "DATA_LINKED", "subtype": null, "evidence": {"path": "whyStopped", "quote": "after interim data were reviewed by the DSMB and NIH"}}
+disagree: [{"field": "J1.category", "A": "ENROLLMENT", "B": "DATA_LINKED"}]
+verification errors: A [] B []
+
+## NCT03165747
+whyStopped: "Investigator terminated trial pursuant to research contract rights."
+A: {"category": "OTHER", "subtype": null, "evidence": {"path": "whyStopped", "quote": "Investigator terminated trial pursuant to research contract rights"}}
+B: {"category": "UNCLEAR", "subtype": null, "evidence": {"path": "whyStopped", "quote": "Investigator terminated trial pursuant to research contract rights"}}
+disagree: [{"field": "J1.category", "A": "OTHER", "B": "UNCLEAR"}]
+verification errors: A [] B []
+
+## NCT03179995
+whyStopped: "Grantor closed study"
+A: {"category": "BUSINESS_FUNDING", "subtype": "FUNDING", "evidence": {"path": "whyStopped", "quote": "Grantor closed study"}}
+B: {"category": "BUSINESS_FUNDING", "subtype": "UNSPECIFIED_SPONSOR_DECISION", "evidence": {"path": "whyStopped", "quote": "Grantor closed study"}}
+disagree: [{"field": "J1.subtype", "A": "FUNDING", "B": "UNSPECIFIED_SPONSOR_DECISION"}]
+verification errors: A [] B []
+
+## NCT03261193
+whyStopped: "limited resources for recruitment"
+A: {"category": "ENROLLMENT", "subtype": null, "evidence": {"path": "whyStopped", "quote": "limited resources for recruitment"}}
+B: {"category": "MIXED", "subtype": null, "evidence": {"path": "whyStopped", "quote": "limited resources for recruitment"}}
+disagree: [{"field": "J1.category", "A": "ENROLLMENT", "B": "MIXED"}]
+verification errors: A [] B []
+
+## NCT03292653
+whyStopped: "1st two cohorts provided the required data, therefore 3rd cohort was not deemed necessary"
+A: {"category": "OTHER", "subtype": null, "evidence": {"path": "whyStopped", "quote": "3rd cohort was not deemed necessary"}}
+B: {"category": "DATA_LINKED", "subtype": null, "evidence": {"path": "whyStopped", "quote": "1st two cohorts provided the required data"}}
+disagree: [{"field": "J1.category", "A": "OTHER", "B": "DATA_LINKED"}]
+verification errors: A [] B []
+
+## NCT03311269
+whyStopped: "Study was terminated for administrative reasons"
+A: {"category": "OTHER", "subtype": null, "evidence": {"path": "whyStopped", "quote": "terminated for administrative reasons"}}
+B: {"category": "UNCLEAR", "subtype": null, "evidence": {"path": "whyStopped", "quote": "terminated for administrative reasons"}}
+disagree: [{"field": "J1.category", "A": "OTHER", "B": "UNCLEAR"}]
+verification errors: A [] B []
+
+## NCT03338920
+whyStopped: "eDiary data collected not sufficient to utilize in the analysis of protocol endpoints"
+A: {"category": "OTHER", "subtype": null, "evidence": {"path": "whyStopped", "quote": "eDiary data collected not sufficient"}}
+B: {"category": "DATA_LINKED", "subtype": null, "evidence": {"path": "whyStopped", "quote": "eDiary data collected not sufficient to utilize in the analysis"}}
+disagree: [{"field": "J1.category", "A": "OTHER", "B": "DATA_LINKED"}]
+verification errors: A [] B []

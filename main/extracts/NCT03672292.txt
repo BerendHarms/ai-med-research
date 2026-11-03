@@ -1,0 +1,23 @@
+#judge_outcomes	[]
+protocolSection.identificationModule.briefTitle	"Evaluate Safety and Efficacy of the Coadministration of [INTERVENTION_1] With [INTERVENTION_2] in Patients With Invasive Pulmonary Aspergillosis"
+protocolSection.statusModule.overallStatus	"TERMINATED"
+protocolSection.statusModule.whyStopped	"Enrollment took longer than anticipated (slow enrollment during COVID)."
+protocolSection.conditionsModule.conditions	["Invasive Pulmonary Aspergillosis"]
+protocolSection.designModule.phases	["PHASE2"]
+protocolSection.designModule.designInfo.allocation	"RANDOMIZED"
+protocolSection.designModule.designInfo.primaryPurpose	"TREATMENT"
+protocolSection.designModule.designInfo.maskingInfo.masking	"QUADRUPLE"
+protocolSection.armsInterventionsModule.armGroups[0].label	"[INTERVENTION_1] plus [INTERVENTION_2]"
+protocolSection.armsInterventionsModule.armGroups[0].type	"EXPERIMENTAL"
+protocolSection.armsInterventionsModule.armGroups[0].description	"Either IV [INTERVENTION_2] (loading dose of 6 mg/kg BID on Day 1 followed by maintenance dose of 4 mg/kg BID from Day 2 onwards) OR oral [INTERVENTION_2] (loading dose of 400 mg BID on Day 1 followed by maintenance dose of 200 mg BID from Day 2 onwards).\n\nPLUS Oral [INTERVENTION_1] tablets (loading dose of 500 mg BID on Days 1 and 2 followed by maintenance dose of 500 mg QD from Day 3 onwards). Treatment duration = minimum 6 weeks/Max 13 weeks"
+protocolSection.armsInterventionsModule.armGroups[0].interventionNames	["Drug: [INTERVENTION_1]", "Drug: [INTERVENTION_2]"]
+protocolSection.armsInterventionsModule.armGroups[1].label	"[INTERVENTION_2] mono-therapy"
+protocolSection.armsInterventionsModule.armGroups[1].type	"PLACEBO_COMPARATOR"
+protocolSection.armsInterventionsModule.armGroups[1].description	"Either IV [INTERVENTION_2] (loading dose of 6 mg/kg BID on Day 1 followed by maintenance dose of 4 mg/kg BID from Day 2 onwards) OR oral [INTERVENTION_2] (loading dose of 400 mg BID on Day 1 followed by maintenance dose of 200 mg BID from Day 2 onwards).\n\nPLUS Oral Placebo Tablets matching [INTERVENTION_1] tablets (loading dose of 2 tablets given BID on Days 1 and 2 followed by maintenance dose of 2 tablets given QD from Day 3 onwards).\n\nTreatment duration = minimum 6 weeks/Max 13 weeks"
+protocolSection.armsInterventionsModule.armGroups[1].interventionNames	["Drug: [INTERVENTION_2]", "Other: Oral Placebo Tablets"]
+protocolSection.armsInterventionsModule.interventions[0].type	"DRUG"
+protocolSection.armsInterventionsModule.interventions[0].name	"[INTERVENTION_1]"
+protocolSection.armsInterventionsModule.interventions[1].type	"DRUG"
+protocolSection.armsInterventionsModule.interventions[1].name	"[INTERVENTION_2]"
+protocolSection.armsInterventionsModule.interventions[2].type	"OTHER"
+protocolSection.armsInterventionsModule.interventions[2].name	"Oral Placebo Tablets"

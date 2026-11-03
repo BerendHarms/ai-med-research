@@ -1,0 +1,37 @@
+#judge_outcomes	[]
+protocolSection.identificationModule.briefTitle	"Study to Assess Adverse Events, Change in Disease Activity and How Oral [INTERVENTION_1] Capsules When Given Alone or In Combination With [INTERVENTION_3] Capsules Moves in The Body of Adult Participants With Onchocerca Volvulus Infection"
+protocolSection.statusModule.overallStatus	"TERMINATED"
+protocolSection.statusModule.whyStopped	"Strategic considerations"
+protocolSection.conditionsModule.conditions	["Onchocerciasis"]
+protocolSection.designModule.phases	["PHASE2"]
+protocolSection.designModule.designInfo.allocation	"RANDOMIZED"
+protocolSection.designModule.designInfo.primaryPurpose	"TREATMENT"
+protocolSection.designModule.designInfo.maskingInfo.masking	"QUADRUPLE"
+protocolSection.armsInterventionsModule.armGroups[0].label	"Part 1: [INTERVENTION_1] 400 mg + [INTERVENTION_3] pbo for 7 days, then [INTERVENTION_1] pbo for 7 days"
+protocolSection.armsInterventionsModule.armGroups[0].type	"EXPERIMENTAL"
+protocolSection.armsInterventionsModule.armGroups[0].description	"Participants received [INTERVENTION_1] 400 mg administered orally as capsules plus placebo capsules for [INTERVENTION_3] for 7 days followed by placebo capsules for [INTERVENTION_1] for 7 days."
+protocolSection.armsInterventionsModule.armGroups[0].interventionNames	["Drug: [INTERVENTION_1]", "Drug: Placebo for [INTERVENTION_1]", "Drug: Placebo for [INTERVENTION_3]"]
+protocolSection.armsInterventionsModule.armGroups[1].label	"Part 1: [INTERVENTION_1] 400 mg + [INTERVENTION_3] pbo for 7 days, then [INTERVENTION_1] 400 mg for 7 days"
+protocolSection.armsInterventionsModule.armGroups[1].type	"EXPERIMENTAL"
+protocolSection.armsInterventionsModule.armGroups[1].description	"Participants received [INTERVENTION_1] 400 mg administered orally as capsules plus placebo capsules for [INTERVENTION_3] for 7 days followed by [INTERVENTION_1] 400 mg administered orally as capsules for 7 days."
+protocolSection.armsInterventionsModule.armGroups[1].interventionNames	["Drug: [INTERVENTION_1]", "Drug: Placebo for [INTERVENTION_3]"]
+protocolSection.armsInterventionsModule.armGroups[2].label	"Part 1: [INTERVENTION_1] 400 mg + [INTERVENTION_3] 400 mg for 7 days, then [INTERVENTION_1] pbo for 7 days"
+protocolSection.armsInterventionsModule.armGroups[2].type	"EXPERIMENTAL"
+protocolSection.armsInterventionsModule.armGroups[2].description	"Participants received [INTERVENTION_1] 400 mg administered orally as capsules plus [INTERVENTION_3] 400 mg capsules for 7 days followed by placebo capsules for [INTERVENTION_1] for 7 days."
+protocolSection.armsInterventionsModule.armGroups[2].interventionNames	["Drug: [INTERVENTION_1]", "Drug: Placebo for [INTERVENTION_1]", "Drug: [INTERVENTION_3]"]
+protocolSection.armsInterventionsModule.armGroups[3].label	"Part 1: [INTERVENTION_1]/[INTERVENTION_3] 400 mg 3 d; [INTERVENTION_1] 400 mg/[INTERVENTION_3] pbo 4 d; [INTERVENTION_1] pbo 7 d"
+protocolSection.armsInterventionsModule.armGroups[3].type	"EXPERIMENTAL"
+protocolSection.armsInterventionsModule.armGroups[3].description	"Participants received [INTERVENTION_1] 400 mg administered orally as capsules plus [INTERVENTION_3] 400 mg capsules for 3 days followed by [INTERVENTION_1] 400 mg and placebo capsules for [INTERVENTION_3] for 4 days followed by placebo capsules for [INTERVENTION_1] for 7 days."
+protocolSection.armsInterventionsModule.armGroups[3].interventionNames	["Drug: [INTERVENTION_1]", "Drug: Placebo for [INTERVENTION_1]", "Drug: [INTERVENTION_3]", "Drug: Placebo for [INTERVENTION_3]"]
+protocolSection.armsInterventionsModule.armGroups[4].label	"Part 1: [INTERVENTION_1] pbo + [INTERVENTION_3] 400 mg for 7 days, then [INTERVENTION_1] pbo for 7 days"
+protocolSection.armsInterventionsModule.armGroups[4].type	"EXPERIMENTAL"
+protocolSection.armsInterventionsModule.armGroups[4].description	"Participants received placebo for [INTERVENTION_1] administered orally as capsules plus [INTERVENTION_3] 400 mg capsules for 7 days followed by placebo capsules for [INTERVENTION_1] for 7 days."
+protocolSection.armsInterventionsModule.armGroups[4].interventionNames	["Drug: Placebo for [INTERVENTION_1]", "Drug: [INTERVENTION_3]"]
+protocolSection.armsInterventionsModule.interventions[0].type	"DRUG"
+protocolSection.armsInterventionsModule.interventions[0].name	"[INTERVENTION_1]"
+protocolSection.armsInterventionsModule.interventions[1].type	"DRUG"
+protocolSection.armsInterventionsModule.interventions[1].name	"Placebo for [INTERVENTION_1]"
+protocolSection.armsInterventionsModule.interventions[2].type	"DRUG"
+protocolSection.armsInterventionsModule.interventions[2].name	"[INTERVENTION_3]"
+protocolSection.armsInterventionsModule.interventions[3].type	"DRUG"
+protocolSection.armsInterventionsModule.interventions[3].name	"Placebo for [INTERVENTION_3]"

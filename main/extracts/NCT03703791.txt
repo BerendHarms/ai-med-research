@@ -1,0 +1,18 @@
+#judge_outcomes	[]
+protocolSection.identificationModule.briefTitle	"Real World, Open Label, QOL Assessment of Peanut Immunotherapy [INTERVENTION_1] in Children and Adolescents"
+protocolSection.statusModule.overallStatus	"TERMINATED"
+protocolSection.statusModule.whyStopped	"Sponsor terminated study; no impact on overall benefit risk evaluation of [INTERVENTION_1]"
+protocolSection.conditionsModule.conditions	["Peanut Allergy"]
+protocolSection.designModule.phases	["PHASE3"]
+protocolSection.designModule.designInfo.allocation	"RANDOMIZED"
+protocolSection.designModule.designInfo.primaryPurpose	"TREATMENT"
+protocolSection.designModule.designInfo.maskingInfo.masking	"NONE"
+protocolSection.armsInterventionsModule.armGroups[0].label	"Group 1 ([INTERVENTION_1] Treatment + standard of care)"
+protocolSection.armsInterventionsModule.armGroups[0].type	"ACTIVE_COMPARATOR"
+protocolSection.armsInterventionsModule.armGroups[0].description	"Subjects receiving [INTERVENTION_1] treatment will have 3 consecutive [INTERVENTION_1] dosing periods before exiting (completing) the study: initial dose escalation, up dosing, and maintenance."
+protocolSection.armsInterventionsModule.armGroups[0].interventionNames	["Biological: [INTERVENTION_1]"]
+protocolSection.armsInterventionsModule.armGroups[1].label	"Group 2 (Standard of Care Treatment)"
+protocolSection.armsInterventionsModule.armGroups[1].type	"NO_INTERVENTION"
+protocolSection.armsInterventionsModule.armGroups[1].description	"Subjects receiving standard of care alone will have approximately 18 months of observation before study exit, with an OLFC (open label food challenge) approximately 12 months after randomization."
+protocolSection.armsInterventionsModule.interventions[0].type	"BIOLOGICAL"
+protocolSection.armsInterventionsModule.interventions[0].name	"[INTERVENTION_1]"

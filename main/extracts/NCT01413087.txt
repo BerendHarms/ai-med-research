@@ -1,0 +1,38 @@
+#judge_outcomes	[0]
+protocolSection.identificationModule.briefTitle	"Efficacy and Safety of [INTERVENTION_1] and Gemcitabine in Patients With Locally Advanced Pancreatic Adenocarcinoma"
+protocolSection.statusModule.overallStatus	"TERMINATED"
+protocolSection.statusModule.whyStopped	"Due to Sponsor's decision, only 12 patients were randomized \\& completed study."
+protocolSection.conditionsModule.conditions	["Pancreas, Adenocarcinoma"]
+protocolSection.designModule.phases	["PHASE2"]
+protocolSection.designModule.designInfo.allocation	"RANDOMIZED"
+protocolSection.designModule.designInfo.primaryPurpose	"TREATMENT"
+protocolSection.designModule.designInfo.maskingInfo.masking	"NONE"
+protocolSection.armsInterventionsModule.armGroups[0].label	"8 mg [INTERVENTION_1] and Gemcitabine"
+protocolSection.armsInterventionsModule.armGroups[0].type	"EXPERIMENTAL"
+protocolSection.armsInterventionsModule.armGroups[0].description	"gemcitabine dose of 1000mg/m2 + 8 mg of [INTERVENTION_1]"
+protocolSection.armsInterventionsModule.armGroups[0].interventionNames	["Biological: [INTERVENTION_1]"]
+protocolSection.armsInterventionsModule.armGroups[1].label	"12 mg [INTERVENTION_1] and Gemcitabine"
+protocolSection.armsInterventionsModule.armGroups[1].type	"EXPERIMENTAL"
+protocolSection.armsInterventionsModule.armGroups[1].description	"gemcitabine dose of 1000mg/m2 + 12 mg of [INTERVENTION_1]"
+protocolSection.armsInterventionsModule.armGroups[1].interventionNames	["Biological: [INTERVENTION_1]"]
+protocolSection.armsInterventionsModule.interventions[0].type	"BIOLOGICAL"
+protocolSection.armsInterventionsModule.interventions[0].name	"[INTERVENTION_1]"
+resultsSection.outcomeMeasuresModule.outcomeMeasures[0].type	"PRIMARY"
+resultsSection.outcomeMeasuresModule.outcomeMeasures[0].title	"Progression-free Survival (PFS)"
+resultsSection.outcomeMeasuresModule.outcomeMeasures[0].description	"To compare the effect of intratumoral endoscopic ultrasound injection of [INTERVENTION_1] administered with intravenous gemcitabine on progression-free survival. PFS was defined as the time from the date of consent until objective tumor progression or death. Median PFS by Kaplan-Meier analysis was used for evaluation. The target tumor lesion was identified and the longest diameter of the target lesion was measured according to Response Evaluation Criteria in Solid Tumors (RECIST) 1.1 guidelines. For disease evaluations after treatment, scans conducted at baseline that were used for tumor measurements were repeated."
+resultsSection.outcomeMeasuresModule.outcomeMeasures[0].populationDescription	"ITT comprised of all subjects who received any treatment with either gemcitabine or [INTERVENTION_1] and whose tumors were positive for H19. All 12 patients were included in the ITT population."
+resultsSection.outcomeMeasuresModule.outcomeMeasures[0].reportingStatus	"POSTED"
+resultsSection.outcomeMeasuresModule.outcomeMeasures[0].paramType	"MEDIAN"
+resultsSection.outcomeMeasuresModule.outcomeMeasures[0].dispersionType	"95% Confidence Interval"
+resultsSection.outcomeMeasuresModule.outcomeMeasures[0].unitOfMeasure	"months"
+resultsSection.outcomeMeasuresModule.outcomeMeasures[0].timeFrame	"24 months"
+resultsSection.outcomeMeasuresModule.outcomeMeasures[0].groups[0].id	"OG000"
+resultsSection.outcomeMeasuresModule.outcomeMeasures[0].groups[0].title	"8 mg [INTERVENTION_1] and Gemcitabine"
+resultsSection.outcomeMeasuresModule.outcomeMeasures[0].groups[0].description	"gemcitabine dose of 1000mg/m2 + 8 mg of [INTERVENTION_1]\n\n[INTERVENTION_1]: Post screening and prior to randomization, all patients will receive gemcitabine by IV infusion at a dose of 1000mg/m2 once weekly for four weeks. They may also enter the study if they received up to 4 doses of gemcitabine before entering the study. In this case, they will be randomized immediately provided there is no evidence of disease progression.\n\nAfter randomization patients will receive 6 weekly IV infusions of gemcitabine at a dose of 1000mg/m2 + 7 intratumoral injections of 8 mg [INTERVENTION_1]"
+resultsSection.outcomeMeasuresModule.outcomeMeasures[0].groups[1].id	"OG001"
+resultsSection.outcomeMeasuresModule.outcomeMeasures[0].groups[1].title	"12 mg [INTERVENTION_1] and Gemcitabine"
+resultsSection.outcomeMeasuresModule.outcomeMeasures[0].groups[1].description	"gemcitabine dose of 1000mg/m2 + 12 mg of [INTERVENTION_1]\n\n[INTERVENTION_1]: Post screening and prior to randomization, all patients will receive gemcitabine by IV infusion at a dose of 1000mg/m2 once weekly for four weeks. They may also enter the study if they received up to 4 doses of gemcitabine before entering the study. In this case, they will be randomized immediately provided there is no evidence of disease progression.\n\nAfter randomization patients will receive 6 weekly IV infusions of gemcitabine at a dose of 1000mg/m2 + 7 intratumoral injections of 12 mg [INTERVENTION_1]"
+resultsSection.outcomeMeasuresModule.outcomeMeasures[0].analyses[0].groupIds	["OG000", "OG001"]
+resultsSection.outcomeMeasuresModule.outcomeMeasures[0].analyses[0].nonInferiorityType	"SUPERIORITY"
+resultsSection.outcomeMeasuresModule.outcomeMeasures[0].analyses[0].statisticalMethod	"Log Rank"
+resultsSection.outcomeMeasuresModule.outcomeMeasures[0].analyses[0].statisticalComment	"P value by log-rank test for the difference between treatment groups"

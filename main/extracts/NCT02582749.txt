@@ -1,0 +1,23 @@
+#judge_outcomes	[]
+protocolSection.identificationModule.briefTitle	"Androgen Deprivation Therapy +/- [INTERVENTION_3] in Metastatic Prostate Cancer With Bone Metastases"
+protocolSection.statusModule.overallStatus	"TERMINATED"
+protocolSection.statusModule.whyStopped	"Funding withdrawn"
+protocolSection.conditionsModule.conditions	["Prostate Cancer", "Bone Metastases", "Prostate Neoplasms"]
+protocolSection.designModule.phases	["PHASE2"]
+protocolSection.designModule.designInfo.allocation	"RANDOMIZED"
+protocolSection.designModule.designInfo.primaryPurpose	"TREATMENT"
+protocolSection.designModule.designInfo.maskingInfo.masking	"NONE"
+protocolSection.armsInterventionsModule.armGroups[0].label	"Control Arm A"
+protocolSection.armsInterventionsModule.armGroups[0].type	"ACTIVE_COMPARATOR"
+protocolSection.armsInterventionsModule.armGroups[0].description	"All subjects will receive [INTERVENTION_1] per dosage and route of administration specified by the [INTERVENTION_1] [INTERVENTION_1]. [INTERVENTION_2], 50mg, PO will be administered daily. Cycles will be 28 days."
+protocolSection.armsInterventionsModule.armGroups[0].interventionNames	["Drug: [INTERVENTION_1]", "Drug: [INTERVENTION_2]"]
+protocolSection.armsInterventionsModule.armGroups[1].label	"Experimental Arm B"
+protocolSection.armsInterventionsModule.armGroups[1].type	"EXPERIMENTAL"
+protocolSection.armsInterventionsModule.armGroups[1].description	"All subjects will receive [INTERVENTION_1] per dosage and route of administration specified by the [INTERVENTION_1] [INTERVENTION_1]. [INTERVENTION_2], 50mg, PO will be administered daily. Cycles will be 28 days. [INTERVENTION_3], 50 kBq/kg body weight, will be administered as a bolus intravenous (IV) injection at intervals of every 28 days for up to 6 cycles."
+protocolSection.armsInterventionsModule.armGroups[1].interventionNames	["Drug: [INTERVENTION_1]", "Drug: [INTERVENTION_2]", "Radiation: [INTERVENTION_3]"]
+protocolSection.armsInterventionsModule.interventions[0].type	"DRUG"
+protocolSection.armsInterventionsModule.interventions[0].name	"[INTERVENTION_1]"
+protocolSection.armsInterventionsModule.interventions[1].type	"DRUG"
+protocolSection.armsInterventionsModule.interventions[1].name	"[INTERVENTION_2]"
+protocolSection.armsInterventionsModule.interventions[2].type	"RADIATION"
+protocolSection.armsInterventionsModule.interventions[2].name	"[INTERVENTION_3]"
