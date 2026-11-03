@@ -1,0 +1,96 @@
+{
+ "nct_id": "NCT04572243",
+ "title": "A Study of Lorcaserin as Adjunctive Treatment in Participants With Dravet Syndrome",
+ "official_title": "A Multicenter, Double-Blind, Randomized, Placebo-Controlled, Parallel-Group Study With Open-Label Extension Phase of Lorcaserin as Adjunctive Treatment in Subjects With Dravet Syndrome",
+ "conditions": [
+  "Epilepsies, Myoclonic"
+ ],
+ "phases": [
+  "PHASE3"
+ ],
+ "sponsor": {
+  "name": "Eisai Inc.",
+  "class": "INDUSTRY"
+ },
+ "start": "2020-09-23",
+ "completion": "2024-08-15",
+ "why_stopped": "The study was terminated by Sponsor and the decision was not due to any safety or efficacy reasons.",
+ "enrollment": {
+  "count": 22,
+  "type": "ACTUAL"
+ },
+ "arm_groups": [
+  {
+   "label": "Lorcaserin (Core Study and Open-label Extension Phase)",
+   "type": "EXPERIMENTAL",
+   "description": "Participants will be randomized to receive lorcaserin administered as an oral suspension, twice daily for 14 weeks during the core treatment period. Dose will be based on body weight as follows: target dose for participants weighing 10 to less than (\\<) 20, 20 to \\<40, and greater than or equal to (\\>=) 40 kilogram (kg) will be 5, 10, and 20 milligram per day (mg/day) respectively. Based on clinical response and tolerability and within 2 weeks of treatment, dose can be increased up to 10, 20 mg/day for participants weighing 10 to \\<20, 20 to \\<40 kg respectively. Participants completing the core treatment period will enter a 12-week extension phase and will receive lorcaserin.",
+   "interventionNames": [
+    "Drug: Lorcaserin"
+   ]
+  },
+  {
+   "label": "Placebo (Core Study) + Lorcaserin (Open-label Extension Phase)",
+   "type": "PLACEBO_COMPARATOR",
+   "description": "Participants will be randomized to receive lorcaserin matching placebo administered as an oral suspension, twice daily for 14 weeks during the core treatment period. Dose will be based on body weight as follows: target dose for participants weighing 10 to \\<20, 20 to \\<40, and \\>=40 kg will be 5, 10, and 20 mg/day respectively. Based on clinical response and tolerability and within 2 weeks of treatment, dose can be increased up to 10, 20 mg/day for participants weighing 10 to \\<20, 20 to \\<40 kg respectively. Participants completing the core treatment period will enter a 12-week extension phase and will receive lorcaserin.",
+   "interventionNames": [
+    "Drug: Placebo",
+    "Drug: Lorcaserin"
+   ]
+  }
+ ],
+ "interventions": [
+  {
+   "type": "DRUG",
+   "name": "Lorcaserin",
+   "other_names": [
+    "E2023"
+   ]
+  }
+ ],
+ "signal": {
+  "outcome_index": 0,
+  "title": "Core Study: Percent Change From Baseline in Convulsive Seizure Frequency Per 28 Days During the Treatment Period",
+  "time_frame": "Baseline up to Week 14",
+  "param_type": "MEDIAN",
+  "unit": "percent change",
+  "groups": {
+   "OG000": "Core Study: Placebo",
+   "OG001": "Core Study: Lorcaserin"
+  },
+  "comparisons": [
+   {
+    "level": "A",
+    "groups": [
+     "OG001"
+    ],
+    "controls": [
+     "OG000"
+    ],
+    "significant": true,
+    "direction": 1,
+    "p": null,
+    "p_raw": null,
+    "test": "posted_ci",
+    "ci": [
+     -144.01,
+     -28.14
+    ]
+   }
+  ],
+  "threshold": 0.05
+ },
+ "j1_subtype": "UNSPECIFIED_SPONSOR_DECISION",
+ "openfda": {
+  "Lorcaserin": {
+   "drugsfda": {
+    "_http_error": 404
+   },
+   "labels": {
+    "_http_error": 404
+   }
+  }
+ },
+ "later_studies": {
+  "Lorcaserin | Epilepsies, Myoclonic": []
+ }
+}

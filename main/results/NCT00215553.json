@@ -1,0 +1,89 @@
+{
+ "nct_id": "NCT00215553",
+ "per_outcome": [
+  {
+   "outcome_index": 0,
+   "category": "NEGATIVE",
+   "reason": null,
+   "m": 6,
+   "threshold": 0.008333333333333333,
+   "class_index": 0,
+   "comparisons": [
+    {
+     "level": "A",
+     "analysis_index": 2,
+     "groups": [
+      "OG004"
+     ],
+     "controls": [
+      "OG006"
+     ],
+     "significant": false,
+     "direction": -1,
+     "test": "posted_p",
+     "p_raw": "0.396",
+     "one_sided": false
+    },
+    {
+     "level": "A",
+     "analysis_index": 1,
+     "groups": [
+      "OG005"
+     ],
+     "controls": [
+      "OG006"
+     ],
+     "significant": false,
+     "direction": -1,
+     "test": "posted_p",
+     "p_raw": "0.236",
+     "one_sided": false
+    },
+    {
+     "level": "B",
+     "groups": [
+      "OG000"
+     ],
+     "significant": null,
+     "reason": "UNSUPPORTED_PARAM"
+    },
+    {
+     "level": "B",
+     "groups": [
+      "OG001"
+     ],
+     "significant": null,
+     "reason": "UNSUPPORTED_PARAM"
+    },
+    {
+     "level": "B",
+     "groups": [
+      "OG002"
+     ],
+     "significant": null,
+     "reason": "UNSUPPORTED_PARAM"
+    },
+    {
+     "level": "B",
+     "groups": [
+      "OG003"
+     ],
+     "significant": null,
+     "reason": "UNSUPPORTED_PARAM"
+    }
+   ]
+  }
+ ],
+ "strict_first": {
+  "category": "NEGATIVE",
+  "reason": null
+ },
+ "category": "NEGATIVE",
+ "reason": null,
+ "outcome_index": 0,
+ "efficacy_only": {
+  "category": "NEGATIVE",
+  "reason": null,
+  "outcome_index": 0
+ }
+}

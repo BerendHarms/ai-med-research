@@ -131,7 +131,53 @@
      "quote": "Monthly Enrollment Rate"
     }
    }
+  },
+  {
+   "outcome_index": 15,
+   "j2": {
+    "experimental_group_ids": [
+     "OG000"
+    ],
+    "control_group_id": "OG001",
+    "pooled_control_group_ids": [],
+    "evidence": [
+     {
+      "path": "resultsSection.outcomeMeasuresModule.outcomeMeasures[15].groups[1].title",
+      "quote": "No [INTERVENTION_1]"
+     }
+    ]
+   },
+   "j3": {
+    "comparison_type": "SUPERIORITY",
+    "evidence": null
+   },
+   "j4": {
+    "better": "LOWER",
+    "favorable_category_index": null,
+    "evidence": {
+     "path": "resultsSection.outcomeMeasuresModule.outcomeMeasures[15].title",
+     "quote": "Participants Enrolled in the Study With Adverse Events"
+    }
+   },
+   "j5": {
+    "class_index": null,
+    "evidence": null
+   },
+   "j6": [],
+   "j7": {
+    "outcome_type": "SAFETY",
+    "evidence": {
+     "path": "resultsSection.outcomeMeasuresModule.outcomeMeasures[15].title",
+     "quote": "Participants Enrolled in the Study With Adverse Events"
+    }
+   }
   }
  ],
- "notes": ""
+ "notes": "",
+ "rounds": [
+  {
+   "round": "r2",
+   "agent": "A"
+  }
+ ]
 }

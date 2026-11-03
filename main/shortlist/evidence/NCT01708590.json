@@ -1,0 +1,387 @@
+{
+ "nct_id": "NCT01708590",
+ "title": "Efficacy, Safety, and Withdrawal and Retreatment With Brodalumab in Moderate to Severe Plaque Psoriasis Subjects",
+ "official_title": "A Phase 3 Study to Evaluate the Efficacy, Safety, and Effect of Withdrawal and Retreatment With Brodalumab in Subjects With Moderate to Severe Plaque Psoriasis: AMAGINE-1",
+ "conditions": [
+  "Psoriasis"
+ ],
+ "phases": [
+  "PHASE3"
+ ],
+ "sponsor": {
+  "name": "Bausch Health Americas, Inc.",
+  "class": "INDUSTRY"
+ },
+ "start": "2012-08",
+ "completion": "2015-08",
+ "why_stopped": "Sponsor decision",
+ "enrollment": {
+  "count": 661,
+  "type": "ACTUAL"
+ },
+ "arm_groups": [
+  {
+   "label": "210 mg brodalumab",
+   "type": "EXPERIMENTAL",
+   "description": "Administered by subcutaneous (SC) injection until week 12. At week 12, participants are rerandomized to placebo or continued treatment. Participants are retreated at return of disease.",
+   "interventionNames": [
+    "Drug: 210 mg brodalumab",
+    "Drug: placebo"
+   ]
+  },
+  {
+   "label": "140 mg brodalumab",
+   "type": "EXPERIMENTAL",
+   "description": "Administered by subcutaneous (SC) injection until week 12. At week 12, participants are rerandomized to placebo or continued treatment. Participants are retreated at return of disease.",
+   "interventionNames": [
+    "Drug: 140 mg brodalumab",
+    "Drug: placebo"
+   ]
+  },
+  {
+   "label": "placebo",
+   "type": "PLACEBO_COMPARATOR",
+   "description": "Administered by SC injection until week 12. At week 12 particpants are assigned to 210 mg brodalumab.",
+   "interventionNames": [
+    "Drug: 210 mg brodalumab",
+    "Drug: placebo"
+   ]
+  }
+ ],
+ "interventions": [
+  {
+   "type": "DRUG",
+   "name": "210 mg brodalumab",
+   "other_names": [
+    "Siliq"
+   ]
+  },
+  {
+   "type": "DRUG",
+   "name": "140 mg brodalumab",
+   "other_names": [
+    "Siliq"
+   ]
+  }
+ ],
+ "signal": {
+  "outcome_index": 0,
+  "title": "Percentage of Participants With Psoriasis Area and Severity Index (PASI) 75 at Week 12",
+  "time_frame": "0-12 weeks",
+  "param_type": "COUNT_OF_PARTICIPANTS",
+  "unit": "Participants",
+  "groups": {
+   "OG000": "Induction Phase: 210 mg Brodalumab",
+   "OG001": "Induction Phase: 140 mg Brodalumab",
+   "OG002": "Induction Phase: Placebo"
+  },
+  "comparisons": [
+   {
+    "level": "B",
+    "groups": [
+     "OG000"
+    ],
+    "controls": [
+     "OG002"
+    ],
+    "significant": true,
+    "direction": 1,
+    "p": 4.105527013899803e-77,
+    "p_raw": null,
+    "test": "fisher",
+    "ci": null
+   },
+   {
+    "level": "B",
+    "groups": [
+     "OG001"
+    ],
+    "controls": [
+     "OG002"
+    ],
+    "significant": true,
+    "direction": 1,
+    "p": 3.432358942701381e-44,
+    "p_raw": null,
+    "test": "fisher",
+    "ci": null
+   }
+  ],
+  "threshold": 0.025
+ },
+ "j1_subtype": "UNSPECIFIED_SPONSOR_DECISION",
+ "openfda": {
+  "210 mg brodalumab": {
+   "drugsfda": {
+    "_http_error": 404
+   },
+   "labels": {
+    "_http_error": 404
+   }
+  },
+  "Siliq": {
+   "drugsfda": [
+    {
+     "application": "BLA761032",
+     "sponsor": "VALEANT LUXEMBOURG",
+     "brand": [
+      "SILIQ"
+     ],
+     "products": [
+      "SILIQ"
+     ],
+     "first_approval": "20170215"
+    }
+   ],
+   "labels": [
+    {
+     "generic": [
+      "BRODALUMAB"
+     ],
+     "brand": [
+      "Siliq"
+     ],
+     "indications": "1 INDICATIONS AND USAGE SILIQ \u00ae (brodalumab) is indicated for the treatment of moderate to severe plaque psoriasis in adult patients who are candidates for systemic therapy or phototherapy and have failed to respond or have lost response to other systemic therapies. SILIQ is a human interleukin-17 receptor A (IL-17RA) antagonist indicated for the treatment of moderate to severe plaque psoriasis in adult patients who are candidates for systemic therapy or phototherapy and have failed to respond or have lost response to other systemic therapies. ( 1 )"
+    }
+   ]
+  },
+  "140 mg brodalumab": {
+   "drugsfda": {
+    "_http_error": 404
+   },
+   "labels": {
+    "_http_error": 404
+   }
+  }
+ },
+ "later_studies": {
+  "210 mg brodalumab | Psoriasis": [
+   {
+    "nct_id": "NCT02024646",
+    "title": "Study of Efficacy and Safety of Brodalumab in Subjects With Psoriatic Arthritis",
+    "status": "COMPLETED",
+    "start": "2014-03",
+    "phases": [
+     "PHASE3"
+    ],
+    "interventions": [
+     "210 mg brodalumab",
+     "140 mg brodalumab",
+     "Placebo"
+    ],
+    "conditions": [
+     "Psoriatic Arthritis"
+    ]
+   },
+   {
+    "nct_id": "NCT04306315",
+    "title": "Adjusted Brodalumab Dose Compared With Standard Brodalumab Dose in Subjects With Moderate-to-severe Plaque Psoriasis and \u2265120 kg Body Weight",
+    "status": "COMPLETED",
+    "start": "2022-07-21",
+    "phases": [
+     "PHASE4"
+    ],
+    "interventions": [
+     "Brodalumab"
+    ],
+    "conditions": [
+     "Psoriasis Vulgaris"
+    ]
+   },
+   {
+    "nct_id": "NCT04183881",
+    "title": "A Phase 4 Clinical Study of Brodalumab",
+    "status": "COMPLETED",
+    "start": "2016-07-04",
+    "phases": [
+     "PHASE4"
+    ],
+    "interventions": [
+     "Brodalumab 210mg SC"
+    ],
+    "conditions": [
+     "Psoriasis Vulgaris",
+     "Psoriatic Arthritis",
+     "Pustular; Psoriasis, Palmaris Et Plantaris",
+     "Psoriatic Erythroderma"
+    ]
+   },
+   {
+    "nct_id": "NCT04340076",
+    "title": "Dose Reduction of IL17 and IL23 Inhibitors in Psoriasis",
+    "status": "COMPLETED",
+    "start": "2020-08-20",
+    "phases": [
+     "PHASE4"
+    ],
+    "interventions": [
+     "Secukinumab",
+     "Ixekizumab",
+     "Brodalumab",
+     "Guselkumab",
+     "Risankizumab",
+     "Tildrakizumab",
+     "Bimekizumab"
+    ],
+    "conditions": [
+     "Psoriasis",
+     "Psoriasis Vulgaris"
+    ]
+   },
+   {
+    "nct_id": "NCT02173392",
+    "title": "A Bioequivalence Study Comparing a Single 1.5mL Dose of Brodalumab vs. Two Doses (1.0mL + 0.5mL) of Brodalumab",
+    "status": "COMPLETED",
+    "start": "2014-09",
+    "phases": [
+     "PHASE1"
+    ],
+    "interventions": [
+     "Brodalumab"
+    ],
+    "conditions": [
+     "Psoriasis"
+    ]
+   },
+   {
+    "nct_id": "NCT01782937",
+    "title": "An Open-label, Non-controlled Study of KHK4827 in Subjects With Psoriasis",
+    "status": "COMPLETED",
+    "start": "2013-02",
+    "phases": [
+     "PHASE3"
+    ],
+    "interventions": [
+     "KHK4827"
+    ],
+    "conditions": [
+     "Psoriasis"
+    ]
+   },
+   {
+    "nct_id": "NCT03331835",
+    "title": "A Trial Comparing the Efficacy of Subcutaneous Injections of Brodalumab to Oral Administrations of Fumaric Acid Esters in Adults With Moderate to Severe Plaque Psoriasis",
+    "status": "COMPLETED",
+    "start": "2017-11-03",
+    "phases": [
+     "PHASE4"
+    ],
+    "interventions": [
+     "Brodalumab",
+     "Fumaric acid esters"
+    ],
+    "conditions": [
+     "Psoriasis Vulgaris"
+    ]
+   },
+   {
+    "nct_id": "NCT03403036",
+    "title": "Brodalumab in Subjects With Moderate to Severe Plaque Psoriasis Who Have Failed IL-17A Therapies",
+    "status": "COMPLETED",
+    "start": "2017-10-31",
+    "phases": [
+     "PHASE4"
+    ],
+    "interventions": [
+     "Brodalumab"
+    ],
+    "conditions": [
+     "Psoriasis"
+    ]
+   },
+   {
+    "nct_id": "NCT04149587",
+    "title": "A Study of Brodalumab (SILIQ\u00ae) in Psoriasis Participants With Inadequate Response to Their Current Biologic Agent Regimen",
+    "status": "COMPLETED",
+    "start": "2019-09-30",
+    "phases": null,
+    "interventions": [
+     "Brodalumab"
+    ],
+    "conditions": [
+     "Psoriasis"
+    ]
+   },
+   {
+    "nct_id": "NCT07021495",
+    "title": "SKIN Disease Profiling by an Exploratory, pRospective, Biomarker Study in dermatoloGY Practice (SKINERGY)",
+    "status": "RECRUITING",
+    "start": "2025-07-29",
+    "phases": null,
+    "interventions": [],
+    "conditions": [
+     "Chronic Spontaneous Urticaria (CSU)",
+     "Hidradenitis Suppurativa (HS)",
+     "Psoriasis (PsO)",
+     "Atopic Dermatitis (AD)",
+     "CTCL/ Mycosis Fungoides"
+    ]
+   }
+  ],
+  "140 mg brodalumab | Psoriasis": [
+   {
+    "nct_id": "NCT02024646",
+    "title": "Study of Efficacy and Safety of Brodalumab in Subjects With Psoriatic Arthritis",
+    "status": "COMPLETED",
+    "start": "2014-03",
+    "phases": [
+     "PHASE3"
+    ],
+    "interventions": [
+     "210 mg brodalumab",
+     "140 mg brodalumab",
+     "Placebo"
+    ],
+    "conditions": [
+     "Psoriatic Arthritis"
+    ]
+   },
+   {
+    "nct_id": "NCT02173392",
+    "title": "A Bioequivalence Study Comparing a Single 1.5mL Dose of Brodalumab vs. Two Doses (1.0mL + 0.5mL) of Brodalumab",
+    "status": "COMPLETED",
+    "start": "2014-09",
+    "phases": [
+     "PHASE1"
+    ],
+    "interventions": [
+     "Brodalumab"
+    ],
+    "conditions": [
+     "Psoriasis"
+    ]
+   },
+   {
+    "nct_id": "NCT03240809",
+    "title": "An Open-label, Single-dose Study to Evaluate Safety, Tolerability, and Pharmacokinetics of Brodalumab in Pediatric Subjects",
+    "status": "ACTIVE_NOT_RECRUITING",
+    "start": "2020-01-24",
+    "phases": [
+     "PHASE4"
+    ],
+    "interventions": [
+     "Brodalumab",
+     "Brodalumab"
+    ],
+    "conditions": [
+     "Psoriasis"
+    ]
+   },
+   {
+    "nct_id": "NCT01782937",
+    "title": "An Open-label, Non-controlled Study of KHK4827 in Subjects With Psoriasis",
+    "status": "COMPLETED",
+    "start": "2013-02",
+    "phases": [
+     "PHASE3"
+    ],
+    "interventions": [
+     "KHK4827"
+    ],
+    "conditions": [
+     "Psoriasis"
+    ]
+   }
+  ]
+ }
+}

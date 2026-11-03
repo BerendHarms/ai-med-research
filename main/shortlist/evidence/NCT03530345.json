@@ -1,0 +1,90 @@
+{
+ "nct_id": "NCT03530345",
+ "title": "Efficacy and Safety of Intravenous Neridronic Acid in CRPS",
+ "official_title": "Randomized, Double-blind, Placebo-controlled Trial Investigating the Efficacy and Safety of Intravenous Neridronic Acid in Subjects With Complex Regional Pain Syndrome (CRPS)",
+ "conditions": [
+  "Complex Regional Pain Syndrome (CRPS)"
+ ],
+ "phases": [
+  "PHASE3"
+ ],
+ "sponsor": {
+  "name": "Gr\u00fcnenthal GmbH",
+  "class": "INDUSTRY"
+ },
+ "start": "2018-05-30",
+ "completion": "2019-07-31",
+ "why_stopped": "Sponsor decision",
+ "enrollment": {
+  "count": 182,
+  "type": "ACTUAL"
+ },
+ "arm_groups": [
+  {
+   "label": "Neridronic acid",
+   "type": "EXPERIMENTAL",
+   "description": "Neridronic acid 100 mg - 4 intravenous (i.v.) infusions within 10 days (i.e., on Days 1, 4, 7, and 10). The investigational medicinal product (IMP) was diluted in sterile normal saline to a volume of approximately 500 mL before slow administration.\n\nThe maximum neridronic acid dose was 800 mg: 400 mg in Treatment Period A and 400 mg in Treatment Period B.",
+   "interventionNames": [
+    "Drug: Neridronic acid 100 mg"
+   ]
+  },
+  {
+   "label": "Placebo",
+   "type": "PLACEBO_COMPARATOR",
+   "description": "Matching placebo - 4 intravenous infusions within 10 days (i.e., on Days 1, 4, 7, and 10). The IMP was diluted in sterile normal saline to a volume of approximately 500 mL before slow administration.",
+   "interventionNames": [
+    "Drug: Placebo"
+   ]
+  }
+ ],
+ "interventions": [
+  {
+   "type": "DRUG",
+   "name": "Neridronic acid 100 mg",
+   "other_names": []
+  }
+ ],
+ "signal": {
+  "outcome_index": 0,
+  "title": "Change From Baseline to Week 12 in the Average Pain Intensity Score (Weekly Average of Pain Values Recorded Daily in the Electronic Diary)",
+  "time_frame": "From the Baseline Phase (Day -7 to Day -1) to Week 12",
+  "param_type": "LEAST_SQUARES_MEAN",
+  "unit": "units on a scale",
+  "groups": {
+   "OG000": "Neridronic Acid - Treatment Period A",
+   "OG001": "Placebo - Treatment Period A"
+  },
+  "comparisons": [
+   {
+    "level": "A",
+    "groups": [
+     "OG000"
+    ],
+    "controls": [
+     "OG001"
+    ],
+    "significant": true,
+    "direction": 1,
+    "p": null,
+    "p_raw": "0.0111",
+    "test": "posted_p",
+    "ci": null
+   }
+  ],
+  "threshold": 0.05
+ },
+ "j1_subtype": "UNSPECIFIED_SPONSOR_DECISION",
+ "openfda": {
+  "Neridronic acid 100 mg": {
+   "drugsfda": {
+    "_http_error": 404
+   },
+   "labels": {
+    "_http_error": 404
+   }
+  }
+ },
+ "later_studies": {
+  "Neridronic acid 100 mg | Complex Regional Pain Syndrome (CRPS)": []
+ }
+}

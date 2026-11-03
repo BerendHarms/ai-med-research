@@ -1,0 +1,52 @@
+{
+  "nct_id": "NCT05415410",
+  "schema_version": "1.3",
+  "agent": "B",
+  "model": "claude-opus-5-5",
+  "j1": {"category": "BUSINESS_FUNDING", "subtype": "UNSPECIFIED_SPONSOR_DECISION", "evidence": {"path": "protocolSection.statusModule.whyStopped", "quote": "Company decision"}},
+  "outcomes": [
+    {
+      "outcome_index": 6,
+      "j2": {"experimental_group_ids": ["OG000", "OG001", "OG002"], "control_group_id": null, "pooled_control_group_ids": [],
+             "evidence": [
+               {"path": "resultsSection.outcomeMeasuresModule.outcomeMeasures[6].groups[0].title", "quote": "[INTERVENTION_1] Low Dose"},
+               {"path": "resultsSection.outcomeMeasuresModule.outcomeMeasures[6].groups[1].title", "quote": "[INTERVENTION_1] High Dose"},
+               {"path": "resultsSection.outcomeMeasuresModule.outcomeMeasures[6].groups[2].title", "quote": "[INTERVENTION_1] Standard Dose"}
+             ]},
+      "j3": {"comparison_type": "NO_CONTROL", "evidence": {"path": "protocolSection.armsInterventionsModule.armGroups[2].description", "quote": "Standard-dose [INTERVENTION_1] SC injections (1.4 mg) once weekly"}},
+      "j4": {"better": "LOWER", "favorable_category_index": null, "evidence": {"path": "resultsSection.outcomeMeasuresModule.outcomeMeasures[6].title", "quote": "Liver Function Tests: Potential Hy's Law Cases"}},
+      "j5": {"class_index": 26, "evidence": {"path": "resultsSection.outcomeMeasuresModule.outcomeMeasures[6].classes[26].title", "quote": "Week 104/End of Trial : Potential Hy's Law Cases"}},
+      "j6": [],
+      "j7": {"outcome_type": "SAFETY", "evidence": {"path": "resultsSection.outcomeMeasuresModule.outcomeMeasures[6].title", "quote": "Potentially Clinically Significant Values Over Time in Liver Function Tests"}}
+    },
+    {
+      "outcome_index": 7,
+      "j2": {"experimental_group_ids": ["OG000", "OG001", "OG002"], "control_group_id": null, "pooled_control_group_ids": [],
+             "evidence": [
+               {"path": "resultsSection.outcomeMeasuresModule.outcomeMeasures[7].groups[0].title", "quote": "[INTERVENTION_1] Low Dose"},
+               {"path": "resultsSection.outcomeMeasuresModule.outcomeMeasures[7].groups[1].title", "quote": "[INTERVENTION_1] High Dose"},
+               {"path": "resultsSection.outcomeMeasuresModule.outcomeMeasures[7].groups[2].title", "quote": "[INTERVENTION_1] Standard Dose"}
+             ]},
+      "j3": {"comparison_type": "NO_CONTROL", "evidence": {"path": "protocolSection.armsInterventionsModule.armGroups[2].description", "quote": "Standard-dose [INTERVENTION_1] SC injections (1.4 mg) once weekly"}},
+      "j4": {"better": "LOWER", "favorable_category_index": null, "evidence": {"path": "resultsSection.outcomeMeasuresModule.outcomeMeasures[7].title", "quote": "Number of Participants With Anti-drug Antibodies (ADAs) Over Time"}},
+      "j5": {"class_index": 43, "evidence": {"path": "resultsSection.outcomeMeasuresModule.outcomeMeasures[7].classes[43].title", "quote": "Week 104/End of Trial : Confirmation = Positive"}},
+      "j6": [],
+      "j7": {"outcome_type": "SAFETY", "evidence": {"path": "resultsSection.outcomeMeasuresModule.outcomeMeasures[7].title", "quote": "Number of Participants With Anti-drug Antibodies (ADAs) Over Time"}}
+    },
+    {
+      "outcome_index": 8,
+      "j2": {"experimental_group_ids": ["OG000", "OG001", "OG002"], "control_group_id": null, "pooled_control_group_ids": [],
+             "evidence": [
+               {"path": "resultsSection.outcomeMeasuresModule.outcomeMeasures[8].groups[0].title", "quote": "[INTERVENTION_1] Low Dose"},
+               {"path": "resultsSection.outcomeMeasuresModule.outcomeMeasures[8].groups[1].title", "quote": "[INTERVENTION_1] High Dose"},
+               {"path": "resultsSection.outcomeMeasuresModule.outcomeMeasures[8].groups[2].title", "quote": "[INTERVENTION_1] Standard Dose"}
+             ]},
+      "j3": {"comparison_type": "NO_CONTROL", "evidence": {"path": "protocolSection.armsInterventionsModule.armGroups[2].description", "quote": "Standard-dose [INTERVENTION_1] SC injections (1.4 mg) once weekly"}},
+      "j4": {"better": "LOWER", "favorable_category_index": null, "evidence": {"path": "resultsSection.outcomeMeasuresModule.outcomeMeasures[8].title", "quote": "Shift Table From Baseline to Worst Post-Treatment (WPT) Physical Examinations"}},
+      "j5": {"class_index": null, "evidence": null},
+      "j6": [],
+      "j7": {"outcome_type": "SAFETY", "evidence": {"path": "resultsSection.outcomeMeasuresModule.outcomeMeasures[8].title", "quote": "Shift Table From Baseline to Worst Post-Treatment (WPT) Physical Examinations"}}
+    }
+  ],
+  "notes": "J5 o6/o7: latest dated time point Week 104/End of Trial used (not 'Last Post-Baseline Value'); the event row chosen. J7 o7: ADA immunogenicity classed SAFETY."
+}

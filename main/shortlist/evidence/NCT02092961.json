@@ -1,0 +1,751 @@
+{
+ "nct_id": "NCT02092961",
+ "title": "Randomised Double-Blind, Placebo-Controlled, Parallel Group Study in Patients With Active Rheumatoid Arthritis:Magnetic Resonance Imaging Sub-Study",
+ "official_title": "A Phase IIB, Multi-Centre, Randomised, Double-Blind, Placebo-Controlled, Parallel Group Study of the Efficacy and Safety of Fostamatinib Disodium Monotherapy Compared With Placebo or Adalimumab Monotherapy in Patients With Active Rheumatoid Arthritis: Magnetic Resonance Imaging Sub-Study",
+ "conditions": [
+  "Rheumatoid Arthritis"
+ ],
+ "phases": [
+  "PHASE2"
+ ],
+ "sponsor": {
+  "name": "AstraZeneca",
+  "class": "INDUSTRY"
+ },
+ "start": "2011-02",
+ "completion": "2013-07",
+ "why_stopped": "AZ decision to discontinue fostamatinib development in RA; rights to fostamatinib returned to Rigel Pharmaceuticals.",
+ "enrollment": {
+  "count": 198,
+  "type": "ACTUAL"
+ },
+ "arm_groups": [
+  {
+   "label": "Dosing Group A",
+   "type": "EXPERIMENTAL",
+   "description": "Oral treatment and subcutaneous injection.",
+   "interventionNames": [
+    "Drug: Fostamatinib",
+    "Drug: Placebo of Adalimumab"
+   ]
+  },
+  {
+   "label": "Dosing Group D",
+   "type": "ACTIVE_COMPARATOR",
+   "description": "Oral treatment and subcutaneous injection.",
+   "interventionNames": [
+    "Drug: Adalimumab",
+    "Drug: Placebo of Fostamatinib"
+   ]
+  },
+  {
+   "label": "Dosing Group E",
+   "type": "PLACEBO_COMPARATOR",
+   "description": "Placebo bid for 6 weeks followed by switch to 100 mg fostamatinib bid for 24 weeks, plus placebo subcutaneous injection every 2 weeks.",
+   "interventionNames": [
+    "Drug: Fostamatinib",
+    "Drug: Placebo of Fostamatinib",
+    "Drug: Placebo of Adalimumab"
+   ]
+  }
+ ],
+ "interventions": [
+  {
+   "type": "DRUG",
+   "name": "Fostamatinib",
+   "other_names": []
+  },
+  {
+   "type": "DRUG",
+   "name": "Adalimumab",
+   "other_names": []
+  }
+ ],
+ "signal": {
+  "outcome_index": 0,
+  "title": "OMERACT RAMRIS Synovitis Score - Comparison of Change From Baseline Between Fostamatinib and Placebo or Adalimumab (Van Elteren)",
+  "time_frame": "Baseline, 6 and 24 weeks",
+  "param_type": "MEDIAN",
+  "unit": "Units on a scale",
+  "groups": {
+   "OG000": "FOSTA 100 MG PO BID",
+   "OG001": "ADALIMUMAB 40 MG SC",
+   "OG002": "PLACEBO (6 WKS) THEN FOSTA 100 MG PO BID"
+  },
+  "comparisons": [
+   {
+    "level": "A",
+    "groups": [
+     "OG000"
+    ],
+    "controls": [
+     "OG002"
+    ],
+    "significant": true,
+    "direction": 1,
+    "p": null,
+    "p_raw": "0.022",
+    "test": "posted_p",
+    "ci": null
+   }
+  ],
+  "threshold": 0.05
+ },
+ "j1_subtype": "EXPLICIT_BUSINESS",
+ "openfda": {
+  "Fostamatinib": {
+   "drugsfda": [
+    {
+     "application": "NDA209299",
+     "sponsor": "RIGEL PHARMS",
+     "brand": [
+      "TAVALISSE"
+     ],
+     "products": [
+      "TAVALISSE",
+      "TAVALISSE"
+     ],
+     "first_approval": "20180417"
+    }
+   ],
+   "labels": [
+    {
+     "generic": [
+      "FOSTAMATINIB"
+     ],
+     "brand": [
+      "TAVALISSE"
+     ],
+     "indications": "1 INDICATIONS AND USAGE TAVALISSE is indicated for the treatment of thrombocytopenia in adult patients with chronic immune thrombocytopenia (ITP) who have had an insufficient response to a previous treatment. TAVALISSE is a kinase inhibitor indicated for the treatment of thrombocytopenia in adult patients with chronic immune thrombocytopenia (ITP) who have had an insufficient response to a previous treatment."
+    }
+   ]
+  },
+  "Adalimumab": {
+   "drugsfda": [
+    {
+     "application": "BLA125057",
+     "sponsor": "ABBVIE INC",
+     "brand": [
+      "HUMIRA"
+     ],
+     "products": [
+      "HUMIRA",
+      "HUMIRA"
+     ],
+     "first_approval": "20021231"
+    },
+    {
+     "application": "BLA761024",
+     "sponsor": "AMGEN INC",
+     "brand": [
+      "AMJEVITA"
+     ],
+     "products": [
+      "AMJEVITA",
+      "AMJEVITA"
+     ],
+     "first_approval": "20160923"
+    },
+    {
+     "application": "BLA761058",
+     "sponsor": "BOEHRINGER INGELHEIM",
+     "brand": [
+      "ADALIMUMAB-ADBM",
+      "CYLTEZO"
+     ],
+     "products": [
+      "CYLTEZO"
+     ],
+     "first_approval": "20170825"
+    },
+    {
+     "application": "BLA761059",
+     "sponsor": "SAMSUNG BIOEPIS CO LTD",
+     "brand": [
+      "ADALIMUMAB-BWWD"
+     ],
+     "products": [
+      "HADLIMA"
+     ],
+     "first_approval": "20190723"
+    },
+    {
+     "application": "BLA761071",
+     "sponsor": "SANDOZ INC",
+     "brand": [
+      "ADALIMUMAB",
+      "HYRIMOZ"
+     ],
+     "products": [
+      "HYRIMOZ"
+     ],
+     "first_approval": "20181030"
+    }
+   ],
+   "labels": [
+    {
+     "generic": [
+      "ADALIMUMAB-AACF"
+     ],
+     "brand": [
+      "IDACIO"
+     ],
+     "indications": "1 INDICATIONS AND USAGE IDACIO is a tumor necrosis factor (TNF) blocker indicated for: \u2022 Rheumatoid Arthritis (RA) ( 1.1 ): reducing signs and symptoms, inducing major clinical response, inhibiting the progression of structural damage, and improving physical function in adult patients with moderately to severely active RA . \u2022 Juvenile Idiopathic Arthritis (JIA) ( 1.2 ): reducing signs and symptoms of moderately to severely active polyarticular JIA in patients 2 years of age and older. \u2022 Psoriatic Arthritis (PsA) ( 1.3 ): reducing signs and symptoms, inhibiting the progression of structural damage, and improving physical function in adult patients with active PsA. \u2022 Ankylosing Spondylitis (AS) ( 1.4 ): reducing signs and symptoms in adult patients with active AS. \u2022 Crohn\u2019s Disease (CD) ( 1.5 ): treatment of moderately to severely active Crohn\u2019s disease in adults and pediatric patients 6 years of age and older. \u2022 Ulcerative Colitis (UC) ( 1.6 ): treatment of moderately to severely active ulcerative colitis in adult patients. Limitations of Use: Effectiveness has not been established in patients who have lost response to or were intolerant to TNF blockers. \u2022 Plaque Psoriasis (Ps) ( 1.7 ): treatment of adult patients with moderate to severe chronic plaque psoriasis who are candidates for systemic therapy or phototherapy, and when other systemic therapies are medically less appropriate. \u2022 Hidradenitis Suppurativa (HS) ( 1.8 ): treatment of moderate to severe hidradenitis suppurati"
+    },
+    {
+     "generic": [
+      "ADALIMUMAB-ADBM"
+     ],
+     "brand": [
+      "Cyltezo"
+     ],
+     "indications": "1 INDICATIONS AND USAGE CYLTEZO is a tumor necrosis factor (TNF) blocker indicated for: Reducing signs and symptoms, inducing major clinical response, inhibiting the progression of structural damage, and improving physical function in adult patients with moderately to severely active rheumatoid arthritis . ( 1.1 ) Reducing signs and symptoms of moderately to severely active polyarticular juvenile idiopathic arthritis in patients 2 years of age and older. ( 1.2 ) Reducing signs and symptoms, inhibiting the progression of structural damage, and improving physical function in adult patients with active psoriatic arthritis . (1.3) Reducing signs and symptoms in adult patients with active ankylosing spondylitis . ( 1.4 ) Treatment of moderately to severely active Crohn's disease in adults and pediatric patients 6 years of age and older. ( 1.5 ) Treatment of moderately to severely active ulcerative colitis in adult patients. ( 1.6 ) Limitations of Use: Effectiveness has not been established in patients who have lost response to or were intolerant to TNF blockers. Treatment of adult patients with moderate to severe chronic plaque psoriasis who are candidates for systemic therapy or phototherapy, and when other systemic therapies are medically less appropriate. ( 1.7 ) Treatment of moderate to severe hidradenitis suppurativa in patients 12 years of age and older. ( 1.8 ) Treatment of non-infectious intermediate, posterior, and panuveitis in adults and pediatric patients 2 years of ag"
+    },
+    {
+     "generic": [
+      "ADALIMUMAB-RYVK"
+     ],
+     "brand": [
+      "Simlandi"
+     ],
+     "indications": "1 INDICATIONS AND USAGE SIMLANDI is a tumor necrosis factor (TNF) blocker indicated for: Reducing signs and symptoms, inducing major clinical response, inhibiting the progression of structural damage, and improving physical function in adult patients with moderately to severely active rheumatoid arthritis . ( 1.1 ) Reducing signs and symptoms of moderately to severely active polyarticular juvenile idiopathic arthritis in patients 2 years of age and older. ( 1.2 ) Reducing signs and symptoms, inhibiting the progression of structural damage, and improving physical function in adult patients with active psoriatic arthritis . ( 1.3 ) Reducing signs and symptoms in adult patients with active ankylosing spondylitis . ( 1.4 ) Treatment of moderately to severely active Crohn\u2019s disease in adults and pediatric patients 6 years of age and older. ( 1.5 ) Treatment of moderately to severely active ulcerative colitis in adult patients. ( 1.6 ) Limitations of Use: Effectiveness has not been established in patients who have lost response to or were intolerant to TNF blockers. Treatment of adult patients with moderate to severe chronic plaque psoriasis who are candidates for systemic therapy or phototherapy, and when other systemic therapies are medically less appropriate. ( 1.7 ) Treatment of moderate to severe hidradenitis suppurativa in patients 12 years of age and older ( 1.8) Treatment of non-infectious intermediate, posterior, and panuveitis in adults and pediatric patients 2 years of a"
+    }
+   ]
+  }
+ },
+ "later_studies": {
+  "Fostamatinib | Rheumatoid Arthritis": [
+   {
+    "nct_id": "NCT01276262",
+    "title": "Effects of Administration of Fostamatinib on Blood Concentrations of an Oral Contraceptive in Healthy Female Subjects",
+    "status": "COMPLETED",
+    "start": "2011-03",
+    "phases": [
+     "PHASE1"
+    ],
+    "interventions": [
+     "fostamatinib",
+     "Microgynon\u00ae 30 (Oral contraceptive)",
+     "Placebo"
+    ],
+    "conditions": [
+     "Scientific Terminology Rheumatoid Arthritis, Healthy Female Volunteers, Pharmacokinetics, Oral Contraceptive, Drug-drug Interaction",
+     "Laymen Terminology Level of Oral Contraceptive in Blood, Oral Contraceptive, Rheumatoid Arthritis, Drug -Drug Interaction"
+    ]
+   },
+   {
+    "nct_id": "NCT01309854",
+    "title": "Effects of Administration of Fostamatinib on Blood Concentrations of Pioglitazone in Healthy Subjects",
+    "status": "COMPLETED",
+    "start": "2011-03",
+    "phases": [
+     "PHASE1"
+    ],
+    "interventions": [
+     "fostamatinib",
+     "pioglitazone"
+    ],
+    "conditions": [
+     "Rheumatoid Arthritis",
+     "Healthy Volunteers",
+     "Pharmacokinetics",
+     "Pioglitazone",
+     "Drug-drug Interaction",
+     "Amount of Pioglitazone in Blood"
+    ]
+   },
+   {
+    "nct_id": "NCT01355354",
+    "title": "Effects of Administration of Fostamatinib on Blood Concentrations of Digoxin in Healthy Subjects",
+    "status": "COMPLETED",
+    "start": "2011-06",
+    "phases": [
+     "PHASE1"
+    ],
+    "interventions": [
+     "Digoxin",
+     "Fostamatinib"
+    ],
+    "conditions": [
+     "Healthy Volunteers",
+     "Rheumatoid Arthritis"
+    ]
+   },
+   {
+    "nct_id": "NCT01563978",
+    "title": "Study of the Effect of Fostamatinib Twice Daily on Blood Pressure in Patients With Rheumatoid Arthritis",
+    "status": "COMPLETED",
+    "start": "2012-04",
+    "phases": [
+     "PHASE2"
+    ],
+    "interventions": [
+     "fostamatinib",
+     "placebo"
+    ],
+    "conditions": [
+     "Rheumatoid Arthritis"
+    ]
+   },
+   {
+    "nct_id": "NCT01725230",
+    "title": "Assess the Pharmacokinetics of Rosuvastatin and Simvastatin When Administered Alone or in Combination With Fostamatinib",
+    "status": "COMPLETED",
+    "start": "2012-11",
+    "phases": [
+     "PHASE1"
+    ],
+    "interventions": [
+     "Fostamatinib",
+     "Rosuvastatin",
+     "Simvastatin"
+    ],
+    "conditions": [
+     "Rheumatoid Arthritis"
+    ]
+   },
+   {
+    "nct_id": "NCT01311622",
+    "title": "Effects of Administration of Fostamatinib on Blood Concentrations of Warfarin in Healthy Subjects",
+    "status": "COMPLETED",
+    "start": "2011-03",
+    "phases": [
+     "PHASE1"
+    ],
+    "interventions": [
+     "warfarin",
+     "fostamatinib"
+    ],
+    "conditions": [
+     "Rheumatoid Arthritis",
+     "Healthy Subjects"
+    ]
+   },
+   {
+    "nct_id": "NCT01336218",
+    "title": "Effects of Administration of Fostamatinib on Blood Concentrations of Rifampicin in Healthy Subjects.",
+    "status": "COMPLETED",
+    "start": "2011-04",
+    "phases": [
+     "PHASE1"
+    ],
+    "interventions": [
+     "fostamatinib",
+     "rifampicin"
+    ],
+    "conditions": [
+     "Rheumatoid Arthritis",
+     "Healthy Volunteers"
+    ]
+   }
+  ],
+  "Adalimumab | Rheumatoid Arthritis": [
+   {
+    "nct_id": "NCT06440629",
+    "title": "Effect of Proactive Therapeutic Drug Monitoring on Maintenance of Sustained Disease Control in Adults With Rheumatoid Arthritis on a Subcutaneous TNF Inhibitor: The Rheumatoid Arthritis Therapeutic DRUg Monitoring Trial (RA-DRUM)",
+    "status": "ACTIVE_NOT_RECRUITING",
+    "start": "2024-08-20",
+    "phases": [
+     "PHASE4"
+    ],
+    "interventions": [
+     "Therapeutic drug monitoring (TDM) of adalimumab"
+    ],
+    "conditions": [
+     "Rheumatoid Arthritis"
+    ]
+   },
+   {
+    "nct_id": "NCT02167139",
+    "title": "A Study Comparing SB5 to Humira\u00ae in Subjects With Moderate to Severe Rheumatoid Arthritis Despite Methotrexate Therapy",
+    "status": "COMPLETED",
+    "start": "2014-05",
+    "phases": [
+     "PHASE3"
+    ],
+    "interventions": [
+     "Humira (adalimumab)",
+     "SB5 (proposed biosimilar to adalimumab)"
+    ],
+    "conditions": [
+     "Rheumatoid Arthritis"
+    ]
+   },
+   {
+    "nct_id": "NCT02778789",
+    "title": "Comparing the Efficacy of Periarticular Bone Structure in Patients Treated With Either Tocilizumab or Tumor Necrosis Factor Blockers",
+    "status": "COMPLETED",
+    "start": "2015-10",
+    "phases": null,
+    "interventions": [
+     "Tocilizumab",
+     "TNF-alpha Inhibitor"
+    ],
+    "conditions": [
+     "Rheumatoid Arthritis"
+    ]
+   },
+   {
+    "nct_id": "NCT01981473",
+    "title": "Drug Concentration, Immunogenicity, and Efficacy Study in Patients With Rheumatoid Arthritis Currently Treated With Etanercept, Adalimumab, or Infliximab",
+    "status": "COMPLETED",
+    "start": "2014-01",
+    "phases": null,
+    "interventions": [
+     "no intervention",
+     "no intervention",
+     "no intervention"
+    ],
+    "conditions": [
+     "Rheumatoid Arthritis"
+    ]
+   },
+   {
+    "nct_id": "NCT05814627",
+    "title": "Study to Assess Change in Disease Activity and Adverse Events of Oral Upadacitinib Compared to Subcutaneous Adalimumab in Adult Participants With Moderate to Severe Rheumatoid Arthritis",
+    "status": "COMPLETED",
+    "start": "2023-06-15",
+    "phases": [
+     "PHASE3"
+    ],
+    "interventions": [
+     "Upadacitinib",
+     "Adalimumab",
+     "Upadacitinib Matching Placebo",
+     "Adalimumab Matching Placebo"
+    ],
+    "conditions": [
+     "Rheumatoid Arthritis"
+    ]
+   },
+   {
+    "nct_id": "NCT03789292",
+    "title": "A Study to Compare Efficacy and Safety of CT-P17 With Humira in Patients With Active Rheumatoid Arthritis",
+    "status": "COMPLETED",
+    "start": "2018-11-26",
+    "phases": [
+     "PHASE3"
+    ],
+    "interventions": [
+     "CT-P17 SC",
+     "Humira SC"
+    ],
+    "conditions": [
+     "Rheumatoid Arthritis"
+    ]
+   },
+   {
+    "nct_id": "NCT02405780",
+    "title": "A Study to Compare FKB327 Long-term Safety, Efficacy and Immunogenicity With Humira\u00ae in Rheumatoid Arthritis Patients",
+    "status": "COMPLETED",
+    "start": "2015-06-10",
+    "phases": [
+     "PHASE3"
+    ],
+    "interventions": [
+     "FKB327",
+     "Humira\u00ae"
+    ],
+    "conditions": [
+     "Arthritis, Rheumatoid"
+    ]
+   },
+   {
+    "nct_id": "NCT05913817",
+    "title": "The Evaluation of Injection Site Pain and Adherence in Patients Switching From a Low To High Concentration Adalimumab (AVT-02) Across Multiple Indications.",
+    "status": "COMPLETED",
+    "start": "2023-01-09",
+    "phases": null,
+    "interventions": [
+     "AVT02 (Alvotech Biosimilar to Adalimumab)"
+    ],
+    "conditions": [
+     "Crohn Disease",
+     "Ulcerative Colitis",
+     "Rheumatoid Arthritis",
+     "Ankylosing Spondylitis",
+     "Psoriatic Arthritis",
+     "Plaque Psoriasis",
+     "Hidradenitis Suppurativa"
+    ]
+   },
+   {
+    "nct_id": "NCT01736189",
+    "title": "Assessment of Clinical Effectiveness and Safety of Adalimumab and High Dose Methotrexate in Routine Clinical Practice",
+    "status": "COMPLETED",
+    "start": "2012-10-11",
+    "phases": null,
+    "interventions": [
+     "Adalimumab"
+    ],
+    "conditions": [
+     "Rheumatoid Arthritis"
+    ]
+   },
+   {
+    "nct_id": "NCT01609205",
+    "title": "Doppler Evaluation in RA Patients After Adalimumab.",
+    "status": "COMPLETED",
+    "start": "2012-10",
+    "phases": [
+     "PHASE4"
+    ],
+    "interventions": [
+     "Adalimumab"
+    ],
+    "conditions": [
+     "Rheumatoid Arthritis"
+    ]
+   },
+   {
+    "nct_id": "NCT01592292",
+    "title": "An Observational Study of MabThera (Rituximab) in Patients With Rheumatoid Arthritis And Inadequate Response Or Intolerance to a First Anti-TNF Alpha Therapy",
+    "status": "COMPLETED",
+    "start": "2011-11",
+    "phases": null,
+    "interventions": [
+     "Rituximab",
+     "Adalimumab",
+     "Etanercept",
+     "Infliximab"
+    ],
+    "conditions": [
+     "Rheumatoid Arthritis"
+    ]
+   },
+   {
+    "nct_id": "NCT02565810",
+    "title": "An Multicentre Clinical Study to Evaluate the Usability and Safety of the Pre-filled Pen and Pre-filled Syringe of SB5 in Subjects With Rheumatoid Arthritis",
+    "status": "COMPLETED",
+    "start": "2015-09",
+    "phases": [
+     "PHASE2"
+    ],
+    "interventions": [
+     "Adalimumab PFS and Pen"
+    ],
+    "conditions": [
+     "Rheumatoid Arthritis"
+    ]
+   },
+   {
+    "nct_id": "NCT01756235",
+    "title": "Physical Activity in Patients With Rheumatoid Arthritis Treated With Adalimumab in Routine Clinical Practice",
+    "status": "COMPLETED",
+    "start": "2012-12",
+    "phases": null,
+    "interventions": [],
+    "conditions": [
+     "Rheumatoid Arthritis"
+    ]
+   },
+   {
+    "nct_id": "NCT04089514",
+    "title": "A Real-world Study of Imraldi\u00ae Use",
+    "status": "COMPLETED",
+    "start": "2019-06-30",
+    "phases": null,
+    "interventions": [
+     "Adalimumab"
+    ],
+    "conditions": [
+     "Arthritis, Rheumatoid (RA)",
+     "Axial Spondyloarthritis (axSpA)",
+     "Arthritis, Psoriatic (PsA)",
+     "Crohn's Disease (CD)",
+     "Colitis, Ulcerative (UC)"
+    ]
+   },
+   {
+    "nct_id": "NCT04985435",
+    "title": "Better After CHoosing. Randomly Allocated or Patient Preference Based Treatment With Filgotinib or TNFi in RA (BACH)",
+    "status": "RECRUITING",
+    "start": "2021-05-12",
+    "phases": [
+     "PHASE4"
+    ],
+    "interventions": [
+     "Filgotinib",
+     "Anti-Tumor Necrosis Factor Alpha Drug (Product)",
+     "50 patients will have a Free Choice between Filgotinib and anti TNF"
+    ],
+    "conditions": [
+     "Rheumatoid Arthritis"
+    ]
+   },
+   {
+    "nct_id": "NCT01561313",
+    "title": "Crossover Study of Safety and Tolerability of Two Formulations of Adalimumab.",
+    "status": "COMPLETED",
+    "start": "2012-03",
+    "phases": [
+     "PHASE2"
+    ],
+    "interventions": [
+     "Adalimumab"
+    ],
+    "conditions": [
+     "Rheumatoid Arthritis"
+    ]
+   },
+   {
+    "nct_id": "NCT04230213",
+    "title": "A Comparative Study Between PF-06410293 and Humira\u00ae in Combination With Methotrexate in Participants With Active Rheumatoid Arthritis",
+    "status": "COMPLETED",
+    "start": "2020-01-13",
+    "phases": [
+     "PHASE3"
+    ],
+    "interventions": [
+     "PF-06410293",
+     "adalimumab"
+    ],
+    "conditions": [
+     "Rheumatoid Arthritis"
+    ]
+   },
+   {
+    "nct_id": "NCT02122406",
+    "title": "Depression and Anxiety in Rheumatoid Arthritis",
+    "status": "COMPLETED",
+    "start": "2014-01",
+    "phases": null,
+    "interventions": [
+     "Hospital Anxiety and Depression Scale (HADS) questionnaire"
+    ],
+    "conditions": [
+     "Rheumatoid Arthritis",
+     "Depression",
+     "Anxiety"
+    ]
+   },
+   {
+    "nct_id": "NCT04909801",
+    "title": "A Study to Compare the Response to Treatment With Abatacept vs Adalimumab, on Background Methotrexate, in Adults With Early, Seropositive, and Shared Epitope-positive Rheumatoid Arthritis and an Inadequate Response to Methotrexate",
+    "status": "ACTIVE_NOT_RECRUITING",
+    "start": "2021-09-15",
+    "phases": [
+     "PHASE3"
+    ],
+    "interventions": [
+     "Abatacept",
+     "Adalimumab",
+     "Methotrexate"
+    ],
+    "conditions": [
+     "Rheumatoid Arthritis"
+    ]
+   },
+   {
+    "nct_id": "NCT03223012",
+    "title": "Impact of AbbVie Care Patient Support Program on Clinical, Health Economic and Patient Reported Outcomes, in Crohn's Disease, Ulcerative Colitis, Rheumatoid Arthritis, Psoriatic Arthritis, Psoriasis and Axial Spondyloarthritis, in the Portuguese National Health Service",
+    "status": "COMPLETED",
+    "start": "2017-11-15",
+    "phases": null,
+    "interventions": [],
+    "conditions": [
+     "Crohn's Disease",
+     "Ulcerative Colitis (UC)",
+     "Rheumatoid Arthritis (RA)",
+     "Psoriatic Arthritis",
+     "Psoriasis",
+     "Ankylosing Spondylitis (AS)",
+     "Non-radiographic Axial Spondyloarthritis"
+    ]
+   },
+   {
+    "nct_id": "NCT01692899",
+    "title": "Retention Rates of Adalimumab, Etanercept and Infliximab as First and Second-Line Biotherapy in Patients With Rheumatoid Arthritis in Daily Practice",
+    "status": "COMPLETED",
+    "start": "2011-06",
+    "phases": null,
+    "interventions": [],
+    "conditions": [
+     "Rheumatoid Arthritis"
+    ]
+   },
+   {
+    "nct_id": "NCT02889796",
+    "title": "Filgotinib in Combination With Methotrexate in Adults With Moderately to Severely Active Rheumatoid Arthritis Who Have an Inadequate Response to Methotrexate",
+    "status": "COMPLETED",
+    "start": "2016-08-30",
+    "phases": [
+     "PHASE3"
+    ],
+    "interventions": [
+     "Filgotinib",
+     "Placebo to match filgotinib",
+     "Adalimumab",
+     "Placebo to match adalimumab",
+     "MTX"
+    ],
+    "conditions": [
+     "Rheumatoid Arthritis"
+    ]
+   },
+   {
+    "nct_id": "NCT02362074",
+    "title": "Progress at Work - The Impact of Adalimumab on Work Related Productivity in Patients With Rheumatoid Arthritis",
+    "status": "COMPLETED",
+    "start": "2015-01-21",
+    "phases": null,
+    "interventions": [],
+    "conditions": [
+     "Rheumatoid Arthritis"
+    ]
+   },
+   {
+    "nct_id": "NCT01412021",
+    "title": "Special Investigation (All Case Survey) in Patients With Juvenile Idiopathic Arthritis",
+    "status": "COMPLETED",
+    "start": "2011-07-01",
+    "phases": null,
+    "interventions": [],
+    "conditions": [
+     "Arthritis, Juvenile Rheumatoid"
+    ]
+   },
+   {
+    "nct_id": "NCT04752748",
+    "title": "Power Doppler in Hand Joints of Early RA Patients",
+    "status": "COMPLETED",
+    "start": "2014-08",
+    "phases": null,
+    "interventions": [
+     "Drug protocol"
+    ],
+    "conditions": [
+     "Early Rheumatoid Arthritis"
+    ]
+   },
+   {
+    "nct_id": "NCT02983227",
+    "title": "A Study to Evaluate the Long-Term Safety and Efficacy of GDC-0853 in Participants With Moderate to Severe Rheumatoid Arthritis Enrolled in Study GA29350",
+    "status": "COMPLETED",
+    "start": "2016-11-30",
+    "phases": [
+     "PHASE2"
+    ],
+    "interventions": [
+     "GDC-0853"
+    ],
+    "conditions": [
+     "Rheumatoid Arthritis"
+    ]
+   },
+   {
+    "nct_id": "NCT02620189",
+    "title": "Th17 Responses Evaluated in RA Patients on Inhibitors of TNF\u03b1",
+    "status": "COMPLETED",
+    "start": "2015-03",
+    "phases": null,
+    "interventions": [
+     "Anti-TNF Biologics Therapy"
+    ],
+    "conditions": [
+     "Rheumatoid Arthritis"
+    ]
+   }
+  ]
+ }
+}

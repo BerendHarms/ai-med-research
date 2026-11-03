@@ -1,0 +1,126 @@
+{
+ "nct_id": "NCT00611455",
+ "title": "Investigating Clinical Efficacy of Ofatumumab in Adult Rheumatoid Arthritis (RA) Patients Who Had an Inadequate Response to MTX Therapy",
+ "official_title": "A Double-blind, Randomized, Placebo Controlled, Parallel Group, Multi-center, Phase III Trial of Ofatumumab Investigating Clinical Efficacy in Adult Patients With Active Rheumatoid Arthritis Who Have Had an Inadequate Response to Methotrexate Therapy",
+ "conditions": [
+  "Arthritis, Rheumatoid"
+ ],
+ "phases": [
+  "PHASE3"
+ ],
+ "sponsor": {
+  "name": "GlaxoSmithKline",
+  "class": "INDUSTRY"
+ },
+ "start": "2008-01-01",
+ "completion": "2013-07-15",
+ "why_stopped": "Ofatumumab IV trials in RA were prematurely terminated because GSK refocused clinical development of autoimmune indications on the subcutaneous delivery.",
+ "enrollment": {
+  "count": 265,
+  "type": "ACTUAL"
+ },
+ "arm_groups": [
+  {
+   "label": "ofatumumab",
+   "type": "EXPERIMENTAL",
+   "description": "1000 mL dilution of 35ml of ofatumumab in sterile, pyrogen free 0.9% NaCl. Each Treatment Cycle consisting of two 700mg IV infusions taken 14 days apart. A total of 8 infusions cycles given over a 144 week period",
+   "interventionNames": [
+    "Drug: ofatumumab"
+   ]
+  },
+  {
+   "label": "1000 ml Saline",
+   "type": "PLACEBO_COMPARATOR",
+   "description": "1000 mL dilution of 35ml of ofatumumab in sterile, pyrogen free 0.9% NaCl. Each Treatment Cycle consisting of two IV infusions taken 14 days apart. Only one placebo treatment cycle provided over a 24 week period",
+   "interventionNames": [
+    "Drug: Placebo"
+   ]
+  }
+ ],
+ "interventions": [
+  {
+   "type": "DRUG",
+   "name": "ofatumumab",
+   "other_names": []
+  }
+ ],
+ "signal": {
+  "outcome_index": 0,
+  "title": "Number of Participants With a 20% Improvement From Baseline in Their American College of Rheumatology (ACR) Score (ACR20) at Week 24",
+  "time_frame": "Baseline and Week 24",
+  "param_type": "NUMBER",
+  "unit": "participants",
+  "groups": {
+   "OG000": "Placebo",
+   "OG001": "Ofatumumab 700 mg"
+  },
+  "comparisons": [
+   {
+    "level": "A",
+    "groups": [
+     "OG001"
+    ],
+    "controls": [
+     "OG000"
+    ],
+    "significant": true,
+    "direction": 1,
+    "p": null,
+    "p_raw": "<0.001",
+    "test": "posted_p",
+    "ci": null
+   }
+  ],
+  "threshold": 0.05
+ },
+ "j1_subtype": "EXPLICIT_BUSINESS",
+ "openfda": {
+  "ofatumumab": {
+   "drugsfda": [
+    {
+     "application": "BLA125326",
+     "sponsor": "NOVARTIS",
+     "brand": [
+      "KESIMPTA"
+     ],
+     "products": [
+      "KESIMPTA",
+      "ARZERRA"
+     ],
+     "first_approval": "20091026"
+    }
+   ],
+   "labels": [
+    {
+     "generic": [
+      "OFATUMUMAB"
+     ],
+     "brand": [
+      "KESIMPTA"
+     ],
+     "indications": "1 INDICATIONS AND USAGE KESIMPTA is indicated for the treatment of relapsing forms of multiple sclerosis (MS), to include clinically isolated syndrome, relapsing-remitting disease, and active secondary progressive disease, in adults. KESIMPTA is a CD20-directed cytolytic antibody indicated for the treatment of relapsing forms of multiple sclerosis (MS), to include clinically isolated syndrome, relapsing-remitting disease, and active secondary progressive disease, in adults. ( 1 )"
+    }
+   ]
+  }
+ },
+ "later_studies": {
+  "ofatumumab | Arthritis, Rheumatoid": [
+   {
+    "nct_id": "NCT00686868",
+    "title": "Study to Evaluate SC Route of Administration of Ofatumumab in RA Patients",
+    "status": "COMPLETED",
+    "start": "2008-06-13",
+    "phases": [
+     "PHASE1"
+    ],
+    "interventions": [
+     "placebo",
+     "ofatumumab"
+    ],
+    "conditions": [
+     "Arthritis, Rheumatoid"
+    ]
+   }
+  ]
+ }
+}

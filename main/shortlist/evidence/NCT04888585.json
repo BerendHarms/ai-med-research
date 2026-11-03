@@ -1,0 +1,163 @@
+{
+ "nct_id": "NCT04888585",
+ "title": "Study to Evaluate Adverse Events and Change in Disease Activity in Participants Between 18 to 75 Years of Age Treated With Subcutaneous (SC) Injections of ABBV-154 for Moderately to Severely Active Rheumatoid Arthritis (RA)",
+ "official_title": "A Randomized, Double-Blind, Placebo-Controlled Study to Evaluate the Safety and Efficacy of ABBV-154 in Subjects With Moderately to Severely Active Rheumatoid Arthritis With Inadequate Response to Biologic and/or Targeted Synthetic Disease-Modifying Anti-Rheumatic Drugs (b/tsDMARDs)",
+ "conditions": [
+  "Rheumatoid Arthritis (RA)"
+ ],
+ "phases": [
+  "PHASE2"
+ ],
+ "sponsor": {
+  "name": "AbbVie",
+  "class": "INDUSTRY"
+ },
+ "start": "2021-06-23",
+ "completion": "2023-08-04",
+ "why_stopped": "Business decision",
+ "enrollment": {
+  "count": 473,
+  "type": "ACTUAL"
+ },
+ "arm_groups": [
+  {
+   "label": "Dose A of ABBV-154",
+   "type": "EXPERIMENTAL",
+   "description": "Participants in this group will receive dose A of ABBV-154 subcutaneously (SC) every other week (eow) for 12 weeks in the placebo-controlled period, 66 weeks in the long term extension (LTE) period 1 and 104 weeks in LTE period 2.",
+   "interventionNames": [
+    "Drug: ABBV-154"
+   ]
+  },
+  {
+   "label": "Dose B of ABBV-154",
+   "type": "EXPERIMENTAL",
+   "description": "Participants in this group will receive dose B of ABBV-154 SC eow for 12 weeks in the placebo-controlled period, 66 weeks in the LTE period 1 and 104 weeks in LTE period 2.",
+   "interventionNames": [
+    "Drug: ABBV-154"
+   ]
+  },
+  {
+   "label": "Dose C of ABBV-154 EOW",
+   "type": "EXPERIMENTAL",
+   "description": "Participants in this group will receive dose C of ABBV-154 SC eow for 12 weeks in the placebo-controlled period, 66 weeks in the LTE period 1 and 104 weeks in LTE period 2.",
+   "interventionNames": [
+    "Drug: ABBV-154"
+   ]
+  },
+  {
+   "label": "Dose C of ABBV-154 E4W",
+   "type": "EXPERIMENTAL",
+   "description": "Participants in this group will receive dose C of ABBV-154 SC every 4 weeks (e4w) for 12 weeks in the placebo-controlled period, 66 weeks in the LTE period 1 and 104 weeks in LTE period 2.",
+   "interventionNames": [
+    "Drug: ABBV-154"
+   ]
+  },
+  {
+   "label": "Placebo",
+   "type": "EXPERIMENTAL",
+   "description": "Participants in this group will receive placebo SC eow for 12 weeks in the placebo-controlled period and will be re-randomized in 1:1 ratio to receive ABBV-154 dose B or C respectively SC eow for 66 weeks in the LTE period 1 and 104 weeks in LTE period 2.",
+   "interventionNames": [
+    "Drug: ABBV-154",
+    "Drug: Placebo"
+   ]
+  }
+ ],
+ "interventions": [
+  {
+   "type": "DRUG",
+   "name": "ABBV-154",
+   "other_names": []
+  }
+ ],
+ "signal": {
+  "outcome_index": 0,
+  "title": "Achievement of 50% Improvement as Measured by American College of Rheumatology Response Criteria (ACR50) at Week 12",
+  "time_frame": "Week 12",
+  "param_type": "NUMBER",
+  "unit": "Percentage of participants",
+  "groups": {
+   "OG000": "Period 1 (Placebo-Controlled Period) Placebo",
+   "OG001": "Period 1 (Placebo-Controlled Period) ABBV-154 40 mg EOW",
+   "OG002": "Period 1 (Placebo-Controlled Period) ABBV-154 150 mg EOW",
+   "OG003": "Period 1 (Placebo-Controlled Period) ABBV-154 340 mg EOW",
+   "OG004": "Period 1 (Placebo-Controlled Period) ABBV-154 340 mg E4W"
+  },
+  "comparisons": [
+   {
+    "level": "A",
+    "groups": [
+     "OG001"
+    ],
+    "controls": [
+     "OG000"
+    ],
+    "significant": true,
+    "direction": 1,
+    "p": null,
+    "p_raw": "<0.001",
+    "test": "posted_p",
+    "ci": null
+   },
+   {
+    "level": "A",
+    "groups": [
+     "OG002"
+    ],
+    "controls": [
+     "OG000"
+    ],
+    "significant": true,
+    "direction": 1,
+    "p": null,
+    "p_raw": "<0.001",
+    "test": "posted_p",
+    "ci": null
+   },
+   {
+    "level": "A",
+    "groups": [
+     "OG003"
+    ],
+    "controls": [
+     "OG000"
+    ],
+    "significant": true,
+    "direction": 1,
+    "p": null,
+    "p_raw": "<0.001",
+    "test": "posted_p",
+    "ci": null
+   },
+   {
+    "level": "A",
+    "groups": [
+     "OG004"
+    ],
+    "controls": [
+     "OG000"
+    ],
+    "significant": true,
+    "direction": 1,
+    "p": null,
+    "p_raw": "<0.001",
+    "test": "posted_p",
+    "ci": null
+   }
+  ],
+  "threshold": 0.0125
+ },
+ "j1_subtype": "EXPLICIT_BUSINESS",
+ "openfda": {
+  "ABBV-154": {
+   "drugsfda": {
+    "_http_error": 404
+   },
+   "labels": {
+    "_http_error": 404
+   }
+  }
+ },
+ "later_studies": {
+  "ABBV-154 | Rheumatoid Arthritis (RA)": []
+ }
+}

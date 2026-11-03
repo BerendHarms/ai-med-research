@@ -1,0 +1,176 @@
+{
+ "nct_id": "NCT02310581",
+ "title": "Buprenorphine Sublingual Spray for the Treatment of Moderate to Severe Pain",
+ "official_title": "A Phase 3, Randomized, Double-Blind, Multiple-Dose, Parallel-Group, Placebo-Controlled Study of Buprenorphine Sublingual Spray for the Treatment of Moderate to Severe Pain",
+ "conditions": [
+  "Post-operative Pain"
+ ],
+ "phases": [
+  "PHASE3"
+ ],
+ "sponsor": {
+  "name": "INSYS Therapeutics Inc",
+  "class": "INDUSTRY"
+ },
+ "start": "2015-02-24",
+ "completion": "2015-03-19",
+ "why_stopped": "Business decision",
+ "enrollment": {
+  "count": 40,
+  "type": "ACTUAL"
+ },
+ "arm_groups": [
+  {
+   "label": "Buprenorphine 0.5 mg TID",
+   "type": "EXPERIMENTAL",
+   "description": "Participants received buprenorphine 0.5 mg sublingual spray three times daily (TID) and placebo-matching buprenorphine sublingual spray once daily (QD) for two days.",
+   "interventionNames": [
+    "Drug: Buprenorphine Sublingual Spray",
+    "Drug: Placebo"
+   ]
+  },
+  {
+   "label": "Buprenorphine 1.0 mg BID",
+   "type": "EXPERIMENTAL",
+   "description": "Participants received buprenorphine 1.0 mg sublingual spray twice daily (BID) and placebo-matching buprenorphine sublingual spray BID for two days.",
+   "interventionNames": [
+    "Drug: Buprenorphine Sublingual Spray",
+    "Drug: Placebo"
+   ]
+  },
+  {
+   "label": "Buprenorphine 1.0 mg TID",
+   "type": "EXPERIMENTAL",
+   "description": "Participants received buprenorphine 1.0 mg sublingual spray TID and placebo-matching buprenorphine sublingual spray QD for two days.",
+   "interventionNames": [
+    "Drug: Buprenorphine Sublingual Spray",
+    "Drug: Placebo"
+   ]
+  },
+  {
+   "label": "Placebo",
+   "type": "PLACEBO_COMPARATOR",
+   "description": "Participants received placebo-matching buprenorphine sublingual spray four times daily for two days.",
+   "interventionNames": [
+    "Drug: Placebo"
+   ]
+  }
+ ],
+ "interventions": [
+  {
+   "type": "DRUG",
+   "name": "Buprenorphine Sublingual Spray",
+   "other_names": []
+  }
+ ],
+ "signal": {
+  "outcome_index": 0,
+  "title": "Numeric Rating Scale (NRS) Summed Pain Intensity Difference (SPID) Over 0 to 48 Hours After Time 0 (NRS SPID-48)",
+  "time_frame": "Baseline and 0 to 48 hours after Time 0",
+  "param_type": "LEAST_SQUARES_MEAN",
+  "unit": "units on a scale",
+  "groups": {
+   "OG000": "Buprenorphine 0.5 mg TID",
+   "OG001": "Buprenorphine 1.0 mg BID",
+   "OG002": "Buprenorphine 1.0 mg TID",
+   "OG003": "Placebo"
+  },
+  "comparisons": [
+   {
+    "level": "A",
+    "groups": [
+     "OG000"
+    ],
+    "controls": [
+     "OG003"
+    ],
+    "significant": true,
+    "direction": 1,
+    "p": null,
+    "p_raw": "0.012",
+    "test": "posted_p",
+    "ci": null
+   },
+   {
+    "level": "A",
+    "groups": [
+     "OG001"
+    ],
+    "controls": [
+     "OG003"
+    ],
+    "significant": false,
+    "direction": 1,
+    "p": null,
+    "p_raw": "0.028",
+    "test": "posted_p",
+    "ci": null
+   },
+   {
+    "level": "A",
+    "groups": [
+     "OG002"
+    ],
+    "controls": [
+     "OG003"
+    ],
+    "significant": false,
+    "direction": 1,
+    "p": null,
+    "p_raw": "0.110",
+    "test": "posted_p",
+    "ci": null
+   }
+  ],
+  "threshold": 0.016666666666666666
+ },
+ "j1_subtype": "EXPLICIT_BUSINESS",
+ "openfda": {
+  "Buprenorphine Sublingual Spray": {
+   "drugsfda": {
+    "_http_error": 404
+   },
+   "labels": {
+    "_http_error": 404
+   }
+  }
+ },
+ "later_studies": {
+  "Buprenorphine Sublingual Spray | Post-operative Pain": [
+   {
+    "nct_id": "NCT03254459",
+    "title": "Study of Buprenorphine Sublingual Spray Versus Standard of Care Narcotic Therapy for the Treatment of Post-Operative Pain",
+    "status": "COMPLETED",
+    "start": "2017-09-12",
+    "phases": [
+     "PHASE2"
+    ],
+    "interventions": [
+     "Buprenorphine Sublingual Spray",
+     "Morphine",
+     "Oxycodone Hydrochloride",
+     "Zofran"
+    ],
+    "conditions": [
+     "Pain, Postoperative"
+    ]
+   },
+   {
+    "nct_id": "NCT02634788",
+    "title": "Study of Buprenorphine Sublingual Spray for the Treatment of Moderate to Severe Pain",
+    "status": "COMPLETED",
+    "start": "2016-01-29",
+    "phases": [
+     "PHASE3"
+    ],
+    "interventions": [
+     "Buprenorphine",
+     "Placebo"
+    ],
+    "conditions": [
+     "Pain"
+    ]
+   }
+  ]
+ }
+}

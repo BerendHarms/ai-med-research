@@ -1,0 +1,851 @@
+{
+ "nct_id": "NCT01708629",
+ "title": "Efficacy and Safety of Brodalumab Compared With Placebo and Ustekinumab in Moderate to Severe Plaque Psoriasis Subjects",
+ "official_title": "A Phase 3 Study to Evaluate the Efficacy and Safety of Induction and Maintenance Regimens of Brodalumab Compared With Placebo and Ustekinumab in Subjects With Moderate to Severe Plaque Psoriasis: AMAGINE-3",
+ "conditions": [
+  "Plaque Psoriasis"
+ ],
+ "phases": [
+  "PHASE3"
+ ],
+ "sponsor": {
+  "name": "Bausch Health Americas, Inc.",
+  "class": "INDUSTRY"
+ },
+ "start": "2012-09",
+ "completion": "2015-10",
+ "why_stopped": "Sponsor decision",
+ "enrollment": {
+  "count": 1881,
+  "type": "ACTUAL"
+ },
+ "arm_groups": [
+  {
+   "label": "210 mg brodalumab",
+   "type": "EXPERIMENTAL",
+   "description": "Administered by subcutaneous (SC) injection until week 12. At week 12, participants are rerandomized to schedule 1, 2, 3, or 4.",
+   "interventionNames": [
+    "Drug: 210 mg brodalumab"
+   ]
+  },
+  {
+   "label": "140 mg brodalumab",
+   "type": "EXPERIMENTAL",
+   "description": "Administered by subcutaneous (SC) injection until week 12. At week 12, participants are rerandomized to schedule 1, 2, 3, or 4.",
+   "interventionNames": [
+    "Drug: 140 mg brodalumab"
+   ]
+  },
+  {
+   "label": "ustekinumab",
+   "type": "ACTIVE_COMPARATOR",
+   "description": "Administered by subcutaneous (SC) injection per the labeled dosing regimen.",
+   "interventionNames": [
+    "Drug: ustekinumab"
+   ]
+  },
+  {
+   "label": "Placebo",
+   "type": "PLACEBO_COMPARATOR",
+   "description": "Administered by SC injection until week 12. At week 12 participants are assigned to 210 mg brodalumab.",
+   "interventionNames": [
+    "Drug: 210 mg brodalumab",
+    "Drug: placebo"
+   ]
+  }
+ ],
+ "interventions": [
+  {
+   "type": "DRUG",
+   "name": "210 mg brodalumab",
+   "other_names": [
+    "Siliq"
+   ]
+  },
+  {
+   "type": "DRUG",
+   "name": "140 mg brodalumab",
+   "other_names": [
+    "Siliq"
+   ]
+  },
+  {
+   "type": "DRUG",
+   "name": "ustekinumab",
+   "other_names": [
+    "Stelara"
+   ]
+  }
+ ],
+ "signal": {
+  "outcome_index": 0,
+  "title": "Percentage of Participants With Psoriasis Area Severity Index (PASI) 75 at Week 12",
+  "time_frame": "12 weeks",
+  "param_type": "COUNT_OF_PARTICIPANTS",
+  "unit": "Participants",
+  "groups": {
+   "OG000": "210 mg Brodalumab",
+   "OG001": "140 mg Brodalumab",
+   "OG002": "Placebo",
+   "OG003": "Ustekinumab"
+  },
+  "comparisons": [
+   {
+    "level": "B",
+    "groups": [
+     "OG000"
+    ],
+    "controls": [
+     "OG002"
+    ],
+    "significant": true,
+    "direction": 1,
+    "p": 6.830942399071578e-133,
+    "p_raw": null,
+    "test": "fisher",
+    "ci": null
+   },
+   {
+    "level": "B",
+    "groups": [
+     "OG001"
+    ],
+    "controls": [
+     "OG002"
+    ],
+    "significant": true,
+    "direction": 1,
+    "p": 1.708940389060185e-85,
+    "p_raw": null,
+    "test": "fisher",
+    "ci": null
+   }
+  ],
+  "threshold": 0.025
+ },
+ "j1_subtype": "UNSPECIFIED_SPONSOR_DECISION",
+ "openfda": {
+  "210 mg brodalumab": {
+   "drugsfda": {
+    "_http_error": 404
+   },
+   "labels": {
+    "_http_error": 404
+   }
+  },
+  "Siliq": {
+   "drugsfda": [
+    {
+     "application": "BLA761032",
+     "sponsor": "VALEANT LUXEMBOURG",
+     "brand": [
+      "SILIQ"
+     ],
+     "products": [
+      "SILIQ"
+     ],
+     "first_approval": "20170215"
+    }
+   ],
+   "labels": [
+    {
+     "generic": [
+      "BRODALUMAB"
+     ],
+     "brand": [
+      "Siliq"
+     ],
+     "indications": "1 INDICATIONS AND USAGE SILIQ \u00ae (brodalumab) is indicated for the treatment of moderate to severe plaque psoriasis in adult patients who are candidates for systemic therapy or phototherapy and have failed to respond or have lost response to other systemic therapies. SILIQ is a human interleukin-17 receptor A (IL-17RA) antagonist indicated for the treatment of moderate to severe plaque psoriasis in adult patients who are candidates for systemic therapy or phototherapy and have failed to respond or have lost response to other systemic therapies. ( 1 )"
+    }
+   ]
+  },
+  "140 mg brodalumab": {
+   "drugsfda": {
+    "_http_error": 404
+   },
+   "labels": {
+    "_http_error": 404
+   }
+  },
+  "ustekinumab": {
+   "drugsfda": [
+    {
+     "application": "BLA125261",
+     "sponsor": "CENTOCOR ORTHO BIOTECH INC",
+     "brand": [
+      "STELARA"
+     ],
+     "products": [
+      "STELARA",
+      "STELARA"
+     ],
+     "first_approval": "20090925"
+    },
+    {
+     "application": "BLA761331",
+     "sponsor": "AMGEN INC",
+     "brand": [
+      "WEZLANA"
+     ],
+     "products": [
+      "WEZLANA"
+     ],
+     "first_approval": "20231031"
+    },
+    {
+     "application": "BLA761338",
+     "sponsor": "CELLTRION, INC.",
+     "brand": [
+      "STEQEYMA"
+     ],
+     "products": [
+      "STEQEYMA",
+      "STEQEYMA",
+      "STEQEYMA"
+     ],
+     "first_approval": "20241217"
+    },
+    {
+     "application": "BLA761343",
+     "sponsor": "ALVOTECH USA INC",
+     "brand": [
+      "USTEKINUMAB-AEKN"
+     ],
+     "products": [
+      "SELARSDI",
+      "SELARSDI"
+     ],
+     "first_approval": "20240416"
+    },
+    {
+     "application": "BLA761364",
+     "sponsor": "ACCORD BIOPHARMA INC.",
+     "brand": [
+      "IMULDOSA"
+     ],
+     "products": [
+      "IMULDOSA",
+      "IMULDOSA",
+      "IMULDOSA"
+     ],
+     "first_approval": "20241010"
+    }
+   ],
+   "labels": [
+    {
+     "generic": [
+      "USTEKINUMAB-AEKN"
+     ],
+     "brand": [
+      "Ustekinumab-aekn"
+     ],
+     "indications": "1 INDICATIONS AND USAGE Ustekinumab-aekn is a human interleukin-12 and -23 antagonist indicated for the treatment of: Adult patients with: moderate to severe plaque psoriasis (PsO) who are candidates for phototherapy or systemic therapy. ( 1.1 ) active psoriatic arthritis (PsA) . ( 1.2 ) moderately to severely active Crohn\u2019s disease (CD). ( 1.3 ) moderately to severely active ulcerative colitis. ( 1.4 ) Pediatric patients 6 years and older with: moderate to severe plaque psoriasis (PsO) , who are candidates for phototherapy or systemic therapy. ( 1.1 ) active psoriatic arthritis (PsA) . ( 1.2 ) 1.1 Plaque Psoriasis (PsO) Ustekinumab-aekn is indicated for the treatment of adults and pediatric patients 6 years of age and older with moderate to severe plaque psoriasis who are candidates for phototherapy or systemic therapy. 1.2 Psoriatic Arthritis (PsA) Ustekinumab-aekn is indicated for the treatment of adults and pediatric patients 6 years of age and older with active psoriatic arthritis. 1.3 Crohn\u2019s Disease (CD) Ustekinumab-aekn is indicated for the treatment of adult patients with moderately to severely active Crohn\u2019s disease. 1.4 Ulcerative Colitis Ustekinumab-aekn is indicated for the treatment of adult patients with moderately to severely active ulcerative colitis."
+    },
+    {
+     "generic": [
+      "USTEKINUMAB-AEKN"
+     ],
+     "brand": [
+      "Ustekinumab-aekn"
+     ],
+     "indications": "1 INDICATIONS AND USAGE Ustekinumab-aekn is a human interleukin-12 and -23 antagonist indicated for the treatment of: Adult patients with: moderate to severe plaque psoriasis (PsO) who are candidates for phototherapy or systemic therapy. ( 1.1 ) active psoriatic arthritis (PsA) . ( 1.2 ) moderately to severely active Crohn\u2019s disease (CD). ( 1.3 ) moderately to severely active ulcerative colitis. ( 1.4 ) Pediatric patients 6 years and older with: moderate to severe plaque psoriasis (PsO), who are candidates for phototherapy or systemic therapy. ( 1.1 ) active psoriatic arthritis (PsA) . ( 1.2 ) 1.1 Plaque Psoriasis (PsO) Ustekinumab-aekn is indicated for the treatment of adults and pediatric patients 6 years of age and older with moderate to severe plaque psoriasis who are candidates for phototherapy or systemic therapy. 1.2 Psoriatic Arthritis (PsA) Ustekinumab-aekn is indicated for the treatment of adults and pediatric patients 6 years of age and older with active psoriatic arthritis. 1.3 Crohn\u2019s Disease (CD) Ustekinumab-aekn is indicated for the treatment of adult patients with moderately to severely active Crohn\u2019s disease. 1.4 Ulcerative Colitis Ustekinumab-aekn is indicated for the treatment of adult patients with moderately to severely active ulcerative colitis."
+    },
+    {
+     "generic": [
+      "USTEKINUMAB-SRLF"
+     ],
+     "brand": [
+      "IMULDOSA"
+     ],
+     "indications": "1 INDICATIONS AND USAGE IMULDOSA is a human interleukin-12 and -23 antagonist indicated for the treatment of: Adult patients with: moderate to severe plaque psoriasis in adults and pediatric patients 6 years of age and older who are candidates for phototherapy or systemic therapy. (1.1) active psoriatic arthritis in adult and pediatric patients 6 years of age and older. (1.2) moderately to severely active Crohn\u2019s disease in adult patients. (1.3) moderately to severely active ulcerative colitis in adult patients. (1.4) 1.1 Plaque Psoriasis (PsO) IMULDOSA is indicated for the treatment of adults and pediatric patients 6 years of age and older with moderate to severe plaque psoriasis who are candidates for phototherapy or systemic therapy. 1.2 Psoriatic Arthritis (PsA) IMULDOSA is indicated for the treatment of adults and pediatric patients 6 years of age and older with active psoriatic arthritis. 1.3 Crohn\u2019s Disease (CD) IMULDOSA is indicated for the treatment of adult patients with moderately to severely active Crohn\u2019s disease. 1.4 Ulcerative Colitis (UC) IMULDOSA is indicated for the treatment of adult patients with moderately to severely active ulcerative colitis."
+    }
+   ]
+  },
+  "Stelara": {
+   "drugsfda": [
+    {
+     "application": "BLA125261",
+     "sponsor": "CENTOCOR ORTHO BIOTECH INC",
+     "brand": [
+      "STELARA"
+     ],
+     "products": [
+      "STELARA",
+      "STELARA"
+     ],
+     "first_approval": "20090925"
+    },
+    {
+     "application": "BLA761044",
+     "sponsor": "JANSSEN BIOTECH",
+     "brand": [
+      "STELARA"
+     ],
+     "products": [
+      "STELARA"
+     ],
+     "first_approval": "20160923"
+    }
+   ],
+   "labels": [
+    {
+     "generic": [
+      "USTEKINUMAB"
+     ],
+     "brand": [
+      "Stelara",
+      "STELARA"
+     ],
+     "indications": "1 INDICATIONS AND USAGE STELARA is a human interleukin-12 and -23 antagonist indicated for the treatment of: Moderate to severe plaque psoriasis in adults and pediatric patients 6 years of age and older who are candidates for phototherapy or systemic therapy. ( 1.1 ) Active psoriatic arthritis in adults and pediatric patients 6 years of age and older. ( 1.2 ) Moderately to severely active Crohn's disease in adults and pediatric patients 2 years of age and older. ( 1.3 ) Moderately to severely active ulcerative colitis in adults and pediatric patients 2 years of age and older. ( 1.4 ) 1.1 Plaque Psoriasis (PsO) STELARA is indicated for the treatment of adults and pediatric patients 6 years of age and older with moderate to severe plaque psoriasis who are candidates for phototherapy or systemic therapy. 1.2 Psoriatic Arthritis (PsA) STELARA is indicated for the treatment of adults and pediatric patients 6 years of age and older with active psoriatic arthritis. 1.3 Crohn's Disease (CD) STELARA is indicated for the treatment of adults and pediatric patients 2 years of age and older with moderately to severely active Crohn's disease. 1.4 Ulcerative Colitis (UC) STELARA is indicated for the treatment of adults and pediatric patients 2 years of age and older with moderately to severely active ulcerative colitis."
+    }
+   ]
+  }
+ },
+ "later_studies": {
+  "210 mg brodalumab | Plaque Psoriasis": [
+   {
+    "nct_id": "NCT04306315",
+    "title": "Adjusted Brodalumab Dose Compared With Standard Brodalumab Dose in Subjects With Moderate-to-severe Plaque Psoriasis and \u2265120 kg Body Weight",
+    "status": "COMPLETED",
+    "start": "2022-07-21",
+    "phases": [
+     "PHASE4"
+    ],
+    "interventions": [
+     "Brodalumab"
+    ],
+    "conditions": [
+     "Psoriasis Vulgaris"
+    ]
+   },
+   {
+    "nct_id": "NCT04183881",
+    "title": "A Phase 4 Clinical Study of Brodalumab",
+    "status": "COMPLETED",
+    "start": "2016-07-04",
+    "phases": [
+     "PHASE4"
+    ],
+    "interventions": [
+     "Brodalumab 210mg SC"
+    ],
+    "conditions": [
+     "Psoriasis Vulgaris",
+     "Psoriatic Arthritis",
+     "Pustular; Psoriasis, Palmaris Et Plantaris",
+     "Psoriatic Erythroderma"
+    ]
+   },
+   {
+    "nct_id": "NCT03331835",
+    "title": "A Trial Comparing the Efficacy of Subcutaneous Injections of Brodalumab to Oral Administrations of Fumaric Acid Esters in Adults With Moderate to Severe Plaque Psoriasis",
+    "status": "COMPLETED",
+    "start": "2017-11-03",
+    "phases": [
+     "PHASE4"
+    ],
+    "interventions": [
+     "Brodalumab",
+     "Fumaric acid esters"
+    ],
+    "conditions": [
+     "Psoriasis Vulgaris"
+    ]
+   },
+   {
+    "nct_id": "NCT03403036",
+    "title": "Brodalumab in Subjects With Moderate to Severe Plaque Psoriasis Who Have Failed IL-17A Therapies",
+    "status": "COMPLETED",
+    "start": "2017-10-31",
+    "phases": [
+     "PHASE4"
+    ],
+    "interventions": [
+     "Brodalumab"
+    ],
+    "conditions": [
+     "Psoriasis"
+    ]
+   },
+   {
+    "nct_id": "NCT07021495",
+    "title": "SKIN Disease Profiling by an Exploratory, pRospective, Biomarker Study in dermatoloGY Practice (SKINERGY)",
+    "status": "RECRUITING",
+    "start": "2025-07-29",
+    "phases": null,
+    "interventions": [],
+    "conditions": [
+     "Chronic Spontaneous Urticaria (CSU)",
+     "Hidradenitis Suppurativa (HS)",
+     "Psoriasis (PsO)",
+     "Atopic Dermatitis (AD)",
+     "CTCL/ Mycosis Fungoides"
+    ]
+   }
+  ],
+  "140 mg brodalumab | Plaque Psoriasis": [
+   {
+    "nct_id": "NCT03240809",
+    "title": "An Open-label, Single-dose Study to Evaluate Safety, Tolerability, and Pharmacokinetics of Brodalumab in Pediatric Subjects",
+    "status": "ACTIVE_NOT_RECRUITING",
+    "start": "2020-01-24",
+    "phases": [
+     "PHASE4"
+    ],
+    "interventions": [
+     "Brodalumab",
+     "Brodalumab"
+    ],
+    "conditions": [
+     "Psoriasis"
+    ]
+   }
+  ],
+  "ustekinumab | Plaque Psoriasis": [
+   {
+    "nct_id": "NCT07116967",
+    "title": "Long-Term Safety Study of Deucravacitinib Versus Ustekinumab in Participants With Psoriasis (PRAGMATYK)",
+    "status": "RECRUITING",
+    "start": "2025-09-22",
+    "phases": [
+     "PHASE3"
+    ],
+    "interventions": [
+     "Deucravacitinib",
+     "Ustekinumab"
+    ],
+    "conditions": [
+     "Plaque Psoriasis"
+    ]
+   },
+   {
+    "nct_id": "NCT02561806",
+    "title": "A Study of Ixekizumab (LY2439821) in Participants With Moderate-to-Severe Plaque Psoriasis",
+    "status": "COMPLETED",
+    "start": "2015-10",
+    "phases": [
+     "PHASE3"
+    ],
+    "interventions": [
+     "Ixekizumab",
+     "Ustekinumab",
+     "Placebo"
+    ],
+    "conditions": [
+     "Plaque Psoriasis"
+    ]
+   },
+   {
+    "nct_id": "NCT05335356",
+    "title": "Comparing Efficacy and Safety of Bmab 1200 and Stelara in Patients With Moderate to Severe Chronic Plaque Psoriasis",
+    "status": "COMPLETED",
+    "start": "2022-06-28",
+    "phases": [
+     "PHASE3"
+    ],
+    "interventions": [
+     "Stelara",
+     "Bmab1200"
+    ],
+    "conditions": [
+     "Moderate to Severe Chronic Plaque Psoriasis"
+    ]
+   },
+   {
+    "nct_id": "NCT02826603",
+    "title": "Study of Secukinumab Compared to Ustekinumab in Subjects With Plaque Psoriasis",
+    "status": "COMPLETED",
+    "start": "2016-06-22",
+    "phases": [
+     "PHASE3"
+    ],
+    "interventions": [
+     "Secukinumab",
+     "Ustekinumab"
+    ],
+    "conditions": [
+     "Plaque Psoriasis"
+    ]
+   },
+   {
+    "nct_id": "NCT02074982",
+    "title": "Efficacy of Secukinumab Compared to Ustekinumab in Patients With Plaque-type Psoriasis",
+    "status": "COMPLETED",
+    "start": "2014-02-26",
+    "phases": [
+     "PHASE3"
+    ],
+    "interventions": [
+     "AIN457 300 mg",
+     "ustekinumab 45/90 mg",
+     "placebo secukinumab"
+    ],
+    "conditions": [
+     "Chronic Plaque Type Psoriasis"
+    ]
+   },
+   {
+    "nct_id": "NCT04967508",
+    "title": "A Study to Compare SB17 (Proposed Ustekinumab Biosimilar) to Stelara\u00ae in Subject With Moderate to Severe Plaque Psoriasis",
+    "status": "COMPLETED",
+    "start": "2021-07-06",
+    "phases": [
+     "PHASE3"
+    ],
+    "interventions": [
+     "Stelara\u00ae (Ustekinumab)",
+     "SB17 (Proposed Ustekinumab Biosimilar)"
+    ],
+    "conditions": [
+     "Psoriasis",
+     "Moderate to Severe Plaque Psoriasis"
+    ]
+   },
+   {
+    "nct_id": "NCT02684370",
+    "title": "BI 655066 (Risankizumab) Compared to Placebo and Active Comparator (Ustekinumab) in Patients With Moderate to Severe Chronic Plaque Psoriasis",
+    "status": "COMPLETED",
+    "start": "2016-02",
+    "phases": [
+     "PHASE3"
+    ],
+    "interventions": [
+     "risankizumab",
+     "placebo for risankizumab",
+     "ustekinumab",
+     "placebo for ustekinumab"
+    ],
+    "conditions": [
+     "Psoriasis"
+    ]
+   },
+   {
+    "nct_id": "NCT02698475",
+    "title": "An Efficacy, Safety, and Pharmacokinetics Study of Subcutaneously Administered Ustekinumab in the Treatment of Moderate to Severe Chronic Plaque Psoriasis in Pediatric Participants Greater Than or Equal to 6 to Less Than 12 Years of Age",
+    "status": "COMPLETED",
+    "start": "2016-05",
+    "phases": [
+     "PHASE3"
+    ],
+    "interventions": [
+     "Ustekinumab 0.75 mg/kg",
+     "Ustekinumab 45 mg",
+     "Ustekinumab 90 mg"
+    ],
+    "conditions": [
+     "Psoriasis"
+    ]
+   },
+   {
+    "nct_id": "NCT06425549",
+    "title": "A Study to Evaluate the Efficacy and Safety of Bimekizumab Compared to Ustekinumab in Children and Adolescents From 6 Years to Less Than 18 Years of Age With Moderate to Severe Plaque Psoriasis",
+    "status": "ACTIVE_NOT_RECRUITING",
+    "start": "2024-06-25",
+    "phases": [
+     "PHASE3"
+    ],
+    "interventions": [
+     "bimekizumab",
+     "ustekinumab",
+     "placebo"
+    ],
+    "conditions": [
+     "Moderate to Severe Plaque Psoriasis"
+    ]
+   },
+   {
+    "nct_id": "NCT02203032",
+    "title": "A Study of Guselkumab in Participants With Moderate to Severe Plaque-type Psoriasis and an Inadequate Response to Ustekinumab",
+    "status": "COMPLETED",
+    "start": "2014-10-07",
+    "phases": [
+     "PHASE3"
+    ],
+    "interventions": [
+     "Ustekinumab",
+     "Guselkumab",
+     "Placebo for ustekinumab",
+     "Placebo for guselkumab"
+    ],
+    "conditions": [
+     "Psoriasis"
+    ]
+   },
+   {
+    "nct_id": "NCT04435600",
+    "title": "A Study of Subcutaneous Risankizumab Injection for Pediatric Participants With Moderate to Severe Plaque Psoriasis to Assess Change in Disease Symptoms",
+    "status": "COMPLETED",
+    "start": "2020-07-14",
+    "phases": [
+     "PHASE3"
+    ],
+    "interventions": [
+     "Risankizumab",
+     "Ustekinumab"
+    ],
+    "conditions": [
+     "Psoriasis"
+    ]
+   },
+   {
+    "nct_id": "NCT06997055",
+    "title": "ROLL'YN-UST: an Observational Study in Patients Treated by Steqeyma\u00ae, an Ustekinumab Biosimilar",
+    "status": "RECRUITING",
+    "start": "2025-03-17",
+    "phases": null,
+    "interventions": [
+     "Ustekinumab 45 mg",
+     "Ustekinumab 90 mg"
+    ],
+    "conditions": [
+     "Crohn Disease",
+     "Plaque Psoriasis"
+    ]
+   },
+   {
+    "nct_id": "NCT04728360",
+    "title": "Comparative Study of BAT2206 With Stelara\u00ae in Patients With Moderate to Severe Plaque Psoriasis",
+    "status": "COMPLETED",
+    "start": "2021-07-06",
+    "phases": [
+     "PHASE3"
+    ],
+    "interventions": [
+     "BAT2206",
+     "Stelara (EU-sourced)"
+    ],
+    "conditions": [
+     "Plaque Psoriasis"
+    ]
+   },
+   {
+    "nct_id": "NCT04761627",
+    "title": "A Study to Investigate Interchangeability of ABP 654 for the Treatment of Participants With Moderate to Severe Plaque Psoriasis",
+    "status": "COMPLETED",
+    "start": "2021-03-24",
+    "phases": [
+     "PHASE3"
+    ],
+    "interventions": [
+     "Ustekinumab",
+     "ABP 654"
+    ],
+    "conditions": [
+     "Psoriasis"
+    ]
+   },
+   {
+    "nct_id": "NCT04595409",
+    "title": "A Double-blind Study to Compare the Efficacy, Safety, and Immunogenicity of the Proposed Biosimilar Ustekinumab FYB202 to Stelara\u00ae in Patients With Moderate-to-Severe Plaque Psoriasis",
+    "status": "COMPLETED",
+    "start": "2020-11-09",
+    "phases": [
+     "PHASE3"
+    ],
+    "interventions": [
+     "FYB202 (Proposed ustekinumab biosimilar)",
+     "Stelara\u00ae (Ustekinumab)"
+    ],
+    "conditions": [
+     "Plaque Psoriasis"
+    ]
+   },
+   {
+    "nct_id": "NCT06488664",
+    "title": "An Efficacy and Safety Study of GNR-068 (Ustekinumab Biosimilar) and Stelara\u00ae in the Treatment of Patients With Moderate to Severe Plaque Psoriasis",
+    "status": "COMPLETED",
+    "start": "2023-07-25",
+    "phases": [
+     "PHASE3"
+    ],
+    "interventions": [
+     "GNR-068",
+     "Stelara\u00ae"
+    ],
+    "conditions": [
+     "Plaque Psoriasis"
+    ]
+   },
+   {
+    "nct_id": "NCT02684357",
+    "title": "BI 655066 Versus Placebo & Active Comparator (Ustekinumab) in Patients With Moderate to Severe Chronic Plaque Psoriasis",
+    "status": "COMPLETED",
+    "start": "2016-03",
+    "phases": [
+     "PHASE3"
+    ],
+    "interventions": [
+     "risankizumab",
+     "ustekinumab",
+     "placebo for risankizumab",
+     "placebo for ustekinumab"
+    ],
+    "conditions": [
+     "Psoriasis"
+    ]
+   },
+   {
+    "nct_id": "NCT03370133",
+    "title": "A Study to Evaluate the Efficacy and Safety of Bimekizumab Compared to Placebo and an Active Comparator in Adult Subjects With Moderate to Severe Chronic Plaque Psoriasis",
+    "status": "COMPLETED",
+    "start": "2017-12-06",
+    "phases": [
+     "PHASE3"
+    ],
+    "interventions": [
+     "Bimekizumab",
+     "Ustekinumab",
+     "Placebo"
+    ],
+    "conditions": [
+     "Chronic Plaque Psoriasis",
+     "Moderate to Severe Chronic Plaque Psoriasis",
+     "Psoriatic Arthritis"
+    ]
+   },
+   {
+    "nct_id": "NCT02054481",
+    "title": "BI 655066 Dose Ranging in Psoriasis, Active Comparator Ustekinumab",
+    "status": "COMPLETED",
+    "start": "2014-02",
+    "phases": [
+     "PHASE2"
+    ],
+    "interventions": [
+     "BI 655066",
+     "BI 655066",
+     "Ustekinumab",
+     "BI 655066"
+    ],
+    "conditions": [
+     "Psoriasis"
+    ]
+   },
+   {
+    "nct_id": "NCT04930042",
+    "title": "Efficacy, Safety, and Immunogenicity of AVT04 With Moderate-to-Severe Chronic Plaque Psoriasis",
+    "status": "COMPLETED",
+    "start": "2021-06-03",
+    "phases": [
+     "PHASE3"
+    ],
+    "interventions": [
+     "Stelara",
+     "AVT04"
+    ],
+    "conditions": [
+     "Psoriasis"
+    ]
+   },
+   {
+    "nct_id": "NCT03218488",
+    "title": "A Safety Study of Ustekinumab in the Treatment of Pediatric Participants Aged 6 Years and Older With Moderate to Severe Plaque Psoriasis",
+    "status": "ACTIVE_NOT_RECRUITING",
+    "start": "2017-10-25",
+    "phases": null,
+    "interventions": [
+     "Ustekinumab"
+    ],
+    "conditions": [
+     "Psoriasis"
+    ]
+   },
+   {
+    "nct_id": "NCT04785326",
+    "title": "Efficacy, Safety, and Immunogenicity of Subcutaneous DMB-3115 Versus Stelara\u00ae in Patients With Moderate to Severe Chronic Plaque Psoriasis",
+    "status": "COMPLETED",
+    "start": "2021-04-28",
+    "phases": [
+     "PHASE3"
+    ],
+    "interventions": [
+     "DMB-3115",
+     "Stelara"
+    ],
+    "conditions": [
+     "Moderate to Severe Chronic Plaque Psoriasis"
+    ]
+   },
+   {
+    "nct_id": "NCT04607980",
+    "title": "A Study to Investigate ABP 654 for the Treatment of Participants With Moderate to Severe Plaque Psoriasis",
+    "status": "COMPLETED",
+    "start": "2020-11-11",
+    "phases": [
+     "PHASE3"
+    ],
+    "interventions": [
+     "ABP 654",
+     "Ustekinumab"
+    ],
+    "conditions": [
+     "Plaque Psoriasis"
+    ]
+   },
+   {
+    "nct_id": "NCT03553823",
+    "title": "Comparison of Secukinumab Versus Guselkumab in Clearing Psoriatic Plaques Refractory to Ustekinumab",
+    "status": "COMPLETED",
+    "start": "2019-01-14",
+    "phases": [
+     "PHASE2"
+    ],
+    "interventions": [
+     "Skin biopsies"
+    ],
+    "conditions": [
+     "Chronic Plaque-type Psoriasis"
+    ]
+   },
+   {
+    "nct_id": "NCT04673786",
+    "title": "A Study to Compare the Efficacy and Safety of CT-P43 to Stelara in Patients With Plaque Psoriasis",
+    "status": "COMPLETED",
+    "start": "2021-01-11",
+    "phases": [
+     "PHASE3"
+    ],
+    "interventions": [
+     "CT-P43",
+     "Stelara"
+    ],
+    "conditions": [
+     "Psoriasis"
+    ]
+   },
+   {
+    "nct_id": "NCT06934226",
+    "title": "A Study to Assess Efficacy and Safety of JNJ-77242113 Compared to Placebo and Ustekinumab in Participants With Moderate to Severe Plaque Psoriasis",
+    "status": "ACTIVE_NOT_RECRUITING",
+    "start": "2025-04-15",
+    "phases": [
+     "PHASE3"
+    ],
+    "interventions": [
+     "JNJ-77242113",
+     "Matching Placebo to JNJ-77242113",
+     "Ustekinumab",
+     "Matching Placebo to Ustekinumab"
+    ],
+    "conditions": [
+     "Plaque Psoriasis"
+    ]
+   },
+   {
+    "nct_id": "NCT06738277",
+    "title": "This is Comparative Study in Normal Healthy Subjects to Evaluate Pharmacokinetics, Safety, Tolerability of Bmab 1200 -Autoinjector (AI) After Single Subcutaneous Injection (45 mg) in Comparison With Bmab 1200 -Prefilled Syringe (PFS).",
+    "status": "COMPLETED",
+    "start": "2025-01-09",
+    "phases": [
+     "PHASE1"
+    ],
+    "interventions": [
+     "Bmab 1200 (Biosimilar Ustekinumab)"
+    ],
+    "conditions": [
+     "Moderate to Severe Chronic Plaque Psoriasis"
+    ]
+   }
+  ]
+ }
+}

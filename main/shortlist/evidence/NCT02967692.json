@@ -1,0 +1,1090 @@
+{
+ "nct_id": "NCT02967692",
+ "title": "A Study of the Anti-PD1 Antibody PDR001, in Combination With Dabrafenib and Trametinib in Advanced Melanoma",
+ "official_title": "A Randomized, Double-blind, Placebo-controlled, Phase III Study Comparing the Combination of PDR001, Dabrafenib and Trametinib Versus Placebo, Dabrafenib and Trametinib in Previously Untreated Patients With Unresectable or Metastatic BRAF V600 Mutant Melanoma",
+ "conditions": [
+  "Melanoma"
+ ],
+ "phases": [
+  "PHASE3"
+ ],
+ "sponsor": {
+  "name": "Novartis Pharmaceuticals",
+  "class": "INDUSTRY"
+ },
+ "start": "2017-02-17",
+ "completion": "2024-08-21",
+ "why_stopped": "Sponsor decision",
+ "enrollment": {
+  "count": 568,
+  "type": "ACTUAL"
+ },
+ "arm_groups": [
+  {
+   "label": "Part 1: Safety run-in Cohort",
+   "type": "EXPERIMENTAL",
+   "description": "In Part 1, participants are treated at different dose levels to determine the recommended Phase 3 regimen of spartalizumab in combination with dabrafenib and trametinib. The starting dose of spartalizumab is 400 mg Q4W in combination with the approved dose of dabrafenib (150 mg BID) and trametinib (2 mg QD).",
+   "interventionNames": [
+    "Biological: Spartalizumab",
+    "Drug: Dabrafenib",
+    "Drug: Trametinib"
+   ]
+  },
+  {
+   "label": "Part 2: Biomarker cohort",
+   "type": "EXPERIMENTAL",
+   "description": "In Part 2, participants are treated with spartalizumab 400 mg Q4W in combination with the approved dose of dabrafenib (150 mg BID) and trametinib (2 mg QD).",
+   "interventionNames": [
+    "Biological: Spartalizumab",
+    "Drug: Dabrafenib",
+    "Drug: Trametinib"
+   ]
+  },
+  {
+   "label": "Part 3- Arm 1: Spartalizumab in combination with dabrafenib and trametinib",
+   "type": "EXPERIMENTAL",
+   "description": "In Part 3, participants are randomized to receive spartalizumab at the RP3R identified in Part 1 (400 mg Q4W) in combination with approved dose of dabrafenib (150 mg BID) and trametinib (2 mg QD)",
+   "interventionNames": [
+    "Biological: Spartalizumab",
+    "Drug: Dabrafenib",
+    "Drug: Trametinib"
+   ]
+  },
+  {
+   "label": "Part 3- Arm 2: Placebo in combination with dabrafenib and trametinib",
+   "type": "PLACEBO_COMPARATOR",
+   "description": "In Part 3, participants are randomized to receive matching placebo in combination with the approved dose of dabrafenib (150 mg BID) and trametinib (2 mg QD)",
+   "interventionNames": [
+    "Other: Placebo",
+    "Drug: Dabrafenib",
+    "Drug: Trametinib"
+   ]
+  }
+ ],
+ "interventions": [
+  {
+   "type": "BIOLOGICAL",
+   "name": "Spartalizumab",
+   "other_names": [
+    "PDR001"
+   ]
+  },
+  {
+   "type": "DRUG",
+   "name": "Dabrafenib",
+   "other_names": []
+  },
+  {
+   "type": "DRUG",
+   "name": "Trametinib",
+   "other_names": []
+  }
+ ],
+ "signal": {
+  "outcome_index": 3,
+  "title": "Randomized (Part 3): Progression-Free Survival (PFS) as Per Investigator's Assessment by RECIST 1.1",
+  "time_frame": "Up to disease progression or death due to any cause, whichever occurs first, assessed up to 2.8 years (Part 3)",
+  "param_type": "MEDIAN",
+  "unit": "Months",
+  "groups": {
+   "OG000": "Part 3- Arm 1: PDR001 400 mg Q4W + Dabrafenib 150 mg BID + Trametinib 2 mg QD",
+   "OG001": "Part 3- Arm 2: Placebo + Dabrafenib 150 mg BID + Trametinib 2 mg QD"
+  },
+  "comparisons": [
+   {
+    "level": "A",
+    "groups": [
+     "OG000"
+    ],
+    "controls": [
+     "OG001"
+    ],
+    "significant": true,
+    "direction": 1,
+    "p": null,
+    "p_raw": "0.042",
+    "test": "posted_p",
+    "ci": null
+   }
+  ],
+  "threshold": 0.05
+ },
+ "j1_subtype": "UNSPECIFIED_SPONSOR_DECISION",
+ "openfda": {
+  "Spartalizumab": {
+   "drugsfda": {
+    "_http_error": 404
+   },
+   "labels": {
+    "_http_error": 404
+   }
+  },
+  "Dabrafenib": {
+   "drugsfda": [
+    {
+     "application": "NDA202806",
+     "sponsor": "NOVARTIS",
+     "brand": [
+      "TAFINLAR"
+     ],
+     "products": [
+      "TAFINLAR",
+      "TAFINLAR"
+     ],
+     "first_approval": "20130529"
+    },
+    {
+     "application": "NDA217514",
+     "sponsor": "NOVARTIS",
+     "brand": [
+      "TAFINLAR"
+     ],
+     "products": [
+      "TAFINLAR",
+      "TAFINLAR",
+      "TAFINLAR"
+     ],
+     "first_approval": "20230316"
+    }
+   ],
+   "labels": [
+    {
+     "generic": [
+      "DABRAFENIB"
+     ],
+     "brand": [
+      "Tafinlar"
+     ],
+     "indications": "1 INDICATIONS AND USAGE TAFINLAR is a kinase inhibitor indicated as a single agent for the treatment of patients with unresectable or metastatic melanoma with BRAF V600E mutation as detected by an FDA-approved test. ( 1.1 , 2.1 ) TAFINLAR is indicated, in combination with trametinib , for: the treatment of patients with unresectable or metastatic melanoma with BRAF V600E or V600K mutations as detected by an FDA-approved test. ( 1.2 , 2.1 ) the adjuvant treatment of patients with melanoma with BRAF V600E or V600K mutations, as detected by an FDA-approved test, and involvement of lymph node(s), following complete resection. ( 1.3 , 2.1 ) the treatment of patients with metastatic non-small cell lung cancer (NSCLC) with BRAF V600E mutation as detected by an FDA-approved test. ( 1.4 , 2.1 ) the treatment of patients with locally advanced or metastatic anaplastic thyroid cancer (ATC) with BRAF V600E mutation, as detected by an FDA-approved test, and with no satisfactory locoregional treatment options. ( 1.5 , 2.1 ) the treatment of adult and pediatric patients 1 year of age and older with unresectable or metastatic solid tumors with BRAF V600E mutation who have progressed following prior treatment and have no satisfactory alternative treatment options. This indication is approved under accelerated approval based on overall response rate (ORR) and duration of response (DoR). Continued approval for this indication may be contingent upon verification and description of clinical benefi"
+    }
+   ]
+  },
+  "Trametinib": {
+   "drugsfda": [
+    {
+     "application": "NDA204114",
+     "sponsor": "NOVARTIS",
+     "brand": [
+      "MEKINIST"
+     ],
+     "products": [
+      "MEKINIST",
+      "MEKINIST",
+      "MEKINIST"
+     ],
+     "first_approval": "20130529"
+    },
+    {
+     "application": "NDA217513",
+     "sponsor": "NOVARTIS",
+     "brand": [
+      "MEKINIST"
+     ],
+     "products": [
+      "MEKINIST",
+      "MEKINIST",
+      "MEKINIST"
+     ],
+     "first_approval": "20230316"
+    }
+   ],
+   "labels": [
+    {
+     "generic": [
+      "TRAMETINIB"
+     ],
+     "brand": [
+      "Mekinist"
+     ],
+     "indications": "1 INDICATIONS AND USAGE MEKINIST is a kinase inhibitor indicated as a single agent for the treatment of BRAF-inhibitor treatment-na\u00efve patients with unresectable or metastatic melanoma with BRAF V600E or V600K mutations as detected by an FDA-approved test. ( 1.1 , 2.1 ) MEKINIST is indicated, in combination with dabrafenib, for: the treatment of patients with unresectable or metastatic melanoma with BRAF V600E or V600K mutations as detected by an FDA-approved test. ( 1.1 , 2.1 ) the adjuvant treatment of patients with melanoma with BRAF V600E or V600K mutations, as detected by an FDA-approved test, and involvement of lymph node(s), following complete resection. ( 1.2 , 2.1 ) the treatment of patients with metastatic non-small cell lung cancer (NSCLC) with BRAF V600E mutation as detected by an FDA-approved test. ( 1.3 , 2.1 ) the treatment of patients with locally advanced or metastatic anaplastic thyroid cancer (ATC) with BRAF V600E mutation, as detected by an FDA-approved test, and with no satisfactory locoregional treatment options. ( 1.4 , 2.1 ) the treatment of adult and pediatric patients 1 year of age and older with unresectable or metastatic solid tumors with BRAF V600E mutation who have progressed following prior treatment and have no satisfactory alternative treatment options. This indication is approved under accelerated approval based on overall response rate and duration of response. Continued approval for this indication may be contingent upon verification and de"
+    }
+   ]
+  }
+ },
+ "later_studies": {
+  "Spartalizumab | Melanoma": [
+   {
+    "nct_id": "NCT04802876",
+    "title": "Efficacy of Tislelizumab and Spartalizumab Across Multiple Cancer-types in Patients with PD1-high MRNA Expressing Tumors",
+    "status": "ACTIVE_NOT_RECRUITING",
+    "start": "2021-04-12",
+    "phases": [
+     "PHASE2"
+    ],
+    "interventions": [
+     "Spartalizumab",
+     "Tislelizumab"
+    ],
+    "conditions": [
+     "MSI-H Colorectal Cancer",
+     "Melanoma",
+     "Anal Carcinoma",
+     "Mesothelioma",
+     "Triple Negative Breast Cancer",
+     "Lung Adenocarcinoma",
+     "Cholangiocarcinoma",
+     "Cervical Carcinoma",
+     "Kidney Clear Cell Carcinoma",
+     "Stomach Adenocarcinoma",
+     "Esophageal Adenocarcinoma",
+     "Uterine Adenocarcinoma",
+     "Head and Neck Squamous Cell Carcinoma",
+     "Sarcoma",
+     "Lung Squamous Cell Carcinoma",
+     "Urothelial Carcinoma",
+     "Thyroid Carcinoma",
+     "Hepatocellular Carcinoma",
+     "Uveal Melanoma",
+     "HER2-positive Breast Cancer",
+     "Pancreatic Adenocarcinoma",
+     "Squamous Esophageal Carcinoma",
+     "Epithelial Ovarian Cancer",
+     "Uterine Carcinosarcoma",
+     "Small Cell Lung Cancer",
+     "Hormone Receptor Positive / HER2-negative Breast Cancer",
+     "Lung Adenocarcinoma EGFR-mutated/ ALK Traslocation",
+     "Colorectal Adenocarcinoma",
+     "Prostate Adenocarcinoma",
+     "Carcinoma of Unknown Primary",
+     "Other Histology"
+    ]
+   },
+   {
+    "nct_id": "NCT06425926",
+    "title": "Safety and Tolerability Study of GIM-531 in Advanced Solid Tumors",
+    "status": "RECRUITING",
+    "start": "2024-05-09",
+    "phases": [
+     "PHASE1",
+     "PHASE2"
+    ],
+    "interventions": [
+     "GIM-531",
+     "Anti-PD-1 monoclonal antibody"
+    ],
+    "conditions": [
+     "Melanoma Stage IV",
+     "Solid Tumor"
+    ]
+   },
+   {
+    "nct_id": "NCT03891953",
+    "title": "Study of Safety and Efficacy of DKY709 Alone or in Combination With PDR001 in Patients With Advanced Solid Tumors.",
+    "status": "ACTIVE_NOT_RECRUITING",
+    "start": "2019-05-07",
+    "phases": [
+     "PHASE1"
+    ],
+    "interventions": [
+     "DKY709",
+     "PDR001"
+    ],
+    "conditions": [
+     "Carcinoma, Non-Small-Cell Lung",
+     "Melanoma",
+     "Nasopharyngeal Carcinoma",
+     "Microsatellite Stable Colorectal Cancer",
+     "Triple Negative Breast Cancer"
+    ]
+   },
+   {
+    "nct_id": "NCT05751928",
+    "title": "A Study of Neoadjuvant Therapy With BCD-217 (Nurulimab + Prolgolimab) in Patients With Resectable Stage III Skin Melanoma",
+    "status": "ACTIVE_NOT_RECRUITING",
+    "start": "2023-04-05",
+    "phases": [
+     "PHASE3"
+    ],
+    "interventions": [
+     "BCD-217",
+     "anti-PD1",
+     "Excision of the primary lesion",
+     "Regional lymphadenectomy"
+    ],
+    "conditions": [
+     "Melanoma Stage III",
+     "Melanoma (Skin)"
+    ]
+   },
+   {
+    "nct_id": "NCT06377111",
+    "title": "A Study to Test the Benefit of Vitamin B5 in Patients With Melanoma",
+    "status": "ACTIVE_NOT_RECRUITING",
+    "start": "2024-06-24",
+    "phases": [
+     "PHASE1"
+    ],
+    "interventions": [
+     "C-PAN",
+     "Nivolumab",
+     "Ipilimumab"
+    ],
+    "conditions": [
+     "Melanoma (Skin)"
+    ]
+   },
+   {
+    "nct_id": "NCT04572451",
+    "title": "Safety of SBRT With Anti-PD1 and Anti-IL-8 for the Treatment of Multiple Metastases in Advanced Solid Tumors and Melanoma",
+    "status": "ACTIVE_NOT_RECRUITING",
+    "start": "2021-11-29",
+    "phases": [
+     "PHASE1"
+    ],
+    "interventions": [
+     "nivolumab",
+     "BMS-986253",
+     "Stereotactic Body Radiotherapy (SBRT)"
+    ],
+    "conditions": [
+     "Melanoma",
+     "Unresectable Solid Tumors",
+     "Neoplasms",
+     "Neoplasms by Histologic Type",
+     "Neoplasms by Site",
+     "Antineoplastic Agents, Immunological",
+     "Antineoplastic Agents",
+     "Immune Checkpoint Inhibitors",
+     "Molecular Mechanisms of Pharmacological Action",
+     "Nivolumab"
+    ]
+   },
+   {
+    "nct_id": "NCT03484923",
+    "title": "Study of Efficacy and Safety of Novel Spartalizumab Combinations in Patients With Previously Treated Unresectable or Metastatic Melanoma",
+    "status": "COMPLETED",
+    "start": "2018-09-10",
+    "phases": [
+     "PHASE2"
+    ],
+    "interventions": [
+     "PDR001",
+     "LAG525",
+     "INC280",
+     "ACZ885",
+     "LEE011"
+    ],
+    "conditions": [
+     "Melanoma"
+    ]
+   }
+  ],
+  "Dabrafenib | Melanoma": [
+   {
+    "nct_id": "NCT04547946",
+    "title": "Observational Study for Melanoma Adjuvant Treatment With Tafinlar\u00ae + Mekinist\u00ae (Dabrafenib + Trametinib)",
+    "status": "COMPLETED",
+    "start": "2021-10-15",
+    "phases": null,
+    "interventions": [
+     "dabrafenib + trametinib"
+    ],
+    "conditions": [
+     "Malignant Melanoma"
+    ]
+   },
+   {
+    "nct_id": "NCT05611229",
+    "title": "Treatment Patterns and Outcomes of Targeted Therapy and Immunotherapy Among BRAF-Positive Melanoma Patients Treated in the Adjuvant Setting and Among BRAF-Positive Metastatic Melanoma Patients With Low Tumor Burden",
+    "status": "COMPLETED",
+    "start": "2020-06-16",
+    "phases": null,
+    "interventions": [
+     "Nivolumab",
+     "Pembrolizumab",
+     "Dabrafenib+Trametinib",
+     "Ipilimumab+Nivolumab",
+     "Vemurafenib+Cobimetinib",
+     "Encorafenib+Binimetinib"
+    ],
+    "conditions": [
+     "Metastatic Melanoma"
+    ]
+   },
+   {
+    "nct_id": "NCT03352947",
+    "title": "Continuous vs Intermittent Dabrafenib Plus Trametinib in BRAFV600 Mutant Stage 3 Unresectable or Metastatic Melanoma",
+    "status": "COMPLETED",
+    "start": "2017-11-03",
+    "phases": [
+     "PHASE2"
+    ],
+    "interventions": [
+     "Dabrafenib",
+     "Trametinib"
+    ],
+    "conditions": [
+     "Melanoma"
+    ]
+   },
+   {
+    "nct_id": "NCT05260684",
+    "title": "Comparative Effectiveness of Targeted Therapies in BRAF Positive Metastatic Melanoma in the US",
+    "status": "COMPLETED",
+    "start": "2022-01-17",
+    "phases": null,
+    "interventions": [
+     "Encorafenib",
+     "Binimetinib",
+     "Vemurafenib",
+     "Cobimetinib",
+     "Dabrafenib",
+     "Trametinib"
+    ],
+    "conditions": [
+     "Melanoma"
+    ]
+   },
+   {
+    "nct_id": "NCT03944356",
+    "title": "BRAF-/MEK-Inhibition With Dabrafenib and Trametinib in Melanoma Patients",
+    "status": "COMPLETED",
+    "start": "2019-07-01",
+    "phases": null,
+    "interventions": [
+     "Dabrafenib and Trametinib"
+    ],
+    "conditions": [
+     "Melanoma"
+    ]
+   },
+   {
+    "nct_id": "NCT04760080",
+    "title": "Association of Hydroxychloroquine, BRAF and MEK Inhibitors in Metastatic Melanoma : a Retrospective Case-control Study.",
+    "status": "COMPLETED",
+    "start": "2019-01-01",
+    "phases": null,
+    "interventions": [
+     "pre-treatment data",
+     "during study treatment"
+    ],
+    "conditions": [
+     "Dermatology and Oncology"
+    ]
+   },
+   {
+    "nct_id": "NCT07256184",
+    "title": "Prognostic and Treatment-Response Factors in Metastatic Melanoma: Multi-Center Analysis",
+    "status": "COMPLETED",
+    "start": "2022-11-15",
+    "phases": null,
+    "interventions": [
+     "Systemic Therapy for Metastatic Melanoma"
+    ],
+    "conditions": [
+     "Metastatic Malignant Melanoma"
+    ]
+   },
+   {
+    "nct_id": "NCT03551626",
+    "title": "Study of Dabrafenib+Trametinib in the Adjuvant Treatment of Stage III BRAF V600+ Melanoma After Complete Resection to Evaluate the Impact on Pyrexia Related Outcomes",
+    "status": "COMPLETED",
+    "start": "2018-08-29",
+    "phases": [
+     "PHASE3"
+    ],
+    "interventions": [
+     "Dabrafenib",
+     "Trametinib"
+    ],
+    "conditions": [
+     "Malignant Melanoma"
+    ]
+   },
+   {
+    "nct_id": "NCT04557956",
+    "title": "Testing the Addition of the Anti-cancer Drug, Tazemetostat, to the Usual Treatment (Dabrafenib and Trametinib) for Metastatic Melanoma That Has Progressed on the Usual Treatment",
+    "status": "ACTIVE_NOT_RECRUITING",
+    "start": "2021-08-19",
+    "phases": [
+     "PHASE1",
+     "PHASE2"
+    ],
+    "interventions": [
+     "Biopsy Procedure",
+     "Computed Tomography",
+     "Dabrafenib Mesylate",
+     "Echocardiography Test",
+     "Magnetic Resonance Imaging",
+     "Multigated Acquisition Scan",
+     "Tazemetostat Hydrobromide",
+     "Trametinib Dimethyl Sulfoxide"
+    ],
+    "conditions": [
+     "Clinical Stage IV Cutaneous Melanoma AJCC v8",
+     "Metastatic Melanoma"
+    ]
+   },
+   {
+    "nct_id": "NCT06557291",
+    "title": "Relapse-Free Survival With Adjuvant Dabrafenib/Trametinib Therapy in Patients With BRAF V600-mutated Stage III/IV Melanoma",
+    "status": "COMPLETED",
+    "start": "2022-10-04",
+    "phases": null,
+    "interventions": [],
+    "conditions": [
+     "BRAF V600 Mutated-Stage III/IV Melanoma"
+    ]
+   },
+   {
+    "nct_id": "NCT04059224",
+    "title": "TraMel-WT: A Trial of Trametinib in Patients With Advanced Pretreated BRAFV600 Wild-type Melanoma",
+    "status": "COMPLETED",
+    "start": "2019-01-28",
+    "phases": [
+     "PHASE2"
+    ],
+    "interventions": [
+     "Trametinib",
+     "Dabrafenib"
+    ],
+    "conditions": [
+     "Stage IV Melanoma",
+     "Stage III Melanoma"
+    ]
+   },
+   {
+    "nct_id": "NCT05806268",
+    "title": "Patient Characteristics, Associated Factors, and Clinical Outcomes of Prescribing Encorafenib and Binimetenib Versus Dabrafenib and Trametinib Among BRAF v600 Mutated Metastatic Melanoma Patients",
+    "status": "COMPLETED",
+    "start": "2021-07-30",
+    "phases": null,
+    "interventions": [],
+    "conditions": [
+     "BRAF v600 Mutated Metastatic Melanoma"
+    ]
+   },
+   {
+    "nct_id": "NCT04949113",
+    "title": "Neoadjuvant Ipilimumab Plus Nivolumab Versus Standard Adjuvant Nivolumab in Macroscopic Stage III Melanoma",
+    "status": "ACTIVE_NOT_RECRUITING",
+    "start": "2021-07-08",
+    "phases": [
+     "PHASE3"
+    ],
+    "interventions": [
+     "Neoadjuvant ipilimumab + nivolumab",
+     "Adjuvant nivolumab"
+    ],
+    "conditions": [
+     "Malignant Melanoma Stage III"
+    ]
+   },
+   {
+    "nct_id": "NCT02858921",
+    "title": "Neoadjuvant Dabrafenib, Trametinib and/or Pembrolizumab in BRAF Mutant Resectable Stage III Melanoma",
+    "status": "ACTIVE_NOT_RECRUITING",
+    "start": "2017-11-08",
+    "phases": [
+     "PHASE2"
+    ],
+    "interventions": [
+     "Dabrafenib",
+     "Trametinib",
+     "Pembrolizumab"
+    ],
+    "conditions": [
+     "Melanoma"
+    ]
+   },
+   {
+    "nct_id": "NCT07440290",
+    "title": "DETERMINE Trial Treatment Arm 07: Dabrafenib in Combination With Trametinib in Adult, Paediatric and Teenage/Young Adult Patients With BRAF V600 Mutation-Positive Cancers.",
+    "status": "RECRUITING",
+    "start": "2026-04-01",
+    "phases": [
+     "PHASE2",
+     "PHASE3"
+    ],
+    "interventions": [
+     "Dabrafenib",
+     "Trametinib"
+    ],
+    "conditions": [
+     "Haematological Malignancy",
+     "Malignant Neoplasm",
+     "Lymphoproliferative Disorders",
+     "Neoplasms by Histologic Type",
+     "Neoplasms by Site",
+     "Gastrointestinal Cancer",
+     "Non-Melanoma Skin Cancer (NMSC)",
+     "Langerhans Cell Histiocytosis (LCH)",
+     "Cancer",
+     "Erdheim-Chester Disease",
+     "Thyroid Carcinoma, Papillary",
+     "Ovarian Neoplasms",
+     "Colorectal Neoplasms",
+     "Laryngeal Neoplasms",
+     "Carcinoma, Non-Small Cell-Lung",
+     "Glioma",
+     "Multiple Myeloma",
+     "Thyroid Carcinoma, Anaplastic",
+     "Solid Tumour",
+     "Pancreatic Diseases"
+    ]
+   },
+   {
+    "nct_id": "NCT06337617",
+    "title": "A Multi-center Retrospective Study With Secondary Use of Data of Tafinlar (Dabrafenib) Plus Mekinist (Trametinib) in Chinese Patients With BRAF V600 Mutation Positive Melanoma",
+    "status": "COMPLETED",
+    "start": "2022-05-10",
+    "phases": null,
+    "interventions": [],
+    "conditions": [
+     "BRAF V600 Mutation Positive Melanoma"
+    ]
+   },
+   {
+    "nct_id": "NCT03563729",
+    "title": "Melanoma Metastasized to the Brain and Steroids",
+    "status": "RECRUITING",
+    "start": "2018-06-06",
+    "phases": [
+     "PHASE2"
+    ],
+    "interventions": [
+     "Pembrolizumab Injection [Keytruda]",
+     "Ipilimumab Injection [Yervoy]",
+     "Nivolumab Injection [Opdivo]",
+     "Encorafenib",
+     "Binimetinib",
+     "Dabrafenib",
+     "Trametinib"
+    ],
+    "conditions": [
+     "Malignant Melanoma"
+    ]
+   },
+   {
+    "nct_id": "NCT07649252",
+    "title": "A Study of Patient Characteristics and Treatment Patterns in Real-world Melanoma Patients Treated With Dabrafenib and Trametinib or Encorafenib and Binimetinib in Japan",
+    "status": "COMPLETED",
+    "start": "2022-08-01",
+    "phases": null,
+    "interventions": [],
+    "conditions": [
+     "Melanoma"
+    ]
+   },
+   {
+    "nct_id": "NCT05585320",
+    "title": "A Phase 1/2a Study of IMM-1-104 in Participants With Advanced or Metastatic Solid Tumors",
+    "status": "ACTIVE_NOT_RECRUITING",
+    "start": "2022-10-31",
+    "phases": [
+     "PHASE1",
+     "PHASE2"
+    ],
+    "interventions": [
+     "IMM-1-104 Monotherapy (Treatment Group A)",
+     "IMM-1-104 + modified Gemcitabine/nab-Paclitaxel (Treatment Group B)",
+     "IMM-1-104 + modified FOLFIRINOX (Treatment Group C)",
+     "IMM-1-104 + dabrafenib (Treatment Group D)",
+     "IMM-1-104 + pembrolizumab (Treatment Group E)"
+    ],
+    "conditions": [
+     "Advanced Solid Tumor",
+     "Pancreatic Adenocarcinoma",
+     "Malignant Melanoma (Cutaneous)",
+     "Non-small Cell Lung Cancer (NSCLC)"
+    ]
+   },
+   {
+    "nct_id": "NCT03340506",
+    "title": "Dabrafenib and/or Trametinib Rollover Study",
+    "status": "RECRUITING",
+    "start": "2018-01-26",
+    "phases": [
+     "PHASE4"
+    ],
+    "interventions": [
+     "dabrafenib",
+     "trametinib"
+    ],
+    "conditions": [
+     "Melanoma",
+     "Non Small Cell Lung Cancer",
+     "Solid Tumor",
+     "Rare Cancers",
+     "High Grade Glioma"
+    ]
+   }
+  ],
+  "Trametinib | Melanoma": [
+   {
+    "nct_id": "NCT04547946",
+    "title": "Observational Study for Melanoma Adjuvant Treatment With Tafinlar\u00ae + Mekinist\u00ae (Dabrafenib + Trametinib)",
+    "status": "COMPLETED",
+    "start": "2021-10-15",
+    "phases": null,
+    "interventions": [
+     "dabrafenib + trametinib"
+    ],
+    "conditions": [
+     "Malignant Melanoma"
+    ]
+   },
+   {
+    "nct_id": "NCT05611229",
+    "title": "Treatment Patterns and Outcomes of Targeted Therapy and Immunotherapy Among BRAF-Positive Melanoma Patients Treated in the Adjuvant Setting and Among BRAF-Positive Metastatic Melanoma Patients With Low Tumor Burden",
+    "status": "COMPLETED",
+    "start": "2020-06-16",
+    "phases": null,
+    "interventions": [
+     "Nivolumab",
+     "Pembrolizumab",
+     "Dabrafenib+Trametinib",
+     "Ipilimumab+Nivolumab",
+     "Vemurafenib+Cobimetinib",
+     "Encorafenib+Binimetinib"
+    ],
+    "conditions": [
+     "Metastatic Melanoma"
+    ]
+   },
+   {
+    "nct_id": "NCT03352947",
+    "title": "Continuous vs Intermittent Dabrafenib Plus Trametinib in BRAFV600 Mutant Stage 3 Unresectable or Metastatic Melanoma",
+    "status": "COMPLETED",
+    "start": "2017-11-03",
+    "phases": [
+     "PHASE2"
+    ],
+    "interventions": [
+     "Dabrafenib",
+     "Trametinib"
+    ],
+    "conditions": [
+     "Melanoma"
+    ]
+   },
+   {
+    "nct_id": "NCT05260684",
+    "title": "Comparative Effectiveness of Targeted Therapies in BRAF Positive Metastatic Melanoma in the US",
+    "status": "COMPLETED",
+    "start": "2022-01-17",
+    "phases": null,
+    "interventions": [
+     "Encorafenib",
+     "Binimetinib",
+     "Vemurafenib",
+     "Cobimetinib",
+     "Dabrafenib",
+     "Trametinib"
+    ],
+    "conditions": [
+     "Melanoma"
+    ]
+   },
+   {
+    "nct_id": "NCT03944356",
+    "title": "BRAF-/MEK-Inhibition With Dabrafenib and Trametinib in Melanoma Patients",
+    "status": "COMPLETED",
+    "start": "2019-07-01",
+    "phases": null,
+    "interventions": [
+     "Dabrafenib and Trametinib"
+    ],
+    "conditions": [
+     "Melanoma"
+    ]
+   },
+   {
+    "nct_id": "NCT03501368",
+    "title": "Study of Trametinib + Ceritinib in Patients With Unresectable Melanoma",
+    "status": "COMPLETED",
+    "start": "2018-06-27",
+    "phases": [
+     "PHASE1"
+    ],
+    "interventions": [
+     "Ceritinib",
+     "Trametinib"
+    ],
+    "conditions": [
+     "Melanoma",
+     "Unresectable Melanoma",
+     "Advanced Melanoma"
+    ]
+   },
+   {
+    "nct_id": "NCT05907304",
+    "title": "A Study to Assess Naporafenib (ERAS-254) Administered With Trametinib in Patients With RAS Q61X Mutations",
+    "status": "ACTIVE_NOT_RECRUITING",
+    "start": "2023-08-17",
+    "phases": [
+     "PHASE1"
+    ],
+    "interventions": [
+     "Naporafenib",
+     "Trametinib"
+    ],
+    "conditions": [
+     "Advanced or Metastatic Solid Tumors"
+    ]
+   },
+   {
+    "nct_id": "NCT04760080",
+    "title": "Association of Hydroxychloroquine, BRAF and MEK Inhibitors in Metastatic Melanoma : a Retrospective Case-control Study.",
+    "status": "COMPLETED",
+    "start": "2019-01-01",
+    "phases": null,
+    "interventions": [
+     "pre-treatment data",
+     "during study treatment"
+    ],
+    "conditions": [
+     "Dermatology and Oncology"
+    ]
+   },
+   {
+    "nct_id": "NCT07256184",
+    "title": "Prognostic and Treatment-Response Factors in Metastatic Melanoma: Multi-Center Analysis",
+    "status": "COMPLETED",
+    "start": "2022-11-15",
+    "phases": null,
+    "interventions": [
+     "Systemic Therapy for Metastatic Melanoma"
+    ],
+    "conditions": [
+     "Metastatic Malignant Melanoma"
+    ]
+   },
+   {
+    "nct_id": "NCT03551626",
+    "title": "Study of Dabrafenib+Trametinib in the Adjuvant Treatment of Stage III BRAF V600+ Melanoma After Complete Resection to Evaluate the Impact on Pyrexia Related Outcomes",
+    "status": "COMPLETED",
+    "start": "2018-08-29",
+    "phases": [
+     "PHASE3"
+    ],
+    "interventions": [
+     "Dabrafenib",
+     "Trametinib"
+    ],
+    "conditions": [
+     "Malignant Melanoma"
+    ]
+   },
+   {
+    "nct_id": "NCT04557956",
+    "title": "Testing the Addition of the Anti-cancer Drug, Tazemetostat, to the Usual Treatment (Dabrafenib and Trametinib) for Metastatic Melanoma That Has Progressed on the Usual Treatment",
+    "status": "ACTIVE_NOT_RECRUITING",
+    "start": "2021-08-19",
+    "phases": [
+     "PHASE1",
+     "PHASE2"
+    ],
+    "interventions": [
+     "Biopsy Procedure",
+     "Computed Tomography",
+     "Dabrafenib Mesylate",
+     "Echocardiography Test",
+     "Magnetic Resonance Imaging",
+     "Multigated Acquisition Scan",
+     "Tazemetostat Hydrobromide",
+     "Trametinib Dimethyl Sulfoxide"
+    ],
+    "conditions": [
+     "Clinical Stage IV Cutaneous Melanoma AJCC v8",
+     "Metastatic Melanoma"
+    ]
+   },
+   {
+    "nct_id": "NCT06557291",
+    "title": "Relapse-Free Survival With Adjuvant Dabrafenib/Trametinib Therapy in Patients With BRAF V600-mutated Stage III/IV Melanoma",
+    "status": "COMPLETED",
+    "start": "2022-10-04",
+    "phases": null,
+    "interventions": [],
+    "conditions": [
+     "BRAF V600 Mutated-Stage III/IV Melanoma"
+    ]
+   },
+   {
+    "nct_id": "NCT04417621",
+    "title": "Study of Efficacy and Safety of LXH254 Combinations in Patients With Previously Treated Unresectable or Metastatic Melanoma",
+    "status": "ACTIVE_NOT_RECRUITING",
+    "start": "2020-10-30",
+    "phases": [
+     "PHASE2"
+    ],
+    "interventions": [
+     "LXH254",
+     "LTT462",
+     "Trametinib",
+     "Ribociclib"
+    ],
+    "conditions": [
+     "Melanoma"
+    ]
+   },
+   {
+    "nct_id": "NCT04059224",
+    "title": "TraMel-WT: A Trial of Trametinib in Patients With Advanced Pretreated BRAFV600 Wild-type Melanoma",
+    "status": "COMPLETED",
+    "start": "2019-01-28",
+    "phases": [
+     "PHASE2"
+    ],
+    "interventions": [
+     "Trametinib",
+     "Dabrafenib"
+    ],
+    "conditions": [
+     "Stage IV Melanoma",
+     "Stage III Melanoma"
+    ]
+   },
+   {
+    "nct_id": "NCT05806268",
+    "title": "Patient Characteristics, Associated Factors, and Clinical Outcomes of Prescribing Encorafenib and Binimetenib Versus Dabrafenib and Trametinib Among BRAF v600 Mutated Metastatic Melanoma Patients",
+    "status": "COMPLETED",
+    "start": "2021-07-30",
+    "phases": null,
+    "interventions": [],
+    "conditions": [
+     "BRAF v600 Mutated Metastatic Melanoma"
+    ]
+   },
+   {
+    "nct_id": "NCT04949113",
+    "title": "Neoadjuvant Ipilimumab Plus Nivolumab Versus Standard Adjuvant Nivolumab in Macroscopic Stage III Melanoma",
+    "status": "ACTIVE_NOT_RECRUITING",
+    "start": "2021-07-08",
+    "phases": [
+     "PHASE3"
+    ],
+    "interventions": [
+     "Neoadjuvant ipilimumab + nivolumab",
+     "Adjuvant nivolumab"
+    ],
+    "conditions": [
+     "Malignant Melanoma Stage III"
+    ]
+   },
+   {
+    "nct_id": "NCT02858921",
+    "title": "Neoadjuvant Dabrafenib, Trametinib and/or Pembrolizumab in BRAF Mutant Resectable Stage III Melanoma",
+    "status": "ACTIVE_NOT_RECRUITING",
+    "start": "2017-11-08",
+    "phases": [
+     "PHASE2"
+    ],
+    "interventions": [
+     "Dabrafenib",
+     "Trametinib",
+     "Pembrolizumab"
+    ],
+    "conditions": [
+     "Melanoma"
+    ]
+   },
+   {
+    "nct_id": "NCT07440290",
+    "title": "DETERMINE Trial Treatment Arm 07: Dabrafenib in Combination With Trametinib in Adult, Paediatric and Teenage/Young Adult Patients With BRAF V600 Mutation-Positive Cancers.",
+    "status": "RECRUITING",
+    "start": "2026-04-01",
+    "phases": [
+     "PHASE2",
+     "PHASE3"
+    ],
+    "interventions": [
+     "Dabrafenib",
+     "Trametinib"
+    ],
+    "conditions": [
+     "Haematological Malignancy",
+     "Malignant Neoplasm",
+     "Lymphoproliferative Disorders",
+     "Neoplasms by Histologic Type",
+     "Neoplasms by Site",
+     "Gastrointestinal Cancer",
+     "Non-Melanoma Skin Cancer (NMSC)",
+     "Langerhans Cell Histiocytosis (LCH)",
+     "Cancer",
+     "Erdheim-Chester Disease",
+     "Thyroid Carcinoma, Papillary",
+     "Ovarian Neoplasms",
+     "Colorectal Neoplasms",
+     "Laryngeal Neoplasms",
+     "Carcinoma, Non-Small Cell-Lung",
+     "Glioma",
+     "Multiple Myeloma",
+     "Thyroid Carcinoma, Anaplastic",
+     "Solid Tumour",
+     "Pancreatic Diseases"
+    ]
+   },
+   {
+    "nct_id": "NCT02645149",
+    "title": "Molecular Profiling and Matched Targeted Therapy for Patients With Unresectable Advanced or Metastatic Melanoma",
+    "status": "COMPLETED",
+    "start": "2021-11-22",
+    "phases": [
+     "PHASE2"
+    ],
+    "interventions": [
+     "Standard therapy or clinical trial",
+     "Matched targeted therapy",
+     "Trametinib and / or supportive care",
+     "CDK4/6 and MEK inhibitor",
+     "Compassionate Access Targeted Therapy"
+    ],
+    "conditions": [
+     "Melanoma"
+    ]
+   },
+   {
+    "nct_id": "NCT06337617",
+    "title": "A Multi-center Retrospective Study With Secondary Use of Data of Tafinlar (Dabrafenib) Plus Mekinist (Trametinib) in Chinese Patients With BRAF V600 Mutation Positive Melanoma",
+    "status": "COMPLETED",
+    "start": "2022-05-10",
+    "phases": null,
+    "interventions": [],
+    "conditions": [
+     "BRAF V600 Mutation Positive Melanoma"
+    ]
+   },
+   {
+    "nct_id": "NCT05668585",
+    "title": "A Study to Characterize the Safety, Tolerability, and Preliminary Efficacy of CFT1946 as Monotherapy and Combination Therapy in Subjects With BRAF V600 Mutant Solid Tumors",
+    "status": "COMPLETED",
+    "start": "2022-12-08",
+    "phases": [
+     "PHASE1"
+    ],
+    "interventions": [
+     "CFT1946",
+     "Trametinib",
+     "Cetuximab"
+    ],
+    "conditions": [
+     "Solid Tumors",
+     "Melanoma",
+     "NSCLC",
+     "CRC",
+     "ATC"
+    ]
+   },
+   {
+    "nct_id": "NCT06346067",
+    "title": "A Study to Assess Naporafenib (ERAS-254) Administered With Trametinib in Patients With NRAS-mutant Melanoma (SEACRAFT-2)",
+    "status": "ACTIVE_NOT_RECRUITING",
+    "start": "2024-04-29",
+    "phases": [
+     "PHASE3"
+    ],
+    "interventions": [
+     "Naporafenib",
+     "Dacarbazine",
+     "Temozolomide",
+     "Trametinib"
+    ],
+    "conditions": [
+     "Advanced or Metastatic NRAS-mutant Melanoma"
+    ]
+   }
+  ]
+ }
+}

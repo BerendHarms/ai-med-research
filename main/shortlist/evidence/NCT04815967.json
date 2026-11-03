@@ -1,0 +1,192 @@
+{
+ "nct_id": "NCT04815967",
+ "title": "Efficacy and Safety Study of MYOBLOC\u00ae in the Treatment of Adult Upper Limb Spasticity",
+ "official_title": "Phase 2/3, Multicenter, Randomized, Double-Blind, Placebo-Controlled, Single-Treatment Efficacy and Safety Study of MYOBLOC in Treatment of Adult Upper Limb Spasticity and Open-Label Extension, Multiple-Treatment Safety Study of MYOBLOC",
+ "conditions": [
+  "Spasticity",
+  "Cerebrovascular Accident",
+  "Multiple Sclerosis",
+  "Traumatic Brain Injury",
+  "Cervical Spinal Cord Injury",
+  "Cerebral Palsy"
+ ],
+ "phases": [
+  "PHASE2",
+  "PHASE3"
+ ],
+ "sponsor": {
+  "name": "Solstice Neurosciences, LLC, a subsidiary of MDD US Operations, LLC",
+  "class": "INDUSTRY"
+ },
+ "start": "2021-11-02",
+ "completion": "2023-04-23",
+ "why_stopped": "Company/sponsor business decision; not due to or related to any safety concerns",
+ "enrollment": {
+  "count": 32,
+  "type": "ACTUAL"
+ },
+ "arm_groups": [
+  {
+   "label": "Phase 2; Low Dose MYOBLOC (10,000 Units)",
+   "type": "EXPERIMENTAL",
+   "description": "Low Dose MYOBLOC (10,000 Units) is a single treatment and will be compared to volume-matched placebo",
+   "interventionNames": [
+    "Drug: Phase 2; Low Dose MYOBLOC (10,000 Units)"
+   ]
+  },
+  {
+   "label": "Phase 2; High Dose MYOBLOC (15,000 Units)",
+   "type": "EXPERIMENTAL",
+   "description": "High Dose MYOBLOC (15,000 Units) is a single treatment and will be compared to volume-matched placebo",
+   "interventionNames": [
+    "Drug: Phase 2; High Dose MYOBLOC (20,000 Units)"
+   ]
+  },
+  {
+   "label": "Phase 2; Placebo",
+   "type": "PLACEBO_COMPARATOR",
+   "description": "Volume-matched placebo is a single treatment",
+   "interventionNames": [
+    "Drug: Phase 2; Placebo"
+   ]
+  },
+  {
+   "label": "Phase 3; MYOBLOC",
+   "type": "EXPERIMENTAL",
+   "description": "MYOBLOC is a single treatment and will be compared to volume-matched placebo",
+   "interventionNames": [
+    "Drug: Phase 3; MYOBLOC"
+   ]
+  },
+  {
+   "label": "Phase 3; Placebo",
+   "type": "PLACEBO_COMPARATOR",
+   "description": "Volume-matched placebo is a single treatment",
+   "interventionNames": [
+    "Drug: Phase 3; Placebo"
+   ]
+  }
+ ],
+ "interventions": [
+  {
+   "type": "DRUG",
+   "name": "Phase 2; Low Dose MYOBLOC (10,000 Units)",
+   "other_names": [
+    "rimabotulinumtoxinB",
+    "botulinum toxin type B"
+   ]
+  },
+  {
+   "type": "DRUG",
+   "name": "Phase 2; High Dose MYOBLOC (20,000 Units)",
+   "other_names": [
+    "rimabotulinumtoxinB",
+    "botulinum toxin type B"
+   ]
+  },
+  {
+   "type": "DRUG",
+   "name": "Phase 3; MYOBLOC",
+   "other_names": [
+    "rimabotulinumtoxinB",
+    "botulinum toxin type B"
+   ]
+  }
+ ],
+ "signal": {
+  "outcome_index": 0,
+  "title": "The Change From Baseline in Modified Ashworth Scale (MAS) Score for Tone of the Primary Target Muscle Group (PTMG) Selected for Treatment at Week 4 Post-injection.",
+  "time_frame": "Baseline and Week 4",
+  "param_type": "MEAN",
+  "unit": "units on a scale",
+  "groups": {
+   "OG000": "Phase 2 (DBP); High Dose MYOBLOC (15,000 Units)",
+   "OG001": "Phase 2 (DBP); Low Dose MYOBLOC (10,000 Units)",
+   "OG002": "Phase 2 (DBP); Placebo"
+  },
+  "comparisons": [
+   {
+    "level": "B",
+    "groups": [
+     "OG000"
+    ],
+    "controls": [
+     "OG002"
+    ],
+    "significant": true,
+    "direction": 1,
+    "p": 0.001287580723569426,
+    "p_raw": null,
+    "test": "welch_t",
+    "ci": null
+   },
+   {
+    "level": "B",
+    "groups": [
+     "OG001"
+    ],
+    "controls": [
+     "OG002"
+    ],
+    "significant": true,
+    "direction": 1,
+    "p": 0.000926388335121329,
+    "p_raw": null,
+    "test": "welch_t",
+    "ci": null
+   }
+  ],
+  "threshold": 0.025
+ },
+ "j1_subtype": "EXPLICIT_BUSINESS",
+ "openfda": {
+  "Phase 2; Low Dose MYOBLOC (10,000 Units)": {
+   "drugsfda": {
+    "_http_error": 400
+   },
+   "labels": {
+    "_http_error": 400
+   }
+  },
+  "rimabotulinumtoxinB": {
+   "drugsfda": {
+    "_http_error": 404
+   },
+   "labels": {
+    "_http_error": 404
+   }
+  },
+  "botulinum toxin type B": {
+   "drugsfda": {
+    "_http_error": 404
+   },
+   "labels": {
+    "_http_error": 404
+   }
+  },
+  "Phase 2; High Dose MYOBLOC (20,000 Units)": {
+   "drugsfda": {
+    "_http_error": 400
+   },
+   "labels": {
+    "_http_error": 400
+   }
+  },
+  "Phase 3; MYOBLOC": {
+   "drugsfda": {
+    "_http_error": 400
+   },
+   "labels": {
+    "_http_error": 400
+   }
+  }
+ },
+ "later_studies": {
+  "Phase 2; Low Dose MYOBLOC (10,000 Units) | Spasticity": [],
+  "Phase 2; Low Dose MYOBLOC (10,000 Units) | Cerebrovascular Accident": [],
+  "Phase 2; High Dose MYOBLOC (20,000 Units) | Spasticity": [],
+  "Phase 2; High Dose MYOBLOC (20,000 Units) | Cerebrovascular Accident": [],
+  "Phase 3; MYOBLOC | Spasticity": [],
+  "Phase 3; MYOBLOC | Cerebrovascular Accident": []
+ }
+}

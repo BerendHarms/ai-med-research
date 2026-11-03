@@ -1,0 +1,165 @@
+{
+ "nct_id": "NCT03866577",
+ "per_outcome": [
+  {
+   "outcome_index": 0,
+   "category": "NEGATIVE",
+   "reason": null,
+   "m": 6,
+   "threshold": 0.008333333333333333,
+   "class_index": 0,
+   "comparisons": [
+    {
+     "level": "B",
+     "groups": [
+      "OG001"
+     ],
+     "controls": [
+      "OG000"
+     ],
+     "significant": false,
+     "p": 1.0,
+     "direction": -1,
+     "test": "fisher",
+     "table": [
+      [
+       3,
+       0
+      ],
+      [
+       6,
+       1
+      ]
+     ]
+    },
+    {
+     "level": "B",
+     "groups": [
+      "OG002"
+     ],
+     "controls": [
+      "OG000"
+     ],
+     "significant": false,
+     "p": 1.0,
+     "direction": -1,
+     "test": "fisher",
+     "table": [
+      [
+       3,
+       0
+      ],
+      [
+       6,
+       1
+      ]
+     ]
+    },
+    {
+     "level": "B",
+     "groups": [
+      "OG003"
+     ],
+     "controls": [
+      "OG000"
+     ],
+     "significant": false,
+     "p": 1.0,
+     "direction": -1,
+     "test": "fisher",
+     "table": [
+      [
+       3,
+       0
+      ],
+      [
+       6,
+       1
+      ]
+     ]
+    },
+    {
+     "level": "B",
+     "groups": [
+      "OG004"
+     ],
+     "controls": [
+      "OG000"
+     ],
+     "significant": false,
+     "p": 0.03333333333333333,
+     "direction": 1,
+     "test": "fisher",
+     "table": [
+      [
+       0,
+       3
+      ],
+      [
+       6,
+       1
+      ]
+     ]
+    },
+    {
+     "level": "B",
+     "groups": [
+      "OG005"
+     ],
+     "controls": [
+      "OG000"
+     ],
+     "significant": false,
+     "p": 1.0,
+     "direction": -1,
+     "test": "fisher",
+     "table": [
+      [
+       3,
+       0
+      ],
+      [
+       6,
+       1
+      ]
+     ]
+    },
+    {
+     "level": "B",
+     "groups": [
+      "OG006"
+     ],
+     "controls": [
+      "OG000"
+     ],
+     "significant": false,
+     "p": 1.0,
+     "direction": -1,
+     "test": "fisher",
+     "table": [
+      [
+       3,
+       0
+      ],
+      [
+       6,
+       1
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "strict_first": {
+  "category": "NEGATIVE",
+  "reason": null
+ },
+ "category": "NEGATIVE",
+ "reason": null,
+ "outcome_index": 0,
+ "efficacy_only": {
+  "category": "HARMFUL",
+  "reason": null,
+  "outcome_index": 4
+ }
+}

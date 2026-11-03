@@ -1,0 +1,91 @@
+{
+ "nct_id": "NCT05905783",
+ "title": "Hidradenitis Suppurativa Study of Izokibep",
+ "official_title": "A Randomized, Double-blind, Placebo-controlled, Multicenter, Phase 3 Study to Evaluate the Efficacy and Safety of Izokibep in Subjects With Moderate to Severe Hidradenitis Suppurativa",
+ "conditions": [
+  "Hidradenitis Suppurativa"
+ ],
+ "phases": [
+  "PHASE3"
+ ],
+ "sponsor": {
+  "name": "ACELYRIN Inc.",
+  "class": "INDUSTRY"
+ },
+ "start": "2023-06-22",
+ "completion": "2025-01-27",
+ "why_stopped": "Per our 13Aug24 press release, we announced discontinuation of internal development in this indication. This decision was not due to safety reasons.",
+ "enrollment": {
+  "count": 258,
+  "type": "ACTUAL"
+ },
+ "arm_groups": [
+  {
+   "label": "Group 1",
+   "type": "EXPERIMENTAL",
+   "description": "Participants will receive placebo as a subcutaneous (SC) injection every week (QW) from Day 1 to Week 15. Participants will then receive izokibep as a SC injection QW from Week 16 to Week 51.",
+   "interventionNames": [
+    "Drug: Placebo",
+    "Drug: Izokibep"
+   ]
+  },
+  {
+   "label": "Group 2",
+   "type": "EXPERIMENTAL",
+   "description": "Participants will receive izokibep QW from Day 1 to Week 51.",
+   "interventionNames": [
+    "Drug: Izokibep"
+   ]
+  }
+ ],
+ "interventions": [
+  {
+   "type": "DRUG",
+   "name": "Izokibep",
+   "other_names": []
+  }
+ ],
+ "signal": {
+  "outcome_index": 0,
+  "title": "Percentage of Participants Achieving Hidradenitis Suppurativa Clinical Response 75 (HiSCR75) at Week 12",
+  "time_frame": "Week 12",
+  "param_type": "MEAN",
+  "unit": "percentage of participants",
+  "groups": {
+   "OG000": "Placebo-Izokibep 160 mg QW",
+   "OG001": "Izokibep 160 mg QW"
+  },
+  "comparisons": [
+   {
+    "level": "A",
+    "groups": [
+     "OG001"
+    ],
+    "controls": [
+     "OG000"
+    ],
+    "significant": true,
+    "direction": 1,
+    "p": null,
+    "p_raw": "0.0183",
+    "test": "posted_p",
+    "ci": null
+   }
+  ],
+  "threshold": 0.05
+ },
+ "j1_subtype": "EXPLICIT_BUSINESS",
+ "openfda": {
+  "Izokibep": {
+   "drugsfda": {
+    "_http_error": 404
+   },
+   "labels": {
+    "_http_error": 404
+   }
+  }
+ },
+ "later_studies": {
+  "Izokibep | Hidradenitis Suppurativa": []
+ }
+}

@@ -1,0 +1,156 @@
+{
+ "nct_id": "NCT03433755",
+ "title": "Safety and Efficacy of Evolocumab in Addition to Optimal Stable Background Statin Therapy in Chinese Participants With Primary Hypercholesterolemia and Mixed Dyslipidemia",
+ "official_title": "A Double-blind, Randomized, Placebo-controlled, Multicenter Study to Evaluate Safety and Efficacy of Evolocumab (AMG 145) in Addition to Optimal Stable Background Statin Therapy in Chinese Subjects With Primary Hypercholesterolemia and Mixed Dyslipidemia",
+ "conditions": [
+  "Primary Hypercholesterolemia",
+  "Mixed Dyslipidemia"
+ ],
+ "phases": [
+  "PHASE3"
+ ],
+ "sponsor": {
+  "name": "Amgen",
+  "class": "INDUSTRY"
+ },
+ "start": "2019-05-09",
+ "completion": "2020-05-09",
+ "why_stopped": "Prematurely Discontinued Amgen decision",
+ "enrollment": {
+  "count": 259,
+  "type": "ACTUAL"
+ },
+ "arm_groups": [
+  {
+   "label": "Placebo Q2W",
+   "type": "PLACEBO_COMPARATOR",
+   "description": "Placebo subcutaneous (SC) Q2W for 12 weeks",
+   "interventionNames": [
+    "Drug: placebo"
+   ]
+  },
+  {
+   "label": "Placebo QM",
+   "type": "PLACEBO_COMPARATOR",
+   "description": "Placebo SC QM for 12 weeks",
+   "interventionNames": [
+    "Drug: placebo"
+   ]
+  },
+  {
+   "label": "Evolocumab 140 mg Q2W",
+   "type": "EXPERIMENTAL",
+   "description": "Evolocumab 140 mg SC Q2W for 12 weeks",
+   "interventionNames": [
+    "Drug: evolocumab"
+   ]
+  },
+  {
+   "label": "Evolocumab 420 mg QM",
+   "type": "EXPERIMENTAL",
+   "description": "Evolocumab 420 mg SC QM for 12 weeks",
+   "interventionNames": [
+    "Drug: evolocumab"
+   ]
+  }
+ ],
+ "interventions": [
+  {
+   "type": "DRUG",
+   "name": "evolocumab",
+   "other_names": [
+    "Repatha; AMG 145"
+   ]
+  }
+ ],
+ "signal": {
+  "outcome_index": 0,
+  "title": "Co-Primary Endpoint: Percent Change From Baseline in LDL-C: Mean of Weeks 10 and 12",
+  "time_frame": "Baseline, Weeks 10 and 12",
+  "param_type": "LEAST_SQUARES_MEAN",
+  "unit": "percent change",
+  "groups": {
+   "OG000": "Placebo Q2W",
+   "OG001": "Evolocumab 140 mg Q2W",
+   "OG002": "Placebo QM",
+   "OG003": "Evolocumab 420 mg QM"
+  },
+  "comparisons": [
+   {
+    "level": "A",
+    "groups": [
+     "OG001"
+    ],
+    "controls": [
+     "OG000"
+    ],
+    "significant": true,
+    "direction": 1,
+    "p": null,
+    "p_raw": "< 0.0001",
+    "test": "posted_p",
+    "ci": null
+   },
+   {
+    "level": "A",
+    "groups": [
+     "OG003"
+    ],
+    "controls": [
+     "OG002"
+    ],
+    "significant": true,
+    "direction": 1,
+    "p": null,
+    "p_raw": "< 0.0001",
+    "test": "posted_p",
+    "ci": null
+   }
+  ],
+  "threshold": 0.025
+ },
+ "j1_subtype": "UNSPECIFIED_SPONSOR_DECISION",
+ "openfda": {
+  "evolocumab": {
+   "drugsfda": {
+    "_http_error": 404
+   },
+   "labels": {
+    "_http_error": 404
+   }
+  },
+  "Repatha; AMG 145": {
+   "drugsfda": {
+    "_http_error": 400
+   },
+   "labels": {
+    "_http_error": 400
+   }
+  }
+ },
+ "later_studies": {
+  "evolocumab | Primary Hypercholesterolemia": [
+   {
+    "nct_id": "NCT07803679",
+    "title": "A Trial Assessing the Effectiveness of Evolocumab in Reducing the Plaque Burden in Participants With Subclinical Atheroma",
+    "status": "NOT_YET_RECRUITING",
+    "start": "2027-01-31",
+    "phases": [
+     "PHASE4"
+    ],
+    "interventions": [
+     "Evolocumab",
+     "Routine Lipid Management",
+     "Autoinjector"
+    ],
+    "conditions": [
+     "Coronary Artery Disease",
+     "Hypercholesterolemia",
+     "Atheroma",
+     "Atherosclerotic Plaque"
+    ]
+   }
+  ],
+  "evolocumab | Mixed Dyslipidemia": []
+ }
+}

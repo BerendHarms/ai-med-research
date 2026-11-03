@@ -1,0 +1,356 @@
+{
+ "nct_id": "NCT03713684",
+ "title": "Efficacy and Safety of Efpeglenatide Versus Placebo in Patients With Type 2 Diabetes Mellitus Inadequately Controlled With Basal Insulin Alone or in Combination With Oral Antidiabetic Drug(s)",
+ "official_title": "A 56-week, Multicenter, Double-blind, Placebo-controlled, Randomized Study to Evaluate the Efficacy and Safety of Efpeglenatide Once Weekly in Patients With Type 2 Diabetes Mellitus Inadequately Controlled With Basal Insulin Alone or in Combination With Oral Antidiabetic Drug(s)",
+ "conditions": [
+  "Type 2 Diabetes Mellitus"
+ ],
+ "phases": [
+  "PHASE3"
+ ],
+ "sponsor": {
+  "name": "Sanofi",
+  "class": "INDUSTRY"
+ },
+ "start": "2018-11-09",
+ "completion": "2021-01-04",
+ "why_stopped": "Sponsor decision to cancel TRIAL, not related to safety concern",
+ "enrollment": {
+  "count": 370,
+  "type": "ACTUAL"
+ },
+ "arm_groups": [
+  {
+   "label": "Placebo",
+   "type": "PLACEBO_COMPARATOR",
+   "description": "Participants received placebo (matched to efpeglenatide) subcutaneous (SC) injection once weekly up to Week 56 on top of basal insulin alone or in combination with oral antidiabetic drugs (OADs).",
+   "interventionNames": [
+    "Drug: Placebo",
+    "Drug: Background therapy"
+   ]
+  },
+  {
+   "label": "Efpeglenatide 2 mg",
+   "type": "EXPERIMENTAL",
+   "description": "Participants received Efpeglenatide 2 milligrams (mg) SC injection once weekly up to Week 56 on top of basal insulin alone or in combination with OADs.",
+   "interventionNames": [
+    "Drug: Efpeglenatide SAR439977",
+    "Drug: Background therapy"
+   ]
+  },
+  {
+   "label": "Efpeglenatide 4 mg",
+   "type": "EXPERIMENTAL",
+   "description": "Participants received Efpeglenatide 4 mg SC injection once weekly up to Week 56 on top of basal insulin alone or in combination with OADs. Participants initiated dosing at 2 mg once weekly up to Week 1; which was up titrated to 4 mg and maintained at the 4 mg dose through-out the treatment duration up to Week 56.",
+   "interventionNames": [
+    "Drug: Efpeglenatide SAR439977",
+    "Drug: Background therapy"
+   ]
+  },
+  {
+   "label": "Efpeglenatide 6 mg",
+   "type": "EXPERIMENTAL",
+   "description": "Participants received Efpeglenatide 6 mg SC injection once weekly up to Week 56 on top of basal insulin alone or in combination with OADs. Participants initiated dosing at 2 mg once weekly up to Week 1; which was up titrated to 4 mg until Week 4 and later up-titrated to 6 mg and maintained at the 6 mg dose through-out the treatment duration up to Week 56.",
+   "interventionNames": [
+    "Drug: Efpeglenatide SAR439977",
+    "Drug: Background therapy"
+   ]
+  }
+ ],
+ "interventions": [
+  {
+   "type": "DRUG",
+   "name": "Efpeglenatide SAR439977",
+   "other_names": []
+  },
+  {
+   "type": "DRUG",
+   "name": "Background therapy",
+   "other_names": []
+  }
+ ],
+ "signal": {
+  "outcome_index": 0,
+  "title": "Change From Baseline to Week 30 in HbA1c",
+  "time_frame": "Baseline to Week 30",
+  "param_type": "MEAN",
+  "unit": "percentage of HbA1c",
+  "groups": {
+   "OG000": "Placebo",
+   "OG001": "Efpeglenatide 2 mg",
+   "OG002": "Efpeglenatide 4 mg",
+   "OG003": "Efpeglenatide 6 mg"
+  },
+  "comparisons": [
+   {
+    "level": "B",
+    "groups": [
+     "OG001"
+    ],
+    "controls": [
+     "OG000"
+    ],
+    "significant": true,
+    "direction": 1,
+    "p": 1.5762435559753506e-06,
+    "p_raw": null,
+    "test": "welch_t",
+    "ci": null
+   },
+   {
+    "level": "B",
+    "groups": [
+     "OG002"
+    ],
+    "controls": [
+     "OG000"
+    ],
+    "significant": true,
+    "direction": 1,
+    "p": 4.260667345246352e-06,
+    "p_raw": null,
+    "test": "welch_t",
+    "ci": null
+   },
+   {
+    "level": "B",
+    "groups": [
+     "OG003"
+    ],
+    "controls": [
+     "OG000"
+    ],
+    "significant": true,
+    "direction": 1,
+    "p": 2.9510258906014416e-08,
+    "p_raw": null,
+    "test": "welch_t",
+    "ci": null
+   }
+  ],
+  "threshold": 0.016666666666666666
+ },
+ "j1_subtype": "UNSPECIFIED_SPONSOR_DECISION",
+ "openfda": {
+  "Efpeglenatide SAR439977": {
+   "drugsfda": {
+    "_http_error": 404
+   },
+   "labels": {
+    "_http_error": 404
+   }
+  },
+  "Background therapy": {
+   "drugsfda": {
+    "_http_error": 404
+   },
+   "labels": {
+    "_http_error": 404
+   }
+  }
+ },
+ "later_studies": {
+  "Efpeglenatide SAR439977 | Type 2 Diabetes Mellitus": [],
+  "Background therapy | Type 2 Diabetes Mellitus": [
+   {
+    "nct_id": "NCT07093476",
+    "title": "Efficacy and Safety of Add-On Therapy With Empagliflozin in Patients With Type 2 Diabetes on a Background of Alogliptin and Metformin",
+    "status": "RECRUITING",
+    "start": "2025-07-18",
+    "phases": [
+     "PHASE3"
+    ],
+    "interventions": [
+     "Metformin",
+     "Alogliptin",
+     "empagliflozin"
+    ],
+    "conditions": [
+     "T2DM",
+     "Diabete Type 2",
+     "DM"
+    ]
+   },
+   {
+    "nct_id": "NCT06950528",
+    "title": "Monocular-Camera-Based Mobile Exergame for Type 2 Diabetes Prevention",
+    "status": "COMPLETED",
+    "start": "2024-01-01",
+    "phases": [
+     "NA"
+    ],
+    "interventions": [
+     "Control group",
+     "Kinect group",
+     "Monocular group"
+    ],
+    "conditions": [
+     "Behavior Change Interventions"
+    ]
+   },
+   {
+    "nct_id": "NCT07775846",
+    "title": "QUARTET-DKD: Quadruple Therapy for Type 2 Diabetic Nephropathy",
+    "status": "NOT_YET_RECRUITING",
+    "start": "2026-09-01",
+    "phases": [
+     "PHASE4"
+    ],
+    "interventions": [
+     "empagliflozin",
+     "Finerenone",
+     "Mazdutide",
+     "Finerenone Placebo",
+     "Mazdutide Placebo",
+     "Angiotensin Receptor Blocker (ARB)"
+    ],
+    "conditions": [
+     "Type 2 Diabetic Kidney Disease"
+    ]
+   },
+   {
+    "nct_id": "NCT05378282",
+    "title": "Identification of Diabetic Nephropathy Biomarkers Through Transcriptomics",
+    "status": "COMPLETED",
+    "start": "2021-09-03",
+    "phases": null,
+    "interventions": [],
+    "conditions": [
+     "Type 2 Diabetes",
+     "Type 2 Diabetes With Renal Manifestations"
+    ]
+   },
+   {
+    "nct_id": "NCT04460885",
+    "title": "A Research Study to Compare Two Types of Insulin, a New Insulin, Insulin Icodec and an Available Insulin, Insulin Glargine, in People With Type 2 Diabetes Who Have Not Used Insulin Before",
+    "status": "COMPLETED",
+    "start": "2020-11-25",
+    "phases": [
+     "PHASE3"
+    ],
+    "interventions": [
+     "Insulin icodec",
+     "Insulin glargine"
+    ],
+    "conditions": [
+     "Diabetes Mellitus, Type 2"
+    ]
+   },
+   {
+    "nct_id": "NCT04356742",
+    "title": "Efficacy and Safety of Dapagliflozin When Added to Ongoing Metformin and Evogliptin Combination Therapy in Patients With Type 2 Diabetes Who Have Inadequate Glycemic Control",
+    "status": "COMPLETED",
+    "start": "2020-05-26",
+    "phases": [
+     "PHASE3"
+    ],
+    "interventions": [
+     "Dapagliflozin 10mg",
+     "Placebo",
+     "Evogliptin 5mg",
+     "Metformin\u22651000mg"
+    ],
+    "conditions": [
+     "Type 2 Diabetes"
+    ]
+   },
+   {
+    "nct_id": "NCT03842267",
+    "title": "A Study to Evaluate the Efficacy and Safety of Gemigliptin in Type 2 Diabetes Who Have Inadequate GlycemIc Control With Dapagliflozin and Metformin (SOLUTION Study)",
+    "status": "COMPLETED",
+    "start": "2019-05-13",
+    "phases": [
+     "PHASE3"
+    ],
+    "interventions": [
+     "Gemigliptin 50mg",
+     "Gemigliptin Placebo"
+    ],
+    "conditions": [
+     "Diabetes Mellitus, Type 2"
+    ]
+   },
+   {
+    "nct_id": "NCT07083154",
+    "title": "Mazdutide in Type 2 Diabetes With Early-Stage Cognitive Impairment (LIGHT-COG Study)",
+    "status": "RECRUITING",
+    "start": "2025-09-27",
+    "phases": [
+     "PHASE3"
+    ],
+    "interventions": [
+     "Mazdutide",
+     "Placebo"
+    ],
+    "conditions": [
+     "Dementia, Mild",
+     "Mild Cognitive Impairment",
+     "Type 2 Diabetes"
+    ]
+   },
+   {
+    "nct_id": "NCT07580638",
+    "title": "Chiglitazar Added to SGLT-2 Inhibitors for Type 2 Diabetes",
+    "status": "NOT_YET_RECRUITING",
+    "start": "2026-07-18",
+    "phases": null,
+    "interventions": [
+     "SGLT-2 inhibitor and Chiglitazar",
+     "SGLT-2 inhibitor and Other Oral Antidiabetic Drugs (OADs)"
+    ],
+    "conditions": [
+     "T2DM (Type 2 Diabetes Mellitus)"
+    ]
+   },
+   {
+    "nct_id": "NCT05478252",
+    "title": "A Research Study to Compare Two Semaglutide Medicines in People With Type 2 Diabetes",
+    "status": "COMPLETED",
+    "start": "2022-08-03",
+    "phases": [
+     "PHASE3"
+    ],
+    "interventions": [
+     "Semaglutide J",
+     "Semaglutide B"
+    ],
+    "conditions": [
+     "Diabetes Mellitus, Type 2"
+    ]
+   },
+   {
+    "nct_id": "NCT06571591",
+    "title": "Efficacy and Safety of Pioglitazone Combination Therapy in Type 2 Diabetes Patients on a Background of Empagliflozin With Metformin",
+    "status": "COMPLETED",
+    "start": "2024-08-27",
+    "phases": [
+     "PHASE3"
+    ],
+    "interventions": [
+     "CT-L03 Group 1",
+     "CT-L03 Group 2",
+     "Placebo",
+     "Empagliflozin",
+     "Metformin"
+    ],
+    "conditions": [
+     "T2DM"
+    ]
+   },
+   {
+    "nct_id": "NCT05162014",
+    "title": "To Assess the Risk of Acute Pancreatitis in Patients With Type 2 Diabetes Mellitus Treated With Empagliflozin",
+    "status": "COMPLETED",
+    "start": "2021-12-20",
+    "phases": null,
+    "interventions": [
+     "empagliflozin",
+     "Oral non-incretin/non-sodium glucose co-transporter-2 inhibitors (SGLT2)-containing hypoglycaemic agents"
+    ],
+    "conditions": [
+     "Diabetes Mellitus, Type 2"
+    ]
+   }
+  ]
+ }
+}

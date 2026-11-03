@@ -1,0 +1,105 @@
+{
+ "nct_id": "NCT03363763",
+ "schema_version": "1.3",
+ "agent": "A",
+ "model": "claude-sonnet-5-5",
+ "j1": {
+  "category": "ENROLLMENT",
+  "subtype": null,
+  "evidence": {
+   "path": "protocolSection.statusModule.whyStopped",
+   "quote": "due to low patient recruitment"
+  }
+ },
+ "outcomes": [
+  {
+   "outcome_index": 0,
+   "j2": {
+    "experimental_group_ids": [
+     "OG000",
+     "OG001"
+    ],
+    "control_group_id": "OG002",
+    "pooled_control_group_ids": [],
+    "evidence": [
+     {
+      "path": "resultsSection.outcomeMeasuresModule.outcomeMeasures[0].groups[2].title",
+      "quote": "Placebo"
+     }
+    ]
+   },
+   "j3": {
+    "comparison_type": "SUPERIORITY",
+    "evidence": null
+   },
+   "j4": {
+    "better": "HIGHER",
+    "favorable_category_index": 1,
+    "evidence": {
+     "path": "resultsSection.outcomeMeasuresModule.outcomeMeasures[0].title",
+     "quote": "The Percentage of Participants Achieved at Least 2-grade Improvement"
+    }
+   },
+   "j5": {
+    "class_index": 3,
+    "evidence": {
+     "path": "resultsSection.outcomeMeasuresModule.outcomeMeasures[0].classes[3].title",
+     "quote": "(Open-label Week 12)"
+    }
+   },
+   "j6": [],
+   "j7": {
+    "outcome_type": "EFFICACY",
+    "evidence": {
+     "path": "resultsSection.outcomeMeasuresModule.outcomeMeasures[0].title",
+     "quote": "The Percentage of Participants Achieved at Least 2-grade Improvement"
+    }
+   }
+  },
+  {
+   "outcome_index": 1,
+   "j2": {
+    "experimental_group_ids": [
+     "OG000",
+     "OG001"
+    ],
+    "control_group_id": "OG002",
+    "pooled_control_group_ids": [],
+    "evidence": [
+     {
+      "path": "resultsSection.outcomeMeasuresModule.outcomeMeasures[1].groups[2].title",
+      "quote": "Placebo"
+     }
+    ]
+   },
+   "j3": {
+    "comparison_type": "SUPERIORITY",
+    "evidence": null
+   },
+   "j4": {
+    "better": "HIGHER",
+    "favorable_category_index": 3,
+    "evidence": {
+     "path": "resultsSection.outcomeMeasuresModule.outcomeMeasures[1].classes[3].categories[3].title",
+     "quote": "-3 = 3-point improvement from baseline"
+    }
+   },
+   "j5": {
+    "class_index": 3,
+    "evidence": {
+     "path": "resultsSection.outcomeMeasuresModule.outcomeMeasures[1].classes[3].title",
+     "quote": "Open-label week 12"
+    }
+   },
+   "j6": [],
+   "j7": {
+    "outcome_type": "EFFICACY",
+    "evidence": {
+     "path": "resultsSection.outcomeMeasuresModule.outcomeMeasures[1].title",
+     "quote": "Change in Baseline in Investigator's Global Assessment (IGA) by Visit"
+    }
+   }
+  }
+ ],
+ "notes": "Outcome 1: ordinal IGA change categories; favorable category chosen as largest improvement (index 3). Uncertain. Latest class is open-label."
+}

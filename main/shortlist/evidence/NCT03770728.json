@@ -1,0 +1,156 @@
+{
+ "nct_id": "NCT03770728",
+ "title": "Efficacy and Safety of Efpeglenatide Versus Placebo in Patients With Type 2 Diabetes Mellitus Inadequately Controlled With Metformin Alone or in Combination With Sulfonylurea",
+ "official_title": "A 30-week, Multicenter, Double-blind, Placebo-controlled, Randomized Study to Evaluate the Efficacy and Safety of Efpeglenatide Once Weekly in Patients With Type 2 Diabetes Mellitus Inadequately Controlled With Metformin Alone or in Combination With Sulfonylurea",
+ "conditions": [
+  "Type 2 Diabetes Mellitus"
+ ],
+ "phases": [
+  "PHASE3"
+ ],
+ "sponsor": {
+  "name": "Sanofi",
+  "class": "INDUSTRY"
+ },
+ "start": "2019-08-01",
+ "completion": "2020-12-27",
+ "why_stopped": "Sponsor decision to cancel TRIAL, not related to safety concern",
+ "enrollment": {
+  "count": 312,
+  "type": "ACTUAL"
+ },
+ "arm_groups": [
+  {
+   "label": "Placebo",
+   "type": "PLACEBO_COMPARATOR",
+   "description": "Participants received placebo (matched to Efpeglenatide) subcutaneous (SC) injection once weekly up to Week 30 on top of metformin alone or in combination with SU.",
+   "interventionNames": [
+    "Drug: Placebo",
+    "Drug: Background therapy: Metformin alone or in combination with SU"
+   ]
+  },
+  {
+   "label": "Efpeglenatide 2 mg",
+   "type": "EXPERIMENTAL",
+   "description": "Participants received Efpeglenatide 2 milligrams (mg) SC injection once weekly up to Week 30 on top of metformin alone or in combination with SU.",
+   "interventionNames": [
+    "Drug: Efpeglenatide SAR439977",
+    "Drug: Background therapy: Metformin alone or in combination with SU"
+   ]
+  },
+  {
+   "label": "Efpeglenatide 4 mg",
+   "type": "EXPERIMENTAL",
+   "description": "Participants received Efpeglenatide 4 mg SC injection once weekly up to Week 30 on top of metformin alone or in combination with SU. Participants initiated dosing at 2 mg once weekly up to Week 1; which was up titrated to 4 mg and was maintained at the 4 mg dose through-out the treatment duration, up to Week 30.",
+   "interventionNames": [
+    "Drug: Efpeglenatide SAR439977",
+    "Drug: Background therapy: Metformin alone or in combination with SU"
+   ]
+  },
+  {
+   "label": "Efpeglenatide 6 mg",
+   "type": "EXPERIMENTAL",
+   "description": "Participants received Efpeglenatide 6 mg SC injection once weekly up to Week 30 on top of metformin alone or in combination with SU. Participants initiated dosing at 2 mg once weekly up to Week 1; which was up titrated to 4 mg until Week 3 and later up-titrated to 6 mg and was maintained at the 6 mg dose through-out the treatment duration, up to Week 30.",
+   "interventionNames": [
+    "Drug: Efpeglenatide SAR439977",
+    "Drug: Background therapy: Metformin alone or in combination with SU"
+   ]
+  }
+ ],
+ "interventions": [
+  {
+   "type": "DRUG",
+   "name": "Efpeglenatide SAR439977",
+   "other_names": []
+  },
+  {
+   "type": "DRUG",
+   "name": "Background therapy: Metformin alone or in combination with SU",
+   "other_names": []
+  }
+ ],
+ "signal": {
+  "outcome_index": 0,
+  "title": "Change From Baseline to Week 30 in HbA1c",
+  "time_frame": "Baseline to Week 30",
+  "param_type": "MEAN",
+  "unit": "percentage of HbA1c",
+  "groups": {
+   "OG000": "Placebo",
+   "OG001": "Efpeglenatide 2 mg",
+   "OG002": "Efpeglenatide 4 mg",
+   "OG003": "Efpeglenatide 6 mg"
+  },
+  "comparisons": [
+   {
+    "level": "B",
+    "groups": [
+     "OG001"
+    ],
+    "controls": [
+     "OG000"
+    ],
+    "significant": true,
+    "direction": 1,
+    "p": 5.141838039076724e-05,
+    "p_raw": null,
+    "test": "welch_t",
+    "ci": null
+   },
+   {
+    "level": "B",
+    "groups": [
+     "OG002"
+    ],
+    "controls": [
+     "OG000"
+    ],
+    "significant": true,
+    "direction": 1,
+    "p": 4.941545784824561e-09,
+    "p_raw": null,
+    "test": "welch_t",
+    "ci": null
+   },
+   {
+    "level": "B",
+    "groups": [
+     "OG003"
+    ],
+    "controls": [
+     "OG000"
+    ],
+    "significant": true,
+    "direction": 1,
+    "p": 8.162528896915197e-07,
+    "p_raw": null,
+    "test": "welch_t",
+    "ci": null
+   }
+  ],
+  "threshold": 0.016666666666666666
+ },
+ "j1_subtype": "UNSPECIFIED_SPONSOR_DECISION",
+ "openfda": {
+  "Efpeglenatide SAR439977": {
+   "drugsfda": {
+    "_http_error": 404
+   },
+   "labels": {
+    "_http_error": 404
+   }
+  },
+  "Background therapy: Metformin alone or in combination with SU": {
+   "drugsfda": {
+    "_http_error": 404
+   },
+   "labels": {
+    "_http_error": 404
+   }
+  }
+ },
+ "later_studies": {
+  "Efpeglenatide SAR439977 | Type 2 Diabetes Mellitus": [],
+  "Background therapy: Metformin alone or in combination with SU | Type 2 Diabetes Mellitus": []
+ }
+}

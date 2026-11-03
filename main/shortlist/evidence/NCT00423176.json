@@ -1,0 +1,100 @@
+{
+ "nct_id": "NCT00423176",
+ "title": "The Study of Nasonex\u00ae Compared With Placebo for the Relief of Symptoms Associated With Acute Bacterial Sinusitis When Used With Antibiotics (Study P04824AM3)",
+ "official_title": "Efficacy and Safety of 200mcg BID Mometasone Furoate Nasal Spray (MFNS) Versus Placebo as Adjunctive Treatment to Antibiotics in Relief of Symptoms of Acute Bacterial Sinusitis",
+ "conditions": [
+  "Sinusitis"
+ ],
+ "phases": [
+  "PHASE3"
+ ],
+ "sponsor": {
+  "name": "Organon and Co",
+  "class": "INDUSTRY"
+ },
+ "start": "2006-12",
+ "completion": "2008-06",
+ "why_stopped": "Based on business priorities. Not related to any safety or efficacy issue \\& took place before data were unblinded or analyzed",
+ "enrollment": {
+  "count": 237,
+  "type": "ACTUAL"
+ },
+ "arm_groups": [
+  {
+   "label": "MFNS + Antibiotic",
+   "type": "EXPERIMENTAL",
+   "description": "Mometasone furoate nasal spray (MFNS) twice daily (BID) for 29 days, plus antibiotic. Appropriate antibiotic therapy amoxicillin/clavulanic acid BID.",
+   "interventionNames": [
+    "Drug: MFNS and antibiotic"
+   ]
+  },
+  {
+   "label": "Placebo",
+   "type": "PLACEBO_COMPARATOR",
+   "description": "Matching placebo nasal spray BID for 29 days, plus amoxicillin/clavulanic acid BID",
+   "interventionNames": [
+    "Drug: Matching Placebo nasal spray plus antibiotic"
+   ]
+  }
+ ],
+ "interventions": [
+  {
+   "type": "DRUG",
+   "name": "MFNS and antibiotic",
+   "other_names": [
+    "Group 1: MFNS + Antibiotic"
+   ]
+  }
+ ],
+ "signal": {
+  "outcome_index": 0,
+  "title": "Baseline Change in AM/PM PRIOR Major Symptoms Score (Mss) Minus Sinus Headache Averaged Over Days 1 to 29.",
+  "time_frame": "29-day Treatment Period and 2-week no-treatment Follow-up Period.",
+  "param_type": "MEAN",
+  "unit": "Units on a scale",
+  "groups": {
+   "OG000": "Mometasone Furoate Nasal Spray (MFNS)",
+   "OG001": "Placebo"
+  },
+  "comparisons": [
+   {
+    "level": "B",
+    "groups": [
+     "OG000"
+    ],
+    "controls": [
+     "OG001"
+    ],
+    "significant": true,
+    "direction": 1,
+    "p": 0.04548172571854483,
+    "p_raw": null,
+    "test": "welch_t",
+    "ci": null
+   }
+  ],
+  "threshold": 0.05
+ },
+ "j1_subtype": "EXPLICIT_BUSINESS",
+ "openfda": {
+  "MFNS and antibiotic": {
+   "drugsfda": {
+    "_http_error": 404
+   },
+   "labels": {
+    "_http_error": 404
+   }
+  },
+  "Group 1: MFNS + Antibiotic": {
+   "drugsfda": {
+    "_http_error": 404
+   },
+   "labels": {
+    "_http_error": 404
+   }
+  }
+ },
+ "later_studies": {
+  "MFNS and antibiotic | Sinusitis": []
+ }
+}

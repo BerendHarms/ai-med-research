@@ -1,0 +1,154 @@
+{
+ "nct_id": "NCT02201524",
+ "title": "Study to Evaluate PF-04965842 in Patients With Moderate to Severe Psoriasis",
+ "official_title": "A Phase 2, Randomized, Double-blind, Placebo-controlled Study To Evaluate Safety And Efficacy Of Pf-04965842 In Subjects With Moderate To Severe Psoriasis",
+ "conditions": [
+  "Plaque Psoriasis"
+ ],
+ "phases": [
+  "PHASE2"
+ ],
+ "sponsor": {
+  "name": "Pfizer",
+  "class": "INDUSTRY"
+ },
+ "start": "2014-11",
+ "completion": "2015-09",
+ "why_stopped": "Study terminated 26 June 2015 due to changes in the drug development portfolio. This study was not terminated for reasons of safety and/or efficacy",
+ "enrollment": {
+  "count": 59,
+  "type": "ACTUAL"
+ },
+ "arm_groups": [
+  {
+   "label": "Cohort 1",
+   "type": "EXPERIMENTAL",
+   "description": "200mg of PF-04965842 twice daily",
+   "interventionNames": [
+    "Drug: PF-04965842"
+   ]
+  },
+  {
+   "label": "Cohort 2",
+   "type": "EXPERIMENTAL",
+   "description": "400mg of PF-04965842 once daily",
+   "interventionNames": [
+    "Drug: PF-04965842"
+   ]
+  },
+  {
+   "label": "Cohort 3",
+   "type": "EXPERIMENTAL",
+   "description": "200mg of PF-04965842 once daily",
+   "interventionNames": [
+    "Drug: PF-04965842"
+   ]
+  },
+  {
+   "label": "Cohort 4",
+   "type": "PLACEBO_COMPARATOR",
+   "description": "Placebo comparator daily",
+   "interventionNames": [
+    "Other: Placebo"
+   ]
+  }
+ ],
+ "interventions": [
+  {
+   "type": "DRUG",
+   "name": "PF-04965842",
+   "other_names": [
+    "JAK1 inhibitor"
+   ]
+  },
+  {
+   "type": "DRUG",
+   "name": "PF-04965842",
+   "other_names": [
+    "JAK1 inhibitor"
+   ]
+  },
+  {
+   "type": "DRUG",
+   "name": "PF-04965842",
+   "other_names": [
+    "JAK1 inhibitor"
+   ]
+  }
+ ],
+ "signal": {
+  "outcome_index": 0,
+  "title": "Change From Baseline in Psoriasis Area and Severity Index (PASI) Score at Week 4",
+  "time_frame": "Baseline, Week 4",
+  "param_type": "MEAN",
+  "unit": "units on a scale",
+  "groups": {
+   "OG000": "Placebo",
+   "OG001": "PF-04965842 200 Milligram (mg) Once Daily",
+   "OG002": "PF-04965842 400 mg Once Daily",
+   "OG003": "PF-04965842 200 mg Twice Daily"
+  },
+  "comparisons": [
+   {
+    "level": "B",
+    "groups": [
+     "OG001"
+    ],
+    "controls": [
+     "OG000"
+    ],
+    "significant": false,
+    "direction": 1,
+    "p": 0.05867594865188258,
+    "p_raw": null,
+    "test": "welch_t",
+    "ci": null
+   },
+   {
+    "level": "B",
+    "groups": [
+     "OG002"
+    ],
+    "controls": [
+     "OG000"
+    ],
+    "significant": false,
+    "direction": 1,
+    "p": 0.02726255531788147,
+    "p_raw": null,
+    "test": "welch_t",
+    "ci": null
+   },
+   {
+    "level": "B",
+    "groups": [
+     "OG003"
+    ],
+    "controls": [
+     "OG000"
+    ],
+    "significant": true,
+    "direction": 1,
+    "p": 0.01019467437426932,
+    "p_raw": null,
+    "test": "welch_t",
+    "ci": null
+   }
+  ],
+  "threshold": 0.016666666666666666
+ },
+ "j1_subtype": "EXPLICIT_BUSINESS",
+ "openfda": {
+  "JAK1 inhibitor": {
+   "drugsfda": {
+    "_http_error": 404
+   },
+   "labels": {
+    "_http_error": 404
+   }
+  }
+ },
+ "later_studies": {
+  "PF-04965842 | Plaque Psoriasis": []
+ }
+}

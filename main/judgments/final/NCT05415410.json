@@ -158,7 +158,341 @@
      "quote": "Clinically Significant Changes From Baseline Over Time in Vital Signs"
     }
    }
+  },
+  {
+   "outcome_index": 3,
+   "j2": {
+    "experimental_group_ids": [
+     "OG000",
+     "OG001",
+     "OG002"
+    ],
+    "control_group_id": null,
+    "pooled_control_group_ids": [],
+    "evidence": [
+     {
+      "path": "resultsSection.outcomeMeasuresModule.outcomeMeasures[3].groups[0].title",
+      "quote": "[INTERVENTION_1] Low Dose"
+     },
+     {
+      "path": "resultsSection.outcomeMeasuresModule.outcomeMeasures[3].groups[1].title",
+      "quote": "[INTERVENTION_1] High Dose"
+     },
+     {
+      "path": "resultsSection.outcomeMeasuresModule.outcomeMeasures[3].groups[2].title",
+      "quote": "[INTERVENTION_1] Standard Dose"
+     }
+    ]
+   },
+   "j3": {
+    "comparison_type": "NO_CONTROL",
+    "evidence": {
+     "path": "resultsSection.outcomeMeasuresModule.outcomeMeasures[3].populationDescription",
+     "quote": "All the randomized participants exposed to at least 1 dose of [INTERVENTION_1]."
+    }
+   },
+   "j4": {
+    "better": "LOWER",
+    "favorable_category_index": null,
+    "evidence": {
+     "path": "resultsSection.outcomeMeasuresModule.outcomeMeasures[3].title",
+     "quote": "Number of Participants With Clinically Significant Changes From Baseline"
+    }
+   },
+   "j5": {
+    "class_index": null,
+    "evidence": null
+   },
+   "j6": [],
+   "j7": {
+    "outcome_type": "SAFETY",
+    "evidence": {
+     "path": "resultsSection.outcomeMeasuresModule.outcomeMeasures[3].title",
+     "quote": "QT Corrected for Heart Rate Using Fridericia's Formula (QTcF)"
+    }
+   }
+  },
+  {
+   "outcome_index": 4,
+   "j2": {
+    "experimental_group_ids": [
+     "OG000",
+     "OG001",
+     "OG002"
+    ],
+    "control_group_id": null,
+    "pooled_control_group_ids": [],
+    "evidence": [
+     {
+      "path": "resultsSection.outcomeMeasuresModule.outcomeMeasures[4].groups[0].title",
+      "quote": "[INTERVENTION_1] Low Dose"
+     },
+     {
+      "path": "resultsSection.outcomeMeasuresModule.outcomeMeasures[4].groups[1].title",
+      "quote": "[INTERVENTION_1] High Dose"
+     },
+     {
+      "path": "resultsSection.outcomeMeasuresModule.outcomeMeasures[4].groups[2].title",
+      "quote": "[INTERVENTION_1] Standard Dose"
+     }
+    ]
+   },
+   "j3": {
+    "comparison_type": "NO_CONTROL",
+    "evidence": {
+     "path": "resultsSection.outcomeMeasuresModule.outcomeMeasures[4].populationDescription",
+     "quote": "All the randomized participants exposed to at least 1 dose of [INTERVENTION_1]."
+    }
+   },
+   "j4": {
+    "better": "LOWER",
+    "favorable_category_index": null,
+    "evidence": {
+     "path": "resultsSection.outcomeMeasuresModule.outcomeMeasures[4].title",
+     "quote": "Number of Participants With Potentially Clinically Significant Values"
+    }
+   },
+   "j5": {
+    "class_index": null,
+    "evidence": null
+   },
+   "j6": [],
+   "j7": {
+    "outcome_type": "SAFETY",
+    "evidence": {
+     "path": "resultsSection.outcomeMeasuresModule.outcomeMeasures[4].title",
+     "quote": "Liver Function Tests: Alanine Aminotransferase (ALT)"
+    }
+   }
+  },
+  {
+   "outcome_index": 5,
+   "j2": {
+    "experimental_group_ids": [
+     "OG000",
+     "OG001",
+     "OG002"
+    ],
+    "control_group_id": null,
+    "pooled_control_group_ids": [],
+    "evidence": [
+     {
+      "path": "resultsSection.outcomeMeasuresModule.outcomeMeasures[5].groups[0].title",
+      "quote": "[INTERVENTION_1] Low Dose"
+     },
+     {
+      "path": "resultsSection.outcomeMeasuresModule.outcomeMeasures[5].groups[1].title",
+      "quote": "[INTERVENTION_1] High Dose"
+     },
+     {
+      "path": "resultsSection.outcomeMeasuresModule.outcomeMeasures[5].groups[2].title",
+      "quote": "[INTERVENTION_1] Standard Dose"
+     }
+    ]
+   },
+   "j3": {
+    "comparison_type": "NO_CONTROL",
+    "evidence": {
+     "path": "resultsSection.outcomeMeasuresModule.outcomeMeasures[5].populationDescription",
+     "quote": "All the randomized participants exposed to at least 1 dose of [INTERVENTION_1]."
+    }
+   },
+   "j4": {
+    "better": "LOWER",
+    "favorable_category_index": null,
+    "evidence": {
+     "path": "resultsSection.outcomeMeasuresModule.outcomeMeasures[5].title",
+     "quote": "Number of Participants With Potentially Clinically Significant Values"
+    }
+   },
+   "j5": {
+    "class_index": null,
+    "evidence": null
+   },
+   "j6": [],
+   "j7": {
+    "outcome_type": "SAFETY",
+    "evidence": {
+     "path": "resultsSection.outcomeMeasuresModule.outcomeMeasures[5].title",
+     "quote": "Liver Function Tests: Total Bilirubin"
+    }
+   }
+  },
+  {
+   "outcome_index": 6,
+   "j2": {
+    "experimental_group_ids": [
+     "OG000",
+     "OG001",
+     "OG002"
+    ],
+    "control_group_id": null,
+    "pooled_control_group_ids": [],
+    "evidence": [
+     {
+      "path": "resultsSection.outcomeMeasuresModule.outcomeMeasures[6].groups[0].title",
+      "quote": "[INTERVENTION_1] Low Dose"
+     },
+     {
+      "path": "resultsSection.outcomeMeasuresModule.outcomeMeasures[6].groups[1].title",
+      "quote": "[INTERVENTION_1] High Dose"
+     },
+     {
+      "path": "resultsSection.outcomeMeasuresModule.outcomeMeasures[6].groups[2].title",
+      "quote": "[INTERVENTION_1] Standard Dose"
+     }
+    ]
+   },
+   "j3": {
+    "comparison_type": "NO_CONTROL",
+    "evidence": {
+     "path": "protocolSection.armsInterventionsModule.armGroups[2].description",
+     "quote": "Standard-dose [INTERVENTION_1] SC injections (1.4 mg) once weekly"
+    }
+   },
+   "j4": {
+    "better": "LOWER",
+    "favorable_category_index": null,
+    "evidence": {
+     "path": "resultsSection.outcomeMeasuresModule.outcomeMeasures[6].title",
+     "quote": "Liver Function Tests: Potential Hy's Law Cases"
+    }
+   },
+   "j5": {
+    "class_index": 26,
+    "evidence": {
+     "path": "resultsSection.outcomeMeasuresModule.outcomeMeasures[6].classes[26].title",
+     "quote": "Week 104/End of Trial : Potential Hy's Law Cases"
+    }
+   },
+   "j6": [],
+   "j7": {
+    "outcome_type": "SAFETY",
+    "evidence": {
+     "path": "resultsSection.outcomeMeasuresModule.outcomeMeasures[6].title",
+     "quote": "Potentially Clinically Significant Values Over Time in Liver Function Tests"
+    }
+   }
+  },
+  {
+   "outcome_index": 7,
+   "j2": {
+    "experimental_group_ids": [
+     "OG000",
+     "OG001",
+     "OG002"
+    ],
+    "control_group_id": null,
+    "pooled_control_group_ids": [],
+    "evidence": [
+     {
+      "path": "resultsSection.outcomeMeasuresModule.outcomeMeasures[7].groups[0].title",
+      "quote": "[INTERVENTION_1] Low Dose"
+     },
+     {
+      "path": "resultsSection.outcomeMeasuresModule.outcomeMeasures[7].groups[1].title",
+      "quote": "[INTERVENTION_1] High Dose"
+     },
+     {
+      "path": "resultsSection.outcomeMeasuresModule.outcomeMeasures[7].groups[2].title",
+      "quote": "[INTERVENTION_1] Standard Dose"
+     }
+    ]
+   },
+   "j3": {
+    "comparison_type": "NO_CONTROL",
+    "evidence": {
+     "path": "protocolSection.armsInterventionsModule.armGroups[2].description",
+     "quote": "Standard-dose [INTERVENTION_1] SC injections (1.4 mg) once weekly"
+    }
+   },
+   "j4": {
+    "better": "LOWER",
+    "favorable_category_index": null,
+    "evidence": {
+     "path": "resultsSection.outcomeMeasuresModule.outcomeMeasures[7].title",
+     "quote": "Number of Participants With Anti-drug Antibodies (ADAs) Over Time"
+    }
+   },
+   "j5": {
+    "class_index": 43,
+    "evidence": {
+     "path": "resultsSection.outcomeMeasuresModule.outcomeMeasures[7].classes[43].title",
+     "quote": "Week 104/End of Trial : Confirmation = Positive"
+    }
+   },
+   "j6": [],
+   "j7": {
+    "outcome_type": "SAFETY",
+    "evidence": {
+     "path": "resultsSection.outcomeMeasuresModule.outcomeMeasures[7].title",
+     "quote": "Number of Participants With Anti-drug Antibodies (ADAs) Over Time"
+    }
+   }
+  },
+  {
+   "outcome_index": 8,
+   "j2": {
+    "experimental_group_ids": [
+     "OG000",
+     "OG001",
+     "OG002"
+    ],
+    "control_group_id": null,
+    "pooled_control_group_ids": [],
+    "evidence": [
+     {
+      "path": "resultsSection.outcomeMeasuresModule.outcomeMeasures[8].groups[0].title",
+      "quote": "[INTERVENTION_1] Low Dose"
+     },
+     {
+      "path": "resultsSection.outcomeMeasuresModule.outcomeMeasures[8].groups[1].title",
+      "quote": "[INTERVENTION_1] High Dose"
+     },
+     {
+      "path": "resultsSection.outcomeMeasuresModule.outcomeMeasures[8].groups[2].title",
+      "quote": "[INTERVENTION_1] Standard Dose"
+     }
+    ]
+   },
+   "j3": {
+    "comparison_type": "NO_CONTROL",
+    "evidence": {
+     "path": "protocolSection.armsInterventionsModule.armGroups[2].description",
+     "quote": "Standard-dose [INTERVENTION_1] SC injections (1.4 mg) once weekly"
+    }
+   },
+   "j4": {
+    "better": null,
+    "favorable_category_index": null,
+    "evidence": {
+     "path": "resultsSection.outcomeMeasuresModule.outcomeMeasures[8].title",
+     "quote": "Shift Table From Baseline to Worst Post-Treatment (WPT) Physical Examinations"
+    }
+   },
+   "j5": {
+    "class_index": null,
+    "evidence": null
+   },
+   "j6": [],
+   "j7": {
+    "outcome_type": "SAFETY",
+    "evidence": {
+     "path": "resultsSection.outcomeMeasuresModule.outcomeMeasures[8].title",
+     "quote": "Shift Table From Baseline to Worst Post-Treatment (WPT) Physical Examinations"
+    }
+   }
   }
  ],
- "notes": "Outcome 2 J5: classes are vital sign x time point x High/Low/Missing, not time points as such; no single class is 'the latest time point' (9 classes at Week 104), so class_index null."
+ "notes": "Outcome 2 J5: classes are vital sign x time point x High/Low/Missing, not time points as such; no single class is 'the latest time point' (9 classes at Week 104), so class_index null.",
+ "rounds": [
+  {
+   "round": "r2",
+   "agent": "ADJUDICATOR"
+  },
+  {
+   "round": "r3",
+   "agent": "ADJUDICATOR"
+  }
+ ]
 }

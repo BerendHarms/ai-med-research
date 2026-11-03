@@ -1,0 +1,654 @@
+{
+ "nct_id": "NCT01039376",
+ "title": "Ofatumumab Maintenance Treatment vs No Further Treatment in Relapsed CLL Responding to Induction Therapy",
+ "official_title": "A Phase III, Open Label, Randomized, Multicenter Trial of Ofatumumab Maintenance Treatment Versus no Further Treatment in Subjects With Relapsed Chronic Lymphocytic Leukemia (CLL) Who Have Responded to Induction Therapy",
+ "conditions": [
+  "Leukaemia, Lymphocytic, Chronic"
+ ],
+ "phases": [
+  "PHASE3"
+ ],
+ "sponsor": {
+  "name": "Novartis Pharmaceuticals",
+  "class": "INDUSTRY"
+ },
+ "start": "2010-05-06",
+ "completion": "2018-06-26",
+ "why_stopped": "Sponsor decision",
+ "enrollment": {
+  "count": 480,
+  "type": "ACTUAL"
+ },
+ "arm_groups": [
+  {
+   "label": "ARM A: Ofatumumab",
+   "type": "EXPERIMENTAL",
+   "description": "300 mg IV Week 1 followed by 1000 mg IV Week 2 1000 mg IV (a dose every 8 weeks for up to 2 years following the first 1000 mg dose)",
+   "interventionNames": [
+    "Biological: Ofatumumab"
+   ]
+  },
+  {
+   "label": "ARM B: Observation and assessments as per Arm A",
+   "type": "OTHER",
+   "description": "Disease status assessments to determine subject response or progression performed approximately every 8 weeks for up to 2 years for both arms according to IWCLL criteria",
+   "interventionNames": [
+    "Other: Observation"
+   ]
+  }
+ ],
+ "interventions": [
+  {
+   "type": "BIOLOGICAL",
+   "name": "Ofatumumab",
+   "other_names": []
+  }
+ ],
+ "signal": {
+  "outcome_index": 0,
+  "title": "Progression-free Survival, as Assessed by the Investigator",
+  "time_frame": "From randomization until progression or death (up to 79 months)",
+  "param_type": "MEDIAN",
+  "unit": "Months",
+  "groups": {
+   "OG000": "Ofatumumab",
+   "OG001": "Observation"
+  },
+  "comparisons": [
+   {
+    "level": "A",
+    "groups": [
+     "OG000"
+    ],
+    "controls": [
+     "OG001"
+    ],
+    "significant": true,
+    "direction": 1,
+    "p": null,
+    "p_raw": "<0.0001",
+    "test": "posted_p",
+    "ci": null
+   }
+  ],
+  "threshold": 0.05
+ },
+ "j1_subtype": "UNSPECIFIED_SPONSOR_DECISION",
+ "openfda": {
+  "Ofatumumab": {
+   "drugsfda": [
+    {
+     "application": "BLA125326",
+     "sponsor": "NOVARTIS",
+     "brand": [
+      "KESIMPTA"
+     ],
+     "products": [
+      "KESIMPTA",
+      "ARZERRA"
+     ],
+     "first_approval": "20091026"
+    }
+   ],
+   "labels": [
+    {
+     "generic": [
+      "OFATUMUMAB"
+     ],
+     "brand": [
+      "KESIMPTA"
+     ],
+     "indications": "1 INDICATIONS AND USAGE KESIMPTA is indicated for the treatment of relapsing forms of multiple sclerosis (MS), to include clinically isolated syndrome, relapsing-remitting disease, and active secondary progressive disease, in adults. KESIMPTA is a CD20-directed cytolytic antibody indicated for the treatment of relapsing forms of multiple sclerosis (MS), to include clinically isolated syndrome, relapsing-remitting disease, and active secondary progressive disease, in adults. ( 1 )"
+    }
+   ]
+  }
+ },
+ "later_studies": {
+  "Ofatumumab | Leukaemia, Lymphocytic, Chronic": [
+   {
+    "nct_id": "NCT01310101",
+    "title": "Ofatumumab Added to Dexamethasone in Subjects With Relapsed or Refractory Chronic Lymphocytic Leukemia",
+    "status": "COMPLETED",
+    "start": "2011-04",
+    "phases": [
+     "PHASE2"
+    ],
+    "interventions": [
+     "ofatumumab plus dexamethasone"
+    ],
+    "conditions": [
+     "Chronic Lymphocytic Leukemia"
+    ]
+   },
+   {
+    "nct_id": "NCT02004522",
+    "title": "A Phase 3 Study of Duvelisib Versus Ofatumumab in Patients With Relapsed or Refractory CLL/SLL (DUO)",
+    "status": "COMPLETED",
+    "start": "2013-11",
+    "phases": [
+     "PHASE3"
+    ],
+    "interventions": [
+     "Duvelisib",
+     "Ofatumumab"
+    ],
+    "conditions": [
+     "Chronic Lymphocytic Leukemia",
+     "Small Lymphocytic Lymphoma"
+    ]
+   },
+   {
+    "nct_id": "NCT01681563",
+    "title": "Trial of Pentostatin Plus Cyclophosphamide With Ofatumumab (PCO) in Older Patients With Chronic Lymphocytic Leukemia",
+    "status": "COMPLETED",
+    "start": "2011-09",
+    "phases": [
+     "PHASE2"
+    ],
+    "interventions": [
+     "Pentostatin",
+     "Cyclophosphamide",
+     "Ofatumumab"
+    ],
+    "conditions": [
+     "Chronic Lymphocytic Leukemia"
+    ]
+   },
+   {
+    "nct_id": "NCT01217749",
+    "title": "Efficacy and Safety Study of PCI-32765 Combine With Ofatumumab in CLL",
+    "status": "COMPLETED",
+    "start": "2010-12",
+    "phases": [
+     "PHASE1",
+     "PHASE2"
+    ],
+    "interventions": [
+     "PCI-32765",
+     "ofatumumab"
+    ],
+    "conditions": [
+     "B-cell Chronic Lymphocytic Leukemia",
+     "Small Lymphocytic Lymphoma",
+     "Prolymphocyctic Leukemia",
+     "Richter's Transformation"
+    ]
+   },
+   {
+    "nct_id": "NCT01361711",
+    "title": "Alemtuzumab-Ofatumumab in Previously Untreated Symptomatic Chronic Lymphocytic Leukemia",
+    "status": "ACTIVE_NOT_RECRUITING",
+    "start": "2011-06",
+    "phases": [
+     "PHASE2"
+    ],
+    "interventions": [
+     "alemtuzumab",
+     "ofatumumab",
+     "biopsy"
+    ],
+    "conditions": [
+     "Stage I Chronic Lymphocytic Leukemia",
+     "Stage II Chronic Lymphocytic Leukemia",
+     "Stage III Chronic Lymphocytic Leukemia",
+     "Stage IV Chronic Lymphocytic Leukemia"
+    ]
+   },
+   {
+    "nct_id": "NCT01191190",
+    "title": "Ofatumumab and High-dose Methylprednisolone in Patients With Chronic Lymphocytic Leukemia (CLL)",
+    "status": "COMPLETED",
+    "start": "2010-08",
+    "phases": [
+     "PHASE2"
+    ],
+    "interventions": [
+     "Ofatumumab/HDMP"
+    ],
+    "conditions": [
+     "CLL"
+    ]
+   },
+   {
+    "nct_id": "NCT01444716",
+    "title": "Ofatumumab as Front-Line Therapy in Treating Elderly Participants With Chronic Lymphocytic Leukemia",
+    "status": "COMPLETED",
+    "start": "2011-12-15",
+    "phases": [
+     "PHASE2"
+    ],
+    "interventions": [
+     "Ofatumumab"
+    ],
+    "conditions": [
+     "Chronic Lymphocytic Leukemia"
+    ]
+   },
+   {
+    "nct_id": "NCT02135133",
+    "title": "A Study of Idelalisib (GS1101, CAL101) + Ofatumumab in Previously Untreated CLL/SLL",
+    "status": "COMPLETED",
+    "start": "2014-06",
+    "phases": [
+     "PHASE2"
+    ],
+    "interventions": [
+     "Idelalisib",
+     "Ofatumumab"
+    ],
+    "conditions": [
+     "Chronic Lymphocytic Leukemia",
+     "Small Lymphocytic Lymphoma"
+    ]
+   },
+   {
+    "nct_id": "NCT01848145",
+    "title": "Rapid Infusion of Ofatumumab in Patients With Previously Treated Chronic Lymphocytic Leukemia",
+    "status": "COMPLETED",
+    "start": "2013-07",
+    "phases": [
+     "PHASE2"
+    ],
+    "interventions": [
+     "Ofatumumab"
+    ],
+    "conditions": [
+     "Chronic Lymphocytic Leukemia"
+    ]
+   },
+   {
+    "nct_id": "NCT02689141",
+    "title": "Sequential Regimen of Bendamustin-Debulking Followed by Ofatumumab and Ibrutinib in CLL Patients (CLL2-BIO)",
+    "status": "COMPLETED",
+    "start": "2016-02-04",
+    "phases": [
+     "PHASE2"
+    ],
+    "interventions": [
+     "Bendamustine",
+     "Ofatumumab",
+     "Ibrutinib"
+    ],
+    "conditions": [
+     "Chronic Lymphocytic Leukemia"
+    ]
+   },
+   {
+    "nct_id": "NCT01716208",
+    "title": "Ofatumumab and Fresh Frozen Plasma in Patients With Chronic Lymphocytic Lymphoma",
+    "status": "COMPLETED",
+    "start": "2013-01-14",
+    "phases": [
+     "PHASE2"
+    ],
+    "interventions": [
+     "Ofatumumab + Fresh Frozen Plasma"
+    ],
+    "conditions": [
+     "Chronic Lymphocytic Leukemia"
+    ]
+   },
+   {
+    "nct_id": "NCT01455051",
+    "title": "Ofatumumab as Part of Reduced Intensity Conditioning (RIC) Regimen for Patients With High Risk Chronic Lymphocytic Leukemia (CLL) Undergoing Allogeneic Hematopoietic Cell Transplantation",
+    "status": "COMPLETED",
+    "start": "2011-10",
+    "phases": [
+     "PHASE2"
+    ],
+    "interventions": [
+     "Ofatumumab"
+    ],
+    "conditions": [
+     "Chronic Lymphocytic Leukemia"
+    ]
+   },
+   {
+    "nct_id": "NCT01243190",
+    "title": "Ofatumumab for High-Risk Chronic Lymphocytic Leukemia (CLL)/Small Lymphocytic Lymphoma (SLL)",
+    "status": "COMPLETED",
+    "start": "2011-03",
+    "phases": [
+     "PHASE2"
+    ],
+    "interventions": [
+     "Ofatumumab"
+    ],
+    "conditions": [
+     "Chronic Lymphocytic Leukemia"
+    ]
+   },
+   {
+    "nct_id": "NCT01244451",
+    "title": "GIMEMA CLL0809 Study (BendOfa)",
+    "status": "COMPLETED",
+    "start": "2010-12",
+    "phases": [
+     "PHASE2"
+    ],
+    "interventions": [
+     "Ofatumumab",
+     "Bendamustine"
+    ],
+    "conditions": [
+     "Patients With CLL Relapsing After an Initial Response (CR, PR \u2265 6 Months) Following no More Than Two Prior Treatment Lines; or",
+     "Patients With CLL Refractory (SD, PD or CR/PR < 6 Months) Following no More Than Two Prior Treatment Lines"
+    ]
+   },
+   {
+    "nct_id": "NCT01496976",
+    "title": "Ofatumumab, High Dose Methylprednisolone, Ofatumumab and Lenalidomide Consolidative Therapy for Untreated CLL/SLL",
+    "status": "COMPLETED",
+    "start": "2012-03-30",
+    "phases": [
+     "PHASE2"
+    ],
+    "interventions": [
+     "High Dose Methylprednisolone (HDMP)",
+     "Ofatumumab",
+     "Lenalidomide"
+    ],
+    "conditions": [
+     "Chronic Lymphocytic Leukemia",
+     "Small Lymphocytic Lymphoma"
+    ]
+   },
+   {
+    "nct_id": "NCT02049515",
+    "title": "A Phase 3 Extension Study of Duvelisib and Ofatumumab in Participants With CLL/SLL Previously Enrolled in Study IPI-145-07",
+    "status": "COMPLETED",
+    "start": "2013-12",
+    "phases": [
+     "PHASE3"
+    ],
+    "interventions": [
+     "IPI-145",
+     "Ofatumumab"
+    ],
+    "conditions": [
+     "Chronic Lymphocytic Leukemia",
+     "Small Lymphocytic Lymphoma"
+    ]
+   },
+   {
+    "nct_id": "NCT01762202",
+    "title": "Assessment of Efficacy and Safety of Front-line Fludarabine, Cyclophoshamide and Ofatumumab Chemoimmunotherapy in Young Patients With Chronic Lymphocytic Leukemia.",
+    "status": "COMPLETED",
+    "start": "2013-11-05",
+    "phases": [
+     "PHASE2"
+    ],
+    "interventions": [
+     "Cyclophosphamide",
+     "Fludarabine",
+     "Ofatumumab"
+    ],
+    "conditions": [
+     "B-cell Lymphoid Leukemia",
+     "Young Patients"
+    ]
+   },
+   {
+    "nct_id": "NCT01515176",
+    "title": "Ofatumumab and Dinaciclib in Treating Patients With Relapsed or Refractory Chronic Lymphocytic Leukemia, Small Lymphocytic Lymphoma, or B-Cell Prolymphocytic Leukemia",
+    "status": "COMPLETED",
+    "start": "2012-01",
+    "phases": [
+     "PHASE1",
+     "PHASE2"
+    ],
+    "interventions": [
+     "Dinaciclib",
+     "Laboratory Biomarker Analysis",
+     "Ofatumumab",
+     "Pharmacological Study"
+    ],
+    "conditions": [
+     "Chronic Lymphocytic Leukemia",
+     "Prolymphocytic Leukemia",
+     "Recurrent Small Lymphocytic Lymphoma",
+     "Refractory Chronic Lymphocytic Leukemia"
+    ]
+   },
+   {
+    "nct_id": "NCT01110031",
+    "title": "Ofatumumab Cardiac Repolarization (QTc) Study in Fludarabine-Refractory Chronic Lymphocytic Leukemia Subjects",
+    "status": "COMPLETED",
+    "start": "2010-05-13",
+    "phases": [
+     "PHASE1"
+    ],
+    "interventions": [
+     "Ofatumumab"
+    ],
+    "conditions": [
+     "Leukaemia, Lymphocytic, Chronic"
+    ]
+   },
+   {
+    "nct_id": "NCT01113632",
+    "title": "Ofatumumab for Patients With Previously Untreated Chronic Lymphocytic Leukemia or Small Lymphocytic Lymphoma",
+    "status": "COMPLETED",
+    "start": "2010-07",
+    "phases": [
+     "PHASE2"
+    ],
+    "interventions": [
+     "Ofatumumab"
+    ],
+    "conditions": [
+     "Chronic Lymphocytic Leukemia",
+     "Small Lymphocytic Lymphoma"
+    ]
+   },
+   {
+    "nct_id": "NCT01497496",
+    "title": "Ofatumumab/Methylprednisolone and Ofatumumab/Lenalidomide for Relapsed/Refractory Chronic Lymphocytic Leukemia/Small Lymphocytic Lymphoma (CLL/SLL)",
+    "status": "COMPLETED",
+    "start": "2012-01-26",
+    "phases": [
+     "PHASE2"
+    ],
+    "interventions": [
+     "High Dose Methylprednisolone (HDMP)",
+     "Ofatumumab",
+     "Lenalidomide"
+    ],
+    "conditions": [
+     "Chronic Lymphocytic Leukemia",
+     "Small Lymphocytic Lymphoma"
+    ]
+   },
+   {
+    "nct_id": "NCT01578707",
+    "title": "A Phase 3 Study of Ibrutinib (PCI-32765) Versus Ofatumumab in Patients With Relapsed or Refractory Chronic Lymphocytic Leukemia",
+    "status": "COMPLETED",
+    "start": "2012-06",
+    "phases": [
+     "PHASE3"
+    ],
+    "interventions": [
+     "ofatumumab",
+     "ibrutinib"
+    ],
+    "conditions": [
+     "Relapsed or Refractory Chronic Lymphocytic Leukemia",
+     "Small Lymphocytic Lymphoma"
+    ]
+   },
+   {
+    "nct_id": "NCT01239394",
+    "title": "Ofatumumab for Initial Systemic Treatment of Indolent B-cell Lymphoma",
+    "status": "COMPLETED",
+    "start": "2010-12",
+    "phases": [
+     "PHASE2"
+    ],
+    "interventions": [
+     "ofatumumab"
+    ],
+    "conditions": [
+     "Follicular Lymphoma",
+     "Marginal Zone Lymphoma",
+     "Small Lymphocytic Lymphoma"
+    ]
+   },
+   {
+    "nct_id": "NCT01580228",
+    "title": "A Phase 3 Study Comparing Dinaciclib Versus Ofatumumab in Patients With Refractory Chronic Lymphocytic Leukemia (P07714)",
+    "status": "COMPLETED",
+    "start": "2012-08",
+    "phases": [
+     "PHASE3"
+    ],
+    "interventions": [
+     "Dinaciclib",
+     "Ofatumumab"
+    ],
+    "conditions": [
+     "Chronic Lymphocytic Leukemia (CLL)"
+    ]
+   },
+   {
+    "nct_id": "NCT01145209",
+    "title": "Ofatumumab-based Induction Chemoimmunotherapy in Previously Untreated Patients With CLL/SLL",
+    "status": "COMPLETED",
+    "start": "2010-07-01",
+    "phases": [
+     "PHASE2"
+    ],
+    "interventions": [
+     "Fludarabine Phosphate",
+     "Ofatumumab",
+     "Cyclophosphamide"
+    ],
+    "conditions": [
+     "Small Lymphocytic Lymphoma",
+     "CLL (Chronic Lymphocytic Leukemia)"
+    ]
+   },
+   {
+    "nct_id": "NCT02388048",
+    "title": "Ofatumumab & Ibrutinib + Allogeneic Bone Marrow Transplant or Consolidation in High Risk Chronic Lymphocytic Leukemia",
+    "status": "COMPLETED",
+    "start": "2015-10",
+    "phases": [
+     "PHASE2"
+    ],
+    "interventions": [
+     "Ibrutinib + ofatumumab"
+    ],
+    "conditions": [
+     "Leukemia, Lymphoblastic, Chronic"
+    ]
+   },
+   {
+    "nct_id": "NCT01532700",
+    "title": "An Open-Label Phase 2 Study of Ofatumumab (Arzerra) in Combination With Oral GSK2110183 in the Treatment of Relapsed and Refractory Chronic Lymphocytic Leukemia (CLL)",
+    "status": "COMPLETED",
+    "start": "2012-02",
+    "phases": [
+     "PHASE2"
+    ],
+    "interventions": [
+     "Ofatumumab with GSK2110183"
+    ],
+    "conditions": [
+     "Chronic Lymphocytic Leukemia (CLL)"
+    ]
+   },
+   {
+    "nct_id": "NCT01453062",
+    "title": "Phase IV Observational Study in Chronic Lymphocytic Leukemia",
+    "status": "COMPLETED",
+    "start": "2011-09",
+    "phases": null,
+    "interventions": [
+     "Arzerra"
+    ],
+    "conditions": [
+     "Leukaemia, Lymphocytic, Chronic"
+    ]
+   },
+   {
+    "nct_id": "NCT01809847",
+    "title": "Ofatumumab Induction and Maintenance in Elderly Patients With Poor Risk CLL in the Context of Allogeneic Transplantation",
+    "status": "COMPLETED",
+    "start": "2013-03",
+    "phases": [
+     "PHASE2"
+    ],
+    "interventions": [
+     "Ofatumumab"
+    ],
+    "conditions": [
+     "Chronic Lymphatic Leukemia"
+    ]
+   },
+   {
+    "nct_id": "NCT01520922",
+    "title": "Ofatumumab Plus Bendamustine in Frontline and Relapsed Chronic Lymphocytic Leukaemia (CLL)",
+    "status": "COMPLETED",
+    "start": "2012-03",
+    "phases": [
+     "PHASE2"
+    ],
+    "interventions": [
+     "Ofatumumab",
+     "Bendamustine"
+    ],
+    "conditions": [
+     "Chronic Lymphocytic Leukemia (CLL)",
+     "Leukaemia, Lymphocytic, Chronic"
+    ]
+   },
+   {
+    "nct_id": "NCT01563055",
+    "title": "A Phase I/II, Open-label Study of Ofatumumab Added to Chlorambucil in Previously Untreated Japanese Patients With Chronic Lymphocytic Leukemia",
+    "status": "COMPLETED",
+    "start": "2012-04",
+    "phases": [
+     "PHASE2"
+    ],
+    "interventions": [
+     "chlorambucil, tablets",
+     "ofatumumab (GSK1841157) infusion"
+    ],
+    "conditions": [
+     "Leukaemia, Lymphocytic, Chronic"
+    ]
+   },
+   {
+    "nct_id": "NCT01171378",
+    "title": "Study of Cyclophosphamide, Hydroxydaunorubicin, Oncovin, Prednisone (CHOP) With Ofatumumab in Patients With Richter's Syndrome",
+    "status": "COMPLETED",
+    "start": "2011-04",
+    "phases": [
+     "PHASE2"
+    ],
+    "interventions": [
+     "Ofatumumab"
+    ],
+    "conditions": [
+     "Richter's Syndrome"
+    ]
+   },
+   {
+    "nct_id": "NCT01313689",
+    "title": "Ofatumumab vs Physician's Choice in Subjects With Bulky Fludarabine-Refractory Chronic Lymphocytic Leukemia",
+    "status": "COMPLETED",
+    "start": "2011-04-14",
+    "phases": [
+     "PHASE3"
+    ],
+    "interventions": [
+     "Ofatumumab",
+     "Physicians' Choice"
+    ],
+    "conditions": [
+     "Leukaemia"
+    ]
+   }
+  ]
+ }
+}

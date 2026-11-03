@@ -1,0 +1,118 @@
+{
+ "nct_id": "NCT04035668",
+ "title": "A Phase 2 Study to Evaluate the Safety and Efficacy of LOU064 in Patients With Moderate to Severe Sj\u00f6gren's Syndrome",
+ "official_title": "An Adaptive Phase 2 Randomized Double-blind, Placebo-controlled Multi-center Study to Evaluate the Safety and Efficacy of Multiple LOU064 Doses in Patients With Moderate to Severe Sj\u00f6gren's Syndrome (LOUiSSe)",
+ "conditions": [
+  "Sj\u00f6gren Syndrome"
+ ],
+ "phases": [
+  "PHASE2"
+ ],
+ "sponsor": {
+  "name": "Novartis Pharmaceuticals",
+  "class": "INDUSTRY"
+ },
+ "start": "2019-07-12",
+ "completion": "2021-11-23",
+ "why_stopped": "Sponsor's decision",
+ "enrollment": {
+  "count": 73,
+  "type": "ACTUAL"
+ },
+ "arm_groups": [
+  {
+   "label": "Remibrutinib 100 mg bid",
+   "type": "EXPERIMENTAL",
+   "description": "Remibrutinib 100 mg twice daily (bid)",
+   "interventionNames": [
+    "Drug: Remibrutinib"
+   ]
+  },
+  {
+   "label": "Remibrutinib 100 mg qd",
+   "type": "EXPERIMENTAL",
+   "description": "Remibrutinib 100 mg once daily (qd)",
+   "interventionNames": [
+    "Drug: Remibrutinib",
+    "Drug: Placebo"
+   ]
+  },
+  {
+   "label": "Placebo",
+   "type": "PLACEBO_COMPARATOR",
+   "description": "Placebo group",
+   "interventionNames": [
+    "Drug: Placebo"
+   ]
+  }
+ ],
+ "interventions": [
+  {
+   "type": "DRUG",
+   "name": "Remibrutinib",
+   "other_names": [
+    "LOU064"
+   ]
+  }
+ ],
+ "signal": {
+  "outcome_index": 0,
+  "title": "Change From Baseline in EULAR Sj\u00f6gren's Syndrome Disease Activity Index (ESSDAI) Total Score at Week 24",
+  "time_frame": "Baseline, Week 24",
+  "param_type": "LEAST_SQUARES_MEAN",
+  "unit": "score on scale",
+  "groups": {
+   "OG000": "Remibrutinib 100 mg qd",
+   "OG001": "Remibrutinib 100 mg Bid",
+   "OG002": "Any Remibrutinib",
+   "OG003": "Placebo"
+  },
+  "comparisons": [
+   {
+    "level": "B",
+    "groups": [
+     "OG000"
+    ],
+    "controls": [
+     "OG003"
+    ],
+    "significant": true,
+    "direction": 1,
+    "p": 0.0017776009773045054,
+    "p_raw": null,
+    "test": "z",
+    "ci": null
+   },
+   {
+    "level": "B",
+    "groups": [
+     "OG001"
+    ],
+    "controls": [
+     "OG003"
+    ],
+    "significant": false,
+    "direction": 1,
+    "p": 0.030342275247901673,
+    "p_raw": null,
+    "test": "z",
+    "ci": null
+   }
+  ],
+  "threshold": 0.025
+ },
+ "j1_subtype": "UNSPECIFIED_SPONSOR_DECISION",
+ "openfda": {
+  "Remibrutinib": {
+   "drugsfda": {
+    "_http_error": 404
+   },
+   "labels": {
+    "_http_error": 404
+   }
+  }
+ },
+ "later_studies": {
+  "Remibrutinib | Sj\u00f6gren Syndrome": []
+ }
+}

@@ -1,0 +1,324 @@
+{
+ "nct_id": "NCT03586284",
+ "title": "Systemic and Topical Antivirals for Control of Cytomegalovirus Anterior Uveitis: Treatment Outcomes",
+ "official_title": "Systemic and Topical Antivirals for Control of Cytomegalovirus Anterior Uveitis: Treatment",
+ "conditions": [
+  "Cytomegalovirus Anterior Uveitis"
+ ],
+ "phases": [
+  "PHASE2",
+  "PHASE3"
+ ],
+ "sponsor": {
+  "name": "University of California, San Francisco",
+  "class": "OTHER"
+ },
+ "start": "2020-03-15",
+ "completion": "2024-11-13",
+ "why_stopped": "Funding discontinued.",
+ "enrollment": {
+  "count": 51,
+  "type": "ACTUAL"
+ },
+ "arm_groups": [
+  {
+   "label": "Oral Valganciclovir",
+   "type": "ACTIVE_COMPARATOR",
+   "description": "Oral Valganciclovir 900mg PO BID Topical placebo solution, 1 drop applied 6 times daily",
+   "interventionNames": [
+    "Drug: Valganciclovir Hydrochloride",
+    "Drug: Topical placebo"
+   ]
+  },
+  {
+   "label": "Topical Ganciclovir 2%",
+   "type": "ACTIVE_COMPARATOR",
+   "description": "Topical Ganciclovir 2% solution, 1 drop applied 6 times daily Placebo pills PO BID",
+   "interventionNames": [
+    "Drug: Ganciclovir Sodium",
+    "Drug: Placebo Oral Tablet"
+   ]
+  },
+  {
+   "label": "Placebo",
+   "type": "PLACEBO_COMPARATOR",
+   "description": "Topical placebo solution, 1 drop applied 6 times daily Placebo pills PO BID",
+   "interventionNames": [
+    "Drug: Placebo Oral Tablet",
+    "Drug: Topical placebo"
+   ]
+  }
+ ],
+ "interventions": [
+  {
+   "type": "DRUG",
+   "name": "Valganciclovir Hydrochloride",
+   "other_names": []
+  },
+  {
+   "type": "DRUG",
+   "name": "Ganciclovir Sodium",
+   "other_names": []
+  }
+ ],
+ "signal": {
+  "outcome_index": 0,
+  "title": "Change in CMV Viral Load",
+  "time_frame": "7 days",
+  "param_type": "MEAN",
+  "unit": "log10 IU/mL",
+  "groups": {
+   "OG000": "Oral Valganciclovir",
+   "OG001": "Topical Ganciclovir 2%",
+   "OG002": "Placebo"
+  },
+  "comparisons": [
+   {
+    "level": "B",
+    "groups": [
+     "OG000"
+    ],
+    "controls": [
+     "OG002"
+    ],
+    "significant": true,
+    "direction": 1,
+    "p": 0.02361344758617549,
+    "p_raw": null,
+    "test": "welch_t",
+    "ci": null
+   },
+   {
+    "level": "B",
+    "groups": [
+     "OG001"
+    ],
+    "controls": [
+     "OG002"
+    ],
+    "significant": false,
+    "direction": 1,
+    "p": 0.35056785908326504,
+    "p_raw": null,
+    "test": "welch_t",
+    "ci": null
+   }
+  ],
+  "threshold": 0.025
+ },
+ "j1_subtype": "FUNDING",
+ "openfda": {
+  "Valganciclovir Hydrochloride": {
+   "drugsfda": [
+    {
+     "application": "ANDA200790",
+     "sponsor": "STRIDES PHARMA INTL",
+     "brand": [
+      "VALGANCICLOVIR"
+     ],
+     "products": [
+      "VALGANCICLOVIR HYDROCHLORIDE"
+     ],
+     "first_approval": "20141104"
+    },
+    {
+     "application": "ANDA204750",
+     "sponsor": "AUROBINDO PHARMA LTD",
+     "brand": [
+      "VALGANCICLOVIR HYDROCHLORIDE"
+     ],
+     "products": [
+      "VALGANCICLOVIR HYDROCHLORIDE"
+     ],
+     "first_approval": "20160331"
+    },
+    {
+     "application": "ANDA215124",
+     "sponsor": "AUROBINDO PHARMA",
+     "brand": [
+      "VALGANCICLOVIR"
+     ],
+     "products": [
+      "VALGANCICLOVIR HYDROCHLORIDE"
+     ],
+     "first_approval": "20221117"
+    },
+    {
+     "application": "ANDA205220",
+     "sponsor": "ACTAVIS LABS FL INC",
+     "brand": [
+      "VALGANCICLOVIR HYDROCHLORIDE FOR ORAL"
+     ],
+     "products": [
+      "VALGANCICLOVIR HYDROCHLORIDE"
+     ],
+     "first_approval": "20160718"
+    },
+    {
+     "application": "ANDA211475",
+     "sponsor": "HETERO LABS LTD V",
+     "brand": [
+      "VALGANCICLOVIR"
+     ],
+     "products": [
+      "VALGANCICLOVIR HYDROCHLORIDE"
+     ],
+     "first_approval": "20221004"
+    }
+   ],
+   "labels": [
+    {
+     "generic": [
+      "VALGANCICLOVIR HYDROCHLORIDE"
+     ],
+     "brand": [
+      "Valganciclovir hydrochloride for Oral"
+     ],
+     "indications": "1 INDICATIONS AND USAGE Valganciclovir for oral solution is a deoxynucleoside analogue cytomegalovirus (CMV) DNA polymerase inhibitor indicated for: Pediatric Patients ( 1.2 ) Prevention of CMV disease in kidney and heart transplant patients at high risk. 1.2 Pediatric Patients Prevention of CMV Disease: Valganciclovir is indicated for the prevention of CMV disease in kidney transplant patients (4 months to 16 years of age) and heart transplant patients (1 month to 16 years of age) at high risk [see Clinical Studies ( 14.2 )] ."
+    },
+    {
+     "generic": [
+      "VALGANCICLOVIR HYDROCHLORIDE"
+     ],
+     "brand": [
+      "Valganciclovir"
+     ],
+     "indications": "1 INDICATIONS AND USAGE Valganciclovir Tablets, USP are a deoxynucleoside analogue cytomegalovirus (CMV) DNA polymerase inhibitor indicated for: Adult Patients (1.1) Treatment of CMV retinitis in patients with acquired immunodeficiency syndrome (AIDS). Prevention of CMV disease in kidney, heart, and kidney-pancreas transplant patients at high risk. Pediatric Patients (1.2) Prevention of CMV disease in kidney and heart transplant patients at high risk. 1.1 Adult Patients Treatment of Cytomegalovirus (CMV) Retinitis : Valganciclovir Tablets, USP are indicated for the treatment of CMV retinitis in patients with acquired immunodeficiency syndrome (AIDS) [ see Clinical Studies (14.1) ]. Prevention of CMV Disease : Valganciclovir Tablets, USP are indicated for the prevention of CMV disease in kidney, heart, and kidney-pancreas transplant patients at high risk (Donor CMV seropositive/Recipient CMV seronegative [D+/R-]) [ see Clinical Studies (14.1) ]. 1.2 Pediatric Patients Prevention of CMV Disease : Valganciclovir Tablets, USP are indicated for the prevention of CMV disease in kidney transplant patients (4 months to 16 years of age) and heart transplant patients (1 month to 16 years of age) at high risk [ see Clinical Studies (14.2) ]."
+    },
+    {
+     "generic": [
+      "VALGANCICLOVIR HYDROCHLORIDE"
+     ],
+     "brand": [
+      "Valganciclovir"
+     ],
+     "indications": "1 INDICATIONS AND USAGE Valganciclovir is a deoxynucleoside analogue cytomegalovirus (CMV) DNA polymerase inhibitor indicated for: Adult Patients (1.1) Treatment of CMV retinitis in patients with acquired immunodeficiency syndrome (AIDS). Prevention of CMV disease in kidney, heart, and kidney-pancreas transplant patients at high risk. Pediatric Patients (1.2) Prevention of CMV disease in kidney and heart transplant patients at high risk. 1.1 Adult Patients Treatment of Cytomegalovirus (CMV) Retinitis: Valganciclovir for oral solution is indicated for the treatment of CMV retinitis in patients with acquired immunodeficiency syndrome (AIDS) [see Clinical Studies (14.1) ]. Prevention of CMV Disease: Valganciclovir for oral solution is indicated for the prevention of CMV disease in kidney, heart, and kidney-pancreas transplant patients at high risk (Donor CMV seropositive/Recipient CMV seronegative [D+/R-]) [see Clinical Studies (14.1) ]. 1.2 Pediatric Patients Prevention of CMV Disease: Valganciclovir for oral solution is indicated for the prevention of CMV disease in kidney transplant patients (4 months to 16 years of age) and heart transplant patients (1 month to 16 years of age) at high risk [see Clinical Studies (14.2) ]."
+    }
+   ]
+  },
+  "Ganciclovir Sodium": {
+   "drugsfda": [
+    {
+     "application": "ANDA076222",
+     "sponsor": "HIKMA",
+     "brand": [
+      "GANCICLOVIR"
+     ],
+     "products": [
+      "GANCICLOVIR SODIUM"
+     ],
+     "first_approval": "20030716"
+    },
+    {
+     "application": "ANDA207645",
+     "sponsor": "PHARMASCIENCE INC",
+     "brand": [
+      "GANCICLOVIR"
+     ],
+     "products": [
+      "GANCICLOVIR SODIUM"
+     ],
+     "first_approval": "20171208"
+    },
+    {
+     "application": "ANDA090658",
+     "sponsor": "FRESENIUS KABI USA",
+     "brand": [
+      "GANCICLOVIR"
+     ],
+     "products": [
+      "GANCICLOVIR SODIUM"
+     ],
+     "first_approval": "20100621"
+    },
+    {
+     "application": "ANDA204204",
+     "sponsor": "HAINAN POLY",
+     "brand": [
+      "GANCICLOVIR",
+      "GANCICLOVIR SODIUM"
+     ],
+     "products": [
+      "GANCICLOVIR SODIUM"
+     ],
+     "first_approval": "20181108"
+    }
+   ],
+   "labels": [
+    {
+     "generic": [
+      "GANCICLOVIR SODIUM"
+     ],
+     "brand": [
+      "Ganciclovir"
+     ],
+     "indications": "1 INDICATIONS AND USAGE Ganciclovir Injection Ganciclovir Injection is a deoxynucleoside analogue cytomegalovirus (CMV) DNA polymerase inhibitor indicated for the: treatment of CMV retinitis in immunocompromised adult patients, including patients with acquired immunodeficiency syndrome (AIDS). ( 1.1 ) prevention of CMV disease in adult transplant recipients at risk for CMV disease. ( 1.2 ) 1.1 Treatment of CMV Retinitis Ganciclovir Injection is indicated for the treatment of cytomegalovirus (CMV) retinitis in immunocompromised adult patients, including patients with acquired immunodeficiency syndrome (AIDS) [see Clinical Studies (14.1 )]. 1.2 Prevention of CMV Disease in Transplant Recipients Ganciclovir Injection is indicated for the prevention of CMV disease in adult transplant recipients at risk for CMV disease [see Clinical Studies (14.2) ]."
+    },
+    {
+     "generic": [
+      "GANCICLOVIR SODIUM"
+     ],
+     "brand": [
+      "Ganciclovir"
+     ],
+     "indications": "1 INDICATIONS AND USAGE Ganciclovir for Injection is a deoxynucleoside analogue cytomegalovirus (CMV) DNA polymerase inhibitor indicated for the: \u2022 treatment of CMV retinitis in immunocompromised adult patients, including patients with acquired immunodeficiency syndrome (AIDS). ( 1.1 ) \u2022 prevention of CMV disease in adult transplant recipients at risk for CMV disease. ( 1.2 ) 1.1 Treatment of CMV Retinitis Ganciclovir for Injection is indicated for the treatment of cytomegalovirus (CMV) retinitis in immunocompromised adult patients, including patients with acquired immunodeficiency syndrome (AIDS) [see Clinical Studies ( 14.1 )] . 1.2 Prevention of CMV Disease in Transplant Recipients Ganciclovir for Injection is indicated for the prevention of CMV disease in adult transplant recipients at risk for CMV disease [see Clinical Studies ( 14.2 )]."
+    },
+    {
+     "generic": [
+      "GANCICLOVIR SODIUM"
+     ],
+     "brand": [
+      "Ganciclovir"
+     ],
+     "indications": "1 INDICATIONS AND USAGE Ganciclovir for Injection, USP is a deoxynucleoside analogue cytomegalovirus (CMV) DNA polymerase inhibitor indicated for the: treatment of CMV retinitis in immunocompromised adult patients, including patients with acquired immunodeficiency syndrome (AIDS). ( 1.1 ) prevention of CMV disease in adult transplant recipients at risk for CMV disease. ( 1.2 ) 1.1 Treatment of CMV Retinitis Ganciclovir for Injection, USP is indicated for the treatment of cytomegalovirus (CMV) retinitis in immunocompromised adult patients, including patients with acquired immunodeficiency syndrome (AIDS) [see Clinical Studies ( 14.1 )] . 1.2 Prevention of CMV Disease in Transplant Recipients Ganciclovir for Injection, USP is indicated for the prevention of CMV disease in adult transplant recipients at risk for CMV disease [see Clinical Studies ( 14.2 )]. 1.1 Treatment of CMV Retinitis Ganciclovir for Injection, USP is indicated for the treatment of cytomegalovirus (CMV) retinitis in immunocompromised adult patients, including patients with acquired immunodeficiency syndrome (AIDS) [see Clinical Studies ( 14.1 )] . 1.2 Prevention of CMV Disease in Transplant Recipients Ganciclovir for Injection, USP is indicated for the prevention of CMV disease in adult transplant recipients at risk for CMV disease [see Clinical Studies ( 14.2 )]."
+    }
+   ]
+  }
+ },
+ "later_studies": {
+  "Valganciclovir Hydrochloride | Cytomegalovirus Anterior Uveitis": [
+   {
+    "nct_id": "NCT07513623",
+    "title": "Systemic and Topical Antiviral Control of Cytomegalovirus Anterior Uveitis: Treatment Outcomes - Trials I and II",
+    "status": "NOT_YET_RECRUITING",
+    "start": "2026-11-01",
+    "phases": [
+     "PHASE2"
+    ],
+    "interventions": [
+     "Valganciclovir",
+     "Ganciclovir (GCV)",
+     "Placebo"
+    ],
+    "conditions": [
+     "Cytomegalovirus (CMV)",
+     "Anterior Uveitis",
+     "Infectious Uveitis",
+     "CMV Infection"
+    ]
+   }
+  ],
+  "Ganciclovir Sodium | Cytomegalovirus Anterior Uveitis": [
+   {
+    "nct_id": "NCT07513623",
+    "title": "Systemic and Topical Antiviral Control of Cytomegalovirus Anterior Uveitis: Treatment Outcomes - Trials I and II",
+    "status": "NOT_YET_RECRUITING",
+    "start": "2026-11-01",
+    "phases": [
+     "PHASE2"
+    ],
+    "interventions": [
+     "Valganciclovir",
+     "Ganciclovir (GCV)",
+     "Placebo"
+    ],
+    "conditions": [
+     "Cytomegalovirus (CMV)",
+     "Anterior Uveitis",
+     "Infectious Uveitis",
+     "CMV Infection"
+    ]
+   }
+  ]
+ }
+}

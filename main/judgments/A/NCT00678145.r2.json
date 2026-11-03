@@ -1,0 +1,30 @@
+{
+  "nct_id": "NCT00678145",
+  "schema_version": "1.3",
+  "agent": "A",
+  "model": "claude-sonnet-5-5",
+  "j1": {"category": "ENROLLMENT", "subtype": null, "evidence": {"path": "protocolSection.statusModule.whyStopped", "quote": "terminated due to enrollment + feasibility issues"}},
+  "outcomes": [
+    {
+      "outcome_index": 4,
+      "j2": {"experimental_group_ids": ["OG000"], "control_group_id": "OG001", "pooled_control_group_ids": [],
+             "evidence": [{"path": "resultsSection.outcomeMeasuresModule.outcomeMeasures[4].groups[1].title", "quote": "Matched Placebo"}]},
+      "j3": {"comparison_type": "SUPERIORITY", "evidence": null},
+      "j4": {"better": "HIGHER", "favorable_category_index": null, "evidence": {"path": "resultsSection.outcomeMeasuresModule.outcomeMeasures[4].title", "quote": "Counterregulatory Response to Hypoglycemia"}},
+      "j5": {"class_index": 1, "evidence": {"path": "resultsSection.outcomeMeasuresModule.outcomeMeasures[4].classes[1].title", "quote": "for third clamp episode (Day 2)"}},
+      "j6": [],
+      "j7": {"outcome_type": "PHARMACOKINETIC", "evidence": {"path": "resultsSection.outcomeMeasuresModule.outcomeMeasures[4].groups[0].description", "quote": "Healthy participants received"}}
+    },
+    {
+      "outcome_index": 5,
+      "j2": {"experimental_group_ids": ["OG000"], "control_group_id": "OG001", "pooled_control_group_ids": [],
+             "evidence": [{"path": "resultsSection.outcomeMeasuresModule.outcomeMeasures[5].groups[1].title", "quote": "Matched Placebo"}]},
+      "j3": {"comparison_type": "SUPERIORITY", "evidence": null},
+      "j4": {"better": "HIGHER", "favorable_category_index": null, "evidence": {"path": "resultsSection.outcomeMeasuresModule.outcomeMeasures[5].title", "quote": "Counterregulatory Response to Hypoglycemia"}},
+      "j5": {"class_index": 2, "evidence": {"path": "resultsSection.outcomeMeasuresModule.outcomeMeasures[5].classes[2].title", "quote": "for third clamp episode (Day 2)"}},
+      "j6": [],
+      "j7": {"outcome_type": "EFFICACY", "evidence": {"path": "resultsSection.outcomeMeasuresModule.outcomeMeasures[5].title", "quote": "Counterregulatory Response to Hypoglycemia"}}
+    }
+  ],
+  "notes": "Outcome 4 names healthy participants (PK per rule m); outcome 5 does not name population, so EFFICACY. Direction HIGHER is an assumption."
+}

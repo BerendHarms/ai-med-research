@@ -158,7 +158,213 @@
      "quote": "Solicited Systemic Reactions"
     }
    }
+  },
+  {
+   "outcome_index": 5,
+   "j2": {
+    "experimental_group_ids": [
+     "OG000",
+     "OG002",
+     "OG003",
+     "OG004"
+    ],
+    "control_group_id": "OG001",
+    "pooled_control_group_ids": [
+     "OG005"
+    ],
+    "evidence": [
+     {
+      "path": "resultsSection.outcomeMeasuresModule.outcomeMeasures[5].groups[1].title",
+      "quote": "Cohort 1: Group 2: Placebo"
+     },
+     {
+      "path": "resultsSection.outcomeMeasuresModule.outcomeMeasures[5].groups[5].title",
+      "quote": "Cohort 2: Group 4: Placebo"
+     }
+    ]
+   },
+   "j3": {
+    "comparison_type": "SUPERIORITY",
+    "evidence": null
+   },
+   "j4": {
+    "better": "LOWER",
+    "favorable_category_index": null,
+    "evidence": {
+     "path": "resultsSection.outcomeMeasuresModule.outcomeMeasures[5].title",
+     "quote": "Number of Participants With Unsolicited Adverse Events"
+    }
+   },
+   "j5": {
+    "class_index": null,
+    "evidence": null
+   },
+   "j6": [],
+   "j7": {
+    "outcome_type": "SAFETY",
+    "evidence": {
+     "path": "resultsSection.outcomeMeasuresModule.outcomeMeasures[5].title",
+     "quote": "Number of Participants With Unsolicited Adverse Events"
+    }
+   }
+  },
+  {
+   "outcome_index": 6,
+   "j2": {
+    "experimental_group_ids": [
+     "OG000",
+     "OG002",
+     "OG003",
+     "OG004"
+    ],
+    "control_group_id": "OG001",
+    "pooled_control_group_ids": [
+     "OG005"
+    ],
+    "evidence": [
+     {
+      "path": "resultsSection.outcomeMeasuresModule.outcomeMeasures[6].groups[1].title",
+      "quote": "Cohort 1: Group 2: Placebo"
+     },
+     {
+      "path": "resultsSection.outcomeMeasuresModule.outcomeMeasures[6].groups[5].title",
+      "quote": "Cohort 2: Group 4: Placebo"
+     }
+    ]
+   },
+   "j3": {
+    "comparison_type": "SUPERIORITY",
+    "evidence": null
+   },
+   "j4": {
+    "better": "LOWER",
+    "favorable_category_index": null,
+    "evidence": {
+     "path": "resultsSection.outcomeMeasuresModule.outcomeMeasures[6].title",
+     "quote": "Number of Participants With Medically Attended Adverse Events"
+    }
+   },
+   "j5": {
+    "class_index": null,
+    "evidence": null
+   },
+   "j6": [],
+   "j7": {
+    "outcome_type": "SAFETY",
+    "evidence": {
+     "path": "resultsSection.outcomeMeasuresModule.outcomeMeasures[6].title",
+     "quote": "Number of Participants With Medically Attended Adverse Events"
+    }
+   }
+  },
+  {
+   "outcome_index": 7,
+   "j2": {
+    "experimental_group_ids": [
+     "OG000",
+     "OG002",
+     "OG003",
+     "OG004"
+    ],
+    "control_group_id": "OG001",
+    "pooled_control_group_ids": [
+     "OG005"
+    ],
+    "evidence": [
+     {
+      "path": "resultsSection.outcomeMeasuresModule.outcomeMeasures[7].groups[1].title",
+      "quote": "Cohort 1: Group 2: Placebo"
+     },
+     {
+      "path": "resultsSection.outcomeMeasuresModule.outcomeMeasures[7].groups[5].title",
+      "quote": "Cohort 2: Group 4: Placebo"
+     }
+    ]
+   },
+   "j3": {
+    "comparison_type": "SUPERIORITY",
+    "evidence": null
+   },
+   "j4": {
+    "better": "LOWER",
+    "favorable_category_index": null,
+    "evidence": {
+     "path": "resultsSection.outcomeMeasuresModule.outcomeMeasures[7].title",
+     "quote": "Number of Participants With Serious Adverse Events"
+    }
+   },
+   "j5": {
+    "class_index": null,
+    "evidence": null
+   },
+   "j6": [],
+   "j7": {
+    "outcome_type": "SAFETY",
+    "evidence": {
+     "path": "resultsSection.outcomeMeasuresModule.outcomeMeasures[7].title",
+     "quote": "Number of Participants With Serious Adverse Events"
+    }
+   }
+  },
+  {
+   "outcome_index": 8,
+   "j2": {
+    "experimental_group_ids": [
+     "OG000",
+     "OG002",
+     "OG003",
+     "OG004"
+    ],
+    "control_group_id": "OG001",
+    "pooled_control_group_ids": [
+     "OG005"
+    ],
+    "evidence": [
+     {
+      "path": "resultsSection.outcomeMeasuresModule.outcomeMeasures[8].groups[1].title",
+      "quote": "Cohort 1: Group 2: Placebo"
+     },
+     {
+      "path": "resultsSection.outcomeMeasuresModule.outcomeMeasures[8].groups[5].title",
+      "quote": "Cohort 2: Group 4: Placebo"
+     }
+    ]
+   },
+   "j3": {
+    "comparison_type": "SUPERIORITY",
+    "evidence": null
+   },
+   "j4": {
+    "better": "LOWER",
+    "favorable_category_index": null,
+    "evidence": {
+     "path": "resultsSection.outcomeMeasuresModule.outcomeMeasures[8].title",
+     "quote": "Number of Participants With Adverse Events of Special Interest (AESIs)"
+    }
+   },
+   "j5": {
+    "class_index": null,
+    "evidence": null
+   },
+   "j6": [],
+   "j7": {
+    "outcome_type": "SAFETY",
+    "evidence": {
+     "path": "resultsSection.outcomeMeasuresModule.outcomeMeasures[8].title",
+     "quote": "Number of Participants With Adverse Events of Special Interest (AESIs)"
+    }
+   }
   }
  ],
- "notes": ""
+ "notes": "",
+ "rounds": [
+  {
+   "round": "r2",
+   "agent": "A"
+  },
+  {
+   "round": "r3",
+   "agent": "A"
+  }
+ ]
 }

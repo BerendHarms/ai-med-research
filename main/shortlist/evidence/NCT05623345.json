@@ -1,0 +1,142 @@
+{
+ "nct_id": "NCT05623345",
+ "title": "Psoriatic Arthritis Study of Izokibep",
+ "official_title": "A Randomized, Double-blind, Placebo-controlled, Multicenter Phase 2b/3 Study to Evaluate the Efficacy and Safety of Izokibep in Subjects With Active Psoriatic Arthritis",
+ "conditions": [
+  "Psoriatic Arthritis"
+ ],
+ "phases": [
+  "PHASE2",
+  "PHASE3"
+ ],
+ "sponsor": {
+  "name": "ACELYRIN Inc.",
+  "class": "INDUSTRY"
+ },
+ "start": "2022-11-21",
+ "completion": "2024-08-08",
+ "why_stopped": "Per our 13Aug24 press release, we announced discontinuation of internal development in this indication. This decision was not due to safety reasons.",
+ "enrollment": {
+  "count": 351,
+  "type": "ACTUAL"
+ },
+ "arm_groups": [
+  {
+   "label": "Group 1",
+   "type": "EXPERIMENTAL",
+   "description": "Placebo from Day 1/Week 0 to Week 15, then izokibep from Week 16 to Week 51",
+   "interventionNames": [
+    "Drug: Izokibep",
+    "Drug: Placebo to izokibep"
+   ]
+  },
+  {
+   "label": "Group 2",
+   "type": "EXPERIMENTAL",
+   "description": "Izokibep Dose 1 from Day 1/Week 0 to Week 51",
+   "interventionNames": [
+    "Drug: Izokibep"
+   ]
+  },
+  {
+   "label": "Group 3",
+   "type": "EXPERIMENTAL",
+   "description": "Izokibep Dose 2 from Day 1/Week 0 to Week 51",
+   "interventionNames": [
+    "Drug: Izokibep",
+    "Drug: Placebo to izokibep"
+   ]
+  },
+  {
+   "label": "Group 4",
+   "type": "EXPERIMENTAL",
+   "description": "Izokibep Dose 3 from Day 1/Week 0 to Week 51",
+   "interventionNames": [
+    "Drug: Izokibep",
+    "Drug: Placebo to izokibep"
+   ]
+  }
+ ],
+ "interventions": [
+  {
+   "type": "DRUG",
+   "name": "Izokibep",
+   "other_names": []
+  }
+ ],
+ "signal": {
+  "outcome_index": 0,
+  "title": "Number of Participants Who Achieved 50% Improvement in American College of Rheumatology (ACR50) at Week 16",
+  "time_frame": "Week 16",
+  "param_type": "COUNT_OF_PARTICIPANTS",
+  "unit": "Participants",
+  "groups": {
+   "OG000": "Period 1: Placebo QW",
+   "OG001": "Izokibep 80 mg Q4W",
+   "OG002": "Izokibep 160 mg Q2W",
+   "OG003": "Izokibep 160 mg QW"
+  },
+  "comparisons": [
+   {
+    "level": "A",
+    "groups": [
+     "OG001"
+    ],
+    "controls": [
+     "OG000"
+    ],
+    "significant": false,
+    "direction": 1,
+    "p": null,
+    "p_raw": "0.0377",
+    "test": "posted_p",
+    "ci": null
+   },
+   {
+    "level": "A",
+    "groups": [
+     "OG002"
+    ],
+    "controls": [
+     "OG000"
+    ],
+    "significant": true,
+    "direction": 1,
+    "p": null,
+    "p_raw": "<.0001",
+    "test": "posted_p",
+    "ci": null
+   },
+   {
+    "level": "A",
+    "groups": [
+     "OG003"
+    ],
+    "controls": [
+     "OG000"
+    ],
+    "significant": true,
+    "direction": 1,
+    "p": null,
+    "p_raw": "<.0001",
+    "test": "posted_p",
+    "ci": null
+   }
+  ],
+  "threshold": 0.016666666666666666
+ },
+ "j1_subtype": "EXPLICIT_BUSINESS",
+ "openfda": {
+  "Izokibep": {
+   "drugsfda": {
+    "_http_error": 404
+   },
+   "labels": {
+    "_http_error": 404
+   }
+  }
+ },
+ "later_studies": {
+  "Izokibep | Psoriatic Arthritis": []
+ }
+}

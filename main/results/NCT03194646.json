@@ -1,0 +1,72 @@
+{
+ "nct_id": "NCT03194646",
+ "per_outcome": [
+  {
+   "outcome_index": 0,
+   "category": "HARMFUL",
+   "reason": null,
+   "m": 3,
+   "threshold": 0.016666666666666666,
+   "class_index": 0,
+   "comparisons": [
+    {
+     "level": "B",
+     "groups": [
+      "OG000"
+     ],
+     "controls": [
+      "OG003"
+     ],
+     "significant": true,
+     "p": 1.1347652834510708e-08,
+     "direction": -1,
+     "test": "welch_t",
+     "t": -5.945252718387352,
+     "df": 210.35226886999774
+    },
+    {
+     "level": "B",
+     "groups": [
+      "OG001"
+     ],
+     "controls": [
+      "OG003"
+     ],
+     "significant": true,
+     "p": 7.245513798782991e-16,
+     "direction": -1,
+     "test": "welch_t",
+     "t": -8.537745170538523,
+     "df": 296.42333180455995
+    },
+    {
+     "level": "B",
+     "groups": [
+      "OG002"
+     ],
+     "controls": [
+      "OG003"
+     ],
+     "significant": true,
+     "p": 1.348510471008814e-06,
+     "direction": -1,
+     "test": "welch_t",
+     "t": -5.153991890806026,
+     "df": 96.73819663460601
+    }
+   ]
+  }
+ ],
+ "strict_first": {
+  "category": "HARMFUL",
+  "reason": null
+ },
+ "category": "HARMFUL",
+ "reason": null,
+ "outcome_index": 0,
+ "efficacy_only": {
+  "category": "NOT_ASSESSABLE",
+  "reason": "NO_EFFICACY_OUTCOME",
+  "outcome_index": null
+ }
+}

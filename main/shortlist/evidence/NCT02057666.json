@@ -1,0 +1,92 @@
+{
+ "nct_id": "NCT02057666",
+ "title": "Study Of Tasquinimod In Asian Chemo-Na\u00efve Patients With Metastatic Castrate-Resistant Prostate Cancer",
+ "official_title": "A Phase III, Randomised, Double-Blind, Placebo-Controlled Study Of Tasquinimod In Asian Chemo-Na\u00efve Patients With Metastatic Castrate-Resistant Prostate Cancer",
+ "conditions": [
+  "Prostatic Neoplasms, Castration-Resistant"
+ ],
+ "phases": [
+  "PHASE3"
+ ],
+ "sponsor": {
+  "name": "Ipsen",
+  "class": "INDUSTRY"
+ },
+ "start": "2014-01",
+ "completion": "2015-05",
+ "why_stopped": "Development of tasquinimod in prostate cancer discontinued",
+ "enrollment": {
+  "count": 146,
+  "type": "ACTUAL"
+ },
+ "arm_groups": [
+  {
+   "label": "Tasquinimod",
+   "type": "EXPERIMENTAL",
+   "description": "One capsule (0.25, 0.50 or 1 mg), taken orally once a day with water and food (preferably the main evening meal).",
+   "interventionNames": [
+    "Drug: Tasquinimod"
+   ]
+  },
+  {
+   "label": "Placebo",
+   "type": "PLACEBO_COMPARATOR",
+   "description": "One capsule, taken orally once a day with water and food (preferably the main evening meal).",
+   "interventionNames": [
+    "Drug: Placebo"
+   ]
+  }
+ ],
+ "interventions": [
+  {
+   "type": "DRUG",
+   "name": "Tasquinimod",
+   "other_names": [
+    "ABR-215050"
+   ]
+  }
+ ],
+ "signal": {
+  "outcome_index": 0,
+  "title": "Time to Radiological Progression-Free Survival (PFS)",
+  "time_frame": "From date of randomization until the date of first documented progression or date of death from any cause, whichever came first, assessed up to 3 years",
+  "param_type": "MEDIAN",
+  "unit": "months",
+  "groups": {
+   "OG000": "Tasquinimod",
+   "OG001": "Placebo"
+  },
+  "comparisons": [
+   {
+    "level": "A",
+    "groups": [
+     "OG000"
+    ],
+    "controls": [
+     "OG001"
+    ],
+    "significant": true,
+    "direction": 1,
+    "p": null,
+    "p_raw": "0.027",
+    "test": "posted_p",
+    "ci": null
+   }
+  ],
+  "threshold": 0.05
+ },
+ "j1_subtype": "EXPLICIT_BUSINESS",
+ "openfda": {
+  "Tasquinimod": {
+   "drugsfda": {
+    "_http_error": 404
+   },
+   "labels": {
+    "_http_error": 404
+   }
+  }
+ },
+ "later_studies": {
+  "Tasquinimod | Prostatic Neoplasms, Castration-Resistant": []
+ }
+}

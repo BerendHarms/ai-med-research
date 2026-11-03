@@ -1,0 +1,1396 @@
+{
+ "nct_id": "NCT03982199",
+ "title": "A Study of an Ad26.RSV.preF-based Regimen in the Prevention of Reverse Transcriptase Polymerase Chain Reaction (RT-PCR)-Confirmed Respiratory Syncytial Virus (RSV)-Mediated Lower Respiratory Tract Disease in Adults Aged 65 Years and Older",
+ "official_title": "A Randomized, Double-blind, Placebo-controlled Phase 2b Study to Assess the Efficacy, Immunogenicity and Safety of an Ad26.RSV.preF-based Regimen in the Prevention of RT PCR-confirmed RSV-mediated Lower Respiratory Tract Disease in Adults Aged 65 Years and Older",
+ "conditions": [
+  "Respiratory Syncytial Viruses",
+  "Respiratory Tract Diseases"
+ ],
+ "phases": [
+  "PHASE2"
+ ],
+ "sponsor": {
+  "name": "Janssen Vaccines & Prevention B.V.",
+  "class": "INDUSTRY"
+ },
+ "start": "2019-08-01",
+ "completion": "2023-05-26",
+ "why_stopped": "The study was terminated early by the sponsor due to strategic reprioritization reasons.",
+ "enrollment": {
+  "count": 5815,
+  "type": "ACTUAL"
+ },
+ "arm_groups": [
+  {
+   "label": "Group 1: RSV Vaccine",
+   "type": "EXPERIMENTAL",
+   "description": "Participants will receive a single intramuscular (IM) injection of an adenovirus serotype 26 (Ad26)-based respiratory syncytial virus (RSV) vaccine at a single dose level on Day 1. Participants will then be divided into revaccination subcohorts: 1A, 1B, and 1C to receive revaccination with Ad26.RSV.preF based vaccine at 1 year, 2 years, and 3 years respectively after the first vaccination.",
+   "interventionNames": [
+    "Biological: RSV Vaccine"
+   ]
+  },
+  {
+   "label": "Group 2: Placebo",
+   "type": "PLACEBO_COMPARATOR",
+   "description": "Participants will receive a single IM injection of placebo control on Day 1. Participants will then be divided into revaccination subcohorts 2A, 2B, and 2C, and will first receive Ad26.RSV.preF based vaccine at years 1, 2, and 3. In subcohorts 2A and 2B, participants will receive a revaccination one year later with either Ad26.RSV.preF based vaccine, study vaccine A or study vaccine B.",
+   "interventionNames": [
+    "Biological: RSV Vaccine",
+    "Biological: Placebo"
+   ]
+  }
+ ],
+ "interventions": [
+  {
+   "type": "BIOLOGICAL",
+   "name": "RSV Vaccine",
+   "other_names": []
+  }
+ ],
+ "signal": {
+  "outcome_index": 0,
+  "title": "Number of Participants With First Occurrence of Reverse Transcriptase Polymerase Chain Reaction (RT-PCR)-Confirmed Respiratory Syncytial Virus (RSV) Mediated Lower Respiratory Tract Disease (LRTD)",
+  "time_frame": "From screening (Day 1) up to 9 months",
+  "param_type": "COUNT_OF_PARTICIPANTS",
+  "unit": "Participants",
+  "groups": {
+   "OG000": "Arm 1: Main Cohort: Group 1: Ad26.RSV.preF and RSV preF Protein (Protein Mixture)",
+   "OG001": "Arm 2: Main Cohort: Group 2: Placebo"
+  },
+  "comparisons": [
+   {
+    "level": "A",
+    "groups": [
+     "OG000"
+    ],
+    "controls": [
+     "OG001"
+    ],
+    "significant": true,
+    "direction": 1,
+    "p": null,
+    "p_raw": "0.00004",
+    "test": "posted_p",
+    "ci": null
+   }
+  ],
+  "threshold": 0.05
+ },
+ "j1_subtype": "EXPLICIT_BUSINESS",
+ "openfda": {
+  "RSV Vaccine": {
+   "drugsfda": {
+    "_http_error": 404
+   },
+   "labels": {
+    "_http_error": 404
+   }
+  }
+ },
+ "later_studies": {
+  "RSV Vaccine | Respiratory Syncytial Viruses": [
+   {
+    "nct_id": "NCT06325657",
+    "title": "A Study to Learn About the Vaccine RSVpreF In Pregnant Participants With HIV and Their Infants",
+    "status": "COMPLETED",
+    "start": "2024-03-12",
+    "phases": [
+     "PHASE3"
+    ],
+    "interventions": [
+     "RSVpreF vaccine",
+     "Placebp"
+    ],
+    "conditions": [
+     "Respiratory Syncytial Virus"
+    ]
+   },
+   {
+    "nct_id": "NCT06593210",
+    "title": "RSV Vaccine in Transplant Recipients",
+    "status": "ACTIVE_NOT_RECRUITING",
+    "start": "2024-10-01",
+    "phases": [
+     "PHASE3"
+    ],
+    "interventions": [
+     "Adjuvant, non-live RSV vaccine"
+    ],
+    "conditions": [
+     "Vaccine Response Impaired",
+     "Respiratory Syncytial Virus Infections",
+     "Immune Suppression"
+    ]
+   },
+   {
+    "nct_id": "NCT06593587",
+    "title": "A Study to Assess the Safety, Tolerability, and Immunogenicity of RSVpreF in Older Adults in Korea",
+    "status": "COMPLETED",
+    "start": "2024-10-07",
+    "phases": [
+     "PHASE3"
+    ],
+    "interventions": [
+     "RSVpreF Vaccine",
+     "Placebo"
+    ],
+    "conditions": [
+     "Respiratory Syncytial Virus"
+    ]
+   },
+   {
+    "nct_id": "NCT07863401",
+    "title": "Immunogenicity and Safety of Two Respiratory Syncytial Virus Vaccine Strategies in Lung and Allogeneic Haematopoietic Stem Cell Transplant Recipients.",
+    "status": "NOT_YET_RECRUITING",
+    "start": "2026-10",
+    "phases": [
+     "PHASE2"
+    ],
+    "interventions": [
+     "RSVpreF3-AS01",
+     "RSVpreF3"
+    ],
+    "conditions": [
+     "Immunocompromised Patients"
+    ]
+   },
+   {
+    "nct_id": "NCT04354480",
+    "title": "A Study to Evaluate the Single Vaccination of an Adenovirus Serotype 26 Pre-Fusion F (Ad26.preF) Based Respiratory Syncytial Virus (RSV) Vaccine in Japanese Adults Aged 60 Years and Older",
+    "status": "COMPLETED",
+    "start": "2020-05-15",
+    "phases": [
+     "PHASE1"
+    ],
+    "interventions": [
+     "RSV Vaccine",
+     "Placebo"
+    ],
+    "conditions": [
+     "Healthy"
+    ]
+   },
+   {
+    "nct_id": "NCT07895394",
+    "title": "Immunogenicity and Safety of Respiratory Syncytial Virus Vaccine in Lung Transplant Recipients",
+    "status": "RECRUITING",
+    "start": "2026-10",
+    "phases": [
+     "PHASE4"
+    ],
+    "interventions": [
+     "RSVPreF3 vaccination"
+    ],
+    "conditions": [
+     "Vaccination",
+     "Respiratory Syncytial Virus (RSV)",
+     "Lung Transplant Recipient"
+    ]
+   },
+   {
+    "nct_id": "NCT07628049",
+    "title": "A Study of Investigational RSV/hMPV Combination and Investigational hMPV Vaccines in Younger and Older Adults",
+    "status": "RECRUITING",
+    "start": "2026-06-05",
+    "phases": [
+     "PHASE1",
+     "PHASE2"
+    ],
+    "interventions": [
+     "RSV/hMPV_V low dose vaccine",
+     "RSV/hMPV_V medium dose vaccine",
+     "RSV/hMPV_V high dose vaccine",
+     "RSV/hMPV_W low dose vaccine",
+     "RSV/hMPV_W medium dose vaccine",
+     "RSV/hMPV_W high dose vaccine",
+     "RSV/hMPV_X low dose vaccine",
+     "RSV/hMPV_X medium dose vaccine",
+     "RSV/hMPV_X high dose vaccine",
+     "hMPV_Y low dose vaccine",
+     "hMPV_Y medium dose vaccine",
+     "hMPV_Y high dose vaccine",
+     "hMPV_Z low dose vaccine",
+     "hMPV_Z medium dose vaccine",
+     "hMPV_Z high dose vaccine",
+     "Control vaccine",
+     "Placebo"
+    ],
+    "conditions": [
+     "Respiratory Syncytial Virus Infections+Metapneumovirus"
+    ]
+   },
+   {
+    "nct_id": "NCT07807449",
+    "title": "Safety and Preliminary Immunogenicity of Recombinant RSV Vaccine \uff08CHO Cell\uff09 in Adults Aged 18 Years and Older",
+    "status": "NOT_YET_RECRUITING",
+    "start": "2026-09-15",
+    "phases": [
+     "PHASE1"
+    ],
+    "interventions": [
+     "Recombinant RSV Vaccine (CHO Cell)",
+     "Recombinant RSV Vaccine (CHO Cell)",
+     "Adjuvant Suspension",
+     "Recombinant RSV Vaccine (CHO Cell) with Adjuvant Suspension",
+     "Saline solution"
+    ],
+    "conditions": [
+     "Respiratory Syncytial Virus (RSV)"
+    ]
+   },
+   {
+    "nct_id": "NCT06551506",
+    "title": "The Immunology and Safety of Maternal RSV Vaccination (ABRYSVO), Infant Nirsevimab (BEYFORTUS) Immunization, or Both Products",
+    "status": "COMPLETED",
+    "start": "2024-09-19",
+    "phases": [
+     "PHASE4"
+    ],
+    "interventions": [
+     "Abrysvo",
+     "Beyfortus"
+    ],
+    "conditions": [
+     "Respiratory Syncytial Virus Infection"
+    ]
+   },
+   {
+    "nct_id": "NCT07445763",
+    "title": "TARSILA Real-World Evidence Study",
+    "status": "NOT_YET_RECRUITING",
+    "start": "2026-04-30",
+    "phases": null,
+    "interventions": [
+     "respiratory syncytial virus bivalent prefusion F vaccine"
+    ],
+    "conditions": [
+     "Respiratory Syncytial Virus (RSV)",
+     "Maternal Immunization",
+     "Acute Respiratory Illness (ARI)",
+     "Lower Respiratory Tract Disease",
+     "Infant Outcomes"
+    ]
+   },
+   {
+    "nct_id": "NCT07232706",
+    "title": "Prevention of RSV Infection in Infants by Administering Nirsevimab to Infants, With or Without Maternal RSV Vaccination",
+    "status": "RECRUITING",
+    "start": "2026-05-06",
+    "phases": [
+     "PHASE3"
+    ],
+    "interventions": [
+     "Nirsevimab",
+     "Abrysvo"
+    ],
+    "conditions": [
+     "RSV Immunization"
+    ]
+   },
+   {
+    "nct_id": "NCT07185399",
+    "title": "Systems Biological Analysis of Immune Responses to RSV Vaccine",
+    "status": "ACTIVE_NOT_RECRUITING",
+    "start": "2025-10-13",
+    "phases": [
+     "PHASE4"
+    ],
+    "interventions": [
+     "Moderna RSV vaccine"
+    ],
+    "conditions": [
+     "Respiratory Syncytial Virus (RSV)"
+    ]
+   },
+   {
+    "nct_id": "NCT04681833",
+    "title": "Safety and Efficacy of BARS13 in the Elderly",
+    "status": "COMPLETED",
+    "start": "2021-05-24",
+    "phases": [
+     "PHASE2"
+    ],
+    "interventions": [
+     "Recombinant Respiratory Syncytial Virus Vaccine (BARS13) /placebo",
+     "Recombinant Respiratory Syncytial Virus Vaccine (BARS13)",
+     "Placebo"
+    ],
+    "conditions": [
+     "Respiratory Syncytial Virus Infections"
+    ]
+   },
+   {
+    "nct_id": "NCT05970744",
+    "title": "Evaluation of RSV/Flu-01E Vaccine for the Prevention of RSV Infection in Volunteers Aged 18 to 59 Years and Over 60 Years",
+    "status": "COMPLETED",
+    "start": "2023-05-10",
+    "phases": [
+     "PHASE1"
+    ],
+    "interventions": [
+     "RSV/Flu-01E low dose",
+     "RSV/Flu-01E high dose",
+     "Placebo"
+    ],
+    "conditions": [
+     "Respiratory Syncytial Virus Infections"
+    ]
+   },
+   {
+    "nct_id": "NCT05397223",
+    "title": "A Study of Modified mRNA Vaccines in Healthy Adults",
+    "status": "COMPLETED",
+    "start": "2022-05-24",
+    "phases": [
+     "PHASE1"
+    ],
+    "interventions": [
+     "mRNA-1273",
+     "mRNA-1010",
+     "mRNA-1345",
+     "FLUAD\u00ae",
+     "mRNA-1647"
+    ],
+    "conditions": [
+     "SARS-CoV-2",
+     "Seasonal Influenza",
+     "Respiratory Syncytial Virus",
+     "Cytomegalovirus"
+    ]
+   },
+   {
+    "nct_id": "NCT07810010",
+    "title": "Phase 2b Study of a Respiratory Syncytial Virus and Human Metapneumovirus (RSV+HMPV) Protein Vaccine Candidate in Adults 60 Years of Age and Older",
+    "status": "RECRUITING",
+    "start": "2026-09-09",
+    "phases": [
+     "PHASE2"
+    ],
+    "interventions": [
+     "Bivalent RSV+HMPV protein vaccine",
+     "Placebo"
+    ],
+    "conditions": [
+     "Respiratory Syncytial Virus",
+     "Human Metapneumovirus",
+     "Healthy Volunteers"
+    ]
+   },
+   {
+    "nct_id": "NCT07235397",
+    "title": "Evaluating the Benefits of RSV Maternal Vaccination Using a Scottish National Dataset",
+    "status": "NOT_YET_RECRUITING",
+    "start": "2026-10-15",
+    "phases": null,
+    "interventions": [
+     "ABRYSVO"
+    ],
+    "conditions": [
+     "Respiratory Syncytial Virus Infections"
+    ]
+   },
+   {
+    "nct_id": "NCT07653100",
+    "title": "A Phase 3 Study in India to Describe the Safety and Immunogenicity of RSVpreF",
+    "status": "RECRUITING",
+    "start": "2026-06-22",
+    "phases": [
+     "PHASE3"
+    ],
+    "interventions": [
+     "RSVpreF",
+     "Placebo"
+    ],
+    "conditions": [
+     "Respiratory Syncytial Virus (RSV)"
+    ]
+   },
+   {
+    "nct_id": "NCT06251024",
+    "title": "Study of a Respiratory Syncytial Virus Candidate Formulation in Adults Aged 60 Years and Older",
+    "status": "COMPLETED",
+    "start": "2024-04-02",
+    "phases": [
+     "PHASE2"
+    ],
+    "interventions": [
+     "RSV vaccine candidate",
+     "Placebo"
+    ],
+    "conditions": [
+     "Respiratory Syncytial Virus Infection",
+     "Healthy Volunteers"
+    ]
+   },
+   {
+    "nct_id": "NCT07289542",
+    "title": "Phase II Clinical Trial of Lyophilized Respiratory Syncytial Virus mRNA Vaccine in Adults Aged 50 Years or Above",
+    "status": "ACTIVE_NOT_RECRUITING",
+    "start": "2025-09-15",
+    "phases": [
+     "PHASE2"
+    ],
+    "interventions": [
+     "ABO1105",
+     "Placebo"
+    ],
+    "conditions": [
+     "Respiratory Syncytial Virus"
+    ]
+   },
+   {
+    "nct_id": "NCT05568797",
+    "title": "A Study on the Immune Response and Safety of a Vaccine Against Respiratory Syncytial Virus (RSV) When Given Alone or Co-administered With an Adjuvanted Vaccine Against Influenza in Adults Aged 65 Years and Above",
+    "status": "COMPLETED",
+    "start": "2022-10-14",
+    "phases": [
+     "PHASE3"
+    ],
+    "interventions": [
+     "RSVPreF3 OA vaccine",
+     "FLU vaccine"
+    ],
+    "conditions": [
+     "Respiratory Syncytial Virus Infections"
+    ]
+   },
+   {
+    "nct_id": "NCT06172660",
+    "title": "Real-World Effectiveness of Perinatal RSV Immunoprophylaxis",
+    "status": "RECRUITING",
+    "start": "2024-10-28",
+    "phases": null,
+    "interventions": [
+     "Nirsevimab"
+    ],
+    "conditions": [
+     "RSV Infection"
+    ]
+   },
+   {
+    "nct_id": "NCT07208461",
+    "title": "A Study to Evaluate the Immunogenicity and Safety of a Recombinant Respiratory Syncytial Virus Vaccine in Older Adults Aged 60 Years and Older",
+    "status": "ACTIVE_NOT_RECRUITING",
+    "start": "2025-10-21",
+    "phases": [
+     "PHASE2"
+    ],
+    "interventions": [
+     "Low dose antigen of LYB005 without A01B adjuvant",
+     "Low dose antigen of LYB005 with A01B adjuvant",
+     "Middle dose antigen of LYB005 without A01B adjuvant",
+     "Middle dose antigen of LYB005 with A01B adjuvant",
+     "High dose antigen of LYB005 without A01B adjuvant",
+     "High dose antigen of LYB005 with A01B adjuvant",
+     "Placebo"
+    ],
+    "conditions": [
+     "Respiratory Syncytial Virus Infection Prevention"
+    ]
+   },
+   {
+    "nct_id": "NCT05559476",
+    "title": "A Study on the Immune Response and Safety Elicited by a Vaccine Against Respiratory Syncytial Virus (RSV) When Given Alone and Together With a Vaccine Against Influenza in Adults Aged 65 Years and Above",
+    "status": "COMPLETED",
+    "start": "2022-10-20",
+    "phases": [
+     "PHASE3"
+    ],
+    "interventions": [
+     "RSVPreF3 OA investigational vaccine",
+     "FLU HD vaccine"
+    ],
+    "conditions": [
+     "Respiratory Syncytial Virus Infections"
+    ]
+   },
+   {
+    "nct_id": "NCT07122661",
+    "title": "STudy of Real World vaccinE Effectiveness of maTernal RSVpreF vaccinatiON Against Respiratory Syncytial Virus (RSV) in Hospitalised Infants in Australia (STREETON)",
+    "status": "ACTIVE_NOT_RECRUITING",
+    "start": "2025-08-11",
+    "phases": null,
+    "interventions": [
+     "ABRYSVO"
+    ],
+    "conditions": [
+     "Respiratory Syncytial Virus (RSV)",
+     "Respiratory Syncytial Virus",
+     "Lower Respiratory Tract Disease",
+     "Respiratory Tract Diseases",
+     "Acute Respiratory Illness (ARI)"
+    ]
+   },
+   {
+    "nct_id": "NCT07885956",
+    "title": "A Study to Learn About Revaccination With a Vaccine Called RSVpreF in Older Adults",
+    "status": "NOT_YET_RECRUITING",
+    "start": "2026-10-29",
+    "phases": [
+     "PHASE3"
+    ],
+    "interventions": [
+     "RSVpreF (Regimen A)",
+     "RSVpreF (Regimen B)"
+    ],
+    "conditions": [
+     "Respiratory Syncytial Virus (RSV)"
+    ]
+   },
+   {
+    "nct_id": "NCT05788237",
+    "title": "A Study to Examine Respiratory Combination Vaccines Against Respiratory Syncytial Virus (RSV) and Flu in Older Adults",
+    "status": "COMPLETED",
+    "start": "2023-03-09",
+    "phases": [
+     "PHASE1"
+    ],
+    "interventions": [
+     "RSVpreF+qIRV",
+     "qIRV",
+     "RSVpreF",
+     "Placebo",
+     "RSVpreF + qIRV 1.0 mL formulation",
+     "RSVpreF + qIRV 0.5 mL formulation"
+    ],
+    "conditions": [
+     "Healthy"
+    ]
+   },
+   {
+    "nct_id": "NCT05705440",
+    "title": "A Follow-up Study to Describe the Safety of Study Participants Who Received RSVPreF3 Maternal Vaccination (Any Dose) or Controls From Previous RSV MAT Studies During Any Pregnancy Conceived Post Vaccination/Control",
+    "status": "COMPLETED",
+    "start": "2023-02-07",
+    "phases": [
+     "PHASE3"
+    ],
+    "interventions": [
+     "RSVPreF3 vaccine",
+     "Control"
+    ],
+    "conditions": [
+     "Respiratory Syncytial Virus Infections"
+    ]
+   },
+   {
+    "nct_id": "NCT04732871",
+    "title": "Immunogenicity, Safety, Reactogenicity and Persistence of an Investigational Respiratory Syncytial Virus (RSV) Vaccine in Adults Aged 60 Years and Above",
+    "status": "ACTIVE_NOT_RECRUITING",
+    "start": "2021-02-15",
+    "phases": [
+     "PHASE3"
+    ],
+    "interventions": [
+     "RSVPreF3 OA investigational vaccine"
+    ],
+    "conditions": [
+     "Respiratory Syncytial Virus Infections"
+    ]
+   },
+   {
+    "nct_id": "NCT06583031",
+    "title": "Study to Evaluate the Safety and Immune Response of an Investigational Vaccine for the Prevention of RSV (Respiratory Syncytial Virus) and (hMPV) Human Metapneumovirus Infection in Participants Aged 60 to 75 Years",
+    "status": "COMPLETED",
+    "start": "2024-10-09",
+    "phases": [
+     "PHASE1"
+    ],
+    "interventions": [
+     "RSV/hMPV vaccine dose A1",
+     "RSV/hMPV vaccine dose A2",
+     "RSV/hMPV vaccine dose A3",
+     "RSV/hMPV vaccine dose B1",
+     "RSV/hMPV vaccine dose B2",
+     "RSV/hMPV vaccine dose B3",
+     "RSV/hMPV vaccine dose C1",
+     "RSV/hMPV vaccine dose C2",
+     "RSV/hMPV vaccine dose C3",
+     "RSV/hMPV vaccine dose 1",
+     "RSV/hMPV vaccine dose 2",
+     "RSV/hMPV vaccine dose 3",
+     "Monovalent RSV Vaccine"
+    ],
+    "conditions": [
+     "RSV Infection",
+     "hMPV"
+    ]
+   },
+   {
+    "nct_id": "NCT07768345",
+    "title": "A Study to Learn About Revaccination With a Vaccine Called RSVpreF in Immunocompromised Adults",
+    "status": "RECRUITING",
+    "start": "2026-08-31",
+    "phases": [
+     "PHASE3"
+    ],
+    "interventions": [
+     "RSVpreF Vaccine"
+    ],
+    "conditions": [
+     "Respiratory Syncytial Virus (RSV)"
+    ]
+   },
+   {
+    "nct_id": "NCT05687279",
+    "title": "Study on a Live-attenuated Respiratory Syncytial Virus Vaccine for Assessment of Safety, Transmissibility, and Genetic Stability of the Vaccine Virus Among Close Contacts in Infants and Toddlers 6 to < 24 Months of Age in Puerto Rico (USA)",
+    "status": "COMPLETED",
+    "start": "2023-02-06",
+    "phases": [
+     "PHASE1",
+     "PHASE2"
+    ],
+    "interventions": [
+     "RSVt Vaccine",
+     "Control Group"
+    ],
+    "conditions": [
+     "Respiratory Syncytial Virus Infection"
+    ]
+   },
+   {
+    "nct_id": "NCT07893652",
+    "title": "Severe Pediatric Respiratory Syncytial Virus Infections Occurring in the Era of Antiviral Prophylaxis",
+    "status": "NOT_YET_RECRUITING",
+    "start": "2026-11-15",
+    "phases": null,
+    "interventions": [
+     "Prior exposure to prophylactic treatment with Abrysvo or nirsevimab/clesrovimab",
+     "Non-exposure to prior prophylactic treatment"
+    ],
+    "conditions": [
+     "Children <24 Months Hospitalized for RSV-related Lower Respiratory Tract Infection"
+    ]
+   },
+   {
+    "nct_id": "NCT05059301",
+    "title": "A Study of 3 Lots of an Investigational Vaccine Against Respiratory Syncytial Virus (RSV) in Adults Aged 60 Years and Above",
+    "status": "COMPLETED",
+    "start": "2021-10-01",
+    "phases": [
+     "PHASE3"
+    ],
+    "interventions": [
+     "RSVPreF3 OA investigational vaccine"
+    ],
+    "conditions": [
+     "Respiratory Syncytial Virus Infections"
+    ]
+   },
+   {
+    "nct_id": "NCT04908683",
+    "title": "A Study of an Adenovirus Serotype 26 Pre-fusion Conformation-stabilized F Protein (Ad26. RSV. preF) Based Respiratory Syncytial Virus (RSV) Vaccine in the Prevention of Lower Respiratory Tract Disease in Adults Aged 60 Years and Older",
+    "status": "COMPLETED",
+    "start": "2021-07-21",
+    "phases": [
+     "PHASE3"
+    ],
+    "interventions": [
+     "Adenovirus serotype 26 (Ad26)-based respiratory syncytial virus (RSV). preF",
+     "Placebo"
+    ],
+    "conditions": [
+     "Respiratory Syncytial Viruses",
+     "Lower Respiratory Tract Disease"
+    ]
+   },
+   {
+    "nct_id": "NCT04519073",
+    "title": "Phase 1 Study to Evaluate the Safety and Immunogenicity of a Candidate Vaccine Against Respiratory Syncytial Virus",
+    "status": "COMPLETED",
+    "start": "2020-09-07",
+    "phases": [
+     "PHASE1"
+    ],
+    "interventions": [
+     "V-306 candidate vaccine"
+    ],
+    "conditions": [
+     "Acute Bronchiolitis Due to Respiratory Syncytial Virus"
+    ]
+   },
+   {
+    "nct_id": "NCT07117487",
+    "title": "A Study of mRNA-1345 Following a Primary Dose of a Licensed Protein Subunit Respiratory Syncytial Virus (RSV) Vaccine in Adult Participants \u226560 Years of Age",
+    "status": "COMPLETED",
+    "start": "2025-08-05",
+    "phases": [
+     "PHASE3"
+    ],
+    "interventions": [
+     "mRNA-1345"
+    ],
+    "conditions": [
+     "Respiratory Syncytial Virus"
+    ]
+   },
+   {
+    "nct_id": "NCT05585632",
+    "title": "A Safety, Reactogenicity, and Immunogenicity Study of mRNA-1045 (Influenza and Respiratory Syncytial Virus [RSV]) or mRNA-1230 (Influenza, RSV, and Severe Acute Respiratory Syndrome Coronavirus 2 [SARS-CoV-2]) Vaccine in Adults 50 to 75 Years Old",
+    "status": "COMPLETED",
+    "start": "2022-10-14",
+    "phases": [
+     "PHASE1"
+    ],
+    "interventions": [
+     "mRNA-1010",
+     "mRNA-1345",
+     "mRNA-1273.214",
+     "mRNA-1045",
+     "mRNA-1230"
+    ],
+    "conditions": [
+     "SARS-CoV-2",
+     "Influenza",
+     "RSV"
+    ]
+   }
+  ],
+  "RSV Vaccine | Respiratory Tract Diseases": [
+   {
+    "nct_id": "NCT06325657",
+    "title": "A Study to Learn About the Vaccine RSVpreF In Pregnant Participants With HIV and Their Infants",
+    "status": "COMPLETED",
+    "start": "2024-03-12",
+    "phases": [
+     "PHASE3"
+    ],
+    "interventions": [
+     "RSVpreF vaccine",
+     "Placebp"
+    ],
+    "conditions": [
+     "Respiratory Syncytial Virus"
+    ]
+   },
+   {
+    "nct_id": "NCT06593210",
+    "title": "RSV Vaccine in Transplant Recipients",
+    "status": "ACTIVE_NOT_RECRUITING",
+    "start": "2024-10-01",
+    "phases": [
+     "PHASE3"
+    ],
+    "interventions": [
+     "Adjuvant, non-live RSV vaccine"
+    ],
+    "conditions": [
+     "Vaccine Response Impaired",
+     "Respiratory Syncytial Virus Infections",
+     "Immune Suppression"
+    ]
+   },
+   {
+    "nct_id": "NCT06593587",
+    "title": "A Study to Assess the Safety, Tolerability, and Immunogenicity of RSVpreF in Older Adults in Korea",
+    "status": "COMPLETED",
+    "start": "2024-10-07",
+    "phases": [
+     "PHASE3"
+    ],
+    "interventions": [
+     "RSVpreF Vaccine",
+     "Placebo"
+    ],
+    "conditions": [
+     "Respiratory Syncytial Virus"
+    ]
+   },
+   {
+    "nct_id": "NCT07295028",
+    "title": "Study of an RSV-hMPV-PIV3 Trivalent Vaccine Candidate VXB-251 in Older Adults",
+    "status": "ACTIVE_NOT_RECRUITING",
+    "start": "2025-11-17",
+    "phases": [
+     "PHASE1"
+    ],
+    "interventions": [
+     "trivalent (RSV/hMPV/PIV3) vaccine candidate",
+     "trivalent (RSV/hMPV/PIV3) vaccine candidate",
+     "trivalent (RSV/hMPV/PIV3) vaccine candidate",
+     "bivalent (RSV/hMPV) unlicensed comparator",
+     "monovalent (RSV) unlicensed comparator",
+     "Biological/Vaccine: monovalent (hMPV) unlicensed comparator",
+     "monovalent (PIV3) unlicensed comparator",
+     "Placebo"
+    ],
+    "conditions": [
+     "Lower Respiratory Tract Disease",
+     "Healthy Participants"
+    ]
+   },
+   {
+    "nct_id": "NCT07587801",
+    "title": "Vaccination Response Modulation With a Targeted Rapamycin Protocol Study",
+    "status": "NOT_YET_RECRUITING",
+    "start": "2026-05",
+    "phases": [
+     "PHASE2"
+    ],
+    "interventions": [
+     "Sirolimus (RAPAMUNE)",
+     "Influenza vaccine (Sequiris Fluad Quad)",
+     "RSV vaccine (Pfizer Abrysvo)"
+    ],
+    "conditions": [
+     "Vaccine Immune Response",
+     "Haemodialysis Patients",
+     "Older Adults"
+    ]
+   },
+   {
+    "nct_id": "NCT05007041",
+    "title": "Simultaneous RZV and aIIV4 Vaccination",
+    "status": "COMPLETED",
+    "start": "2021-09-21",
+    "phases": [
+     "PHASE4"
+    ],
+    "interventions": [
+     "FLUAD\u00ae Quadrivalent",
+     "Fluzone\u00ae High-Dose Quadrivalent",
+     "SHINGRIX\u00ae"
+    ],
+    "conditions": [
+     "Pain",
+     "Quality of Life",
+     "Injection Site Reaction",
+     "Adverse Drug Event"
+    ]
+   },
+   {
+    "nct_id": "NCT06551506",
+    "title": "The Immunology and Safety of Maternal RSV Vaccination (ABRYSVO), Infant Nirsevimab (BEYFORTUS) Immunization, or Both Products",
+    "status": "COMPLETED",
+    "start": "2024-09-19",
+    "phases": [
+     "PHASE4"
+    ],
+    "interventions": [
+     "Abrysvo",
+     "Beyfortus"
+    ],
+    "conditions": [
+     "Respiratory Syncytial Virus Infection"
+    ]
+   },
+   {
+    "nct_id": "NCT07445763",
+    "title": "TARSILA Real-World Evidence Study",
+    "status": "NOT_YET_RECRUITING",
+    "start": "2026-04-30",
+    "phases": null,
+    "interventions": [
+     "respiratory syncytial virus bivalent prefusion F vaccine"
+    ],
+    "conditions": [
+     "Respiratory Syncytial Virus (RSV)",
+     "Maternal Immunization",
+     "Acute Respiratory Illness (ARI)",
+     "Lower Respiratory Tract Disease",
+     "Infant Outcomes"
+    ]
+   },
+   {
+    "nct_id": "NCT07232706",
+    "title": "Prevention of RSV Infection in Infants by Administering Nirsevimab to Infants, With or Without Maternal RSV Vaccination",
+    "status": "RECRUITING",
+    "start": "2026-05-06",
+    "phases": [
+     "PHASE3"
+    ],
+    "interventions": [
+     "Nirsevimab",
+     "Abrysvo"
+    ],
+    "conditions": [
+     "RSV Immunization"
+    ]
+   },
+   {
+    "nct_id": "NCT04681833",
+    "title": "Safety and Efficacy of BARS13 in the Elderly",
+    "status": "COMPLETED",
+    "start": "2021-05-24",
+    "phases": [
+     "PHASE2"
+    ],
+    "interventions": [
+     "Recombinant Respiratory Syncytial Virus Vaccine (BARS13) /placebo",
+     "Recombinant Respiratory Syncytial Virus Vaccine (BARS13)",
+     "Placebo"
+    ],
+    "conditions": [
+     "Respiratory Syncytial Virus Infections"
+    ]
+   },
+   {
+    "nct_id": "NCT05970744",
+    "title": "Evaluation of RSV/Flu-01E Vaccine for the Prevention of RSV Infection in Volunteers Aged 18 to 59 Years and Over 60 Years",
+    "status": "COMPLETED",
+    "start": "2023-05-10",
+    "phases": [
+     "PHASE1"
+    ],
+    "interventions": [
+     "RSV/Flu-01E low dose",
+     "RSV/Flu-01E high dose",
+     "Placebo"
+    ],
+    "conditions": [
+     "Respiratory Syncytial Virus Infections"
+    ]
+   },
+   {
+    "nct_id": "NCT05397223",
+    "title": "A Study of Modified mRNA Vaccines in Healthy Adults",
+    "status": "COMPLETED",
+    "start": "2022-05-24",
+    "phases": [
+     "PHASE1"
+    ],
+    "interventions": [
+     "mRNA-1273",
+     "mRNA-1010",
+     "mRNA-1345",
+     "FLUAD\u00ae",
+     "mRNA-1647"
+    ],
+    "conditions": [
+     "SARS-CoV-2",
+     "Seasonal Influenza",
+     "Respiratory Syncytial Virus",
+     "Cytomegalovirus"
+    ]
+   },
+   {
+    "nct_id": "NCT07235397",
+    "title": "Evaluating the Benefits of RSV Maternal Vaccination Using a Scottish National Dataset",
+    "status": "NOT_YET_RECRUITING",
+    "start": "2026-10-15",
+    "phases": null,
+    "interventions": [
+     "ABRYSVO"
+    ],
+    "conditions": [
+     "Respiratory Syncytial Virus Infections"
+    ]
+   },
+   {
+    "nct_id": "NCT06251024",
+    "title": "Study of a Respiratory Syncytial Virus Candidate Formulation in Adults Aged 60 Years and Older",
+    "status": "COMPLETED",
+    "start": "2024-04-02",
+    "phases": [
+     "PHASE2"
+    ],
+    "interventions": [
+     "RSV vaccine candidate",
+     "Placebo"
+    ],
+    "conditions": [
+     "Respiratory Syncytial Virus Infection",
+     "Healthy Volunteers"
+    ]
+   },
+   {
+    "nct_id": "NCT05568797",
+    "title": "A Study on the Immune Response and Safety of a Vaccine Against Respiratory Syncytial Virus (RSV) When Given Alone or Co-administered With an Adjuvanted Vaccine Against Influenza in Adults Aged 65 Years and Above",
+    "status": "COMPLETED",
+    "start": "2022-10-14",
+    "phases": [
+     "PHASE3"
+    ],
+    "interventions": [
+     "RSVPreF3 OA vaccine",
+     "FLU vaccine"
+    ],
+    "conditions": [
+     "Respiratory Syncytial Virus Infections"
+    ]
+   },
+   {
+    "nct_id": "NCT06172660",
+    "title": "Real-World Effectiveness of Perinatal RSV Immunoprophylaxis",
+    "status": "RECRUITING",
+    "start": "2024-10-28",
+    "phases": null,
+    "interventions": [
+     "Nirsevimab"
+    ],
+    "conditions": [
+     "RSV Infection"
+    ]
+   },
+   {
+    "nct_id": "NCT07208461",
+    "title": "A Study to Evaluate the Immunogenicity and Safety of a Recombinant Respiratory Syncytial Virus Vaccine in Older Adults Aged 60 Years and Older",
+    "status": "ACTIVE_NOT_RECRUITING",
+    "start": "2025-10-21",
+    "phases": [
+     "PHASE2"
+    ],
+    "interventions": [
+     "Low dose antigen of LYB005 without A01B adjuvant",
+     "Low dose antigen of LYB005 with A01B adjuvant",
+     "Middle dose antigen of LYB005 without A01B adjuvant",
+     "Middle dose antigen of LYB005 with A01B adjuvant",
+     "High dose antigen of LYB005 without A01B adjuvant",
+     "High dose antigen of LYB005 with A01B adjuvant",
+     "Placebo"
+    ],
+    "conditions": [
+     "Respiratory Syncytial Virus Infection Prevention"
+    ]
+   },
+   {
+    "nct_id": "NCT05559476",
+    "title": "A Study on the Immune Response and Safety Elicited by a Vaccine Against Respiratory Syncytial Virus (RSV) When Given Alone and Together With a Vaccine Against Influenza in Adults Aged 65 Years and Above",
+    "status": "COMPLETED",
+    "start": "2022-10-20",
+    "phases": [
+     "PHASE3"
+    ],
+    "interventions": [
+     "RSVPreF3 OA investigational vaccine",
+     "FLU HD vaccine"
+    ],
+    "conditions": [
+     "Respiratory Syncytial Virus Infections"
+    ]
+   },
+   {
+    "nct_id": "NCT07122661",
+    "title": "STudy of Real World vaccinE Effectiveness of maTernal RSVpreF vaccinatiON Against Respiratory Syncytial Virus (RSV) in Hospitalised Infants in Australia (STREETON)",
+    "status": "ACTIVE_NOT_RECRUITING",
+    "start": "2025-08-11",
+    "phases": null,
+    "interventions": [
+     "ABRYSVO"
+    ],
+    "conditions": [
+     "Respiratory Syncytial Virus (RSV)",
+     "Respiratory Syncytial Virus",
+     "Lower Respiratory Tract Disease",
+     "Respiratory Tract Diseases",
+     "Acute Respiratory Illness (ARI)"
+    ]
+   },
+   {
+    "nct_id": "NCT05788237",
+    "title": "A Study to Examine Respiratory Combination Vaccines Against Respiratory Syncytial Virus (RSV) and Flu in Older Adults",
+    "status": "COMPLETED",
+    "start": "2023-03-09",
+    "phases": [
+     "PHASE1"
+    ],
+    "interventions": [
+     "RSVpreF+qIRV",
+     "qIRV",
+     "RSVpreF",
+     "Placebo",
+     "RSVpreF + qIRV 1.0 mL formulation",
+     "RSVpreF + qIRV 0.5 mL formulation"
+    ],
+    "conditions": [
+     "Healthy"
+    ]
+   },
+   {
+    "nct_id": "NCT05705440",
+    "title": "A Follow-up Study to Describe the Safety of Study Participants Who Received RSVPreF3 Maternal Vaccination (Any Dose) or Controls From Previous RSV MAT Studies During Any Pregnancy Conceived Post Vaccination/Control",
+    "status": "COMPLETED",
+    "start": "2023-02-07",
+    "phases": [
+     "PHASE3"
+    ],
+    "interventions": [
+     "RSVPreF3 vaccine",
+     "Control"
+    ],
+    "conditions": [
+     "Respiratory Syncytial Virus Infections"
+    ]
+   },
+   {
+    "nct_id": "NCT04732871",
+    "title": "Immunogenicity, Safety, Reactogenicity and Persistence of an Investigational Respiratory Syncytial Virus (RSV) Vaccine in Adults Aged 60 Years and Above",
+    "status": "ACTIVE_NOT_RECRUITING",
+    "start": "2021-02-15",
+    "phases": [
+     "PHASE3"
+    ],
+    "interventions": [
+     "RSVPreF3 OA investigational vaccine"
+    ],
+    "conditions": [
+     "Respiratory Syncytial Virus Infections"
+    ]
+   },
+   {
+    "nct_id": "NCT06583031",
+    "title": "Study to Evaluate the Safety and Immune Response of an Investigational Vaccine for the Prevention of RSV (Respiratory Syncytial Virus) and (hMPV) Human Metapneumovirus Infection in Participants Aged 60 to 75 Years",
+    "status": "COMPLETED",
+    "start": "2024-10-09",
+    "phases": [
+     "PHASE1"
+    ],
+    "interventions": [
+     "RSV/hMPV vaccine dose A1",
+     "RSV/hMPV vaccine dose A2",
+     "RSV/hMPV vaccine dose A3",
+     "RSV/hMPV vaccine dose B1",
+     "RSV/hMPV vaccine dose B2",
+     "RSV/hMPV vaccine dose B3",
+     "RSV/hMPV vaccine dose C1",
+     "RSV/hMPV vaccine dose C2",
+     "RSV/hMPV vaccine dose C3",
+     "RSV/hMPV vaccine dose 1",
+     "RSV/hMPV vaccine dose 2",
+     "RSV/hMPV vaccine dose 3",
+     "Monovalent RSV Vaccine"
+    ],
+    "conditions": [
+     "RSV Infection",
+     "hMPV"
+    ]
+   },
+   {
+    "nct_id": "NCT05687279",
+    "title": "Study on a Live-attenuated Respiratory Syncytial Virus Vaccine for Assessment of Safety, Transmissibility, and Genetic Stability of the Vaccine Virus Among Close Contacts in Infants and Toddlers 6 to < 24 Months of Age in Puerto Rico (USA)",
+    "status": "COMPLETED",
+    "start": "2023-02-06",
+    "phases": [
+     "PHASE1",
+     "PHASE2"
+    ],
+    "interventions": [
+     "RSVt Vaccine",
+     "Control Group"
+    ],
+    "conditions": [
+     "Respiratory Syncytial Virus Infection"
+    ]
+   },
+   {
+    "nct_id": "NCT07893652",
+    "title": "Severe Pediatric Respiratory Syncytial Virus Infections Occurring in the Era of Antiviral Prophylaxis",
+    "status": "NOT_YET_RECRUITING",
+    "start": "2026-11-15",
+    "phases": null,
+    "interventions": [
+     "Prior exposure to prophylactic treatment with Abrysvo or nirsevimab/clesrovimab",
+     "Non-exposure to prior prophylactic treatment"
+    ],
+    "conditions": [
+     "Children <24 Months Hospitalized for RSV-related Lower Respiratory Tract Infection"
+    ]
+   },
+   {
+    "nct_id": "NCT05059301",
+    "title": "A Study of 3 Lots of an Investigational Vaccine Against Respiratory Syncytial Virus (RSV) in Adults Aged 60 Years and Above",
+    "status": "COMPLETED",
+    "start": "2021-10-01",
+    "phases": [
+     "PHASE3"
+    ],
+    "interventions": [
+     "RSVPreF3 OA investigational vaccine"
+    ],
+    "conditions": [
+     "Respiratory Syncytial Virus Infections"
+    ]
+   },
+   {
+    "nct_id": "NCT04908683",
+    "title": "A Study of an Adenovirus Serotype 26 Pre-fusion Conformation-stabilized F Protein (Ad26. RSV. preF) Based Respiratory Syncytial Virus (RSV) Vaccine in the Prevention of Lower Respiratory Tract Disease in Adults Aged 60 Years and Older",
+    "status": "COMPLETED",
+    "start": "2021-07-21",
+    "phases": [
+     "PHASE3"
+    ],
+    "interventions": [
+     "Adenovirus serotype 26 (Ad26)-based respiratory syncytial virus (RSV). preF",
+     "Placebo"
+    ],
+    "conditions": [
+     "Respiratory Syncytial Viruses",
+     "Lower Respiratory Tract Disease"
+    ]
+   },
+   {
+    "nct_id": "NCT07117487",
+    "title": "A Study of mRNA-1345 Following a Primary Dose of a Licensed Protein Subunit Respiratory Syncytial Virus (RSV) Vaccine in Adult Participants \u226560 Years of Age",
+    "status": "COMPLETED",
+    "start": "2025-08-05",
+    "phases": [
+     "PHASE3"
+    ],
+    "interventions": [
+     "mRNA-1345"
+    ],
+    "conditions": [
+     "Respiratory Syncytial Virus"
+    ]
+   },
+   {
+    "nct_id": "NCT05585632",
+    "title": "A Safety, Reactogenicity, and Immunogenicity Study of mRNA-1045 (Influenza and Respiratory Syncytial Virus [RSV]) or mRNA-1230 (Influenza, RSV, and Severe Acute Respiratory Syndrome Coronavirus 2 [SARS-CoV-2]) Vaccine in Adults 50 to 75 Years Old",
+    "status": "COMPLETED",
+    "start": "2022-10-14",
+    "phases": [
+     "PHASE1"
+    ],
+    "interventions": [
+     "mRNA-1010",
+     "mRNA-1345",
+     "mRNA-1273.214",
+     "mRNA-1045",
+     "mRNA-1230"
+    ],
+    "conditions": [
+     "SARS-CoV-2",
+     "Influenza",
+     "RSV"
+    ]
+   },
+   {
+    "nct_id": "NCT06389487",
+    "title": "A Study on the Immune Response and Safety of Vaccine Against Respiratory Syncytial Virus (RSV) Given to Adults 18 to 49 Years of Age at Increased Risk for Respiratory Syncytial Virus Disease, Compared to Older Adults 60 Years of Age and Above",
+    "status": "COMPLETED",
+    "start": "2024-04-29",
+    "phases": [
+     "PHASE3"
+    ],
+    "interventions": [
+     "RSVPreF3 OA investigational vaccine"
+    ],
+    "conditions": [
+     "Respiratory Syncytial Virus Infections"
+    ]
+   },
+   {
+    "nct_id": "NCT04071158",
+    "title": "A STUDY OF A RSV VACCINE WHEN GIVEN TOGETHER WITH TDAP IN HEALTHY NONPREGNANT WOMEN AGED BETWEEN 18 TO 49 YEARS",
+    "status": "COMPLETED",
+    "start": "2019-10-01",
+    "phases": [
+     "PHASE2"
+    ],
+    "interventions": [
+     "RSV Vaccine",
+     "Tdap",
+     "Placebo"
+    ],
+    "conditions": [
+     "Respiratory Tract Infection"
+    ]
+   },
+   {
+    "nct_id": "NCT04785612",
+    "title": "Study of RSVpreF Vaccination and RSV Challenge in Healthy Adults",
+    "status": "COMPLETED",
+    "start": "2020-11-10",
+    "phases": [
+     "PHASE2"
+    ],
+    "interventions": [
+     "RSVPreF",
+     "Placebo"
+    ],
+    "conditions": [
+     "Respiratory Syncytial Virus Infections"
+    ]
+   },
+   {
+    "nct_id": "NCT04032093",
+    "title": "A PHASE 2B PLACEBO-CONTROLLED, RANDOMIZED STUDY OF A RESPIRATORY SYNCYTIAL VIRUS (RSV) VACCINE IN PREGNANT WOMEN",
+    "status": "COMPLETED",
+    "start": "2019-08-07",
+    "phases": [
+     "PHASE2"
+    ],
+    "interventions": [
+     "RSV vaccine",
+     "Placebo"
+    ],
+    "conditions": [
+     "Respiratory Tract Infection"
+    ]
+   },
+   {
+    "nct_id": "NCT06698497",
+    "title": "Boosting COVID-19 Vaccination Uptake Using Wastewater Surveillance",
+    "status": "COMPLETED",
+    "start": "2024-09-13",
+    "phases": [
+     "NA"
+    ],
+    "interventions": [
+     "Communication Campaign"
+    ],
+    "conditions": [
+     "Vaccine Uptake"
+    ]
+   },
+   {
+    "nct_id": "NCT05964582",
+    "title": "Prospective Surveillance of Respiratory Syncytial Virus Disease in Infants and Toddlers",
+    "status": "COMPLETED",
+    "start": "2023-07-11",
+    "phases": null,
+    "interventions": [],
+    "conditions": [
+     "Respiratory Syncytial Virus Infections"
+    ]
+   },
+   {
+    "nct_id": "NCT06534892",
+    "title": "An Extension and Crossover Vaccination Study on the Immune Response and Safety of a Vaccine Against Respiratory Syncytial Virus Given to Adults 60 Years of Age and Above Who Participated in RSV OA=ADJ-006 Study",
+    "status": "ACTIVE_NOT_RECRUITING",
+    "start": "2024-08-01",
+    "phases": [
+     "PHASE3"
+    ],
+    "interventions": [
+     "RSVPreF3 OA vaccine"
+    ],
+    "conditions": [
+     "Respiratory Syncytial Virus Infections"
+    ]
+   },
+   {
+    "nct_id": "NCT07508644",
+    "title": "RSV Vaccination to Reduce Recurrent AECOPD",
+    "status": "NOT_YET_RECRUITING",
+    "start": "2027-07-01",
+    "phases": [
+     "PHASE4"
+    ],
+    "interventions": [
+     "RSV vaccination (Arexvy, GlaxoSmithKline)"
+    ],
+    "conditions": [
+     "COPD",
+     "RSV"
+    ]
+   },
+   {
+    "nct_id": "NCT07712380",
+    "title": "A Study Exploring the Effect of Adjuvanted RZV or RSVPreF3 Vaccines on Coronary Plaque Progression in Adults >=50 Years of Age at Risk for Cardiovascular Events",
+    "status": "NOT_YET_RECRUITING",
+    "start": "2026-10-23",
+    "phases": [
+     "PHASE2"
+    ],
+    "interventions": [
+     "Placebo",
+     "Adjuvanted RZV vaccine",
+     "Adjuvanted RSVPreF3 vaccine"
+    ],
+    "conditions": [
+     "Cardiovascular Disease"
+    ]
+   }
+  ]
+ }
+}

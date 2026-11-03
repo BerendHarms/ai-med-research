@@ -149,7 +149,148 @@
      "quote": "Number of Participants With Immune Effector Cell-associated Neurotoxicity Syndrome"
     }
    }
+  },
+  {
+   "outcome_index": 3,
+   "j2": {
+    "experimental_group_ids": [
+     "OG000",
+     "OG001",
+     "OG002"
+    ],
+    "control_group_id": null,
+    "pooled_control_group_ids": [],
+    "evidence": [
+     {
+      "path": "resultsSection.outcomeMeasuresModule.outcomeMeasures[3].groups[0].title",
+      "quote": "Cohort 1: Arm B1: [INTERVENTION_1] 0.3 mg + [INTERVENTION_2]"
+     }
+    ]
+   },
+   "j3": {
+    "comparison_type": "NO_CONTROL",
+    "evidence": {
+     "path": "resultsSection.outcomeMeasuresModule.outcomeMeasures[3].groups[1].title",
+     "quote": "Cohort 1: Arm B2: [INTERVENTION_1] 0.75 mg + [INTERVENTION_2]"
+    }
+   },
+   "j4": {
+    "better": "HIGHER",
+    "favorable_category_index": null,
+    "evidence": {
+     "path": "resultsSection.outcomeMeasuresModule.outcomeMeasures[3].title",
+     "quote": "Investigator-assessed Objective Response Rate (ORR)"
+    }
+   },
+   "j5": {
+    "class_index": null,
+    "evidence": null
+   },
+   "j6": [],
+   "j7": {
+    "outcome_type": "EFFICACY",
+    "evidence": {
+     "path": "resultsSection.outcomeMeasuresModule.outcomeMeasures[3].title",
+     "quote": "Investigator-assessed Objective Response Rate (ORR)"
+    }
+   }
+  },
+  {
+   "outcome_index": 4,
+   "j2": {
+    "experimental_group_ids": [
+     "OG000",
+     "OG001",
+     "OG002"
+    ],
+    "control_group_id": null,
+    "pooled_control_group_ids": [],
+    "evidence": [
+     {
+      "path": "resultsSection.outcomeMeasuresModule.outcomeMeasures[4].groups[0].title",
+      "quote": "Cohort 1: Arm B1: [INTERVENTION_1] 0.3 mg + [INTERVENTION_2]"
+     }
+    ]
+   },
+   "j3": {
+    "comparison_type": "NO_CONTROL",
+    "evidence": {
+     "path": "resultsSection.outcomeMeasuresModule.outcomeMeasures[4].groups[1].title",
+     "quote": "Cohort 1: Arm B2: [INTERVENTION_1] 0.75 mg + [INTERVENTION_2]"
+    }
+   },
+   "j4": {
+    "better": "HIGHER",
+    "favorable_category_index": null,
+    "evidence": {
+     "path": "resultsSection.outcomeMeasuresModule.outcomeMeasures[4].title",
+     "quote": "Complete Response Rate (CRR)"
+    }
+   },
+   "j5": {
+    "class_index": null,
+    "evidence": null
+   },
+   "j6": [],
+   "j7": {
+    "outcome_type": "EFFICACY",
+    "evidence": {
+     "path": "resultsSection.outcomeMeasuresModule.outcomeMeasures[4].title",
+     "quote": "Complete Response Rate (CRR)"
+    }
+   }
+  },
+  {
+   "outcome_index": 5,
+   "j2": {
+    "experimental_group_ids": [
+     "OG000",
+     "OG001",
+     "OG002"
+    ],
+    "control_group_id": null,
+    "pooled_control_group_ids": [],
+    "evidence": [
+     {
+      "path": "resultsSection.outcomeMeasuresModule.outcomeMeasures[5].groups[0].title",
+      "quote": "Cohort 1: Arm B1: [INTERVENTION_1] 0.3 mg + [INTERVENTION_2]"
+     }
+    ]
+   },
+   "j3": {
+    "comparison_type": "NO_CONTROL",
+    "evidence": {
+     "path": "resultsSection.outcomeMeasuresModule.outcomeMeasures[5].groups[1].title",
+     "quote": "Cohort 1: Arm B2: [INTERVENTION_1] 0.75 mg + [INTERVENTION_2]"
+    }
+   },
+   "j4": {
+    "better": "HIGHER",
+    "favorable_category_index": null,
+    "evidence": {
+     "path": "resultsSection.outcomeMeasuresModule.outcomeMeasures[5].title",
+     "quote": "Investigator-assessed VGPR Rate or Better"
+    }
+   },
+   "j5": {
+    "class_index": null,
+    "evidence": null
+   },
+   "j6": [],
+   "j7": {
+    "outcome_type": "EFFICACY",
+    "evidence": {
+     "path": "resultsSection.outcomeMeasuresModule.outcomeMeasures[5].title",
+     "quote": "Investigator-assessed VGPR Rate or Better"
+    }
+   }
   }
  ],
- "notes": "Outcome 1 classes mix dose period and grade; I took the latest period (index 7) as time point."
+ "notes": "Outcome 1 classes mix dose period and grade; I took the latest period (index 7) as time point.",
+ "rounds": [
+  {
+   "round": "r2",
+   "agent": "A"
+  }
+ ]
 }

@@ -170,7 +170,160 @@
      "quote": "change in abdominal pain on 0 (no pain)"
     }
    }
+  },
+  {
+   "outcome_index": 4,
+   "j2": {
+    "experimental_group_ids": [
+     "OG000",
+     "OG001",
+     "OG002"
+    ],
+    "control_group_id": null,
+    "pooled_control_group_ids": [],
+    "evidence": [
+     {
+      "path": "protocolSection.identificationModule.briefTitle",
+      "quote": "[INTERVENTION_2], [INTERVENTION_1], [INTERVENTION_3] in Cannabis Hyperemesis"
+     },
+     {
+      "path": "protocolSection.armsInterventionsModule.armGroups[1].description",
+      "quote": "these patients will receive 2.5mg IV [INTERVENTION_1]"
+     }
+    ]
+   },
+   "j3": {
+    "comparison_type": "NO_CONTROL",
+    "evidence": {
+     "path": "protocolSection.identificationModule.briefTitle",
+     "quote": "[INTERVENTION_2], [INTERVENTION_1], [INTERVENTION_3] in Cannabis Hyperemesis"
+    }
+   },
+   "j4": {
+    "better": "LOWER",
+    "favorable_category_index": null,
+    "evidence": {
+     "path": "resultsSection.outcomeMeasuresModule.outcomeMeasures[4].description",
+     "quote": "0 (none) through 10 (worse possible nausea)"
+    }
+   },
+   "j5": {
+    "class_index": null,
+    "evidence": null
+   },
+   "j6": [],
+   "j7": {
+    "outcome_type": "EFFICACY",
+    "evidence": {
+     "path": "resultsSection.outcomeMeasuresModule.outcomeMeasures[4].title",
+     "quote": "Nausea"
+    }
+   }
+  },
+  {
+   "outcome_index": 5,
+   "j2": {
+    "experimental_group_ids": [
+     "OG000",
+     "OG001",
+     "OG002"
+    ],
+    "control_group_id": null,
+    "pooled_control_group_ids": [],
+    "evidence": [
+     {
+      "path": "protocolSection.identificationModule.briefTitle",
+      "quote": "[INTERVENTION_2], [INTERVENTION_1], [INTERVENTION_3] in Cannabis Hyperemesis"
+     },
+     {
+      "path": "protocolSection.armsInterventionsModule.armGroups[1].description",
+      "quote": "these patients will receive 2.5mg IV [INTERVENTION_1]"
+     }
+    ]
+   },
+   "j3": {
+    "comparison_type": "NO_CONTROL",
+    "evidence": {
+     "path": "protocolSection.identificationModule.briefTitle",
+     "quote": "[INTERVENTION_2], [INTERVENTION_1], [INTERVENTION_3] in Cannabis Hyperemesis"
+    }
+   },
+   "j4": {
+    "better": "LOWER",
+    "favorable_category_index": null,
+    "evidence": {
+     "path": "resultsSection.outcomeMeasuresModule.outcomeMeasures[5].description",
+     "quote": "0 (no pain) through 10 (worse possible pain)"
+    }
+   },
+   "j5": {
+    "class_index": null,
+    "evidence": null
+   },
+   "j6": [],
+   "j7": {
+    "outcome_type": "EFFICACY",
+    "evidence": {
+     "path": "resultsSection.outcomeMeasuresModule.outcomeMeasures[5].title",
+     "quote": "Abdominal Pain"
+    }
+   }
+  },
+  {
+   "outcome_index": 6,
+   "j2": {
+    "experimental_group_ids": [
+     "OG000",
+     "OG001",
+     "OG002"
+    ],
+    "control_group_id": null,
+    "pooled_control_group_ids": [],
+    "evidence": [
+     {
+      "path": "protocolSection.identificationModule.briefTitle",
+      "quote": "[INTERVENTION_2], [INTERVENTION_1], [INTERVENTION_3] in Cannabis Hyperemesis"
+     },
+     {
+      "path": "protocolSection.armsInterventionsModule.armGroups[1].description",
+      "quote": "these patients will receive 2.5mg IV [INTERVENTION_1]"
+     }
+    ]
+   },
+   "j3": {
+    "comparison_type": "NO_CONTROL",
+    "evidence": {
+     "path": "protocolSection.identificationModule.briefTitle",
+     "quote": "[INTERVENTION_2], [INTERVENTION_1], [INTERVENTION_3] in Cannabis Hyperemesis"
+    }
+   },
+   "j4": {
+    "better": "LOWER",
+    "favorable_category_index": null,
+    "evidence": {
+     "path": "resultsSection.outcomeMeasuresModule.outcomeMeasures[6].description",
+     "quote": "0 (none) through 10 (worse possible nausea)"
+    }
+   },
+   "j5": {
+    "class_index": null,
+    "evidence": null
+   },
+   "j6": [],
+   "j7": {
+    "outcome_type": "EFFICACY",
+    "evidence": {
+     "path": "resultsSection.outcomeMeasuresModule.outcomeMeasures[6].title",
+     "quote": "Nausea"
+    }
+   }
   }
  ],
- "notes": "J2/J3: three different masked drugs, every arm ACTIVE_COMPARATOR, none placebo, sham or standard care. The title names all three equally, so no rule picks a control; A's choice was arbitrary. No control (conservative)."
+ "notes": "J2/J3: three different masked drugs, every arm ACTIVE_COMPARATOR, none placebo, sham or standard care. The title names all three equally, so no rule picks a control; A's choice was arbitrary. No control (conservative).",
+ "rounds": [
+  {
+   "round": "r2",
+   "agent": "ADJUDICATOR"
+  }
+ ]
 }

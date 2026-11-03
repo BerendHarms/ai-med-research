@@ -1,0 +1,109 @@
+{
+ "nct_id": "NCT04837040",
+ "title": "A Study to Evaluate the Safety and Efficacy of Paltusotine for the Treatment of Acromegaly",
+ "official_title": "A Randomized, Controlled, Multi-Center Study to Evaluate the Safety and Efficacy of Paltusotine in Subjects With Acromegaly Treated With Long-acting Somatostatin Receptor Ligands (PATHFNDR-1)",
+ "conditions": [
+  "Acromegaly"
+ ],
+ "phases": [
+  "PHASE3"
+ ],
+ "sponsor": {
+  "name": "Crinetics Pharmaceuticals Inc.",
+  "class": "INDUSTRY"
+ },
+ "start": "2021-05-12",
+ "completion": "2026-05-29",
+ "why_stopped": "The study was stopped early for business reasons (not due to changes in the benefits or risks of paltusotine).",
+ "enrollment": {
+  "count": 58,
+  "type": "ACTUAL"
+ },
+ "arm_groups": [
+  {
+   "label": "Paltusotine",
+   "type": "EXPERIMENTAL",
+   "interventionNames": [
+    "Drug: Paltusotine"
+   ]
+  },
+  {
+   "label": "Placebo",
+   "type": "PLACEBO_COMPARATOR",
+   "interventionNames": [
+    "Drug: Placebo"
+   ]
+  }
+ ],
+ "interventions": [
+  {
+   "type": "DRUG",
+   "name": "Paltusotine",
+   "other_names": [
+    "CRN00808"
+   ]
+  }
+ ],
+ "signal": {
+  "outcome_index": 0,
+  "title": "Percentage of Participants Who Maintain Biochemical Response in IGF-1 (\u22641.0\u00d7 the Upper Limit of Normal [ULN]) at the End of the Randomized Control Phase (EOR)",
+  "time_frame": "36 Weeks",
+  "param_type": "NUMBER",
+  "unit": "percentage of participants",
+  "groups": {
+   "OG000": "Paltusotine",
+   "OG001": "Placebo"
+  },
+  "comparisons": [
+   {
+    "level": "A",
+    "groups": [
+     "OG000"
+    ],
+    "controls": [
+     "OG001"
+    ],
+    "significant": true,
+    "direction": 1,
+    "p": null,
+    "p_raw": "<0.0001",
+    "test": "posted_p",
+    "ci": null
+   }
+  ],
+  "threshold": 0.05
+ },
+ "j1_subtype": "EXPLICIT_BUSINESS",
+ "openfda": {
+  "Paltusotine": {
+   "drugsfda": [
+    {
+     "application": "NDA219070",
+     "sponsor": "CRINETICS",
+     "brand": [
+      "PALSONIFY"
+     ],
+     "products": [
+      "PALSONIFY",
+      "PALSONIFY"
+     ],
+     "first_approval": "20250925"
+    }
+   ],
+   "labels": [
+    {
+     "generic": [
+      "PALTUSOTINE"
+     ],
+     "brand": [
+      "PALSONIFY"
+     ],
+     "indications": "1 INDICATIONS AND USAGE PALSONIFY is indicated for the treatment of adults with acromegaly who had an inadequate response to surgery and/or for whom surgery is not an option. PALSONIFY is a somatostatin receptor agonist indicated for the treatment of adults with acromegaly who had an inadequate response to surgery and/or for whom surgery is not an option ( 1 )."
+    }
+   ]
+  }
+ },
+ "later_studies": {
+  "Paltusotine | Acromegaly": []
+ }
+}

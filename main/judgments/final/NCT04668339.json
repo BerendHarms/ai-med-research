@@ -149,7 +149,306 @@
      "quote": "Reporting Solicited Systemic Adverse Events"
     }
    }
+  },
+  {
+   "outcome_index": 3,
+   "j2": {
+    "experimental_group_ids": [
+     "OG000",
+     "OG001",
+     "OG002"
+    ],
+    "control_group_id": "OG003",
+    "pooled_control_group_ids": [],
+    "evidence": [
+     {
+      "path": "resultsSection.outcomeMeasuresModule.outcomeMeasures[3].groups[3].description",
+      "quote": "received placebo at Day 208"
+     }
+    ]
+   },
+   "j3": {
+    "comparison_type": "SUPERIORITY",
+    "evidence": null
+   },
+   "j4": {
+    "better": "LOWER",
+    "favorable_category_index": null,
+    "evidence": {
+     "path": "resultsSection.outcomeMeasuresModule.outcomeMeasures[3].title",
+     "quote": "Reporting Solicited Systemic Adverse Events"
+    }
+   },
+   "j5": {
+    "class_index": null,
+    "evidence": null
+   },
+   "j6": [],
+   "j7": {
+    "outcome_type": "SAFETY",
+    "evidence": {
+     "path": "resultsSection.outcomeMeasuresModule.outcomeMeasures[3].title",
+     "quote": "Reporting Solicited Systemic Adverse Events"
+    }
+   }
+  },
+  {
+   "outcome_index": 4,
+   "j2": {
+    "experimental_group_ids": [
+     "OG000",
+     "OG001",
+     "OG002"
+    ],
+    "control_group_id": "OG003",
+    "pooled_control_group_ids": [],
+    "evidence": [
+     {
+      "path": "resultsSection.outcomeMeasuresModule.outcomeMeasures[4].groups[3].description",
+      "quote": "received placebo matched to [INTERVENTION_1] at Day 0"
+     }
+    ]
+   },
+   "j3": {
+    "comparison_type": "SUPERIORITY",
+    "evidence": null
+   },
+   "j4": {
+    "better": "LOWER",
+    "favorable_category_index": null,
+    "evidence": {
+     "path": "resultsSection.outcomeMeasuresModule.outcomeMeasures[4].title",
+     "quote": "Reporting Unsolicited Adverse Events"
+    }
+   },
+   "j5": {
+    "class_index": 1,
+    "evidence": {
+     "path": "resultsSection.outcomeMeasuresModule.outcomeMeasures[4].classes[1].title",
+     "quote": "Vaccination 2"
+    }
+   },
+   "j6": [],
+   "j7": {
+    "outcome_type": "SAFETY",
+    "evidence": {
+     "path": "resultsSection.outcomeMeasuresModule.outcomeMeasures[4].title",
+     "quote": "Reporting Unsolicited Adverse Events"
+    }
+   }
+  },
+  {
+   "outcome_index": 5,
+   "j2": {
+    "experimental_group_ids": [
+     "OG000",
+     "OG001",
+     "OG002"
+    ],
+    "control_group_id": "OG003",
+    "pooled_control_group_ids": [],
+    "evidence": [
+     {
+      "path": "resultsSection.outcomeMeasuresModule.outcomeMeasures[5].groups[3].description",
+      "quote": "received placebo at Day 208"
+     }
+    ]
+   },
+   "j3": {
+    "comparison_type": "SUPERIORITY",
+    "evidence": null
+   },
+   "j4": {
+    "better": "LOWER",
+    "favorable_category_index": null,
+    "evidence": {
+     "path": "resultsSection.outcomeMeasuresModule.outcomeMeasures[5].title",
+     "quote": "Reporting Unsolicited Adverse Events"
+    }
+   },
+   "j5": {
+    "class_index": null,
+    "evidence": null
+   },
+   "j6": [],
+   "j7": {
+    "outcome_type": "SAFETY",
+    "evidence": {
+     "path": "resultsSection.outcomeMeasuresModule.outcomeMeasures[5].title",
+     "quote": "Reporting Unsolicited Adverse Events"
+    }
+   }
+  },
+  {
+   "outcome_index": 6,
+   "j2": {
+    "experimental_group_ids": [
+     "OG000",
+     "OG001",
+     "OG002"
+    ],
+    "control_group_id": "OG003",
+    "pooled_control_group_ids": [],
+    "evidence": [
+     {
+      "path": "resultsSection.outcomeMeasuresModule.outcomeMeasures[6].groups[0].description",
+      "quote": "received [INTERVENTION_1] 7.5 micrograms (mcg) at Day 0"
+     },
+     {
+      "path": "resultsSection.outcomeMeasuresModule.outcomeMeasures[6].groups[1].description",
+      "quote": "received [INTERVENTION_1] 5 mcg at Day 0"
+     },
+     {
+      "path": "resultsSection.outcomeMeasuresModule.outcomeMeasures[6].groups[2].description",
+      "quote": "received [INTERVENTION_1] 7.5 mcg at Day 0"
+     },
+     {
+      "path": "resultsSection.outcomeMeasuresModule.outcomeMeasures[6].groups[3].description",
+      "quote": "received placebo matched to [INTERVENTION_1] at Day 0"
+     }
+    ]
+   },
+   "j3": {
+    "comparison_type": "SUPERIORITY",
+    "evidence": null
+   },
+   "j4": {
+    "better": "LOWER",
+    "favorable_category_index": null,
+    "evidence": {
+     "path": "resultsSection.outcomeMeasuresModule.outcomeMeasures[6].title",
+     "quote": "Percentage of Participants Reporting Treatment-Emergent Serious Adverse Events (SAE)"
+    }
+   },
+   "j5": {
+    "class_index": null,
+    "evidence": null
+   },
+   "j6": [],
+   "j7": {
+    "outcome_type": "SAFETY",
+    "evidence": {
+     "path": "resultsSection.outcomeMeasuresModule.outcomeMeasures[6].title",
+     "quote": "Percentage of Participants Reporting Treatment-Emergent Serious Adverse Events (SAE)"
+    }
+   }
+  },
+  {
+   "outcome_index": 7,
+   "j2": {
+    "experimental_group_ids": [
+     "OG000"
+    ],
+    "control_group_id": "OG003",
+    "pooled_control_group_ids": [],
+    "evidence": [
+     {
+      "path": "resultsSection.outcomeMeasuresModule.outcomeMeasures[7].groups[0].description",
+      "quote": "received [INTERVENTION_5] dose of [INTERVENTION_1] 5 mcg at Day 208"
+     },
+     {
+      "path": "resultsSection.outcomeMeasuresModule.outcomeMeasures[7].groups[3].description",
+      "quote": "Participants in this group received placebo at Day 208"
+     },
+     {
+      "path": "resultsSection.outcomeMeasuresModule.outcomeMeasures[7].groups[1].description",
+      "quote": "received [INTERVENTION_5] dose of ARCT-154 5 mcg at Day 208"
+     },
+     {
+      "path": "resultsSection.outcomeMeasuresModule.outcomeMeasures[7].groups[2].description",
+      "quote": "received [INTERVENTION_5] dose of ARCT-165 5 mcg at Day 208"
+     }
+    ]
+   },
+   "j3": {
+    "comparison_type": "SUPERIORITY",
+    "evidence": null
+   },
+   "j4": {
+    "better": "LOWER",
+    "favorable_category_index": null,
+    "evidence": {
+     "path": "resultsSection.outcomeMeasuresModule.outcomeMeasures[7].title",
+     "quote": "Percentage of Participants Reporting Treatment-emergent Serious Adverse Events"
+    }
+   },
+   "j5": {
+    "class_index": null,
+    "evidence": null
+   },
+   "j6": [],
+   "j7": {
+    "outcome_type": "SAFETY",
+    "evidence": {
+     "path": "resultsSection.outcomeMeasuresModule.outcomeMeasures[7].title",
+     "quote": "Percentage of Participants Reporting Treatment-emergent Serious Adverse Events"
+    }
+   }
+  },
+  {
+   "outcome_index": 8,
+   "j2": {
+    "experimental_group_ids": [
+     "OG000",
+     "OG001",
+     "OG002"
+    ],
+    "control_group_id": "OG003",
+    "pooled_control_group_ids": [],
+    "evidence": [
+     {
+      "path": "resultsSection.outcomeMeasuresModule.outcomeMeasures[8].groups[0].description",
+      "quote": "received [INTERVENTION_1] 7.5 micrograms (mcg) at Day 0"
+     },
+     {
+      "path": "resultsSection.outcomeMeasuresModule.outcomeMeasures[8].groups[1].description",
+      "quote": "received [INTERVENTION_1] 5 mcg at Day 0"
+     },
+     {
+      "path": "resultsSection.outcomeMeasuresModule.outcomeMeasures[8].groups[2].description",
+      "quote": "received [INTERVENTION_1] 7.5 mcg at Day 0"
+     },
+     {
+      "path": "resultsSection.outcomeMeasuresModule.outcomeMeasures[8].groups[3].description",
+      "quote": "received placebo matched to [INTERVENTION_1] at Day 0"
+     }
+    ]
+   },
+   "j3": {
+    "comparison_type": "SUPERIORITY",
+    "evidence": null
+   },
+   "j4": {
+    "better": "HIGHER",
+    "favorable_category_index": null,
+    "evidence": {
+     "path": "resultsSection.outcomeMeasuresModule.outcomeMeasures[8].title",
+     "quote": "Neutralizing Antibodies Post [INTERVENTION_1] Vaccination"
+    }
+   },
+   "j5": {
+    "class_index": null,
+    "evidence": null
+   },
+   "j6": [],
+   "j7": {
+    "outcome_type": "EFFICACY",
+    "evidence": {
+     "path": "resultsSection.outcomeMeasuresModule.outcomeMeasures[8].title",
+     "quote": "Geometric Mean Titer (GMT) of Serum Severe Acute Respiratory Syndrome"
+    }
+   }
   }
  ],
- "notes": "Outcome 1 (booster dose): ARCT-154/ARCT-165 groups counted as experimental. Classes mix symptom and vaccination number; not treated as time points."
+ "notes": "Outcome 1 (booster dose): ARCT-154/ARCT-165 groups counted as experimental. Classes mix symptom and vaccination number; not treated as time points.",
+ "rounds": [
+  {
+   "round": "r2",
+   "agent": "A"
+  },
+  {
+   "round": "r3",
+   "agent": "ADJUDICATOR"
+  }
+ ]
 }

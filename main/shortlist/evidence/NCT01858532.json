@@ -1,0 +1,147 @@
+{
+ "nct_id": "NCT01858532",
+ "title": "Study Of Diabetic Nephropathy With Atrasentan",
+ "official_title": "A Randomized, Multicountry, Multicenter, Double-Blind, Parallel, Placebo-Controlled Study of the Effects of Atrasentan on Renal Outcomes in Subjects With Type 2 Diabetes and Nephropathy. SONAR: Study Of Diabetic Nephropathy With Atrasentan",
+ "conditions": [
+  "Diabetic Nephropathy"
+ ],
+ "phases": [
+  "PHASE3"
+ ],
+ "sponsor": {
+  "name": "AbbVie",
+  "class": "INDUSTRY"
+ },
+ "start": "2013-05-17",
+ "completion": "2018-03-29",
+ "why_stopped": "Strategic considerations",
+ "enrollment": {
+  "count": 5107,
+  "type": "ACTUAL"
+ },
+ "arm_groups": [
+  {
+   "label": "Atrasentan",
+   "type": "ACTIVE_COMPARATOR",
+   "description": "0.75 mg atrasentan once daily by mouth for up to 52 months",
+   "interventionNames": [
+    "Drug: Atrasentan"
+   ]
+  },
+  {
+   "label": "Placebo",
+   "type": "PLACEBO_COMPARATOR",
+   "description": "Placebo once daily by mouth for up to 52 months",
+   "interventionNames": [
+    "Drug: Placebo"
+   ]
+  }
+ ],
+ "interventions": [
+  {
+   "type": "DRUG",
+   "name": "Atrasentan",
+   "other_names": [
+    "ABT-627"
+   ]
+  }
+ ],
+ "signal": {
+  "outcome_index": 0,
+  "title": "Time to the First Occurrence of a Component of the Composite Renal Endpoint in the Intent-to-Treat (ITT) Responder Set (as Randomized)",
+  "time_frame": "From randomization to individual end of observation, up to 53 months",
+  "param_type": "COUNT_OF_PARTICIPANTS",
+  "unit": "Participants",
+  "groups": {
+   "OG000": "Intent-to-Treat (ITT) Responder Atrasentan",
+   "OG001": "Intent-to-Treat (ITT) Responder Placebo"
+  },
+  "comparisons": [
+   {
+    "level": "B",
+    "groups": [
+     "OG000"
+    ],
+    "controls": [
+     "OG001"
+    ],
+    "significant": true,
+    "direction": 1,
+    "p": 0.04714271941677247,
+    "p_raw": null,
+    "test": "fisher",
+    "ci": null
+   }
+  ],
+  "threshold": 0.05
+ },
+ "j1_subtype": "EXPLICIT_BUSINESS",
+ "openfda": {
+  "Atrasentan": {
+   "drugsfda": [
+    {
+     "application": "NDA219208",
+     "sponsor": "NOVARTIS",
+     "brand": [
+      "VANRAFIA"
+     ],
+     "products": [
+      "VANRAFIA"
+     ],
+     "first_approval": "20250402"
+    }
+   ],
+   "labels": [
+    {
+     "generic": [
+      "ATRASENTAN"
+     ],
+     "brand": [
+      "VANRAFIA"
+     ],
+     "indications": "1 INDICATIONS AND USAGE VANRAFIA is indicated to reduce proteinuria in adults with primary immunoglobulin A nephropathy (IgAN) at risk of rapid disease progression, generally a urine protein-to-creatinine ratio (UPCR) \u2265 1.5 g/g. This indication is approved under accelerated approval based on a reduction of proteinuria [see Clinical Studies (14.1)] . It has not been established whether VANRAFIA slows kidney function decline in patients with IgAN. Continued approval for this indication may be contingent upon verification and description of clinical benefit in a confirmatory clinical trial. VANRAFIA is an endothelin receptor antagonist indicated to reduce proteinuria in adults with primary immunoglobulin A nephropathy (IgAN) at risk of rapid disease progression, generally a urine protein-to-creatinine ratio (UPCR) \u2265 1.5 g/g. ( 1 ) This indication is approved under accelerated approval based on a reduction of proteinuria. It has not been established whether VANRAFIA slows kidney function decline in patients with IgAN. Continued approval for this indication may be contingent upon verification and description of clinical benefit in a confirmatory clinical trial. ( 1 )"
+    }
+   ]
+  }
+ },
+ "later_studies": {
+  "Atrasentan | Diabetic Nephropathy": [
+   {
+    "nct_id": "NCT04573920",
+    "title": "Atrasentan in Patients With Proteinuric Glomerular Diseases",
+    "status": "ACTIVE_NOT_RECRUITING",
+    "start": "2021-03-15",
+    "phases": [
+     "PHASE2"
+    ],
+    "interventions": [
+     "Atrasentan"
+    ],
+    "conditions": [
+     "IgA Nephropathy",
+     "Focal Segmental Glomerulosclerosis",
+     "Alport Syndrome",
+     "Diabetic Kidney Disease",
+     "Diabetic Nephropathy Type 2",
+     "Immunoglobulin A Nephropathy"
+    ]
+   },
+   {
+    "nct_id": "NCT02118714",
+    "title": "Atrasentan Spermatogenesis and Testicular Function",
+    "status": "COMPLETED",
+    "start": "2015-04-06",
+    "phases": [
+     "PHASE2"
+    ],
+    "interventions": [
+     "Atrasentan"
+    ],
+    "conditions": [
+     "Nephropathy",
+     "Diabetes"
+    ]
+   }
+  ]
+ }
+}

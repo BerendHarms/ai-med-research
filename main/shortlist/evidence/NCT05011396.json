@@ -1,0 +1,140 @@
+{
+ "nct_id": "NCT05011396",
+ "title": "PH94B Nasal Spray for Anxiety Induced by a Public Speaking Challenge - 2",
+ "official_title": "A US, Phase 3 Multicenter, Randomized, Double-blind, Placebo Controlled Trial of PH94B Nasal Spray for the Acute Treatment of Anxiety Induced by a Public Speaking Challenge in Adult Subjects With Social Anxiety Disorder (PaliSADe-2)",
+ "conditions": [
+  "Social Anxiety Disorder"
+ ],
+ "phases": [
+  "PHASE3"
+ ],
+ "sponsor": {
+  "name": "VistaGen Therapeutics, Inc.",
+  "class": "INDUSTRY"
+ },
+ "start": "2021-08-30",
+ "completion": "2022-08-16",
+ "why_stopped": "Study stopped by the sponsor for business reasons and not due to any safety concerns with PH94B",
+ "enrollment": {
+  "count": 228,
+  "type": "ACTUAL"
+ },
+ "arm_groups": [
+  {
+   "label": "PH94B",
+   "type": "EXPERIMENTAL",
+   "description": "3.2 micrograms PH94B intranasal spray (100 microliters to each nostril) one time",
+   "interventionNames": [
+    "Drug: PH94B Nasal Spray"
+   ]
+  },
+  {
+   "label": "Placebo",
+   "type": "EXPERIMENTAL",
+   "description": "Placebo intranasal spray (100 microliters to each nostril) one time",
+   "interventionNames": [
+    "Drug: Placebo Nasal Spray"
+   ]
+  }
+ ],
+ "interventions": [
+  {
+   "type": "DRUG",
+   "name": "PH94B Nasal Spray",
+   "other_names": []
+  }
+ ],
+ "signal": {
+  "outcome_index": 0,
+  "title": "Subjective Units of Distress Scale (SUDS)",
+  "time_frame": "Visit 2 (Baseline; Day 0) to Visit 3 (Day 7 \u00b1 2 days)",
+  "param_type": "MEAN",
+  "unit": "score on a scale",
+  "groups": {
+   "OG000": "PH94B",
+   "OG001": "Placebo"
+  },
+  "comparisons": [
+   {
+    "level": "A",
+    "groups": [
+     "OG000"
+    ],
+    "controls": [
+     "OG001"
+    ],
+    "significant": true,
+    "direction": 1,
+    "p": null,
+    "p_raw": "0.0153",
+    "test": "posted_p",
+    "ci": null
+   }
+  ],
+  "threshold": 0.05
+ },
+ "j1_subtype": "EXPLICIT_BUSINESS",
+ "openfda": {
+  "PH94B Nasal Spray": {
+   "drugsfda": {
+    "_http_error": 404
+   },
+   "labels": {
+    "_http_error": 404
+   }
+  }
+ },
+ "later_studies": {
+  "PH94B Nasal Spray | Social Anxiety Disorder": [
+   {
+    "nct_id": "NCT06615557",
+    "title": "Fasedienol Nasal Spray for the Acute Treatment of Anxiety in Adults With Social Anxiety Disorder (PALISADE-4)",
+    "status": "ACTIVE_NOT_RECRUITING",
+    "start": "2024-09-16",
+    "phases": [
+     "PHASE3"
+    ],
+    "interventions": [
+     "Fasedienol Nasal Spray",
+     "Placebo Nasal Spray"
+    ],
+    "conditions": [
+     "Social Anxiety Disorder (SAD)"
+    ]
+   },
+   {
+    "nct_id": "NCT06809179",
+    "title": "A Clinical Trial to Assess the Efficacy, Safety, and Tolerability of a Repeat Dose of Fasedienol Nasal Spray for the Acute Treatment of Anxiety in Adults With Social Anxiety Disorder",
+    "status": "RECRUITING",
+    "start": "2025-01-09",
+    "phases": [
+     "PHASE2"
+    ],
+    "interventions": [
+     "Fasedienol Nasal Spray - Placebo Nasal Spray",
+     "Fasedienol Nasal Spray - Fasedienol Nasal Spray",
+     "Placebo Nasal Spray - Placebo Nasal Spray"
+    ],
+    "conditions": [
+     "Social Anxiety Disorder"
+    ]
+   },
+   {
+    "nct_id": "NCT06358651",
+    "title": "Fasedienol Nasal Spray for the Acute Treatment of Anxiety in Adults With Social Anxiety Disorder (PALISADE-3)",
+    "status": "COMPLETED",
+    "start": "2024-03-28",
+    "phases": [
+     "PHASE3"
+    ],
+    "interventions": [
+     "Fasedienol Nasal Spray",
+     "Placebo Nasal Spray"
+    ],
+    "conditions": [
+     "Social Anxiety Disorder"
+    ]
+   }
+  ]
+ }
+}

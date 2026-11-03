@@ -137,7 +137,107 @@
      "quote": "Healthy participants received Placebo comparator."
     }
    }
+  },
+  {
+   "outcome_index": 4,
+   "j2": {
+    "experimental_group_ids": [
+     "OG000"
+    ],
+    "control_group_id": "OG001",
+    "pooled_control_group_ids": [],
+    "evidence": [
+     {
+      "path": "resultsSection.outcomeMeasuresModule.outcomeMeasures[4].groups[0].description",
+      "quote": "received [INTERVENTION_1] first, then Placebo comparator"
+     },
+     {
+      "path": "resultsSection.outcomeMeasuresModule.outcomeMeasures[4].groups[1].title",
+      "quote": "Matched Placebo (for [INTERVENTION_1])"
+     }
+    ]
+   },
+   "j3": {
+    "comparison_type": "SUPERIORITY",
+    "evidence": null
+   },
+   "j4": {
+    "better": null,
+    "favorable_category_index": null,
+    "evidence": {
+     "path": "resultsSection.outcomeMeasuresModule.outcomeMeasures[4].description",
+     "quote": "quantifying peak plasma responses to three episodes of induced hypoglycemia"
+    }
+   },
+   "j5": {
+    "class_index": 1,
+    "evidence": {
+     "path": "resultsSection.outcomeMeasuresModule.outcomeMeasures[4].classes[1].title",
+     "quote": "Peak [INTERVENTION_5] for third clamp episode (Day 2)"
+    }
+   },
+   "j6": [],
+   "j7": {
+    "outcome_type": "PHARMACOKINETIC",
+    "evidence": {
+     "path": "resultsSection.outcomeMeasuresModule.outcomeMeasures[4].groups[0].description",
+     "quote": "Healthy participants received [INTERVENTION_1] first"
+    }
+   }
+  },
+  {
+   "outcome_index": 5,
+   "j2": {
+    "experimental_group_ids": [
+     "OG000"
+    ],
+    "control_group_id": "OG001",
+    "pooled_control_group_ids": [],
+    "evidence": [
+     {
+      "path": "resultsSection.outcomeMeasuresModule.outcomeMeasures[5].groups[0].description",
+      "quote": "Participants received two 2-hour infusions of [INTERVENTION_5]"
+     },
+     {
+      "path": "resultsSection.outcomeMeasuresModule.outcomeMeasures[5].groups[1].title",
+      "quote": "Matched Placebo (for [INTERVENTION_5])"
+     }
+    ]
+   },
+   "j3": {
+    "comparison_type": "SUPERIORITY",
+    "evidence": null
+   },
+   "j4": {
+    "better": null,
+    "favorable_category_index": null,
+    "evidence": {
+     "path": "resultsSection.outcomeMeasuresModule.outcomeMeasures[5].description",
+     "quote": "quantifying peak plasma [INTERVENTION_5] level responses"
+    }
+   },
+   "j5": {
+    "class_index": 2,
+    "evidence": {
+     "path": "resultsSection.outcomeMeasuresModule.outcomeMeasures[5].classes[2].title",
+     "quote": "Peak [INTERVENTION_5] for third clamp episode (Day 2)"
+    }
+   },
+   "j6": [],
+   "j7": {
+    "outcome_type": "PHARMACOKINETIC",
+    "evidence": {
+     "path": "resultsSection.outcomeMeasuresModule.outcomeMeasures[5].description",
+     "quote": "quantifying peak plasma [INTERVENTION_5] level responses"
+    }
+   }
   }
  ],
- "notes": "J4 null and J7 PK for all three: mechanistic hormone/glucose responses in healthy volunteers; direction could arguably be HIGHER."
+ "notes": "J4 null and J7 PK for all three: mechanistic hormone/glucose responses in healthy volunteers; direction could arguably be HIGHER.",
+ "rounds": [
+  {
+   "round": "r2",
+   "agent": "ADJUDICATOR"
+  }
+ ]
 }

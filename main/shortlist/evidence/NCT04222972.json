@@ -1,0 +1,4039 @@
+{
+ "nct_id": "NCT04222972",
+ "title": "A Study of Pralsetinib Versus Standard of Care for First-Line Treatment of Advanced Non-Small Cell Lung Cancer (NSCLC)",
+ "official_title": "A Phase III, Randomized, Open-Label Study of Pralsetinib Versus Standard of Care for First-Line Treatment of RET Fusion-Positive, Metastatic Non-Small Cell Lung Cancer",
+ "conditions": [
+  "RET-fusion Non Small Cell Lung Cancer",
+  "Lung Neoplasm",
+  "Carcinoma, Non-Small-Cell Lung",
+  "Respiratory Tract Neoplasms",
+  "Thoracic Neoplasms",
+  "Neoplasms by Site",
+  "Neoplasms",
+  "Lung Diseases",
+  "Respiratory Tract Disease",
+  "Carcinoma, Bronchogenic",
+  "Bronchial Diseases",
+  "Head and Neck Neoplasms",
+  "Adenocarcinoma",
+  "Carcinoma",
+  "Neoplasms by Histologic Type",
+  "Neoplasms, Germ Cell and Embryonal",
+  "Neoplasms, Nerve Tissue"
+ ],
+ "phases": [
+  "PHASE3"
+ ],
+ "sponsor": {
+  "name": "Hoffmann-La Roche",
+  "class": "INDUSTRY"
+ },
+ "start": "2020-07-24",
+ "completion": "2025-01-27",
+ "why_stopped": "Early termination of the study resulted from organizational and commercial decisions that led to the discontinuation of pralsetinib's global marketing and development in all territories (excluding US and Greater China).",
+ "enrollment": {
+  "count": 223,
+  "type": "ACTUAL"
+ },
+ "arm_groups": [
+  {
+   "label": "Pralsetinib",
+   "type": "EXPERIMENTAL",
+   "description": "Participants randomized to the Experimental Arm will receive Pralsetinib",
+   "interventionNames": [
+    "Drug: Pralsetinib"
+   ]
+  },
+  {
+   "label": "Platinum-based chemotherapy with or without pembrolizumab",
+   "type": "ACTIVE_COMPARATOR",
+   "description": "Participants randomized to the Active Comparator Arm will receive 1 of 6 platinum-based chemotherapy treatment regimens (with or without pembrolizumab) at the study center as chosen by the treating Investigator (based on histology)\n\nNonsquamous histology\n\n* Carboplatin or cisplatin / pemetrexed (with vitamin supplementation); with optional pemetrexed (with vitamin supplementation) maintenance.\n* Pembrolizumab / carboplatin or cisplatin / pemetrexed (with vitamin supplementation); followed by pembrolizumab and optional pemetrexed (with vitamin supplementation) maintenance.\n\nSquamous histology\n\n* Carboplatin or cisplatin / gemcitabine\n* Carboplatin with paclitaxel/nab-paclitaxel and pembrolizumab",
+   "interventionNames": [
+    "Drug: Carboplatin",
+    "Drug: Cisplatin",
+    "Drug: Pemetrexed",
+    "Drug: Pembrolizumab",
+    "Drug: Gemcitabine",
+    "Drug: Paclitaxel",
+    "Drug: Nab-Paclitaxel"
+   ]
+  }
+ ],
+ "interventions": [
+  {
+   "type": "DRUG",
+   "name": "Pralsetinib",
+   "other_names": [
+    "BLU-667"
+   ]
+  },
+  {
+   "type": "DRUG",
+   "name": "Carboplatin",
+   "other_names": []
+  },
+  {
+   "type": "DRUG",
+   "name": "Cisplatin",
+   "other_names": []
+  },
+  {
+   "type": "DRUG",
+   "name": "Pemetrexed",
+   "other_names": []
+  },
+  {
+   "type": "DRUG",
+   "name": "Pembrolizumab",
+   "other_names": []
+  },
+  {
+   "type": "DRUG",
+   "name": "Gemcitabine",
+   "other_names": []
+  },
+  {
+   "type": "DRUG",
+   "name": "Paclitaxel",
+   "other_names": []
+  },
+  {
+   "type": "DRUG",
+   "name": "Nab-Paclitaxel",
+   "other_names": []
+  }
+ ],
+ "signal": {
+  "outcome_index": 0,
+  "title": "Arm A vs Arm B: Treatment Period: Progression-free Survival (PFS)",
+  "time_frame": "Up to approximately 50 months",
+  "param_type": "MEDIAN",
+  "unit": "months",
+  "groups": {
+   "OG000": "Arm A: Treatment Period- SOC",
+   "OG001": "Arm B: Treatment Period- Pralsetinib"
+  },
+  "comparisons": [
+   {
+    "level": "A",
+    "groups": [
+     "OG001"
+    ],
+    "controls": [
+     "OG000"
+    ],
+    "significant": true,
+    "direction": 1,
+    "p": null,
+    "p_raw": "0.0027",
+    "test": "posted_p",
+    "ci": null
+   }
+  ],
+  "threshold": 0.05
+ },
+ "j1_subtype": "EXPLICIT_BUSINESS",
+ "openfda": {
+  "Pralsetinib": {
+   "drugsfda": [
+    {
+     "application": "NDA213721",
+     "sponsor": "RIGEL PHARMS",
+     "brand": [
+      "GAVRETO"
+     ],
+     "products": [
+      "GAVRETO"
+     ],
+     "first_approval": "20200904"
+    }
+   ],
+   "labels": [
+    {
+     "generic": [
+      "PRALSETINIB"
+     ],
+     "brand": [
+      "Gavreto"
+     ],
+     "indications": "1 INDICATIONS AND USAGE GAVRETO is a kinase inhibitor indicated for treatment of: Adult patients with metastatic rearranged during transfection (RET ) fusion-positive non-small cell lung cancer as detected by an FDA approved test (NSCLC). ( 1.1 ) Adult and pediatric patients 12 years of age and older with advanced or metastatic RET fusion-positive thyroid cancer who require systemic therapy and who are radioactive iodine-refractory (if radioactive iodine is appropriate). This indication is approved under accelerated approval based on overall response rate and duration of response. Continued approval for this indication may be contingent upon verification and description of clinical benefit in confirmatory trial(s). ( 1.2 ) 1.1 Metastatic RET Fusion-Positive Non-Small Cell Lung Cancer GAVRETO is indicated for the treatment of adult patients with metastatic RET fusion-positive non-small cell lung cancer (NSCLC) as detected by an FDA approved test. 1.2 RET Fusion-Positive Thyroid Cancer GAVRETO is indicated for the treatment of adult and pediatric patients 12 years of age and older with advanced or metastatic RET fusion-positive thyroid cancer who require systemic therapy and who are radioactive iodine-refractory (if radioactive iodine is appropriate). This indication is approved under accelerated approval based on overall response rate and duration of response [see Clinical Studies (14.2) ] . Continued approval for this indication may be contingent upon verification and descrip"
+    }
+   ]
+  },
+  "Carboplatin": {
+   "drugsfda": [
+    {
+     "application": "NDA219921",
+     "sponsor": "AVYXA HOLDINGS",
+     "brand": [
+      "KYXATA"
+     ],
+     "products": [
+      "KYXATA",
+      "KYXATA",
+      "KYXATA"
+     ],
+     "first_approval": "20250808"
+    },
+    {
+     "application": "ANDA205487",
+     "sponsor": "EUGIA PHARMA",
+     "brand": [
+      "CARBOPLATIN"
+     ],
+     "products": [
+      "CARBOPLATIN",
+      "CARBOPLATIN",
+      "CARBOPLATIN",
+      "CARBOPLATIN"
+     ],
+     "first_approval": "20160328"
+    },
+    {
+     "application": "ANDA076517",
+     "sponsor": "HOSPIRA",
+     "brand": [
+      "CARBOPLATIN"
+     ],
+     "products": [
+      "CARBOPLATIN",
+      "CARBOPLATIN",
+      "CARBOPLATIN"
+     ],
+     "first_approval": "20041014"
+    },
+    {
+     "application": "ANDA206775",
+     "sponsor": "ACCORD HLTHCARE",
+     "brand": [
+      "CARBOPLATIN"
+     ],
+     "products": [
+      "CARBOPLATIN",
+      "CARBOPLATIN",
+      "CARBOPLATIN",
+      "CARBOPLATIN",
+      "CARBOPLATIN"
+     ],
+     "first_approval": "20170209"
+    },
+    {
+     "application": "ANDA077059",
+     "sponsor": "HOSPIRA",
+     "brand": [
+      "CARBOPLATIN"
+     ],
+     "products": [
+      "CARBOPLATIN"
+     ],
+     "first_approval": "20041123"
+    }
+   ],
+   "labels": [
+    {
+     "generic": [
+      "CARBOPLATIN"
+     ],
+     "brand": [
+      "CARBOPLATIN"
+     ],
+     "indications": "INDICATIONS Initial Treatment of Advanced Ovarian Carcinoma Carboplatin injection is indicated for the initial treatment of advanced ovarian carcinoma in established combination with other approved chemotherapeutic agents. One established combination regimen consists of carboplatin and cyclophosphamide. Two randomized controlled studies conducted by the NCIC and SWOG with carboplatin versus cisplatin, both in combination with cyclophosphamide, have demonstrated equivalent overall survival between the two groups (see CLINICAL STUDIES ). There is limited statistical power to demonstrate equivalence in overall pathologic complete response rates and long-term survival (\u2265 3 years) because of the small number of patients with these outcomes: the small number of patients with residual tumor < 2 cm after initial surgery also limits the statistical power to demonstrate equivalence in this subgroup. Secondary Treatment of Advanced Ovarian Carcinoma Carboplatin injection is indicated for the palliative treatment of patients with ovarian carcinoma recurrent after prior chemotherapy, including patients who have been previously treated with cisplatin. Within the group of patients previously treated with cisplatin, those who have developed progressive disease while receiving cisplatin therapy may have a decreased response rate."
+    },
+    {
+     "generic": [
+      "CARBOPLATIN"
+     ],
+     "brand": [
+      "Carboplatin"
+     ],
+     "indications": "INDICATIONS Initial Treatment of Advanced Ovarian Carcinoma Carboplatin Injection is indicated for the initial treatment of advanced ovarian carcinoma in established combination with other approved chemotherapeutic agents. One established combination regimen consists of Carboplatin Injection and cyclophosphamide. Two randomized controlled studies conducted by the NCIC and SWOG with carboplatin versus cisplatin, both in combination with cyclophosphamide, have demonstrated equivalent overall survival between the two groups (see CLINICAL STUDIES ). There is limited statistical power to demonstrate equivalence in overall pathologic complete response rates and long-term survival (\u2265 3 years) because of the small number of patients with these outcomes: the small number of patients with residual tumor <2 cm after initial surgery also limits the statistical power to demonstrate equivalence in this subgroup. Secondary Treatment of Advanced Ovarian Carcinoma Carboplatin Injection is indicated for the palliative treatment of patients with ovarian carcinoma recurrent after prior chemotherapy, including patients who have been previously treated with cisplatin. Within the group of patients previously treated with cisplatin, those who have developed progressive disease while receiving cisplatin therapy may have a decreased response rate."
+    },
+    {
+     "generic": [
+      "CARBOPLATIN"
+     ],
+     "brand": [
+      "Carboplatin"
+     ],
+     "indications": "INDICATIONS Initial Treatment of Advanced Ovarian Carcinoma Carboplatin injection is indicated for the initial treatment of advanced ovarian carcinoma in established combination with other approved chemotherapeutic agents. One established combination regimen consists of carboplatin and cyclophosphamide. Two randomized controlled studies conducted by the NCIC and SWOG with carboplatin versus cisplatin, both in combination with cyclophosphamide, have demonstrated equivalent overall survival between the two groups (see CLINICAL STUDIES ). There is limited statistical power to demonstrate equivalence in overall pathologic complete response rates and long-term survival (\u2265 3 years) because of the small number of patients with these outcomes: the small number of patients with residual tumor < 2 cm after initial surgery also limits the statistical power to demonstrate equivalence in this subgroup. Secondary Treatment of Advanced Ovarian Carcinoma Carboplatin injection is indicated for the palliative treatment of patients with ovarian carcinoma recurrent after prior chemotherapy, including patients who have been previously treated with cisplatin. Within the group of patients previously treated with cisplatin, those who have developed progressive disease while receiving cisplatin therapy may have a decreased response rate."
+    }
+   ]
+  },
+  "Cisplatin": {
+   "drugsfda": [
+    {
+     "application": "ANDA074735",
+     "sponsor": "FRESENIUS KABI USA",
+     "brand": [
+      "CISPLATIN"
+     ],
+     "products": [
+      "CISPLATIN"
+     ],
+     "first_approval": "19990716"
+    },
+    {
+     "application": "ANDA218868",
+     "sponsor": "QILU",
+     "brand": [
+      "CISPLATIN"
+     ],
+     "products": [
+      "CISPLATIN"
+     ],
+     "first_approval": "20240510"
+    },
+    {
+     "application": "ANDA075036",
+     "sponsor": "HIKMA",
+     "brand": [
+      "CISPLATIN"
+     ],
+     "products": [
+      "CISPLATIN"
+     ],
+     "first_approval": "20001107"
+    },
+    {
+     "application": "ANDA206774",
+     "sponsor": "ACCORD HLTHCARE",
+     "brand": [
+      "CISPLATIN"
+     ],
+     "products": [
+      "CISPLATIN"
+     ],
+     "first_approval": "20150818"
+    },
+    {
+     "application": "ANDA207323",
+     "sponsor": "GLAND",
+     "brand": [
+      "CISPLATIN"
+     ],
+     "products": [
+      "CISPLATIN"
+     ],
+     "first_approval": "20170317"
+    }
+   ],
+   "labels": [
+    {
+     "generic": [
+      "CISPLATIN"
+     ],
+     "brand": [
+      "Cisplatin"
+     ],
+     "indications": "INDICATIONS AND USAGE Cisplatin Injection is indicated as therapy to be employed as follows: Metastatic Testicular Tumors In established combination therapy with other approved chemotherapeutic agents in patients with metastatic testicular tumors who have already received appropriate surgical and/or radio therapeutic procedures. Metastatic Ovarian Tumors In established combination therapy with other approved chemotherapeutic agents in patients with metastatic ovarian tumors who have already received appropriate surgical and/or radiotherapeutic procedures. An established combination consists of cisplatin and cyclophosphamide. Cisplatin Injection, as a single agent, is indicated as secondary therapy in patients with metastatic ovarian tumors refractory to standard chemotherapy who have not previously received Cisplatin Injection therapy. Advanced Bladder Cancer Cisplatin Injection is indicated as a single agent for patients with transitional cell bladder cancer which is no longer amenable to local treatments, such as surgery and/or radiotherapy."
+    },
+    {
+     "generic": [
+      "CISPLATIN"
+     ],
+     "brand": [
+      "CISPLATIN"
+     ],
+     "indications": "INDICATIONS AND USAGE Cisplatin Injection is indicated as therapy to be employed as follows: Metastatic Testicular Tumors In established combination therapy with other approved chemotherapeutic agents in patients with metastatic testicular tumors who have already received appropriate surgical and/or radiotherapeutic procedures. Metastatic Ovarian Tumors In established combination therapy with other approved chemotherapeutic agents in patients with metastatic ovarian tumors who have already received appropriate surgical and/or radiotherapeutic procedures. An established combination consists of cisplatin and cyclophosphamide. Cisplatin Injection, as a single agent, is indicated as secondary therapy in patients with metastatic ovarian tumors refractory to standard chemotherapy who have not previously received Cisplatin Injection therapy. Advanced Bladder Cancer Cisplatin Injection is indicated as a single agent for patients with transitional cell bladder cancer which is no longer amenable to local treatments, such as surgery and/or radiotherapy."
+    },
+    {
+     "generic": [
+      "CISPLATIN"
+     ],
+     "brand": [
+      "CISPLATIN"
+     ],
+     "indications": "INDICATIONS AND USAGE Cisplatin Injection is indicated as therapy to be employed as follows: Metastatic Testicular Tumors In established combination therapy with other approved chemotherapeutic agents in patients with metastatic testicular tumors who have already received appropriate surgical and/or radiotherapeutic procedures. Metastatic Ovarian Tumors In established combination therapy with other approved chemotherapeutic agents in patients with metastatic ovarian tumors who have already received appropriate surgical and/or radiotherapeutic procedures. An established combination consists of cisplatin and cyclophosphamide. Cisplatin Injection, as a single agent, is indicated as secondary therapy in patients with metastatic ovarian tumors refractory to standard chemotherapy who have not previously received Cisplatin Injection therapy. Advanced Bladder Cancer Cisplatin Injection is indicated as a single agent for patients with transitional cell bladder cancer which is no longer amenable to local treatments, such as surgery and/or radiotherapy."
+    }
+   ]
+  },
+  "Pemetrexed": {
+   "drugsfda": [
+    {
+     "application": "NDA214218",
+     "sponsor": "HOSPIRA",
+     "brand": [
+      "PEMETREXED"
+     ],
+     "products": [
+      "PEMETREXED DISODIUM",
+      "PEMETREXED DISODIUM",
+      "PEMETREXED DISODIUM"
+     ],
+     "first_approval": "20220622"
+    },
+    {
+     "application": "ANDA215460",
+     "sponsor": "HETERO LABS LTD VI",
+     "brand": [
+      "PEMETREXED"
+     ],
+     "products": [
+      "PEMETREXED DISODIUM",
+      "PEMETREXED DISODIUM"
+     ],
+     "first_approval": "20240614"
+    },
+    {
+     "application": "ANDA214632",
+     "sponsor": "EUGIA PHARMA",
+     "brand": [
+      "PEMETREXED"
+     ],
+     "products": [
+      "PEMETREXED DISODIUM",
+      "PEMETREXED DISODIUM",
+      "PEMETREXED DISODIUM"
+     ],
+     "first_approval": "20220525"
+    },
+    {
+     "application": "ANDA215479",
+     "sponsor": "MEITHEAL",
+     "brand": [
+      "PEMETREXED"
+     ],
+     "products": [
+      "PEMETREXED DISODIUM",
+      "PEMETREXED DISODIUM",
+      "PEMETREXED DISODIUM",
+      "PEMETREXED DISODIUM"
+     ],
+     "first_approval": "20221213"
+    },
+    {
+     "application": "NDA210661",
+     "sponsor": "AVYXA HOLDINGS",
+     "brand": [
+      "AXTLE",
+      "PEMETREXED DIPOTASSIUM"
+     ],
+     "products": [
+      "AXTLE",
+      "AXTLE"
+     ],
+     "first_approval": "20240628"
+    }
+   ],
+   "labels": [
+    {
+     "generic": [
+      "PEMETREXED DISODIUM"
+     ],
+     "brand": [
+      "PEMRYDI RTU"
+     ],
+     "indications": "1. INDICATIONS AND USAGE PEMRYDI RTU \u00ae is a folate analog metabolic inhibitor indicated: in combination with pembrolizumab and platinum chemotherapy, for the initial treatment of patients with metastatic non-squamous non-small cell lung cancer (NSCLC), with no EGFR or ALK genomic tumor aberrations. ( 1.1 ) in combination with cisplatin for the initial treatment of patients with locally advanced or metastatic, non-squamous NSCLC. ( 1.1 ) as a single agent for the maintenance treatment of patients with locally advanced or metastatic, non-squamous NSCLC whose disease has not progressed after four cycles of platinum-based first-line chemotherapy. ( 1.1 ) as a single agent for the treatment of patients with recurrent, metastatic non-squamous, NSCLC after prior chemotherapy. ( 1.1 ) Limitations of Use: PEMRYDI RTU is not indicated for the treatment of patients with squamous cell, non-small cell lung cancer. ( 1.1 ) initial treatment, in combination with cisplatin, of patients with malignant pleural mesothelioma whose disease is unresectable or who are otherwise not candidates for curative surgery. ( 1.2 ) 1.1 Non-Squamous Non-Small Cell Lung Cancer (NSCLC) PEMRYDI RTU \u00ae is indicated: in combination with pembrolizumab and platinum chemotherapy, for the initial treatment of patients with metastatic non-squamous non-small cell lung cancer (NSCLC), with no EGFR or ALK genomic tumor aberrations. in combination with cisplatin for the initial treatment of patients with locally advanced or"
+    },
+    {
+     "generic": [
+      "PEMETREXED DISODIUM"
+     ],
+     "brand": [
+      "Pemetrexed"
+     ],
+     "indications": "1 INDICATIONS AND USAGE Pemetrexed for injection is a folate analog metabolic inhibitor indicated: in combination with pembrolizumab and platinum chemotherapy, for the initial treatment of patients with metastatic non-squamous non-small cell lung cancer (NSCLC), with no EGFR or ALK genomic tumor aberrations. ( 1.1 ) in combination with cisplatin for the initial treatment of patients with locally advanced or metastatic, non-squamous NSCLC. ( 1.1 ) as a single agent for the maintenance treatment of patients with locally advanced or metastatic, non-squamous NSCLC whose disease has not progressed after four cycles of platinum-based first-line chemotherapy. ( 1.1 ) as a single agent for the treatment of patients with recurrent, metastatic non-squamous, NSCLC after prior chemotherapy. ( 1.1 ) Limitations of Use: Pemetrexed for injection is not indicated for the treatment of patients with squamous cell, non-small cell lung cancer. ( 1.1 ) initial treatment, in combination with cisplatin, of patients with malignant pleural mesothelioma whose disease is unresectable or who are otherwise not candidates for curative surgery. ( 1.2 ) 1.1 Non-Squamous Non-Small Cell Lung Cancer (NSCLC) Pemetrexed for Injection is indicated: in combination with pembrolizumab and platinum chemotherapy, for the initial treatment of patients with metastatic non-squamous non-small cell lung cancer (NSCLC), with no EGFR or ALK genomic tumor aberrations. in combination with cisplatin for the initial treatment of"
+    },
+    {
+     "generic": [
+      "PEMETREXED DISODIUM"
+     ],
+     "brand": [
+      "Pemetrexed"
+     ],
+     "indications": "1 INDICATIONS AND USAGE Pemetrexed for Injection is a folate analog metabolic inhibitor indicated: in combination with pembrolizumab and platinum chemotherapy, for the initial treatment of patients with metastatic non-squamous non-small cell lung cancer (NSCLC), with no EGFR or ALK genomic tumor aberrations. ( 1.1 ) in combination with cisplatin for the initial treatment of patients with locally advanced or metastatic, non-squamous NSCLC. ( 1.1 ) as a single agent for the maintenance treatment of patients with locally advanced or metastatic, non-squamous NSCLC whose disease has not progressed after four cycles of platinum-based first-line chemotherapy. ( 1.1 ) as a single agent for the treatment of patients with recurrent, metastatic non-squamous, NSCLC after prior chemotherapy. ( 1.1 ) Limitations of Use : Pemetrexed for Injection is not indicated for the treatment of patients with squamous cell, non-small cell lung cancer. ( 1.1 ) initial treatment, in combination with cisplatin, of patients with malignant pleural mesothelioma whose disease is unresectable or who are otherwise not candidates for curative surgery. ( 1.2 ) 1.1 Non-Squamous Non-Small Cell Lung Cancer (NSCLC) Pemetrexed for Injection is indicated: in combination with pembrolizumab and platinum chemotherapy, for the initial treatment of patients with metastatic non-squamous non-small cell lung cancer (NSCLC), with no EGFR or ALK genomic tumor aberrations. in combination with cisplatin for the initial treatment o"
+    }
+   ]
+  },
+  "Pembrolizumab": {
+   "drugsfda": {
+    "_http_error": 404
+   },
+   "labels": {
+    "_http_error": 404
+   }
+  },
+  "Gemcitabine": {
+   "drugsfda": [
+    {
+     "application": "NDA219920",
+     "sponsor": "AVYXA HOLDINGS",
+     "brand": [
+      "AVGEMSI"
+     ],
+     "products": [
+      "AVGEMSI",
+      "AVGEMSI",
+      "AVGEMSI"
+     ],
+     "first_approval": "20250627"
+    },
+    {
+     "application": "ANDA090799",
+     "sponsor": "FRESENIUS KABI USA",
+     "brand": [
+      "GEMCITABINE"
+     ],
+     "products": [
+      "GEMCITABINE HYDROCHLORIDE",
+      "GEMCITABINE HYDROCHLORIDE",
+      "GEMCITABINE HYDROCHLORIDE"
+     ],
+     "first_approval": "20110516"
+    },
+    {
+     "application": "NDA200795",
+     "sponsor": "HOSPIRA INC",
+     "brand": [
+      "GEMCITABINE"
+     ],
+     "products": [
+      "GEMCITABINE HYDROCHLORIDE",
+      "GEMCITABINE HYDROCHLORIDE",
+      "GEMCITABINE HYDROCHLORIDE"
+     ],
+     "first_approval": "20110804"
+    },
+    {
+     "application": "ANDA079183",
+     "sponsor": "HOSPIRA INC",
+     "brand": [
+      "GEMCITABINE"
+     ],
+     "products": [
+      "GEMCITABINE HYDROCHLORIDE"
+     ],
+     "first_approval": "20101115"
+    },
+    {
+     "application": "ANDA213175",
+     "sponsor": "HIKMA",
+     "brand": [
+      "GEMCITABINE"
+     ],
+     "products": [
+      "GEMCITABINE HYDROCHLORIDE",
+      "GEMCITABINE HYDROCHLORIDE",
+      "GEMCITABINE HYDROCHLORIDE"
+     ],
+     "first_approval": "20230307"
+    }
+   ],
+   "labels": [
+    {
+     "generic": [
+      "GEMCITABINE HYDROCHLORIDE"
+     ],
+     "brand": [
+      "Gemcitabine"
+     ],
+     "indications": "1 INDICATIONS AND USAGE Gemcitabine Injection is a nucleoside metabolic inhibitor indicated: \u2022 in combination with carboplatin, for the treatment of advanced ovarian cancer that has relapsed at least 6 months after completion of platinum-based therapy. ( 1.1 ) \u2022 in combination with paclitaxel, for first-line treatment of metastatic breast cancer after failure of prior anthracycline-containing adjuvant chemotherapy, unless anthracyclines were clinically contraindicated. ( 1.2 ) \u2022 in combination with cisplatin for the treatment of non-small cell lung cancer. ( 1.3 ) \u2022 as a single agent for the treatment of pancreatic cancer. ( 1.4 ) 1.1 Ovarian Cancer Gemcitabine Injection in combination with carboplatin is indicated for the treatment of patients with advanced ovarian cancer that has relapsed at least 6 months after completion of platinum-based therapy. 1.2 Breast Cancer Gemcitabine Injection in combination with paclitaxel is indicated for the first-line treatment of patients with metastatic breast cancer after failure of prior anthracycline-containing adjuvant chemotherapy, unless anthracyclines were clinically contraindicated. 1.3 Non-Small Cell Lung Cancer Gemcitabine Injection in combination with cisplatin is indicated for the first-line treatment of patients with inoperable, locally advanced (Stage IIIA or IIIB) or metastatic (Stage IV) non-small cell lung cancer (NSCLC). 1.4 Pancreatic Cancer Gemcitabine Injection is indicated as first-line treatment for patients with loc"
+    },
+    {
+     "generic": [
+      "GEMCITABINE"
+     ],
+     "brand": [
+      "Gemcitabine"
+     ],
+     "indications": "1 INDICATIONS AND USAGE Gemcitabine Injection is a nucleoside metabolic inhibitor indicated: in combination with carboplatin, for the treatment of advanced ovarian cancer that has relapsed at least 6 months after completion of platinum-based therapy. ( 1.1 ) in combination with paclitaxel, for first-line treatment of metastatic breast cancer after failure of prior anthracycline-containing adjuvant chemotherapy, unless anthracyclines were clinically contraindicated. ( 1.2 ) in combination with cisplatin for the treatment of non-small cell lung cancer. ( 1.3 ) as a single agent for the treatment of pancreatic cancer. ( 1.4 ) 1.1 Ovarian Cancer Gemcitabine Injection in combination with carboplatin is indicated for the treatment of patients with advanced ovarian cancer that has relapsed at least 6 months after completion of platinum-based therapy. 1.2 Breast Cancer Gemcitabine Injection in combination with paclitaxel is indicated for the first-line treatment of patients with metastatic breast cancer after failure of prior anthracycline-containing adjuvant chemotherapy, unless anthracyclines were clinically contraindicated. 1.3 Non-Small Cell Lung Cancer Gemcitabine Injection in combination with cisplatin is indicated for the first-line treatment of patients with inoperable, locally advanced (Stage IIIA or IIIB) or metastatic (Stage IV) non-small cell lung cancer (NSCLC). 1.4 Pancreatic Cancer Gemcitabine Injection is indicated as first-line treatment for patients with locally adv"
+    },
+    {
+     "generic": [
+      "GEMCITABINE HYDROCHLORIDE"
+     ],
+     "brand": [
+      "GEMCITABINE"
+     ],
+     "indications": "1 INDICATIONS AND USAGE Gemcitabine for injection is a nucleoside metabolic inhibitor indicated: in combination with carboplatin, for the treatment of advanced ovarian cancer that has relapsed at least 6 months after completion of platinum-based therapy. ( 1.1 ) in combination with paclitaxel, for first-line treatment of metastatic breast cancer after failure of prior anthracycline-containing adjuvant chemotherapy, unless anthracyclines were clinically contraindicated. ( 1.2 ) in combination with cisplatin, for the treatment of non-small cell lung cancer. ( 1.3 ) as a single agent for the treatment of pancreatic cancer. ( 1.4 ) 1.1 Ovarian Cancer Gemcitabine for injection in combination with carboplatin is indicated for the treatment of patients with advanced ovarian cancer that has relapsed at least 6 months after completion of platinum-based therapy. 1.2 Breast Cancer Gemcitabine for injection in combination with paclitaxel is indicated for the first-line treatment of patients with metastatic breast cancer after failure of prior anthracycline-containing adjuvant chemotherapy, unless anthracyclines were clinically contraindicated. 1.3 Non-Small Cell Lung Cancer Gemcitabine for injection in combination with cisplatin is indicated for the first-line treatment of patients with inoperable, locally advanced (Stage IIIA or IIIB) or metastatic (Stage IV) non-small cell lung cancer (NSCLC). 1.4 Pancreatic Cancer Gemcitabine for injection is indicated as first-line treatment for pati"
+    }
+   ]
+  },
+  "Paclitaxel": {
+   "drugsfda": [
+    {
+     "application": "ANDA212700",
+     "sponsor": "HENGRUI PHARMA",
+     "brand": [
+      "PACLITAXEL"
+     ],
+     "products": [
+      "PACLITAXEL"
+     ],
+     "first_approval": "20241008"
+    },
+    {
+     "application": "ANDA213434",
+     "sponsor": "MSN",
+     "brand": [
+      "PACLITAXEL"
+     ],
+     "products": [
+      "PACLITAXEL"
+     ],
+     "first_approval": "20200824"
+    },
+    {
+     "application": "NDA216338",
+     "sponsor": "TEVA PHARMS INC",
+     "brand": [
+      "PACLITAXEL"
+     ],
+     "products": [
+      "PACLITAXEL"
+     ],
+     "first_approval": "20230511"
+    },
+    {
+     "application": "ANDA216355",
+     "sponsor": "SHUANGCHENG",
+     "brand": [
+      "PACLITAXEL PROTEIN-BOUND PARTICLES FOR INJECTABLE SUSPENSION (ALBUMIN-BOUND)"
+     ],
+     "products": [
+      "PACLITAXEL"
+     ],
+     "first_approval": "20250515"
+    },
+    {
+     "application": "ANDA209657",
+     "sponsor": "CIPLA",
+     "brand": [
+      "PACLITAXEL 100MG PER VIAL",
+      "PACLITAXEL PROTEIN-BOUND PARTICLES"
+     ],
+     "products": [
+      "PACLITAXEL"
+     ],
+     "first_approval": "20250410"
+    }
+   ],
+   "labels": [
+    {
+     "generic": [
+      "PACLITAXEL"
+     ],
+     "brand": [
+      "Paclitaxel"
+     ],
+     "indications": "INDICATIONS AND USAGE Paclitaxel Injection, USP is indicated as subsequent therapy for the treatment of advanced carcinoma of the ovary. As first-line therapy, Paclitaxel Injection, USP is indicated in combination with cisplatin. Paclitaxel Injection, USP is indicated for the adjuvant treatment of node-positive breast cancer administered sequentially to standard doxorubicin-containing combination chemotherapy. In the clinical trial, there was an overall favorable effect on disease-free and overall survival in the total population of patients with receptor-positive and receptor-negative tumors, but the benefit has been specifically demonstrated by available data (median follow-up 30 months) only in the patients with estrogen and progesterone receptor-negative tumors (see CLINICAL STUDIES, Breast Carcinoma ). Paclitaxel Injection, USP is indicated for the treatment of breast cancer after failure of combination chemotherapy for metastatic disease or relapse within 6 months of adjuvant chemotherapy. Prior therapy should have included an anthracycline unless clinically contraindicated. Paclitaxel Injection, USP, in combination with cisplatin, is indicated for the first-line treatment of non-small cell lung cancer in patients who are not candidates for potentially curative surgery and/or radiation therapy. Paclitaxel Injection, USP is indicated for the second-line treatment of AIDS-related Kaposi's sarcoma."
+    },
+    {
+     "generic": [
+      "PACLITAXEL PROTEIN-BOUND PARTICLES"
+     ],
+     "brand": [
+      "Paclitaxel 100mg per vial"
+     ],
+     "indications": "1 INDICATIONS AND USAGE Paclitaxel is a microtubule inhibitor indicated for the treatment of: Metastatic breast cancer, after failure of combination chemotherapy for metastatic disease or relapse within 6 months of adjuvant chemotherapy. Prior therapy should have included an anthracycline unless clinically contraindicated. ( 1.1 ) Locally advanced or metastatic non-small cell lung cancer (NSCLC), as first-line treatment in combination with carboplatin, in patients who are not candidates for curative surgery or radiation therapy. ( 1.2 ) Metastatic adenocarcinoma of the pancreas as first-line treatment, in combination with gemcitabine. ( 1.3 ) 1.1 Metastatic Breast Cancer Paclitaxel protein-bound particles for injectable suspension (albumin-bound) is indicated for the treatment of breast cancer after failure of combination chemotherapy for metastatic disease or relapse within 6 months of adjuvant chemotherapy. Prior therapy should have included an anthracycline unless clinically contraindicated. 1.2 Non-Small Cell Lung Cancer Paclitaxel protein-bound particles for injectable suspension (albumin-bound) is indicated for the first-line treatment of locally advanced or metastatic non-small cell lung cancer, in combination with carboplatin, in patients who are not candidates for curative surgery or radiation therapy. 1.3 Adenocarcinoma of the Pancreas Paclitaxel protein-bound particles for injectable suspension (albumin-bound) is indicated for the first-line treatment of patients w"
+    },
+    {
+     "generic": [
+      "PACLITAXEL"
+     ],
+     "brand": [
+      "Paclitaxel"
+     ],
+     "indications": "1 INDICATIONS AND USAGE Metastatic breast cancer, after failure of combination chemotherapy for metastatic disease or relapse within 6 months of adjuvant chemotherapy. Prior therapy should have included an anthracycline unless clinically contraindicated. (1.1) Locally advanced or metastatic non-small cell lung cancer (NSCLC), as first-line treatment in combination with carboplatin, in patients who are not candidates for curative surgery or radiation therapy. (1.2) Metastatic adenocarcinoma of the pancreas as first-line treatment, in combination with gemcitabine. (1.3) 1.1 Metastatic Breast Cancer Paclitaxel protein-bound particles for injectable suspension (albumin-bound) is indicated for the treatment of breast cancer after failure of combination chemotherapy for metastatic disease or relapse within 6 months of adjuvant chemotherapy. Prior therapy should have included an anthracycline unless clinically contraindicated. 1.2 Non-Small Cell Lung Cancer Paclitaxel protein-bound particles for injectable suspension (albumin-bound) is indicated for the first-line treatment of locally advanced or metastatic non-small cell lung cancer, in combination with carboplatin, in patients who are not candidates for curative surgery or radiation therapy. 1.3 Adenocarcinoma of the Pancreas Paclitaxel protein-bound particles for injectable suspension (albumin-bound) is indicated for the first-line treatment of patients with metastatic adenocarcinoma of the pancreas, in combination with gemcitabi"
+    }
+   ]
+  },
+  "Nab-Paclitaxel": {
+   "drugsfda": {
+    "_http_error": 404
+   },
+   "labels": {
+    "_http_error": 404
+   }
+  }
+ },
+ "later_studies": {
+  "Pralsetinib | RET-fusion Non Small Cell Lung Cancer": [
+   {
+    "nct_id": "NCT07704658",
+    "title": "Pralsetinib DDI Study in Patients With Advanced or Metastatic Solid Tumors",
+    "status": "RECRUITING",
+    "start": "2026-03-04",
+    "phases": [
+     "PHASE4"
+    ],
+    "interventions": [
+     "Pralsetinib",
+     "CYP3A4, CYP2C8, and CYP2C9 substrates, and hormonal contraceptive"
+    ],
+    "conditions": [
+     "NSCLC (Non-small Cell Lung Cancer)",
+     "Thyroid Cancer",
+     "Solid Tumor Malignancies",
+     "Advanced Malignancies"
+    ]
+   },
+   {
+    "nct_id": "NCT07418879",
+    "title": "A Real-world Study of Pralsetinib Combined With Leucogen in the Treatment of RET Fusion-positive NSCLC",
+    "status": "NOT_YET_RECRUITING",
+    "start": "2026-02-05",
+    "phases": [
+     "NA"
+    ],
+    "interventions": [
+     "Pralsetinib",
+     "Leucogen"
+    ],
+    "conditions": [
+     "Non-small Cell Lung Cancer",
+     "RET Fusion",
+     "Pralsetinib"
+    ]
+   }
+  ],
+  "Pralsetinib | Lung Neoplasm": [
+   {
+    "nct_id": "NCT06563999",
+    "title": "Neoadjuvant Umbrella Trial for Patients With Unresectable Stage III NSCLC Harboring Rare Mutations.",
+    "status": "RECRUITING",
+    "start": "2024-11-01",
+    "phases": [
+     "PHASE2"
+    ],
+    "interventions": [
+     "Sunvozertinib",
+     "Crizotinib",
+     "Pralsetinib",
+     "Larotrectinib",
+     "Savolitinib",
+     "Pyrotinib",
+     "Dabrafenib+Trametinib",
+     "Glecirasib",
+     "Ensartinib"
+    ],
+    "conditions": [
+     "Lung Cancer Stage III",
+     "Mutation"
+    ]
+   },
+   {
+    "nct_id": "NCT04302025",
+    "title": "A Study of Multiple Therapies in Biomarker-selected Participants With Resectable Stages IB-III Non-small Cell Lung Cancer (NSCLC)",
+    "status": "RECRUITING",
+    "start": "2020-11-06",
+    "phases": [
+     "PHASE2"
+    ],
+    "interventions": [
+     "Alectinib",
+     "Entrectinib",
+     "Vemurafenib",
+     "Cobimetinib",
+     "Pralsetinib",
+     "Atezolizumab",
+     "SBRT",
+     "Resection",
+     "Chemotherapy",
+     "Divarasib"
+    ],
+    "conditions": [
+     "Non-small Cell Lung Cancer"
+    ]
+   },
+   {
+    "nct_id": "NCT07704658",
+    "title": "Pralsetinib DDI Study in Patients With Advanced or Metastatic Solid Tumors",
+    "status": "RECRUITING",
+    "start": "2026-03-04",
+    "phases": [
+     "PHASE4"
+    ],
+    "interventions": [
+     "Pralsetinib",
+     "CYP3A4, CYP2C8, and CYP2C9 substrates, and hormonal contraceptive"
+    ],
+    "conditions": [
+     "NSCLC (Non-small Cell Lung Cancer)",
+     "Thyroid Cancer",
+     "Solid Tumor Malignancies",
+     "Advanced Malignancies"
+    ]
+   },
+   {
+    "nct_id": "NCT07418879",
+    "title": "A Real-world Study of Pralsetinib Combined With Leucogen in the Treatment of RET Fusion-positive NSCLC",
+    "status": "NOT_YET_RECRUITING",
+    "start": "2026-02-05",
+    "phases": [
+     "NA"
+    ],
+    "interventions": [
+     "Pralsetinib",
+     "Leucogen"
+    ],
+    "conditions": [
+     "Non-small Cell Lung Cancer",
+     "RET Fusion",
+     "Pralsetinib"
+    ]
+   }
+  ],
+  "Carboplatin | RET-fusion Non Small Cell Lung Cancer": [],
+  "Carboplatin | Lung Neoplasm": [
+   {
+    "nct_id": "NCT07807722",
+    "title": "Neoadjuvant Therapy With Firmonertinib Combined With Anlotinib and Platinum-Based Doublet Chemotherapy for Resectable EGFR-Mutated NSCLC",
+    "status": "NOT_YET_RECRUITING",
+    "start": "2026-09-21",
+    "phases": [
+     "PHASE2"
+    ],
+    "interventions": [
+     "Firmonertinib combined anlotinib and chemotehrapy"
+    ],
+    "conditions": [
+     "NSCLC (Non-small Cell Lung Cancer)",
+     "EGFR",
+     "Neoadjuvant Therapy"
+    ]
+   },
+   {
+    "nct_id": "NCT06970782",
+    "title": "Vebreltinib Plus PLB1004 Versus Platinum-based Doublet Chemotherapy in Patients With EGFRm, MET+, Locally Advanced or Metastatic NSCLC Following EGFR-TKI Failure",
+    "status": "NOT_YET_RECRUITING",
+    "start": "2025-05-15",
+    "phases": [
+     "PHASE3"
+    ],
+    "interventions": [
+     "Vebreltinib",
+     "PLB1004",
+     "Pemetrexed plus Carboplatin or Cisplatin"
+    ],
+    "conditions": [
+     "Non-Small-Cell Lung Cancer"
+    ]
+   },
+   {
+    "nct_id": "NCT04564157",
+    "title": "New Adjuvant Trial of Chemotherapy vs Chemo-immunotherapy",
+    "status": "ACTIVE_NOT_RECRUITING",
+    "start": "2021-01-13",
+    "phases": [
+     "PHASE3"
+    ],
+    "interventions": [
+     "Carboplatin",
+     "Paclitaxel",
+     "Nivolumab"
+    ],
+    "conditions": [
+     "Non-Small Cell Lung Cancer",
+     "Adjuvant Chemotherapy"
+    ]
+   },
+   {
+    "nct_id": "NCT06333951",
+    "title": "Anvumetostat Alone or in Combination With Other Therapies in Subjects With Advanced Thoracic Tumors With Homozygous MTAP-deletion (Master Protocol) (MTAPESTRY 104).",
+    "status": "ACTIVE_NOT_RECRUITING",
+    "start": "2024-09-17",
+    "phases": [
+     "PHASE1"
+    ],
+    "interventions": [
+     "Anvumetostat",
+     "Carboplatin",
+     "Paclitaxel",
+     "Pembrolizumab",
+     "Pemetrexed",
+     "Sotorasib"
+    ],
+    "conditions": [
+     "Thoracic Tumors",
+     "Non-small Cell Lung Cancer"
+    ]
+   },
+   {
+    "nct_id": "NCT06869239",
+    "title": "Prediction of Response to PD-L1 Inhibitor After Chemoradiotherapy in Limited-Stage Small-Cell Lung Cancer Using Multi-omics-based Liquid Biopsy",
+    "status": "RECRUITING",
+    "start": "2025-02-25",
+    "phases": null,
+    "interventions": [
+     "Etoposide + cisplatin/carboplatin",
+     "Thoracic radiotherapy",
+     "Prophylactic cranial irradiation (PCI)",
+     "PD-L1 inhibitor"
+    ],
+    "conditions": [
+     "Limited-stage Small Cell Lung Cancer (LS-SCLC)"
+    ]
+   },
+   {
+    "nct_id": "NCT06775275",
+    "title": "A Study of Adebrelimab in Combination with Chemo with or Without Bevacizumab Neoadjuvant Therapy for Resectable NSCLC",
+    "status": "RECRUITING",
+    "start": "2024-09-24",
+    "phases": [
+     "PHASE2"
+    ],
+    "interventions": [
+     "Adebellizumab",
+     "Bevacizumab",
+     "Platinum-based chemotherapy"
+    ],
+    "conditions": [
+     "Resectable Lung Non-Small Cell Carcinoma"
+    ]
+   },
+   {
+    "nct_id": "NCT07878871",
+    "title": "Firmonertinib Plus Chemotherapy for Unresectable EGFR PACC-Mutant Stage III Lung Cancer: A Phase II Study",
+    "status": "NOT_YET_RECRUITING",
+    "start": "2026-11",
+    "phases": [
+     "PHASE2"
+    ],
+    "interventions": [
+     "Firmonertinib",
+     "Platinum-based chemotherapy"
+    ],
+    "conditions": [
+     "Lung Adenocarcinoma",
+     "Stage III Lung Cancer",
+     "EGFR Positive Non-small Cell Lung Cancer"
+    ]
+   },
+   {
+    "nct_id": "NCT07858253",
+    "title": "CLEAR-Lung III: Circulating Tumor DNA-Guided Consolidation Chemotherapy and Immunotherapy",
+    "status": "NOT_YET_RECRUITING",
+    "start": "2026-10",
+    "phases": [
+     "PHASE2"
+    ],
+    "interventions": [
+     "Consolidation Chemotherapy"
+    ],
+    "conditions": [
+     "Lung Cancer"
+    ]
+   },
+   {
+    "nct_id": "NCT05498428",
+    "title": "A Study of Amivantamab in Participants With Advanced or Metastatic Solid Tumors Including Epidermal Growth Factor Receptor (EGFR)-Mutated Non-Small Cell Lung Cancer",
+    "status": "RECRUITING",
+    "start": "2022-11-11",
+    "phases": [
+     "PHASE2"
+    ],
+    "interventions": [
+     "Amivantamab",
+     "Lazertinib",
+     "Carboplatin",
+     "Pemetrexed",
+     "Direct Oral Anticoagulant (DOAC)",
+     "Low Molecular Weight Heparin (LMWH)"
+    ],
+    "conditions": [
+     "Carcinoma, Non-small-Cell Lung"
+    ]
+   },
+   {
+    "nct_id": "NCT05048797",
+    "title": "A Study to Investigate the Efficacy and Safety of Trastuzumab Deruxtecan as the First Treatment Option for Unresectable, Locally Advanced/Metastatic Non-Small Cell Lung Cancer With HER2 Mutations",
+    "status": "ACTIVE_NOT_RECRUITING",
+    "start": "2021-10-28",
+    "phases": [
+     "PHASE3"
+    ],
+    "interventions": [
+     "Trastuzumab Deruxtecan",
+     "Cisplatin",
+     "Carboplatin",
+     "Pembrolizumab",
+     "Pemetrexed"
+    ],
+    "conditions": [
+     "Locally Advanced or Metastatic Non-Small Cell Lung Cancer"
+    ]
+   },
+   {
+    "nct_id": "NCT07009925",
+    "title": "Phase II Study of Platinum (Cisplatin/Carboplatin)and Polymeric Micelles Paclitaxel(Pm-Pac) With Ivonescimab in First Line Metastatic Squamous NSCLC.",
+    "status": "NOT_YET_RECRUITING",
+    "start": "2025-06",
+    "phases": [
+     "PHASE2"
+    ],
+    "interventions": [
+     "Ivonescimab 20mg/kg intravenous every 3 weeks"
+    ],
+    "conditions": [
+     "Squamous Cell Lung Cancer"
+    ]
+   },
+   {
+    "nct_id": "NCT06125041",
+    "title": "Adebelizumab Combined With Chemotherapy and Radiotherapy Treat ES-SCLC",
+    "status": "RECRUITING",
+    "start": "2023-10-30",
+    "phases": [
+     "PHASE2"
+    ],
+    "interventions": [
+     "Adebelizumab+Carboplatin+Etoposide+Concurrent Radiotherapy"
+    ],
+    "conditions": [
+     "Extensive Small Cell Lung Cancer"
+    ]
+   },
+   {
+    "nct_id": "NCT07559929",
+    "title": "A Study of DXC006 With Immune Checkpoint Inhibitors or Platinum for Small Cell Lung Cancer.",
+    "status": "RECRUITING",
+    "start": "2026-08-19",
+    "phases": [
+     "PHASE1",
+     "PHASE2"
+    ],
+    "interventions": [
+     "DXC006",
+     "Toripalimab",
+     "Carboplatin",
+     "Cisplatin"
+    ],
+    "conditions": [
+     "Small Cell Lung Cancer"
+    ]
+   },
+   {
+    "nct_id": "NCT07777822",
+    "title": "Study of Pembrolizumab + Pemetrexed + Platinum Chemotherapy With or Without Zoldonrasib as First Line Treatment in Metastatic Non-squamous RAS G12D-Mutated NSCLC",
+    "status": "RECRUITING",
+    "start": "2026-08-14",
+    "phases": [
+     "PHASE3"
+    ],
+    "interventions": [
+     "zoldonrasib",
+     "Placebo",
+     "pembrolizumab",
+     "pemetrexed + cisplatin /carboplatin"
+    ],
+    "conditions": [
+     "NSCLC",
+     "Non-small Cell Lung Cancer",
+     "Non-Small Cell Lung Cancer NSCLC",
+     "Non-Squamous Non Small Cell Lung Cancer",
+     "Lung Cancer (NSCLC)",
+     "Metastatic NSCLC - Non-Small Cell Lung Cancer",
+     "Metastatic Non-Squamous Non-Small Cell Lung Cancer"
+    ]
+   },
+   {
+    "nct_id": "NCT06447662",
+    "title": "A Study to Learn About the Study Medicine PF-07934040 When Given Alone or With Other Anti-cancer Therapies in People With Advanced Solid Tumors That Have a Genetic Mutation.",
+    "status": "ACTIVE_NOT_RECRUITING",
+    "start": "2024-06-27",
+    "phases": [
+     "PHASE1"
+    ],
+    "interventions": [
+     "PF-07934040",
+     "Gemcitabine",
+     "Nab-paclitaxel",
+     "Cetuximab",
+     "Fluorouracil",
+     "Oxaliplatin",
+     "Leucovorin",
+     "Bevacizumab",
+     "Pembrolizumab",
+     "pemetrexed",
+     "Cisplatin",
+     "Paclitaxel",
+     "Carboplatin",
+     "Sasanlimab"
+    ],
+    "conditions": [
+     "Carcinoma, Pancreatic Ductal",
+     "Colorectal Neoplasms",
+     "Carcinoma, Non-Small-Cell Lung"
+    ]
+   },
+   {
+    "nct_id": "NCT06448754",
+    "title": "Volrustomig Priming Regimens Exploratory Phase II Platform Study",
+    "status": "ACTIVE_NOT_RECRUITING",
+    "start": "2024-08-27",
+    "phases": [
+     "PHASE2"
+    ],
+    "interventions": [
+     "Volrustomig",
+     "Carboplatin",
+     "Pemetrexed",
+     "Ramucirumab",
+     "Paclitaxel"
+    ],
+    "conditions": [
+     "Non-small Cell Lung Cancer"
+    ]
+   },
+   {
+    "nct_id": "NCT07149363",
+    "title": "Adjuvant Chemotherapy and Immunotherapy for Completely Resected Small Cell Lung Cancer",
+    "status": "RECRUITING",
+    "start": "2026-02-12",
+    "phases": [
+     "PHASE2"
+    ],
+    "interventions": [
+     "Durvalumab 50 MG/ML"
+    ],
+    "conditions": [
+     "Small Cell Lung Cancer (SCLC)"
+    ]
+   },
+   {
+    "nct_id": "NCT05092412",
+    "title": "Low-dose Radiotherapy Combined With Durvalumab, Chemotherapy(EP) in the Treatment of ES-SCLC",
+    "status": "ACTIVE_NOT_RECRUITING",
+    "start": "2022-03-02",
+    "phases": [
+     "PHASE2"
+    ],
+    "interventions": [
+     "Low-dose radiotherapy",
+     "Durvalumab",
+     "Etoposide, and cisplatin/carboplatin"
+    ],
+    "conditions": [
+     "Lung Cancer",
+     "Extensive-stage Small-cell Lung Cancer",
+     "Durvalumab"
+    ]
+   },
+   {
+    "nct_id": "NCT06382116",
+    "title": "A Study Comparing BL-B01D1 With Platinum Based Chemotherapy in Patients With Locally Advanced or Metastatic Non-small Cell Lung Cancer(PANKU-Lung01)",
+    "status": "ACTIVE_NOT_RECRUITING",
+    "start": "2024-05-22",
+    "phases": [
+     "PHASE3"
+    ],
+    "interventions": [
+     "BL-B01D1",
+     "Pemetrexed+Cisplatin or Carboplatin"
+    ],
+    "conditions": [
+     "Non-small Cell Lung Cancer"
+    ]
+   },
+   {
+    "nct_id": "NCT07739966",
+    "title": "A Study of DS-3939a in Participants With Solid Tumors",
+    "status": "RECRUITING",
+    "start": "2026-10-13",
+    "phases": [
+     "PHASE1",
+     "PHASE2"
+    ],
+    "interventions": [
+     "DS-3939a",
+     "Pembrolizumab",
+     "Carboplatin",
+     "Pemetrexed",
+     "DS-1103a"
+    ],
+    "conditions": [
+     "Solid Tumor",
+     "Locally Advanced Non-Small Cell Lung Cancer",
+     "Metastatic Non-Small Cell Lung Cancer"
+    ]
+   },
+   {
+    "nct_id": "NCT07365410",
+    "title": "Furmonertinib 160mg vs 80mg + Chemotherapy in EGFR-Mutated NSCLC With Brain Metastases: Efficacy and Safety Study",
+    "status": "NOT_YET_RECRUITING",
+    "start": "2026-01",
+    "phases": [
+     "PHASE2"
+    ],
+    "interventions": [
+     "Furmonertinib",
+     "Furmonertinib",
+     "carboplatin",
+     "pemetrexed"
+    ],
+    "conditions": [
+     "Non-small Cell Lung Cancer (NSCLC)",
+     "Brain Metastases",
+     "Furmonertinib",
+     "EGFR Mutation"
+    ]
+   },
+   {
+    "nct_id": "NCT05338970",
+    "title": "HERTHENA-Lung02: A Study of Patritumab Deruxtecan Versus Platinum-based Chemotherapy in Metastatic or Locally Advanced EGFRm NSCLC After Failure of EGFR TKI Therapy",
+    "status": "ACTIVE_NOT_RECRUITING",
+    "start": "2022-07-08",
+    "phases": [
+     "PHASE3"
+    ],
+    "interventions": [
+     "Patritumab Deruxtecan",
+     "Platinum-based chemotherapy"
+    ],
+    "conditions": [
+     "Nonsquamous Non-small Cell Lung Cancer",
+     "EGFR L858R",
+     "EGFR Exon 19 Deletion"
+    ]
+   },
+   {
+    "nct_id": "NCT04774380",
+    "title": "Study of Durvalumab in Combination With Platinum and Etoposide for the First Line Treatment of Patients With Extensive-stage Small Cell Lung Cancer",
+    "status": "COMPLETED",
+    "start": "2021-11-11",
+    "phases": [
+     "PHASE3"
+    ],
+    "interventions": [
+     "Durvalumab",
+     "Cisplatin",
+     "Carboplatin",
+     "Etoposide"
+    ],
+    "conditions": [
+     "Extensive-stage Small Cell Lung Cancer"
+    ]
+   },
+   {
+    "nct_id": "NCT04952597",
+    "title": "Study of Ociperlimab Plus Tislelizumab Plus Chemoradiotherapy in Participants With Untreated Limited-Stage Small Cell Lung Cancer",
+    "status": "COMPLETED",
+    "start": "2021-07-15",
+    "phases": [
+     "PHASE2"
+    ],
+    "interventions": [
+     "Ociperlimab",
+     "Tislelizumab",
+     "Concurrent Chemoradiotherapy"
+    ],
+    "conditions": [
+     "Limited Stage Small Cell Lung Cancer"
+    ]
+   }
+  ],
+  "Cisplatin | RET-fusion Non Small Cell Lung Cancer": [],
+  "Cisplatin | Lung Neoplasm": [
+   {
+    "nct_id": "NCT06970782",
+    "title": "Vebreltinib Plus PLB1004 Versus Platinum-based Doublet Chemotherapy in Patients With EGFRm, MET+, Locally Advanced or Metastatic NSCLC Following EGFR-TKI Failure",
+    "status": "NOT_YET_RECRUITING",
+    "start": "2025-05-15",
+    "phases": [
+     "PHASE3"
+    ],
+    "interventions": [
+     "Vebreltinib",
+     "PLB1004",
+     "Pemetrexed plus Carboplatin or Cisplatin"
+    ],
+    "conditions": [
+     "Non-Small-Cell Lung Cancer"
+    ]
+   },
+   {
+    "nct_id": "NCT06869239",
+    "title": "Prediction of Response to PD-L1 Inhibitor After Chemoradiotherapy in Limited-Stage Small-Cell Lung Cancer Using Multi-omics-based Liquid Biopsy",
+    "status": "RECRUITING",
+    "start": "2025-02-25",
+    "phases": null,
+    "interventions": [
+     "Etoposide + cisplatin/carboplatin",
+     "Thoracic radiotherapy",
+     "Prophylactic cranial irradiation (PCI)",
+     "PD-L1 inhibitor"
+    ],
+    "conditions": [
+     "Limited-stage Small Cell Lung Cancer (LS-SCLC)"
+    ]
+   },
+   {
+    "nct_id": "NCT06775275",
+    "title": "A Study of Adebrelimab in Combination with Chemo with or Without Bevacizumab Neoadjuvant Therapy for Resectable NSCLC",
+    "status": "RECRUITING",
+    "start": "2024-09-24",
+    "phases": [
+     "PHASE2"
+    ],
+    "interventions": [
+     "Adebellizumab",
+     "Bevacizumab",
+     "Platinum-based chemotherapy"
+    ],
+    "conditions": [
+     "Resectable Lung Non-Small Cell Carcinoma"
+    ]
+   },
+   {
+    "nct_id": "NCT07878871",
+    "title": "Firmonertinib Plus Chemotherapy for Unresectable EGFR PACC-Mutant Stage III Lung Cancer: A Phase II Study",
+    "status": "NOT_YET_RECRUITING",
+    "start": "2026-11",
+    "phases": [
+     "PHASE2"
+    ],
+    "interventions": [
+     "Firmonertinib",
+     "Platinum-based chemotherapy"
+    ],
+    "conditions": [
+     "Lung Adenocarcinoma",
+     "Stage III Lung Cancer",
+     "EGFR Positive Non-small Cell Lung Cancer"
+    ]
+   },
+   {
+    "nct_id": "NCT05048797",
+    "title": "A Study to Investigate the Efficacy and Safety of Trastuzumab Deruxtecan as the First Treatment Option for Unresectable, Locally Advanced/Metastatic Non-Small Cell Lung Cancer With HER2 Mutations",
+    "status": "ACTIVE_NOT_RECRUITING",
+    "start": "2021-10-28",
+    "phases": [
+     "PHASE3"
+    ],
+    "interventions": [
+     "Trastuzumab Deruxtecan",
+     "Cisplatin",
+     "Carboplatin",
+     "Pembrolizumab",
+     "Pemetrexed"
+    ],
+    "conditions": [
+     "Locally Advanced or Metastatic Non-Small Cell Lung Cancer"
+    ]
+   },
+   {
+    "nct_id": "NCT07009925",
+    "title": "Phase II Study of Platinum (Cisplatin/Carboplatin)and Polymeric Micelles Paclitaxel(Pm-Pac) With Ivonescimab in First Line Metastatic Squamous NSCLC.",
+    "status": "NOT_YET_RECRUITING",
+    "start": "2025-06",
+    "phases": [
+     "PHASE2"
+    ],
+    "interventions": [
+     "Ivonescimab 20mg/kg intravenous every 3 weeks"
+    ],
+    "conditions": [
+     "Squamous Cell Lung Cancer"
+    ]
+   },
+   {
+    "nct_id": "NCT07559929",
+    "title": "A Study of DXC006 With Immune Checkpoint Inhibitors or Platinum for Small Cell Lung Cancer.",
+    "status": "RECRUITING",
+    "start": "2026-08-19",
+    "phases": [
+     "PHASE1",
+     "PHASE2"
+    ],
+    "interventions": [
+     "DXC006",
+     "Toripalimab",
+     "Carboplatin",
+     "Cisplatin"
+    ],
+    "conditions": [
+     "Small Cell Lung Cancer"
+    ]
+   },
+   {
+    "nct_id": "NCT07777822",
+    "title": "Study of Pembrolizumab + Pemetrexed + Platinum Chemotherapy With or Without Zoldonrasib as First Line Treatment in Metastatic Non-squamous RAS G12D-Mutated NSCLC",
+    "status": "RECRUITING",
+    "start": "2026-08-14",
+    "phases": [
+     "PHASE3"
+    ],
+    "interventions": [
+     "zoldonrasib",
+     "Placebo",
+     "pembrolizumab",
+     "pemetrexed + cisplatin /carboplatin"
+    ],
+    "conditions": [
+     "NSCLC",
+     "Non-small Cell Lung Cancer",
+     "Non-Small Cell Lung Cancer NSCLC",
+     "Non-Squamous Non Small Cell Lung Cancer",
+     "Lung Cancer (NSCLC)",
+     "Metastatic NSCLC - Non-Small Cell Lung Cancer",
+     "Metastatic Non-Squamous Non-Small Cell Lung Cancer"
+    ]
+   },
+   {
+    "nct_id": "NCT06447662",
+    "title": "A Study to Learn About the Study Medicine PF-07934040 When Given Alone or With Other Anti-cancer Therapies in People With Advanced Solid Tumors That Have a Genetic Mutation.",
+    "status": "ACTIVE_NOT_RECRUITING",
+    "start": "2024-06-27",
+    "phases": [
+     "PHASE1"
+    ],
+    "interventions": [
+     "PF-07934040",
+     "Gemcitabine",
+     "Nab-paclitaxel",
+     "Cetuximab",
+     "Fluorouracil",
+     "Oxaliplatin",
+     "Leucovorin",
+     "Bevacizumab",
+     "Pembrolizumab",
+     "pemetrexed",
+     "Cisplatin",
+     "Paclitaxel",
+     "Carboplatin",
+     "Sasanlimab"
+    ],
+    "conditions": [
+     "Carcinoma, Pancreatic Ductal",
+     "Colorectal Neoplasms",
+     "Carcinoma, Non-Small-Cell Lung"
+    ]
+   },
+   {
+    "nct_id": "NCT07149363",
+    "title": "Adjuvant Chemotherapy and Immunotherapy for Completely Resected Small Cell Lung Cancer",
+    "status": "RECRUITING",
+    "start": "2026-02-12",
+    "phases": [
+     "PHASE2"
+    ],
+    "interventions": [
+     "Durvalumab 50 MG/ML"
+    ],
+    "conditions": [
+     "Small Cell Lung Cancer (SCLC)"
+    ]
+   },
+   {
+    "nct_id": "NCT05092412",
+    "title": "Low-dose Radiotherapy Combined With Durvalumab, Chemotherapy(EP) in the Treatment of ES-SCLC",
+    "status": "ACTIVE_NOT_RECRUITING",
+    "start": "2022-03-02",
+    "phases": [
+     "PHASE2"
+    ],
+    "interventions": [
+     "Low-dose radiotherapy",
+     "Durvalumab",
+     "Etoposide, and cisplatin/carboplatin"
+    ],
+    "conditions": [
+     "Lung Cancer",
+     "Extensive-stage Small-cell Lung Cancer",
+     "Durvalumab"
+    ]
+   },
+   {
+    "nct_id": "NCT06382116",
+    "title": "A Study Comparing BL-B01D1 With Platinum Based Chemotherapy in Patients With Locally Advanced or Metastatic Non-small Cell Lung Cancer(PANKU-Lung01)",
+    "status": "ACTIVE_NOT_RECRUITING",
+    "start": "2024-05-22",
+    "phases": [
+     "PHASE3"
+    ],
+    "interventions": [
+     "BL-B01D1",
+     "Pemetrexed+Cisplatin or Carboplatin"
+    ],
+    "conditions": [
+     "Non-small Cell Lung Cancer"
+    ]
+   },
+   {
+    "nct_id": "NCT05338970",
+    "title": "HERTHENA-Lung02: A Study of Patritumab Deruxtecan Versus Platinum-based Chemotherapy in Metastatic or Locally Advanced EGFRm NSCLC After Failure of EGFR TKI Therapy",
+    "status": "ACTIVE_NOT_RECRUITING",
+    "start": "2022-07-08",
+    "phases": [
+     "PHASE3"
+    ],
+    "interventions": [
+     "Patritumab Deruxtecan",
+     "Platinum-based chemotherapy"
+    ],
+    "conditions": [
+     "Nonsquamous Non-small Cell Lung Cancer",
+     "EGFR L858R",
+     "EGFR Exon 19 Deletion"
+    ]
+   },
+   {
+    "nct_id": "NCT04774380",
+    "title": "Study of Durvalumab in Combination With Platinum and Etoposide for the First Line Treatment of Patients With Extensive-stage Small Cell Lung Cancer",
+    "status": "COMPLETED",
+    "start": "2021-11-11",
+    "phases": [
+     "PHASE3"
+    ],
+    "interventions": [
+     "Durvalumab",
+     "Cisplatin",
+     "Carboplatin",
+     "Etoposide"
+    ],
+    "conditions": [
+     "Extensive-stage Small Cell Lung Cancer"
+    ]
+   },
+   {
+    "nct_id": "NCT04952597",
+    "title": "Study of Ociperlimab Plus Tislelizumab Plus Chemoradiotherapy in Participants With Untreated Limited-Stage Small Cell Lung Cancer",
+    "status": "COMPLETED",
+    "start": "2021-07-15",
+    "phases": [
+     "PHASE2"
+    ],
+    "interventions": [
+     "Ociperlimab",
+     "Tislelizumab",
+     "Concurrent Chemoradiotherapy"
+    ],
+    "conditions": [
+     "Limited Stage Small Cell Lung Cancer"
+    ]
+   },
+   {
+    "nct_id": "NCT07061379",
+    "title": "Patient Reported Outcome Measurements (PROMs) Impact on Clinical Outcome in firsT Line settIng Non- Small-Cell Lung Cancer (NSCLC) According to Chemo- Immunotherapy reGimen",
+    "status": "RECRUITING",
+    "start": "2025-07-24",
+    "phases": null,
+    "interventions": [
+     "Carboplatin/Cisplatin+Pemetrexed+Pembrolizumab/Cemiplimab for 4 cycles and then maintenance with Pemetrexed+Pembrolizumab/Cemiplimab up to 2 years or disease progression or unacceptable toxicity",
+     "Carboplatin/Cisplatin+Pemetrexed+Nivolumab+Ipilimumab for 2 cycles and then maintenance with Nivolumab q21 and Ipilimumab q42 up to 2 years or disease progression or unacceptable toxicity"
+    ],
+    "conditions": [
+     "PROMs"
+    ]
+   },
+   {
+    "nct_id": "NCT06480864",
+    "title": "Adebrelimab Plus Apatinib for Maintenance Therapy of Extensive Stage Small Cell Lung Cancer",
+    "status": "RECRUITING",
+    "start": "2024-08-09",
+    "phases": [
+     "NA"
+    ],
+    "interventions": [
+     "Adebrelimab Injection",
+     "Apatinib Mesylate Tablets",
+     "Carboplatin",
+     "Cisplatin",
+     "Etoposide"
+    ],
+    "conditions": [
+     "Small Cell Lung Cancer"
+    ]
+   },
+   {
+    "nct_id": "NCT05555732",
+    "title": "Datopotamab Deruxtecan (Dato-DXd) and Pembrolizumab With or Without Platinum Chemotherapy in 1L Non-Small Cell Lung Cancer (TROPION-Lung07)",
+    "status": "ACTIVE_NOT_RECRUITING",
+    "start": "2023-01-11",
+    "phases": [
+     "PHASE3"
+    ],
+    "interventions": [
+     "Datopotamab Deruxtecan",
+     "Pembrolizumab",
+     "Pemetrexed",
+     "Carboplatin",
+     "Cisplatin"
+    ],
+    "conditions": [
+     "Metastatic Non Small Cell Lung Cancer"
+    ]
+   },
+   {
+    "nct_id": "NCT03760575",
+    "title": "Pembrolizumab in Combination With Chemotherapy and Image-Guided Surgery for Malignant Pleural Mesothelioma (MPM)",
+    "status": "RECRUITING",
+    "start": "2023-01-10",
+    "phases": [
+     "PHASE1"
+    ],
+    "interventions": [
+     "Pembrolizumab",
+     "Indocyanine Green (ICG) Image-Guided Surgery",
+     "Cisplatin",
+     "Pemetrexed"
+    ],
+    "conditions": [
+     "Mesotheliomas Pleural"
+    ]
+   },
+   {
+    "nct_id": "NCT04846634",
+    "title": "Penpulimab-based Combination Neoadjuvant/Adjuvant Therapy for Patients With Resectable Locally Advanced Non-small Cell Lung Cancer: a Phase II Clinical Study (ALTER-L043)",
+    "status": "NOT_YET_RECRUITING",
+    "start": "2021-08",
+    "phases": [
+     "PHASE2"
+    ],
+    "interventions": [
+     "Penpulimab+Cisplatin/Carboplatin+Pemetrexed/Paclitaxel/Gemcitabine/Docetaxel",
+     "Penpulimab+Anlotinib+Cisplatin/Carboplatin+Pemetrexed/Paclitaxel/Gemcitabine/Docetaxel",
+     "Penpulimab+Anlotinib"
+    ],
+    "conditions": [
+     "Resectable Locally Advanced Non-small Cell Lung Cancer"
+    ]
+   },
+   {
+    "nct_id": "NCT07642024",
+    "title": "A Study of BL-B01D1 in Combination With Osimertinib as Perioperative Therapy in Patients With EGFR-mutated Resectable Non-small Cell Lung Cancer(PANKU-Lung09)",
+    "status": "RECRUITING",
+    "start": "2026-07-24",
+    "phases": [
+     "PHASE2",
+     "PHASE3"
+    ],
+    "interventions": [
+     "BL-B01D1",
+     "Osimertinib",
+     "Carboplatin",
+     "Pemetrexed",
+     "Cisplatin"
+    ],
+    "conditions": [
+     "Non-small Cell Lung Cancer"
+    ]
+   },
+   {
+    "nct_id": "NCT06091943",
+    "title": "Study to Evaluate the Bioavailability of Tislelizumab Via Subcutaneous Injection in First-Line Treatment of Participants With Advanced or Metastatic Non-Small Cell Lung Cancer",
+    "status": "COMPLETED",
+    "start": "2023-11-16",
+    "phases": [
+     "PHASE1"
+    ],
+    "interventions": [
+     "Tislelizumab IV",
+     "Tislelizumab SC",
+     "Histology-Based Chemotherapy Doublet"
+    ],
+    "conditions": [
+     "Non-small Cell Lung Cancer"
+    ]
+   }
+  ],
+  "Pemetrexed | RET-fusion Non Small Cell Lung Cancer": [],
+  "Pemetrexed | Lung Neoplasm": [
+   {
+    "nct_id": "NCT07807722",
+    "title": "Neoadjuvant Therapy With Firmonertinib Combined With Anlotinib and Platinum-Based Doublet Chemotherapy for Resectable EGFR-Mutated NSCLC",
+    "status": "NOT_YET_RECRUITING",
+    "start": "2026-09-21",
+    "phases": [
+     "PHASE2"
+    ],
+    "interventions": [
+     "Firmonertinib combined anlotinib and chemotehrapy"
+    ],
+    "conditions": [
+     "NSCLC (Non-small Cell Lung Cancer)",
+     "EGFR",
+     "Neoadjuvant Therapy"
+    ]
+   },
+   {
+    "nct_id": "NCT06970782",
+    "title": "Vebreltinib Plus PLB1004 Versus Platinum-based Doublet Chemotherapy in Patients With EGFRm, MET+, Locally Advanced or Metastatic NSCLC Following EGFR-TKI Failure",
+    "status": "NOT_YET_RECRUITING",
+    "start": "2025-05-15",
+    "phases": [
+     "PHASE3"
+    ],
+    "interventions": [
+     "Vebreltinib",
+     "PLB1004",
+     "Pemetrexed plus Carboplatin or Cisplatin"
+    ],
+    "conditions": [
+     "Non-Small-Cell Lung Cancer"
+    ]
+   },
+   {
+    "nct_id": "NCT06333951",
+    "title": "Anvumetostat Alone or in Combination With Other Therapies in Subjects With Advanced Thoracic Tumors With Homozygous MTAP-deletion (Master Protocol) (MTAPESTRY 104).",
+    "status": "ACTIVE_NOT_RECRUITING",
+    "start": "2024-09-17",
+    "phases": [
+     "PHASE1"
+    ],
+    "interventions": [
+     "Anvumetostat",
+     "Carboplatin",
+     "Paclitaxel",
+     "Pembrolizumab",
+     "Pemetrexed",
+     "Sotorasib"
+    ],
+    "conditions": [
+     "Thoracic Tumors",
+     "Non-small Cell Lung Cancer"
+    ]
+   },
+   {
+    "nct_id": "NCT07052669",
+    "title": "Hypofractionated Versus Conventional Chemoradiotherapy Followed by Consolidative Immunotherapy in Locally Advanced NSCLC",
+    "status": "RECRUITING",
+    "start": "2025-07-01",
+    "phases": [
+     "PHASE3"
+    ],
+    "interventions": [
+     "Hypofractionated Radiation Therapy",
+     "Conventionally Fractionated Radiation Therapy",
+     "Concurrent Chemotherapy",
+     "concurrent chemotherapy",
+     "Consolidative immunotherapy"
+    ],
+    "conditions": [
+     "Locally Advanced Non-Small Cell Lung Cancer"
+    ]
+   },
+   {
+    "nct_id": "NCT06775275",
+    "title": "A Study of Adebrelimab in Combination with Chemo with or Without Bevacizumab Neoadjuvant Therapy for Resectable NSCLC",
+    "status": "RECRUITING",
+    "start": "2024-09-24",
+    "phases": [
+     "PHASE2"
+    ],
+    "interventions": [
+     "Adebellizumab",
+     "Bevacizumab",
+     "Platinum-based chemotherapy"
+    ],
+    "conditions": [
+     "Resectable Lung Non-Small Cell Carcinoma"
+    ]
+   },
+   {
+    "nct_id": "NCT07878871",
+    "title": "Firmonertinib Plus Chemotherapy for Unresectable EGFR PACC-Mutant Stage III Lung Cancer: A Phase II Study",
+    "status": "NOT_YET_RECRUITING",
+    "start": "2026-11",
+    "phases": [
+     "PHASE2"
+    ],
+    "interventions": [
+     "Firmonertinib",
+     "Platinum-based chemotherapy"
+    ],
+    "conditions": [
+     "Lung Adenocarcinoma",
+     "Stage III Lung Cancer",
+     "EGFR Positive Non-small Cell Lung Cancer"
+    ]
+   },
+   {
+    "nct_id": "NCT07858253",
+    "title": "CLEAR-Lung III: Circulating Tumor DNA-Guided Consolidation Chemotherapy and Immunotherapy",
+    "status": "NOT_YET_RECRUITING",
+    "start": "2026-10",
+    "phases": [
+     "PHASE2"
+    ],
+    "interventions": [
+     "Consolidation Chemotherapy"
+    ],
+    "conditions": [
+     "Lung Cancer"
+    ]
+   },
+   {
+    "nct_id": "NCT05498428",
+    "title": "A Study of Amivantamab in Participants With Advanced or Metastatic Solid Tumors Including Epidermal Growth Factor Receptor (EGFR)-Mutated Non-Small Cell Lung Cancer",
+    "status": "RECRUITING",
+    "start": "2022-11-11",
+    "phases": [
+     "PHASE2"
+    ],
+    "interventions": [
+     "Amivantamab",
+     "Lazertinib",
+     "Carboplatin",
+     "Pemetrexed",
+     "Direct Oral Anticoagulant (DOAC)",
+     "Low Molecular Weight Heparin (LMWH)"
+    ],
+    "conditions": [
+     "Carcinoma, Non-small-Cell Lung"
+    ]
+   },
+   {
+    "nct_id": "NCT06812871",
+    "title": "High-dose Furmonertinib Combined With Bevacizumab and Intrathecal Pemetrexed Chemotherapy in Patients With EGFR-mutated Non-small Cell Lung Cancer and Meningeal Metastasis",
+    "status": "COMPLETED",
+    "start": "2024-01-01",
+    "phases": [
+     "PHASE2"
+    ],
+    "interventions": [
+     "furmonertinib"
+    ],
+    "conditions": [
+     "Non-small Cell Lung Cancer Metastatic"
+    ]
+   },
+   {
+    "nct_id": "NCT05048797",
+    "title": "A Study to Investigate the Efficacy and Safety of Trastuzumab Deruxtecan as the First Treatment Option for Unresectable, Locally Advanced/Metastatic Non-Small Cell Lung Cancer With HER2 Mutations",
+    "status": "ACTIVE_NOT_RECRUITING",
+    "start": "2021-10-28",
+    "phases": [
+     "PHASE3"
+    ],
+    "interventions": [
+     "Trastuzumab Deruxtecan",
+     "Cisplatin",
+     "Carboplatin",
+     "Pembrolizumab",
+     "Pemetrexed"
+    ],
+    "conditions": [
+     "Locally Advanced or Metastatic Non-Small Cell Lung Cancer"
+    ]
+   },
+   {
+    "nct_id": "NCT06431685",
+    "title": "Safety and Efficacy of Whole Brain LDRT+ICI+Intrathecal Chemotherapy in Refractory Meningeal Metastasis of Lung Cancer",
+    "status": "RECRUITING",
+    "start": "2024-04-25",
+    "phases": [
+     "PHASE1"
+    ],
+    "interventions": [
+     "Whole Brain Low Dose Radiotherapy",
+     "Pemetrexed",
+     "Sintilimab",
+     "Chemotherapy"
+    ],
+    "conditions": [
+     "NSCLC",
+     "Low Dose Radiotherapy",
+     "PD-1 Inhibitor",
+     "Leptomeningeal Metastasis"
+    ]
+   },
+   {
+    "nct_id": "NCT07777822",
+    "title": "Study of Pembrolizumab + Pemetrexed + Platinum Chemotherapy With or Without Zoldonrasib as First Line Treatment in Metastatic Non-squamous RAS G12D-Mutated NSCLC",
+    "status": "RECRUITING",
+    "start": "2026-08-14",
+    "phases": [
+     "PHASE3"
+    ],
+    "interventions": [
+     "zoldonrasib",
+     "Placebo",
+     "pembrolizumab",
+     "pemetrexed + cisplatin /carboplatin"
+    ],
+    "conditions": [
+     "NSCLC",
+     "Non-small Cell Lung Cancer",
+     "Non-Small Cell Lung Cancer NSCLC",
+     "Non-Squamous Non Small Cell Lung Cancer",
+     "Lung Cancer (NSCLC)",
+     "Metastatic NSCLC - Non-Small Cell Lung Cancer",
+     "Metastatic Non-Squamous Non-Small Cell Lung Cancer"
+    ]
+   },
+   {
+    "nct_id": "NCT06447662",
+    "title": "A Study to Learn About the Study Medicine PF-07934040 When Given Alone or With Other Anti-cancer Therapies in People With Advanced Solid Tumors That Have a Genetic Mutation.",
+    "status": "ACTIVE_NOT_RECRUITING",
+    "start": "2024-06-27",
+    "phases": [
+     "PHASE1"
+    ],
+    "interventions": [
+     "PF-07934040",
+     "Gemcitabine",
+     "Nab-paclitaxel",
+     "Cetuximab",
+     "Fluorouracil",
+     "Oxaliplatin",
+     "Leucovorin",
+     "Bevacizumab",
+     "Pembrolizumab",
+     "pemetrexed",
+     "Cisplatin",
+     "Paclitaxel",
+     "Carboplatin",
+     "Sasanlimab"
+    ],
+    "conditions": [
+     "Carcinoma, Pancreatic Ductal",
+     "Colorectal Neoplasms",
+     "Carcinoma, Non-Small-Cell Lung"
+    ]
+   },
+   {
+    "nct_id": "NCT06448754",
+    "title": "Volrustomig Priming Regimens Exploratory Phase II Platform Study",
+    "status": "ACTIVE_NOT_RECRUITING",
+    "start": "2024-08-27",
+    "phases": [
+     "PHASE2"
+    ],
+    "interventions": [
+     "Volrustomig",
+     "Carboplatin",
+     "Pemetrexed",
+     "Ramucirumab",
+     "Paclitaxel"
+    ],
+    "conditions": [
+     "Non-small Cell Lung Cancer"
+    ]
+   },
+   {
+    "nct_id": "NCT06382116",
+    "title": "A Study Comparing BL-B01D1 With Platinum Based Chemotherapy in Patients With Locally Advanced or Metastatic Non-small Cell Lung Cancer(PANKU-Lung01)",
+    "status": "ACTIVE_NOT_RECRUITING",
+    "start": "2024-05-22",
+    "phases": [
+     "PHASE3"
+    ],
+    "interventions": [
+     "BL-B01D1",
+     "Pemetrexed+Cisplatin or Carboplatin"
+    ],
+    "conditions": [
+     "Non-small Cell Lung Cancer"
+    ]
+   },
+   {
+    "nct_id": "NCT07076693",
+    "title": "Standard-of-care Systemic Therapy With or Without Local Therapy in Patients With Oligoprogressive Non-Small Cell Lung Cancer(NSCLC\uff09",
+    "status": "ACTIVE_NOT_RECRUITING",
+    "start": "2025-06-03",
+    "phases": [
+     "PHASE2",
+     "PHASE3"
+    ],
+    "interventions": [
+     "Radiotherapy or Surgery",
+     "Standard Medical Therapy"
+    ],
+    "conditions": [
+     "OligoProgressive Metastatic Disease",
+     "Non-Small Cell Lung Cancer"
+    ]
+   },
+   {
+    "nct_id": "NCT07739966",
+    "title": "A Study of DS-3939a in Participants With Solid Tumors",
+    "status": "RECRUITING",
+    "start": "2026-10-13",
+    "phases": [
+     "PHASE1",
+     "PHASE2"
+    ],
+    "interventions": [
+     "DS-3939a",
+     "Pembrolizumab",
+     "Carboplatin",
+     "Pemetrexed",
+     "DS-1103a"
+    ],
+    "conditions": [
+     "Solid Tumor",
+     "Locally Advanced Non-Small Cell Lung Cancer",
+     "Metastatic Non-Small Cell Lung Cancer"
+    ]
+   },
+   {
+    "nct_id": "NCT07365410",
+    "title": "Furmonertinib 160mg vs 80mg + Chemotherapy in EGFR-Mutated NSCLC With Brain Metastases: Efficacy and Safety Study",
+    "status": "NOT_YET_RECRUITING",
+    "start": "2026-01",
+    "phases": [
+     "PHASE2"
+    ],
+    "interventions": [
+     "Furmonertinib",
+     "Furmonertinib",
+     "carboplatin",
+     "pemetrexed"
+    ],
+    "conditions": [
+     "Non-small Cell Lung Cancer (NSCLC)",
+     "Brain Metastases",
+     "Furmonertinib",
+     "EGFR Mutation"
+    ]
+   },
+   {
+    "nct_id": "NCT05338970",
+    "title": "HERTHENA-Lung02: A Study of Patritumab Deruxtecan Versus Platinum-based Chemotherapy in Metastatic or Locally Advanced EGFRm NSCLC After Failure of EGFR TKI Therapy",
+    "status": "ACTIVE_NOT_RECRUITING",
+    "start": "2022-07-08",
+    "phases": [
+     "PHASE3"
+    ],
+    "interventions": [
+     "Patritumab Deruxtecan",
+     "Platinum-based chemotherapy"
+    ],
+    "conditions": [
+     "Nonsquamous Non-small Cell Lung Cancer",
+     "EGFR L858R",
+     "EGFR Exon 19 Deletion"
+    ]
+   },
+   {
+    "nct_id": "NCT07061379",
+    "title": "Patient Reported Outcome Measurements (PROMs) Impact on Clinical Outcome in firsT Line settIng Non- Small-Cell Lung Cancer (NSCLC) According to Chemo- Immunotherapy reGimen",
+    "status": "RECRUITING",
+    "start": "2025-07-24",
+    "phases": null,
+    "interventions": [
+     "Carboplatin/Cisplatin+Pemetrexed+Pembrolizumab/Cemiplimab for 4 cycles and then maintenance with Pemetrexed+Pembrolizumab/Cemiplimab up to 2 years or disease progression or unacceptable toxicity",
+     "Carboplatin/Cisplatin+Pemetrexed+Nivolumab+Ipilimumab for 2 cycles and then maintenance with Nivolumab q21 and Ipilimumab q42 up to 2 years or disease progression or unacceptable toxicity"
+    ],
+    "conditions": [
+     "PROMs"
+    ]
+   },
+   {
+    "nct_id": "NCT06688656",
+    "title": "Neoadjuvant Chemotherapy Sequentially Combined with Sintilimab in Resectable EGFR-Mutant NSCLC",
+    "status": "NOT_YET_RECRUITING",
+    "start": "2025-03-31",
+    "phases": [
+     "PHASE2"
+    ],
+    "interventions": [
+     "Pemetrexed 500 mg/m2",
+     "carboplatin",
+     "Sintilimab"
+    ],
+    "conditions": [
+     "Lung Cancer"
+    ]
+   },
+   {
+    "nct_id": "NCT07485179",
+    "title": "Emulation of the KEYNOTE-042 (NCT02220894) Trial Using Specialty Oncology Electronic Health Records Databases",
+    "status": "ACTIVE_NOT_RECRUITING",
+    "start": "2026-03-12",
+    "phases": null,
+    "interventions": [
+     "Initiation of pembrolizumab",
+     "Initiation of chemotherapy"
+    ],
+    "conditions": [
+     "Advanced or Metastatic Non-Small Cell Lung Cancer (NSCLC)"
+    ]
+   },
+   {
+    "nct_id": "NCT05555732",
+    "title": "Datopotamab Deruxtecan (Dato-DXd) and Pembrolizumab With or Without Platinum Chemotherapy in 1L Non-Small Cell Lung Cancer (TROPION-Lung07)",
+    "status": "ACTIVE_NOT_RECRUITING",
+    "start": "2023-01-11",
+    "phases": [
+     "PHASE3"
+    ],
+    "interventions": [
+     "Datopotamab Deruxtecan",
+     "Pembrolizumab",
+     "Pemetrexed",
+     "Carboplatin",
+     "Cisplatin"
+    ],
+    "conditions": [
+     "Metastatic Non Small Cell Lung Cancer"
+    ]
+   },
+   {
+    "nct_id": "NCT03760575",
+    "title": "Pembrolizumab in Combination With Chemotherapy and Image-Guided Surgery for Malignant Pleural Mesothelioma (MPM)",
+    "status": "RECRUITING",
+    "start": "2023-01-10",
+    "phases": [
+     "PHASE1"
+    ],
+    "interventions": [
+     "Pembrolizumab",
+     "Indocyanine Green (ICG) Image-Guided Surgery",
+     "Cisplatin",
+     "Pemetrexed"
+    ],
+    "conditions": [
+     "Mesotheliomas Pleural"
+    ]
+   },
+   {
+    "nct_id": "NCT04846634",
+    "title": "Penpulimab-based Combination Neoadjuvant/Adjuvant Therapy for Patients With Resectable Locally Advanced Non-small Cell Lung Cancer: a Phase II Clinical Study (ALTER-L043)",
+    "status": "NOT_YET_RECRUITING",
+    "start": "2021-08",
+    "phases": [
+     "PHASE2"
+    ],
+    "interventions": [
+     "Penpulimab+Cisplatin/Carboplatin+Pemetrexed/Paclitaxel/Gemcitabine/Docetaxel",
+     "Penpulimab+Anlotinib+Cisplatin/Carboplatin+Pemetrexed/Paclitaxel/Gemcitabine/Docetaxel",
+     "Penpulimab+Anlotinib"
+    ],
+    "conditions": [
+     "Resectable Locally Advanced Non-small Cell Lung Cancer"
+    ]
+   },
+   {
+    "nct_id": "NCT07642024",
+    "title": "A Study of BL-B01D1 in Combination With Osimertinib as Perioperative Therapy in Patients With EGFR-mutated Resectable Non-small Cell Lung Cancer(PANKU-Lung09)",
+    "status": "RECRUITING",
+    "start": "2026-07-24",
+    "phases": [
+     "PHASE2",
+     "PHASE3"
+    ],
+    "interventions": [
+     "BL-B01D1",
+     "Osimertinib",
+     "Carboplatin",
+     "Pemetrexed",
+     "Cisplatin"
+    ],
+    "conditions": [
+     "Non-small Cell Lung Cancer"
+    ]
+   },
+   {
+    "nct_id": "NCT06091943",
+    "title": "Study to Evaluate the Bioavailability of Tislelizumab Via Subcutaneous Injection in First-Line Treatment of Participants With Advanced or Metastatic Non-Small Cell Lung Cancer",
+    "status": "COMPLETED",
+    "start": "2023-11-16",
+    "phases": [
+     "PHASE1"
+    ],
+    "interventions": [
+     "Tislelizumab IV",
+     "Tislelizumab SC",
+     "Histology-Based Chemotherapy Doublet"
+    ],
+    "conditions": [
+     "Non-small Cell Lung Cancer"
+    ]
+   },
+   {
+    "nct_id": "NCT04339218",
+    "title": "Cryoablation in Combination (or Not) With Pembrolizumab and Pemetrexed-carboplatin in 1st-line Treatment for Patients With Metastatic Lung Adenocarcinoma",
+    "status": "RECRUITING",
+    "start": "2020-08-28",
+    "phases": [
+     "PHASE3"
+    ],
+    "interventions": [
+     "Cryoablation",
+     "Pembrolizumab",
+     "Pemetrexed",
+     "Carboplatin"
+    ],
+    "conditions": [
+     "Lung Adenocarcinoma",
+     "Cryotherapy Effect"
+    ]
+   },
+   {
+    "nct_id": "NCT04837716",
+    "title": "Ensartinib, Carboplatin, Pemetrexed and Bevacizumab for the Treatment of Stage IIIC or IV or Recurrent ALK-Positive Non-small Cell Lung Cancer",
+    "status": "ACTIVE_NOT_RECRUITING",
+    "start": "2021-03-18",
+    "phases": [
+     "PHASE1"
+    ],
+    "interventions": [
+     "Bevacizumab",
+     "Carboplatin",
+     "Ensartinib",
+     "Pemetrexed"
+    ],
+    "conditions": [
+     "Metastatic Lung Non-Small Cell Carcinoma",
+     "Recurrent Lung Non-Small Cell Carcinoma",
+     "Stage IIIC Lung Cancer AJCC v8",
+     "Stage IV Lung Cancer AJCC v8",
+     "Stage IVA Lung Cancer AJCC v8",
+     "Stage IVB Lung Cancer AJCC v8"
+    ]
+   }
+  ],
+  "Pembrolizumab | RET-fusion Non Small Cell Lung Cancer": [
+   {
+    "nct_id": "NCT07809256",
+    "title": "A Prospective, Single-center, Non-randomized, Interventional Study on the Effectiveness and Safety of Combined Immunotargeted Therapy in Patients With Metastatic Non-small Cell Cancer With a RET Gene Translocation",
+    "status": "RECRUITING",
+    "start": "2026-09",
+    "phases": [
+     "PHASE3"
+    ],
+    "interventions": [
+     "lenvatinib pembrolizumab"
+    ],
+    "conditions": [
+     "NSCLC (Non-small Cell Lung Cancer)R"
+    ]
+   }
+  ],
+  "Pembrolizumab | Lung Neoplasm": [
+   {
+    "nct_id": "NCT05544929",
+    "title": "A Study of Safety and Efficacy of KFA115 Alone and in Combo With Pembrolizumab in Patients With Select Advanced Cancers",
+    "status": "ACTIVE_NOT_RECRUITING",
+    "start": "2022-10-26",
+    "phases": [
+     "PHASE1"
+    ],
+    "interventions": [
+     "KFA115",
+     "pembrolizumab"
+    ],
+    "conditions": [
+     "Carcinoma, Non-Small-Cell Lung",
+     "Cutaneous Melanoma",
+     "Carcinoma, Renal Cell",
+     "Carcinoma, Ovarian Epithelial",
+     "Nasopharyngeal Carcinoma",
+     "Carcinoma, Thymic",
+     "Anal Cancer",
+     "Mesothelioma",
+     "Esophagogastric Cancer",
+     "High Microsatellite Instability Colorectal Carcinoma",
+     "Squamous Cell Carcinoma of Head and Neck",
+     "Triple Negative Breast Neoplasms"
+    ]
+   },
+   {
+    "nct_id": "NCT06333951",
+    "title": "Anvumetostat Alone or in Combination With Other Therapies in Subjects With Advanced Thoracic Tumors With Homozygous MTAP-deletion (Master Protocol) (MTAPESTRY 104).",
+    "status": "ACTIVE_NOT_RECRUITING",
+    "start": "2024-09-17",
+    "phases": [
+     "PHASE1"
+    ],
+    "interventions": [
+     "Anvumetostat",
+     "Carboplatin",
+     "Paclitaxel",
+     "Pembrolizumab",
+     "Pemetrexed",
+     "Sotorasib"
+    ],
+    "conditions": [
+     "Thoracic Tumors",
+     "Non-small Cell Lung Cancer"
+    ]
+   },
+   {
+    "nct_id": "NCT04977453",
+    "title": "GI-101/GI-101A as a Single Agent or in Combination With Pembrolizumab or Lenvatinib in Advanced Solid Tumors",
+    "status": "RECRUITING",
+    "start": "2021-08-02",
+    "phases": [
+     "PHASE1",
+     "PHASE2"
+    ],
+    "interventions": [
+     "GI-101",
+     "Pembrolizumab (KEYTRUDA\u00ae)",
+     "Lenvatinib",
+     "GI-101A"
+    ],
+    "conditions": [
+     "Advanced Solid Tumor",
+     "Metastatic Solid Tumor",
+     "Cervical Cancer",
+     "Urothelial Carcinoma",
+     "Clear Cell Renal Cell Cancer (ccRCC)",
+     "Squamous Cell Non Small Cell Lung Cancer"
+    ]
+   },
+   {
+    "nct_id": "NCT05048797",
+    "title": "A Study to Investigate the Efficacy and Safety of Trastuzumab Deruxtecan as the First Treatment Option for Unresectable, Locally Advanced/Metastatic Non-Small Cell Lung Cancer With HER2 Mutations",
+    "status": "ACTIVE_NOT_RECRUITING",
+    "start": "2021-10-28",
+    "phases": [
+     "PHASE3"
+    ],
+    "interventions": [
+     "Trastuzumab Deruxtecan",
+     "Cisplatin",
+     "Carboplatin",
+     "Pembrolizumab",
+     "Pemetrexed"
+    ],
+    "conditions": [
+     "Locally Advanced or Metastatic Non-Small Cell Lung Cancer"
+    ]
+   },
+   {
+    "nct_id": "NCT06422403",
+    "title": "A Value-Driven Study on Reducing Immune Checkpoint Inhibitor Dosing Frequency in Advanced Cancers",
+    "status": "RECRUITING",
+    "start": "2024-11-25",
+    "phases": [
+     "PHASE2"
+    ],
+    "interventions": [
+     "Extended Dosing Interval - A",
+     "Extended Dosing Interval - B",
+     "Extended Dosing Interval - C",
+     "Standard of Care - A",
+     "Standard of Care - B",
+     "Standard of Care - C"
+    ],
+    "conditions": [
+     "Carcinoma, Hepatocellular",
+     "Gastric Adenocarcinoma",
+     "GastroEsophageal Cancer",
+     "Oesophageal Cancer",
+     "Non-small Cell Lung Cancer",
+     "Head and Neck Squamous Cell Carcinoma"
+    ]
+   },
+   {
+    "nct_id": "NCT07777822",
+    "title": "Study of Pembrolizumab + Pemetrexed + Platinum Chemotherapy With or Without Zoldonrasib as First Line Treatment in Metastatic Non-squamous RAS G12D-Mutated NSCLC",
+    "status": "RECRUITING",
+    "start": "2026-08-14",
+    "phases": [
+     "PHASE3"
+    ],
+    "interventions": [
+     "zoldonrasib",
+     "Placebo",
+     "pembrolizumab",
+     "pemetrexed + cisplatin /carboplatin"
+    ],
+    "conditions": [
+     "NSCLC",
+     "Non-small Cell Lung Cancer",
+     "Non-Small Cell Lung Cancer NSCLC",
+     "Non-Squamous Non Small Cell Lung Cancer",
+     "Lung Cancer (NSCLC)",
+     "Metastatic NSCLC - Non-Small Cell Lung Cancer",
+     "Metastatic Non-Squamous Non-Small Cell Lung Cancer"
+    ]
+   },
+   {
+    "nct_id": "NCT06447662",
+    "title": "A Study to Learn About the Study Medicine PF-07934040 When Given Alone or With Other Anti-cancer Therapies in People With Advanced Solid Tumors That Have a Genetic Mutation.",
+    "status": "ACTIVE_NOT_RECRUITING",
+    "start": "2024-06-27",
+    "phases": [
+     "PHASE1"
+    ],
+    "interventions": [
+     "PF-07934040",
+     "Gemcitabine",
+     "Nab-paclitaxel",
+     "Cetuximab",
+     "Fluorouracil",
+     "Oxaliplatin",
+     "Leucovorin",
+     "Bevacizumab",
+     "Pembrolizumab",
+     "pemetrexed",
+     "Cisplatin",
+     "Paclitaxel",
+     "Carboplatin",
+     "Sasanlimab"
+    ],
+    "conditions": [
+     "Carcinoma, Pancreatic Ductal",
+     "Colorectal Neoplasms",
+     "Carcinoma, Non-Small-Cell Lung"
+    ]
+   },
+   {
+    "nct_id": "NCT06767514",
+    "title": "Clinical Study of Ivonescimab for First-line Treatment of Metastatic NSCLC Patients With High PD-L1",
+    "status": "RECRUITING",
+    "start": "2025-02-27",
+    "phases": [
+     "PHASE3"
+    ],
+    "interventions": [
+     "Ivonescimab Injection",
+     "Pembrolizumab Injection"
+    ],
+    "conditions": [
+     "Non-Small Cell Lung Cancer"
+    ]
+   },
+   {
+    "nct_id": "NCT07739966",
+    "title": "A Study of DS-3939a in Participants With Solid Tumors",
+    "status": "RECRUITING",
+    "start": "2026-10-13",
+    "phases": [
+     "PHASE1",
+     "PHASE2"
+    ],
+    "interventions": [
+     "DS-3939a",
+     "Pembrolizumab",
+     "Carboplatin",
+     "Pemetrexed",
+     "DS-1103a"
+    ],
+    "conditions": [
+     "Solid Tumor",
+     "Locally Advanced Non-Small Cell Lung Cancer",
+     "Metastatic Non-Small Cell Lung Cancer"
+    ]
+   },
+   {
+    "nct_id": "NCT04790682",
+    "title": "LIquid Biopsy to prEdict Responses To First-line immunotherapY in Metastatic Non-small Cell LUNG Cancer. LIBERTY LUNG",
+    "status": "RECRUITING",
+    "start": "2021-05-22",
+    "phases": [
+     "NA"
+    ],
+    "interventions": [
+     "assessment of the predictive value of ctDNA level of the prominent mutant allele variation between baseline and week 6, on response to treatment according to RECIST 1.1 criteria."
+    ],
+    "conditions": [
+     "Metastatic Lung Cancer"
+    ]
+   },
+   {
+    "nct_id": "NCT07061379",
+    "title": "Patient Reported Outcome Measurements (PROMs) Impact on Clinical Outcome in firsT Line settIng Non- Small-Cell Lung Cancer (NSCLC) According to Chemo- Immunotherapy reGimen",
+    "status": "RECRUITING",
+    "start": "2025-07-24",
+    "phases": null,
+    "interventions": [
+     "Carboplatin/Cisplatin+Pemetrexed+Pembrolizumab/Cemiplimab for 4 cycles and then maintenance with Pemetrexed+Pembrolizumab/Cemiplimab up to 2 years or disease progression or unacceptable toxicity",
+     "Carboplatin/Cisplatin+Pemetrexed+Nivolumab+Ipilimumab for 2 cycles and then maintenance with Nivolumab q21 and Ipilimumab q42 up to 2 years or disease progression or unacceptable toxicity"
+    ],
+    "conditions": [
+     "PROMs"
+    ]
+   },
+   {
+    "nct_id": "NCT07485179",
+    "title": "Emulation of the KEYNOTE-042 (NCT02220894) Trial Using Specialty Oncology Electronic Health Records Databases",
+    "status": "ACTIVE_NOT_RECRUITING",
+    "start": "2026-03-12",
+    "phases": null,
+    "interventions": [
+     "Initiation of pembrolizumab",
+     "Initiation of chemotherapy"
+    ],
+    "conditions": [
+     "Advanced or Metastatic Non-Small Cell Lung Cancer (NSCLC)"
+    ]
+   },
+   {
+    "nct_id": "NCT07287995",
+    "title": "A Study of ASP2998 Given by Itself and Given With Standard Therapies in People With Solid Tumors",
+    "status": "RECRUITING",
+    "start": "2026-02-05",
+    "phases": [
+     "PHASE1",
+     "PHASE2"
+    ],
+    "interventions": [
+     "ASP2998",
+     "Pembrolizumab",
+     "Enfortumab Vedotin",
+     "Carboplatin"
+    ],
+    "conditions": [
+     "Locally Advanced or Metastatic Malignant Solid Tumors"
+    ]
+   },
+   {
+    "nct_id": "NCT05555732",
+    "title": "Datopotamab Deruxtecan (Dato-DXd) and Pembrolizumab With or Without Platinum Chemotherapy in 1L Non-Small Cell Lung Cancer (TROPION-Lung07)",
+    "status": "ACTIVE_NOT_RECRUITING",
+    "start": "2023-01-11",
+    "phases": [
+     "PHASE3"
+    ],
+    "interventions": [
+     "Datopotamab Deruxtecan",
+     "Pembrolizumab",
+     "Pemetrexed",
+     "Carboplatin",
+     "Cisplatin"
+    ],
+    "conditions": [
+     "Metastatic Non Small Cell Lung Cancer"
+    ]
+   },
+   {
+    "nct_id": "NCT03760575",
+    "title": "Pembrolizumab in Combination With Chemotherapy and Image-Guided Surgery for Malignant Pleural Mesothelioma (MPM)",
+    "status": "RECRUITING",
+    "start": "2023-01-10",
+    "phases": [
+     "PHASE1"
+    ],
+    "interventions": [
+     "Pembrolizumab",
+     "Indocyanine Green (ICG) Image-Guided Surgery",
+     "Cisplatin",
+     "Pemetrexed"
+    ],
+    "conditions": [
+     "Mesotheliomas Pleural"
+    ]
+   },
+   {
+    "nct_id": "NCT04994795",
+    "title": "Predictive Multimodal Signatures Associated With Response to Treatment and Prognosis of Patients With Stage IV Non-small Cell Lung Cancer",
+    "status": "ACTIVE_NOT_RECRUITING",
+    "start": "2021-08-21",
+    "phases": null,
+    "interventions": [
+     "Predictive models (data collection)"
+    ],
+    "conditions": [
+     "Non-small Cell Lung Cancer Metastatic"
+    ]
+   },
+   {
+    "nct_id": "NCT04339218",
+    "title": "Cryoablation in Combination (or Not) With Pembrolizumab and Pemetrexed-carboplatin in 1st-line Treatment for Patients With Metastatic Lung Adenocarcinoma",
+    "status": "RECRUITING",
+    "start": "2020-08-28",
+    "phases": [
+     "PHASE3"
+    ],
+    "interventions": [
+     "Cryoablation",
+     "Pembrolizumab",
+     "Pemetrexed",
+     "Carboplatin"
+    ],
+    "conditions": [
+     "Lung Adenocarcinoma",
+     "Cryotherapy Effect"
+    ]
+   },
+   {
+    "nct_id": "NCT07318883",
+    "title": "A Phase II/III Clinical Study to Evaluate HLX07 in Combination With Serplulimab and Chemotherapy Versus Placebo in Combination With Serplulimab or Pembrolizumab and Chemotherapy as First-Line Treatment in Advanced Squamous Non-Small Cell Lung Cancer",
+    "status": "NOT_YET_RECRUITING",
+    "start": "2026-03",
+    "phases": [
+     "PHASE2",
+     "PHASE3"
+    ],
+    "interventions": [
+     "HLX07",
+     "HLX07 placebo",
+     "Serplulimab",
+     "Pembrolizumab",
+     "Carboplatin",
+     "Paclitaxel or Nab-Paclitaxel"
+    ],
+    "conditions": [
+     "Squamous NSCLC"
+    ]
+   },
+   {
+    "nct_id": "NCT06623422",
+    "title": "A Study of Pembrolizumab (MK-3475) With or Without Intismeran Autogene (V940) in Participants With Non-small Cell Lung Cancer (V940-009/INTerpath-009)",
+    "status": "RECRUITING",
+    "start": "2024-10-21",
+    "phases": [
+     "PHASE3"
+    ],
+    "interventions": [
+     "Pembrolizumab",
+     "Cisplatin",
+     "Carboplatin",
+     "Pemetrexed",
+     "Gemcitabine",
+     "Paclitaxel",
+     "Intismeran autogene",
+     "Placebo"
+    ],
+    "conditions": [
+     "Carcinoma, Non-Small-Cell Lung"
+    ]
+   },
+   {
+    "nct_id": "NCT04287829",
+    "title": "Pembrolizumab Plus Lenvatinib In Second Line and Third Line Malignant Pleural mesotheLioma Patients",
+    "status": "ACTIVE_NOT_RECRUITING",
+    "start": "2021-03-01",
+    "phases": [
+     "PHASE2"
+    ],
+    "interventions": [
+     "Pembrolizumab",
+     "Lenvatinib"
+    ],
+    "conditions": [
+     "Mesotheliomas Pleural"
+    ]
+   },
+   {
+    "nct_id": "NCT05273827",
+    "title": "Effect of Neoadjuvant Anti-PD-1 Immunotherapy on Perioperative Analgesia and Postoperative Delirium",
+    "status": "COMPLETED",
+    "start": "2022-03-22",
+    "phases": null,
+    "interventions": [
+     "neoadjuvant immunotherapy",
+     "Neoadjuvant chemotherapy"
+    ],
+    "conditions": [
+     "Immunotherapy",
+     "Analgesia",
+     "NSCLC",
+     "Delirium"
+    ]
+   },
+   {
+    "nct_id": "NCT07603856",
+    "title": "A Study Evaluating The Combination of Immunotherapy With Radiotherapy in Non-Small Cell Lung Cancer",
+    "status": "RECRUITING",
+    "start": "2026-12-12",
+    "phases": [
+     "PHASE2"
+    ],
+    "interventions": [
+     "Investigator Choice Immunotherapy (for example: pembrolizumab, cemiplimab, durvalumab, ipilimumab plus nivolumab)",
+     "Investigator Choice Chemotherapy (for example docetaxel with or without ramucirumab, gemcitabine, or other National Comprehensive Cancer Network (NCCN)-recommended treatments)",
+     "Ablative Hypofractionated Radiotherapy"
+    ],
+    "conditions": [
+     "Non-Small Cell Lung Cancer",
+     "Metastatic Lung Cancer"
+    ]
+   },
+   {
+    "nct_id": "NCT06847334",
+    "title": "A Study to Compare the Efficacy, Safety, Immunogenicity, and Pharmacokinetic Profile of HLX17 Vs. Keytruda\u00ae in the First-Line Treatment of Advanced Non-squamous Non-small Cell Lung Cancer",
+    "status": "NOT_YET_RECRUITING",
+    "start": "2025-04-27",
+    "phases": [
+     "PHASE3"
+    ],
+    "interventions": [
+     "HLX17",
+     "US-sourced Keytruda\u00ae",
+     "EU-sourced Keytruda\u00ae"
+    ],
+    "conditions": [
+     "Non-Squamous Non-Small Cell Lung Cancer"
+    ]
+   },
+   {
+    "nct_id": "NCT05128487",
+    "title": "A Study of NDI 1150-101 in Patients With Solid Tumors",
+    "status": "ACTIVE_NOT_RECRUITING",
+    "start": "2021-11-05",
+    "phases": [
+     "PHASE1",
+     "PHASE2"
+    ],
+    "interventions": [
+     "NDI-101150",
+     "Pembrolizumab"
+    ],
+    "conditions": [
+     "Solid Tumor",
+     "Renal Cell Carcinoma (Kidney Cancer)",
+     "Gastric and Gastroesophageal Junction (GEJ) Adenocarcinoma",
+     "Non-Small Cell Lung Cancer"
+    ]
+   },
+   {
+    "nct_id": "NCT04967417",
+    "title": "Pembrolizumab With Standard Cytotoxic Chemotherapy in Treatment Naive NSCLC Patients With Asymptomatic Brain Metastases",
+    "status": "COMPLETED",
+    "start": "2022-05-26",
+    "phases": [
+     "PHASE2"
+    ],
+    "interventions": [
+     "Pemetrexed, Carboplatin, Pembrolizumab",
+     "Paclitaxel, Carboplatin, Pembrolizumab"
+    ],
+    "conditions": [
+     "Non-small Cell Lung Cancer"
+    ]
+   },
+   {
+    "nct_id": "NCT06216301",
+    "title": "LUNAR-2: TTFields With Pembrolizumab + Platinum-based Chemotherapy for Metastatic NSCLC",
+    "status": "RECRUITING",
+    "start": "2024-07-31",
+    "phases": [
+     "PHASE3"
+    ],
+    "interventions": [
+     "NovoTTF-200T",
+     "Pembrolizumab",
+     "Platinum based chemotherapy"
+    ],
+    "conditions": [
+     "Metastatic Non-small Cell Lung Cancer"
+    ]
+   },
+   {
+    "nct_id": "NCT04909034",
+    "title": "A Randomized, Placebo Controlled Study to Evaluate the Safety and Potential Efficacy of MS-20 in Combination with Pembrolizumab for the Treatment of Non-Small-Cell Lung Cancer",
+    "status": "COMPLETED",
+    "start": "2021-08-20",
+    "phases": [
+     "NA"
+    ],
+    "interventions": [
+     "MS-20",
+     "Placebo"
+    ],
+    "conditions": [
+     "NSCLC Stage IIIB~IV"
+    ]
+   },
+   {
+    "nct_id": "NCT06644768",
+    "title": "A Study of Valemetostat Tosylate Plus Pembrolizumab Versus Pembrolizumab Alone in First-Line NSCLC Without Actionable Genomic Alterations",
+    "status": "ACTIVE_NOT_RECRUITING",
+    "start": "2024-10-30",
+    "phases": [
+     "PHASE1",
+     "PHASE2"
+    ],
+    "interventions": [
+     "valemetostat tosylate",
+     "pembrolizumab"
+    ],
+    "conditions": [
+     "Non-small Cell Lung Cancer",
+     "Lung Cancer"
+    ]
+   },
+   {
+    "nct_id": "NCT06627647",
+    "title": "A Global Phase III Study of Rilvegostomig or Pembrolizumab Plus Chemotherapy for First-Line Treatment of Locally Advanced or Metastatic Non-Squamous NSCLC",
+    "status": "RECRUITING",
+    "start": "2024-11-27",
+    "phases": [
+     "PHASE3"
+    ],
+    "interventions": [
+     "Rilvegostomig",
+     "Pembrolizumab",
+     "Carboplatin",
+     "Cisplatin",
+     "Pemetrexed"
+    ],
+    "conditions": [
+     "Non-squamous Non-small Cell Lung Cancer"
+    ]
+   },
+   {
+    "nct_id": "NCT06483347",
+    "title": "Checkpoint Inhibitor Combinations Therapy as First Line for Inoperable Lung Cancer Via IT",
+    "status": "RECRUITING",
+    "start": "2024-04-04",
+    "phases": [
+     "PHASE2"
+    ],
+    "interventions": [
+     "ipilimumab+pembrolizumab or ipilimumab+durvalumab, idarubicin, bevacizumab"
+    ],
+    "conditions": [
+     "Lung Cancer",
+     "Inoperable Disease"
+    ]
+   }
+  ],
+  "Gemcitabine | RET-fusion Non Small Cell Lung Cancer": [],
+  "Gemcitabine | Lung Neoplasm": [
+   {
+    "nct_id": "NCT06447662",
+    "title": "A Study to Learn About the Study Medicine PF-07934040 When Given Alone or With Other Anti-cancer Therapies in People With Advanced Solid Tumors That Have a Genetic Mutation.",
+    "status": "ACTIVE_NOT_RECRUITING",
+    "start": "2024-06-27",
+    "phases": [
+     "PHASE1"
+    ],
+    "interventions": [
+     "PF-07934040",
+     "Gemcitabine",
+     "Nab-paclitaxel",
+     "Cetuximab",
+     "Fluorouracil",
+     "Oxaliplatin",
+     "Leucovorin",
+     "Bevacizumab",
+     "Pembrolizumab",
+     "pemetrexed",
+     "Cisplatin",
+     "Paclitaxel",
+     "Carboplatin",
+     "Sasanlimab"
+    ],
+    "conditions": [
+     "Carcinoma, Pancreatic Ductal",
+     "Colorectal Neoplasms",
+     "Carcinoma, Non-Small-Cell Lung"
+    ]
+   },
+   {
+    "nct_id": "NCT04846634",
+    "title": "Penpulimab-based Combination Neoadjuvant/Adjuvant Therapy for Patients With Resectable Locally Advanced Non-small Cell Lung Cancer: a Phase II Clinical Study (ALTER-L043)",
+    "status": "NOT_YET_RECRUITING",
+    "start": "2021-08",
+    "phases": [
+     "PHASE2"
+    ],
+    "interventions": [
+     "Penpulimab+Cisplatin/Carboplatin+Pemetrexed/Paclitaxel/Gemcitabine/Docetaxel",
+     "Penpulimab+Anlotinib+Cisplatin/Carboplatin+Pemetrexed/Paclitaxel/Gemcitabine/Docetaxel",
+     "Penpulimab+Anlotinib"
+    ],
+    "conditions": [
+     "Resectable Locally Advanced Non-small Cell Lung Cancer"
+    ]
+   },
+   {
+    "nct_id": "NCT06623422",
+    "title": "A Study of Pembrolizumab (MK-3475) With or Without Intismeran Autogene (V940) in Participants With Non-small Cell Lung Cancer (V940-009/INTerpath-009)",
+    "status": "RECRUITING",
+    "start": "2024-10-21",
+    "phases": [
+     "PHASE3"
+    ],
+    "interventions": [
+     "Pembrolizumab",
+     "Cisplatin",
+     "Carboplatin",
+     "Pemetrexed",
+     "Gemcitabine",
+     "Paclitaxel",
+     "Intismeran autogene",
+     "Placebo"
+    ],
+    "conditions": [
+     "Carcinoma, Non-Small-Cell Lung"
+    ]
+   },
+   {
+    "nct_id": "NCT07603856",
+    "title": "A Study Evaluating The Combination of Immunotherapy With Radiotherapy in Non-Small Cell Lung Cancer",
+    "status": "RECRUITING",
+    "start": "2026-12-12",
+    "phases": [
+     "PHASE2"
+    ],
+    "interventions": [
+     "Investigator Choice Immunotherapy (for example: pembrolizumab, cemiplimab, durvalumab, ipilimumab plus nivolumab)",
+     "Investigator Choice Chemotherapy (for example docetaxel with or without ramucirumab, gemcitabine, or other National Comprehensive Cancer Network (NCCN)-recommended treatments)",
+     "Ablative Hypofractionated Radiotherapy"
+    ],
+    "conditions": [
+     "Non-Small Cell Lung Cancer",
+     "Metastatic Lung Cancer"
+    ]
+   },
+   {
+    "nct_id": "NCT07691515",
+    "title": "Intraarterial Therapies Plus Tislelizumab Plus Lenvatinib Versus Tislelizumab Plus Gemcitabine-Cisplatin in Unresectable Intrahepatic Cholangiocarcinoma",
+    "status": "NOT_YET_RECRUITING",
+    "start": "2026-09",
+    "phases": [
+     "PHASE3"
+    ],
+    "interventions": [
+     "Gemcitabine",
+     "Cisplatin",
+     "Tislelizumab",
+     "Lenvatinib",
+     "Transcatheter Arterial Chemoembolization",
+     "Hepatic Arterial Infusion Chemotherapy"
+    ],
+    "conditions": [
+     "Intrahepatic Cholangiocarcinoma (Icc)"
+    ]
+   },
+   {
+    "nct_id": "NCT06835569",
+    "title": "A Study to Learn About Study Medicine ALTA3263 in Adults With Advanced Solid Tumors With KRAS Mutations",
+    "status": "RECRUITING",
+    "start": "2025-03-05",
+    "phases": [
+     "PHASE1"
+    ],
+    "interventions": [
+     "ALTA3263",
+     "cetuximab",
+     "mFOLFOX6",
+     "Pembrolizumab",
+     "Pemetrexed + Cisplatin /Carboplatin",
+     "mFOLFIRINOX",
+     "GnP",
+     "Midazolam"
+    ],
+    "conditions": [
+     "Cancer",
+     "PDAC - Pancreatic Ductal Adenocarcinoma",
+     "NSCLC (Non-small Cell Lung Cancer)",
+     "CRC (Colorectal Cancer)",
+     "Advanced Solid Tumors"
+    ]
+   },
+   {
+    "nct_id": "NCT04909164",
+    "title": "The Prospective Non-randomized Case-control Study From Real-world Lung Cancer Patients",
+    "status": "COMPLETED",
+    "start": "2021-06-15",
+    "phases": null,
+    "interventions": [
+     "Immunnotherapy group"
+    ],
+    "conditions": [
+     "Non-small Cell Lung Cancer (NSCLC)"
+    ]
+   },
+   {
+    "nct_id": "NCT00004201",
+    "title": "Gemcitabine Plus Carboplatin or Cisplatin in Treating Patients With Stage IIIB, Stage IV, or Recurrent Non-small Cell Lung Cancer",
+    "status": "COMPLETED",
+    "start": null,
+    "phases": [
+     "PHASE2"
+    ],
+    "interventions": [
+     "carboplatin",
+     "cisplatin",
+     "gemcitabine hydrochloride"
+    ],
+    "conditions": [
+     "Lung Cancer"
+    ]
+   },
+   {
+    "nct_id": "NCT05096663",
+    "title": "Testing the Use of Combination Immunotherapy Treatment (N-803 [ALT-803] Plus Pembrolizumab) Against the Usual Treatment for Advanced Non-small Cell Lung Cancer (A Lung-MAP Treatment Trial)",
+    "status": "ACTIVE_NOT_RECRUITING",
+    "start": "2022-03-15",
+    "phases": [
+     "PHASE2",
+     "PHASE3"
+    ],
+    "interventions": [
+     "Cobalamin",
+     "Dexamethasone",
+     "Docetaxel",
+     "Folic Acid",
+     "Gemcitabine",
+     "Nogapendekin Alfa",
+     "Pembrolizumab",
+     "Pemetrexed",
+     "Ramucirumab"
+    ],
+    "conditions": [
+     "Advanced Lung Non-Small Cell Carcinoma",
+     "Recurrent Lung Non-Small Cell Carcinoma",
+     "Stage III Lung Cancer AJCC v8",
+     "Stage IIIA Lung Cancer AJCC v8",
+     "Stage IIIB Lung Cancer AJCC v8",
+     "Stage IIIC Lung Cancer AJCC v8",
+     "Stage IV Lung Cancer AJCC v8",
+     "Stage IVA Lung Cancer AJCC v8",
+     "Stage IVB Lung Cancer AJCC v8"
+    ]
+   },
+   {
+    "nct_id": "NCT04728724",
+    "title": "Neoadjuvant Immunotherapy for Stage III Non-small Cell Lung Cancer",
+    "status": "RECRUITING",
+    "start": "2022-09-10",
+    "phases": [
+     "PHASE2"
+    ],
+    "interventions": [
+     "Sintilimab",
+     "Chemotherapy"
+    ],
+    "conditions": [
+     "Non-small Cell Lung Cancer Stage III"
+    ]
+   }
+  ],
+  "Paclitaxel | RET-fusion Non Small Cell Lung Cancer": [],
+  "Paclitaxel | Lung Neoplasm": [
+   {
+    "nct_id": "NCT04564157",
+    "title": "New Adjuvant Trial of Chemotherapy vs Chemo-immunotherapy",
+    "status": "ACTIVE_NOT_RECRUITING",
+    "start": "2021-01-13",
+    "phases": [
+     "PHASE3"
+    ],
+    "interventions": [
+     "Carboplatin",
+     "Paclitaxel",
+     "Nivolumab"
+    ],
+    "conditions": [
+     "Non-Small Cell Lung Cancer",
+     "Adjuvant Chemotherapy"
+    ]
+   },
+   {
+    "nct_id": "NCT06333951",
+    "title": "Anvumetostat Alone or in Combination With Other Therapies in Subjects With Advanced Thoracic Tumors With Homozygous MTAP-deletion (Master Protocol) (MTAPESTRY 104).",
+    "status": "ACTIVE_NOT_RECRUITING",
+    "start": "2024-09-17",
+    "phases": [
+     "PHASE1"
+    ],
+    "interventions": [
+     "Anvumetostat",
+     "Carboplatin",
+     "Paclitaxel",
+     "Pembrolizumab",
+     "Pemetrexed",
+     "Sotorasib"
+    ],
+    "conditions": [
+     "Thoracic Tumors",
+     "Non-small Cell Lung Cancer"
+    ]
+   },
+   {
+    "nct_id": "NCT07052669",
+    "title": "Hypofractionated Versus Conventional Chemoradiotherapy Followed by Consolidative Immunotherapy in Locally Advanced NSCLC",
+    "status": "RECRUITING",
+    "start": "2025-07-01",
+    "phases": [
+     "PHASE3"
+    ],
+    "interventions": [
+     "Hypofractionated Radiation Therapy",
+     "Conventionally Fractionated Radiation Therapy",
+     "Concurrent Chemotherapy",
+     "concurrent chemotherapy",
+     "Consolidative immunotherapy"
+    ],
+    "conditions": [
+     "Locally Advanced Non-Small Cell Lung Cancer"
+    ]
+   },
+   {
+    "nct_id": "NCT06775275",
+    "title": "A Study of Adebrelimab in Combination with Chemo with or Without Bevacizumab Neoadjuvant Therapy for Resectable NSCLC",
+    "status": "RECRUITING",
+    "start": "2024-09-24",
+    "phases": [
+     "PHASE2"
+    ],
+    "interventions": [
+     "Adebellizumab",
+     "Bevacizumab",
+     "Platinum-based chemotherapy"
+    ],
+    "conditions": [
+     "Resectable Lung Non-Small Cell Carcinoma"
+    ]
+   },
+   {
+    "nct_id": "NCT07858253",
+    "title": "CLEAR-Lung III: Circulating Tumor DNA-Guided Consolidation Chemotherapy and Immunotherapy",
+    "status": "NOT_YET_RECRUITING",
+    "start": "2026-10",
+    "phases": [
+     "PHASE2"
+    ],
+    "interventions": [
+     "Consolidation Chemotherapy"
+    ],
+    "conditions": [
+     "Lung Cancer"
+    ]
+   },
+   {
+    "nct_id": "NCT07009925",
+    "title": "Phase II Study of Platinum (Cisplatin/Carboplatin)and Polymeric Micelles Paclitaxel(Pm-Pac) With Ivonescimab in First Line Metastatic Squamous NSCLC.",
+    "status": "NOT_YET_RECRUITING",
+    "start": "2025-06",
+    "phases": [
+     "PHASE2"
+    ],
+    "interventions": [
+     "Ivonescimab 20mg/kg intravenous every 3 weeks"
+    ],
+    "conditions": [
+     "Squamous Cell Lung Cancer"
+    ]
+   },
+   {
+    "nct_id": "NCT06447662",
+    "title": "A Study to Learn About the Study Medicine PF-07934040 When Given Alone or With Other Anti-cancer Therapies in People With Advanced Solid Tumors That Have a Genetic Mutation.",
+    "status": "ACTIVE_NOT_RECRUITING",
+    "start": "2024-06-27",
+    "phases": [
+     "PHASE1"
+    ],
+    "interventions": [
+     "PF-07934040",
+     "Gemcitabine",
+     "Nab-paclitaxel",
+     "Cetuximab",
+     "Fluorouracil",
+     "Oxaliplatin",
+     "Leucovorin",
+     "Bevacizumab",
+     "Pembrolizumab",
+     "pemetrexed",
+     "Cisplatin",
+     "Paclitaxel",
+     "Carboplatin",
+     "Sasanlimab"
+    ],
+    "conditions": [
+     "Carcinoma, Pancreatic Ductal",
+     "Colorectal Neoplasms",
+     "Carcinoma, Non-Small-Cell Lung"
+    ]
+   },
+   {
+    "nct_id": "NCT06448754",
+    "title": "Volrustomig Priming Regimens Exploratory Phase II Platform Study",
+    "status": "ACTIVE_NOT_RECRUITING",
+    "start": "2024-08-27",
+    "phases": [
+     "PHASE2"
+    ],
+    "interventions": [
+     "Volrustomig",
+     "Carboplatin",
+     "Pemetrexed",
+     "Ramucirumab",
+     "Paclitaxel"
+    ],
+    "conditions": [
+     "Non-small Cell Lung Cancer"
+    ]
+   },
+   {
+    "nct_id": "NCT07485179",
+    "title": "Emulation of the KEYNOTE-042 (NCT02220894) Trial Using Specialty Oncology Electronic Health Records Databases",
+    "status": "ACTIVE_NOT_RECRUITING",
+    "start": "2026-03-12",
+    "phases": null,
+    "interventions": [
+     "Initiation of pembrolizumab",
+     "Initiation of chemotherapy"
+    ],
+    "conditions": [
+     "Advanced or Metastatic Non-Small Cell Lung Cancer (NSCLC)"
+    ]
+   },
+   {
+    "nct_id": "NCT04846634",
+    "title": "Penpulimab-based Combination Neoadjuvant/Adjuvant Therapy for Patients With Resectable Locally Advanced Non-small Cell Lung Cancer: a Phase II Clinical Study (ALTER-L043)",
+    "status": "NOT_YET_RECRUITING",
+    "start": "2021-08",
+    "phases": [
+     "PHASE2"
+    ],
+    "interventions": [
+     "Penpulimab+Cisplatin/Carboplatin+Pemetrexed/Paclitaxel/Gemcitabine/Docetaxel",
+     "Penpulimab+Anlotinib+Cisplatin/Carboplatin+Pemetrexed/Paclitaxel/Gemcitabine/Docetaxel",
+     "Penpulimab+Anlotinib"
+    ],
+    "conditions": [
+     "Resectable Locally Advanced Non-small Cell Lung Cancer"
+    ]
+   },
+   {
+    "nct_id": "NCT06091943",
+    "title": "Study to Evaluate the Bioavailability of Tislelizumab Via Subcutaneous Injection in First-Line Treatment of Participants With Advanced or Metastatic Non-Small Cell Lung Cancer",
+    "status": "COMPLETED",
+    "start": "2023-11-16",
+    "phases": [
+     "PHASE1"
+    ],
+    "interventions": [
+     "Tislelizumab IV",
+     "Tislelizumab SC",
+     "Histology-Based Chemotherapy Doublet"
+    ],
+    "conditions": [
+     "Non-small Cell Lung Cancer"
+    ]
+   },
+   {
+    "nct_id": "NCT07398937",
+    "title": "Comparison of Serplulimab Versus Nivolumab in Neoadjuvant Therapy for Resectable Stage II-IIIA Squamous NSCLC",
+    "status": "RECRUITING",
+    "start": "2026-02-05",
+    "phases": [
+     "PHASE2"
+    ],
+    "interventions": [
+     "Serplulimab + chemotherapy",
+     "Nivolumab + chemotherapy"
+    ],
+    "conditions": [
+     "Resectable Stage II-IIIa Squamous NSCLC"
+    ]
+   },
+   {
+    "nct_id": "NCT07662811",
+    "title": "SYHX2011 in Combination With Carboplatin and Enlonstobart as First-Line Therapy for Squamous Non-Small Cell Lung Cancer",
+    "status": "NOT_YET_RECRUITING",
+    "start": "2026-06-01",
+    "phases": [
+     "PHASE2",
+     "PHASE3"
+    ],
+    "interventions": [
+     "SYHX2011",
+     "Carboplatin",
+     "Enlonstobart",
+     "Nab-Paclitaxel",
+     "Carboplatin",
+     "Tislelizumab"
+    ],
+    "conditions": [
+     "Non-Small Cell Lung Cancer"
+    ]
+   },
+   {
+    "nct_id": "NCT07318883",
+    "title": "A Phase II/III Clinical Study to Evaluate HLX07 in Combination With Serplulimab and Chemotherapy Versus Placebo in Combination With Serplulimab or Pembrolizumab and Chemotherapy as First-Line Treatment in Advanced Squamous Non-Small Cell Lung Cancer",
+    "status": "NOT_YET_RECRUITING",
+    "start": "2026-03",
+    "phases": [
+     "PHASE2",
+     "PHASE3"
+    ],
+    "interventions": [
+     "HLX07",
+     "HLX07 placebo",
+     "Serplulimab",
+     "Pembrolizumab",
+     "Carboplatin",
+     "Paclitaxel or Nab-Paclitaxel"
+    ],
+    "conditions": [
+     "Squamous NSCLC"
+    ]
+   },
+   {
+    "nct_id": "NCT04644068",
+    "title": "Study of AZD5305 as Monotherapy and in Combination With Anti-cancer Agents in Patients With Advanced Solid Malignancies",
+    "status": "ACTIVE_NOT_RECRUITING",
+    "start": "2020-11-12",
+    "phases": [
+     "PHASE1",
+     "PHASE2"
+    ],
+    "interventions": [
+     "AZD5305",
+     "Paclitaxel",
+     "Carboplatin",
+     "T- Dxd",
+     "Dato-DXd",
+     "Camizestrant"
+    ],
+    "conditions": [
+     "Ovarian Cancer",
+     "Breast Cancer",
+     "Pancreatic Cancer",
+     "Prostate Cancer",
+     "Additional Indications Below for Module 4 and 5",
+     "Non-small Cell Lung Cancer",
+     "Colorectal Cancer",
+     "Bladder Cancer",
+     "Gastric Cancer",
+     "Biliary Cancer",
+     "Cervical Cancer",
+     "Endometrial Cancer",
+     "Small Cell Lung Cancer Only in Module 5"
+    ]
+   },
+   {
+    "nct_id": "NCT06623422",
+    "title": "A Study of Pembrolizumab (MK-3475) With or Without Intismeran Autogene (V940) in Participants With Non-small Cell Lung Cancer (V940-009/INTerpath-009)",
+    "status": "RECRUITING",
+    "start": "2024-10-21",
+    "phases": [
+     "PHASE3"
+    ],
+    "interventions": [
+     "Pembrolizumab",
+     "Cisplatin",
+     "Carboplatin",
+     "Pemetrexed",
+     "Gemcitabine",
+     "Paclitaxel",
+     "Intismeran autogene",
+     "Placebo"
+    ],
+    "conditions": [
+     "Carcinoma, Non-Small-Cell Lung"
+    ]
+   },
+   {
+    "nct_id": "NCT05882513",
+    "title": "Serplulimab Combined With Chemotherapy in Patients With Resectable Non-small-cell Lung Cancer",
+    "status": "ACTIVE_NOT_RECRUITING",
+    "start": "2023-05-16",
+    "phases": [
+     "PHASE2"
+    ],
+    "interventions": [
+     "Serplulimab and neoadjuvant therapy",
+     "surgical resection of lung cancer",
+     "Tumour will be Collected from participant. Fate of sample is Destruction after use"
+    ],
+    "conditions": [
+     "NSCLC",
+     "Neoadjuvant Therapy"
+    ]
+   }
+  ],
+  "Nab-Paclitaxel | RET-fusion Non Small Cell Lung Cancer": [],
+  "Nab-Paclitaxel | Lung Neoplasm": [
+   {
+    "nct_id": "NCT06447662",
+    "title": "A Study to Learn About the Study Medicine PF-07934040 When Given Alone or With Other Anti-cancer Therapies in People With Advanced Solid Tumors That Have a Genetic Mutation.",
+    "status": "ACTIVE_NOT_RECRUITING",
+    "start": "2024-06-27",
+    "phases": [
+     "PHASE1"
+    ],
+    "interventions": [
+     "PF-07934040",
+     "Gemcitabine",
+     "Nab-paclitaxel",
+     "Cetuximab",
+     "Fluorouracil",
+     "Oxaliplatin",
+     "Leucovorin",
+     "Bevacizumab",
+     "Pembrolizumab",
+     "pemetrexed",
+     "Cisplatin",
+     "Paclitaxel",
+     "Carboplatin",
+     "Sasanlimab"
+    ],
+    "conditions": [
+     "Carcinoma, Pancreatic Ductal",
+     "Colorectal Neoplasms",
+     "Carcinoma, Non-Small-Cell Lung"
+    ]
+   },
+   {
+    "nct_id": "NCT06091943",
+    "title": "Study to Evaluate the Bioavailability of Tislelizumab Via Subcutaneous Injection in First-Line Treatment of Participants With Advanced or Metastatic Non-Small Cell Lung Cancer",
+    "status": "COMPLETED",
+    "start": "2023-11-16",
+    "phases": [
+     "PHASE1"
+    ],
+    "interventions": [
+     "Tislelizumab IV",
+     "Tislelizumab SC",
+     "Histology-Based Chemotherapy Doublet"
+    ],
+    "conditions": [
+     "Non-small Cell Lung Cancer"
+    ]
+   },
+   {
+    "nct_id": "NCT07662811",
+    "title": "SYHX2011 in Combination With Carboplatin and Enlonstobart as First-Line Therapy for Squamous Non-Small Cell Lung Cancer",
+    "status": "NOT_YET_RECRUITING",
+    "start": "2026-06-01",
+    "phases": [
+     "PHASE2",
+     "PHASE3"
+    ],
+    "interventions": [
+     "SYHX2011",
+     "Carboplatin",
+     "Enlonstobart",
+     "Nab-Paclitaxel",
+     "Carboplatin",
+     "Tislelizumab"
+    ],
+    "conditions": [
+     "Non-Small Cell Lung Cancer"
+    ]
+   },
+   {
+    "nct_id": "NCT07318883",
+    "title": "A Phase II/III Clinical Study to Evaluate HLX07 in Combination With Serplulimab and Chemotherapy Versus Placebo in Combination With Serplulimab or Pembrolizumab and Chemotherapy as First-Line Treatment in Advanced Squamous Non-Small Cell Lung Cancer",
+    "status": "NOT_YET_RECRUITING",
+    "start": "2026-03",
+    "phases": [
+     "PHASE2",
+     "PHASE3"
+    ],
+    "interventions": [
+     "HLX07",
+     "HLX07 placebo",
+     "Serplulimab",
+     "Pembrolizumab",
+     "Carboplatin",
+     "Paclitaxel or Nab-Paclitaxel"
+    ],
+    "conditions": [
+     "Squamous NSCLC"
+    ]
+   },
+   {
+    "nct_id": "NCT06853678",
+    "title": "Second-line Immunotherapy for ES-SCLC",
+    "status": "RECRUITING",
+    "start": "2025-02-28",
+    "phases": [
+     "NA"
+    ],
+    "interventions": [
+     "Adebrelimab",
+     "Selinexor",
+     "Nab-paclitaxel"
+    ],
+    "conditions": [
+     "Extensive Stage Small Cell Lung Cancer (ES-SCLC)"
+    ]
+   },
+   {
+    "nct_id": "NCT07874464",
+    "title": "Prospective Phase II Study of Concurrent Radiotherapy Combined With Full-Course Immunotherapy or Consolidation Immunotherapy for Locally Advanced NSCLC",
+    "status": "NOT_YET_RECRUITING",
+    "start": "2026-10-12",
+    "phases": [
+     "PHASE2"
+    ],
+    "interventions": [
+     "Induction chemoimmunotherapy",
+     "radiotherapy",
+     "Concurrent Chemotherapy",
+     "consolidation immunotherapy",
+     "full-course immunotherapy"
+    ],
+    "conditions": [
+     "Lung Cancer (NSCLC)"
+    ]
+   },
+   {
+    "nct_id": "NCT05358548",
+    "title": "ATATcH Alternating Treatment Plans for Advanced Cancer",
+    "status": "RECRUITING",
+    "start": "2022-04-28",
+    "phases": [
+     "PHASE2"
+    ],
+    "interventions": [
+     "Paclitaxel",
+     "Pemetrexed",
+     "5Fluorouracil",
+     "Carboplatin",
+     "Pembrolizumab"
+    ],
+    "conditions": [
+     "Head and Neck Cancer",
+     "Lung Cancer"
+    ]
+   },
+   {
+    "nct_id": "NCT05891080",
+    "title": "Neoadjuvant Therapy With Toripalimab and JS004 Combined With Platinum-based Doublet Chemotherapy for Resectable or Potentially Resectable Stage III Non-small Cell Lung Cancer: A Randomised Controlled, Open-label, Phase 2 Trial",
+    "status": "NOT_YET_RECRUITING",
+    "start": "2023-07-01",
+    "phases": [
+     "PHASE2"
+    ],
+    "interventions": [
+     "Toripalimab",
+     "JS004",
+     "Pemetrexed",
+     "Nab-paclitaxel",
+     "Carboplatin",
+     "Surgery"
+    ],
+    "conditions": [
+     "Stage III Non-small Cell Lung Cancer"
+    ]
+   },
+   {
+    "nct_id": "NCT06977074",
+    "title": "PROPHET Study: ctDNA-Guided Personalized Induction Immunochemotherapy for NSCLC",
+    "status": "RECRUITING",
+    "start": "2025-05-10",
+    "phases": [
+     "PHASE2"
+    ],
+    "interventions": [
+     "PD-1 inhibitor",
+     "Platinum Doublet"
+    ],
+    "conditions": [
+     "Non-small Cell Lung Cancer (NSCLC)"
+    ]
+   },
+   {
+    "nct_id": "NCT07251582",
+    "title": "Effect of Infusion Timing on Pathologic Response to Neoadjuvant Immunotherapy in Resectable Non-Small Cell Lung Cancer",
+    "status": "RECRUITING",
+    "start": "2026-08-12",
+    "phases": [
+     "PHASE3"
+    ],
+    "interventions": [
+     "Time of Day-based Assignment for Infusion of Immune Checkpoint Inhibitor (e.g., toripalimab, or pembrolizumab) + platinum-based chemotherapy"
+    ],
+    "conditions": [
+     "Resectable Stage II-III Non-Small Cell Lung Cancer (NSCLC)"
+    ]
+   },
+   {
+    "nct_id": "NCT04205812",
+    "title": "Platinum-Based Chemotherapy With/Without INCMGA00012, an Anti-PD-1 Antibody, in Non-Small Cell Lung Cancer",
+    "status": "COMPLETED",
+    "start": "2020-09-11",
+    "phases": [
+     "PHASE3"
+    ],
+    "interventions": [
+     "Retifanlimab",
+     "Placebo",
+     "Pemetrexed",
+     "Cisplatin",
+     "Carboplatin",
+     "Paclitaxel",
+     "nab-Paclitaxel"
+    ],
+    "conditions": [
+     "Metastatic Squamous Non-Small Cell Lung Cancer",
+     "Metastatic Nonsquamous Non-Small Cell Lung Cancer"
+    ]
+   },
+   {
+    "nct_id": "NCT06586515",
+    "title": "MOONRAY-01, A Study of LY3962673 in Participants With KRAS G12D-Mutant Solid Tumors",
+    "status": "ACTIVE_NOT_RECRUITING",
+    "start": "2024-09-12",
+    "phases": [
+     "PHASE1"
+    ],
+    "interventions": [
+     "LY3962673",
+     "Cetuximab",
+     "Gemcitabine",
+     "nab-paclitaxel",
+     "Oxaliplatin",
+     "leucovorin",
+     "Irinotecan",
+     "5-fluorouracil"
+    ],
+    "conditions": [
+     "Pancreatic Ductal Adenocarcinoma",
+     "Non-small Cell Lung Cancer",
+     "Colorectal Cancer"
+    ]
+   },
+   {
+    "nct_id": "NCT04999761",
+    "title": "AB122 Platform Study",
+    "status": "RECRUITING",
+    "start": "2021-06-01",
+    "phases": [
+     "PHASE1"
+    ],
+    "interventions": [
+     "AB122",
+     "AB122",
+     "TAS-116",
+     "TAS-120",
+     "TAS-115",
+     "TAS-102",
+     "Ramucirumab",
+     "TAS-102",
+     "Bevacizumab",
+     "Fluorouracil",
+     "Cisplatin",
+     "AB154",
+     "Fluorouracil",
+     "Carboplatin",
+     "Cisplatin",
+     "Carboplatin",
+     "nab-Paclitaxel",
+     "Cisplatin",
+     "Gemcitabine",
+     "nab-Paclitaxel",
+     "Gemcitabine"
+    ],
+    "conditions": [
+     "Advanced or Metastatic Solid Tumor",
+     "Pancreatic Ductal Adenocarcinoma",
+     "Colorectal Cancer",
+     "Non-small Cell Lung Cancer",
+     "Gastric Cancer",
+     "Alveolar Soft Part Sarcoma",
+     "Esophageal Cancer",
+     "Head and Neck Cancer",
+     "Biliary Tract Cancer"
+    ]
+   },
+   {
+    "nct_id": "NCT06109402",
+    "title": "Perioperative Immunotherpay Versus Adjuvant Immunotherapy for Resectable Non-small Cell Lung Cancer",
+    "status": "NOT_YET_RECRUITING",
+    "start": "2023-12-20",
+    "phases": [
+     "PHASE2"
+    ],
+    "interventions": [
+     "TQB2450",
+     "Carboplatin",
+     "Pemetrexed",
+     "Nab-paclitaxel",
+     "Surgery"
+    ],
+    "conditions": [
+     "Stage II-IIIB(N2) Non-small Cell Lung Cancer"
+    ]
+   },
+   {
+    "nct_id": "NCT07458347",
+    "title": "A Phase 1 Dose Escalation and Dose Expansion Trial of KST-6051 in Participants With Advanced Solid Tumors With Kirsten Rat Sarcoma Viral Oncogene Homolog (KRAS) Mutation",
+    "status": "RECRUITING",
+    "start": "2026-04-21",
+    "phases": [
+     "PHASE1"
+    ],
+    "interventions": [
+     "KST-6051",
+     "Gemcitabine/nab-paclitaxel",
+     "Cetuximab",
+     "Pembrolizumab",
+     "mFOLFOX6",
+     "FOLFIRI",
+     "Pemetrexed",
+     "Carboplatin"
+    ],
+    "conditions": [
+     "KRAS-mutant Non-small Cell Lung Cancer (NSCLC)",
+     "KRAS-mutant Pancreatic Ductal Adenocarcinoma (PDAC)",
+     "KRAS-mutant Colorectal Cancer (CRC)",
+     "Other KRAS-mutant Solid Tumors"
+    ]
+   },
+   {
+    "nct_id": "NCT05689671",
+    "title": "Pemetrexed-free vs. Pemetrexed-based Immunochemotherapy in Metastatic TTF-1 Negative Lung Adenocarcinoma",
+    "status": "ACTIVE_NOT_RECRUITING",
+    "start": "2023-12-06",
+    "phases": [
+     "PHASE4"
+    ],
+    "interventions": [
+     "Atezolizumab",
+     "Nab paclitaxel",
+     "Carboplatin",
+     "Pembrolizumab",
+     "Cisplatin",
+     "Carboplatin",
+     "Pemetrexed"
+    ],
+    "conditions": [
+     "Non-Small Cell Lung Cancer Metastatic"
+    ]
+   },
+   {
+    "nct_id": "NCT06837948",
+    "title": "Neoadjuvant Chemotherapy Combined With Bispecific Antibody Versus Monoclonal Antibody in Locally Advanced NSCLC",
+    "status": "NOT_YET_RECRUITING",
+    "start": "2025-02-18",
+    "phases": [
+     "PHASE2"
+    ],
+    "interventions": [
+     "PM8002",
+     "Sintilimab",
+     "Nab-paclitaxel",
+     "Carboplatin",
+     "Surgery"
+    ],
+    "conditions": [
+     "Locally Advanced Non-Small Cell Lung Cancer"
+    ]
+   },
+   {
+    "nct_id": "NCT07410975",
+    "title": "Efficacy of Anti-CTLA-4 Antibody Combined With Sintilimab and Chemotherapy as Neoadjuvant Therapy for Resectable Stage II-III Non-Small Cell Lung Cancer",
+    "status": "RECRUITING",
+    "start": "2026-01-10",
+    "phases": [
+     "PHASE2"
+    ],
+    "interventions": [
+     "sintilimab+IBI310+chemotherapy"
+    ],
+    "conditions": [
+     "NSCLC Stage II",
+     "NSCLC Stage III"
+    ]
+   },
+   {
+    "nct_id": "NCT06917079",
+    "title": "BBO-11818 in Adult Subjects With KRAS Mutant Cancer",
+    "status": "RECRUITING",
+    "start": "2025-03-31",
+    "phases": [
+     "PHASE1"
+    ],
+    "interventions": [
+     "BBO-11818",
+     "Pembrolizumab",
+     "Platinum chemotherapy (cisplatin or carboplatin)",
+     "Pemetrexed",
+     "Cetuximab",
+     "mFOLFOX6",
+     "mFOLFOX6",
+     "BBO-10203",
+     "mFOLFIRINOX",
+     "Gemcitabine",
+     "Nab-paclitaxel"
+    ],
+    "conditions": [
+     "Non-Small Cell Lung Cancer",
+     "NSCLC",
+     "PDAC - Pancreatic Ductal Adenocarcinoma",
+     "CRC (Colorectal Cancer)",
+     "Metastatic Non-Small Lung Cell Cancer",
+     "Metastatic Colorectal Cancer (CRC)",
+     "KRAS G12A",
+     "KRAS G12C",
+     "KRAS G12D",
+     "KRAS G12S",
+     "KRAS G12V",
+     "Metastatic Pancreatic Ductal Adenocarcinoma",
+     "Advanced Lung Carcinoma",
+     "Solid Tumor, Adult"
+    ]
+   },
+   {
+    "nct_id": "NCT07271602",
+    "title": "A Phase 2 Randomized, Controlled Trial of QL1706 Plus Chemotherapy and Quad Shot for Driver Gene-negative Advanced Non-small Cell Lung Cancer.",
+    "status": "NOT_YET_RECRUITING",
+    "start": "2026-01-30",
+    "phases": [
+     "PHASE2"
+    ],
+    "interventions": [
+     "Quad shot",
+     "Chemotherapy",
+     "Immune Checkpoint Inhibitors"
+    ],
+    "conditions": [
+     "Non Small Cell Lung Cancer",
+     "Immunotherapy",
+     "Radiotherapy",
+     "Chemotherapy"
+    ]
+   },
+   {
+    "nct_id": "NCT07647094",
+    "title": "A Prospective, Multicenter, Randomized Controlled Study on the Efficacy and Safety of Low-dose Carboplatin Combined With Nab-Paclitaxel and Delayed Administration of Serplulimab as First-line Treatment for Advanced Squamous Non-small Cell Lung Cancer",
+    "status": "RECRUITING",
+    "start": "2025-11-01",
+    "phases": [
+     "PHASE2"
+    ],
+    "interventions": [
+     "Serplulimab, Nab-Paclitaxel, Carboplatin"
+    ],
+    "conditions": [
+     "NSCLC"
+    ]
+   },
+   {
+    "nct_id": "NCT06865339",
+    "title": "Thoracic Radiotherapy and Inhibition of PD-1 and LAG-3 for Locally Advanced Non-Small Cell Lung Cancer",
+    "status": "RECRUITING",
+    "start": "2025-08-07",
+    "phases": [
+     "PHASE2"
+    ],
+    "interventions": [
+     "Cemiplimab",
+     "Fianlimab",
+     "Radiotherapy",
+     "Platinum Doublet Chemotherapy (PDC)"
+    ],
+    "conditions": [
+     "NSCLC",
+     "Locally Advanced"
+    ]
+   },
+   {
+    "nct_id": "NCT05786924",
+    "title": "Phase 1/2 Trial of S241656 in Selected RAS/MAPK Mutation- Positive Malignancies",
+    "status": "RECRUITING",
+    "start": "2023-04-18",
+    "phases": [
+     "PHASE1",
+     "PHASE2"
+    ],
+    "interventions": [
+     "S241656",
+     "FOLFOX6/FOLFOX7",
+     "FOLFIRI",
+     "Cetuximab",
+     "Panitumumab",
+     "Gemcitabine",
+     "Nab-paclitaxel"
+    ],
+    "conditions": [
+     "Non-small Cell Lung Cancer",
+     "Histiocytic Neoplasm",
+     "Histiocytosis",
+     "BRAF Gene Mutation",
+     "BRAF V600E",
+     "BRAF V600 Mutation",
+     "BRAF Mutation-Related Tumors",
+     "BRAF",
+     "Metastatic Lung Non-Small Cell Carcinoma",
+     "Metastatic Lung Cancer",
+     "Recurrent Lung Cancer",
+     "Recurrent Lung Non-Small Cell Carcinoma",
+     "NSCLC",
+     "Solid Tumor",
+     "Solid Carcinoma",
+     "KRAS G12D",
+     "KRAS G12V",
+     "KRAS Mutation-Related Tumors",
+     "NRAS Gene Mutation",
+     "Thyroid Cancer",
+     "Thyroid Carcinoma",
+     "Colorectal Cancer",
+     "Colorectal Carcinoma",
+     "Recurrent Histiocytic and Dendritic Cell Neoplasm",
+     "Brain Metastases",
+     "Recurrent NSCLC",
+     "KRAS G13C",
+     "Acquired Resistance to KRAS G12C Inhibitor",
+     "KRAS G12A",
+     "KRAS G12F",
+     "KRAS G12R",
+     "KRAS G13D"
+    ]
+   },
+   {
+    "nct_id": "NCT06747169",
+    "title": "Efficacy and Safety of Sintilimab Combined with Nab-PP Plus Rh-endostatin in Locally Advanced/advanced and Recurrent Metastatic Squamous Non-small Cell Lung Cancer: a Single-arm, Multicenter Clinical Study",
+    "status": "NOT_YET_RECRUITING",
+    "start": "2024-12-17",
+    "phases": [
+     "PHASE2"
+    ],
+    "interventions": [
+     "Sintilimab, albumin-bound paclitaxel plus platinum agent (Nab-PP), and recombinant human endostatin"
+    ],
+    "conditions": [
+     "Squamous Non-Small Cell Lung Cancer SqNSCLC"
+    ]
+   },
+   {
+    "nct_id": "NCT07134413",
+    "title": "QL1706/Bevacizumab \u00b1 Chemotherapy in Post-ICI Non-Squamous NSCLC",
+    "status": "NOT_YET_RECRUITING",
+    "start": "2025-08",
+    "phases": [
+     "PHASE2"
+    ],
+    "interventions": [
+     "QL1706 plus bevacizumab with or without chemotherapy"
+    ],
+    "conditions": [
+     "NSCLC"
+    ]
+   },
+   {
+    "nct_id": "NCT05116462",
+    "title": "Neoadjuvant and Adjuvant Therapy Studies of Sindilizumab in Resectable Lung Cancer",
+    "status": "ACTIVE_NOT_RECRUITING",
+    "start": "2024-03-15",
+    "phases": [
+     "PHASE3"
+    ],
+    "interventions": [
+     "Pemetrexed",
+     "Carboplatin",
+     "Paclitaxel",
+     "Sintilimab",
+     "Cisplatin",
+     "Nab paclitaxel",
+     "Placebo"
+    ],
+    "conditions": [
+     "Non-Small Cell Lung Cancer"
+    ]
+   },
+   {
+    "nct_id": "NCT05635708",
+    "title": "A Study of Tislelizumab in Combination With Investigational Agents in Participants With Non-Small Cell Lung Cancer",
+    "status": "COMPLETED",
+    "start": "2023-02-10",
+    "phases": [
+     "PHASE2"
+    ],
+    "interventions": [
+     "Tislelizumab",
+     "BGB-A445",
+     "LBL-007",
+     "Carboplatin",
+     "Cisplatin",
+     "pemetrexed",
+     "Paclitaxel",
+     "Nab paclitaxel",
+     "BGB-15025"
+    ],
+    "conditions": [
+     "Non-small Cell Lung Cancer",
+     "Metastatic Non-small Cell Lung Cancer"
+    ]
+   },
+   {
+    "nct_id": "NCT04892953",
+    "title": "Local Consolidative Therapy and Durvalumab for Oligoprogressive and Polyprogressive Stage III NSCLC After Chemoradiation and Anti-PD-L1 Therapy",
+    "status": "RECRUITING",
+    "start": "2021-07-07",
+    "phases": [
+     "PHASE2"
+    ],
+    "interventions": [
+     "Carboplatin",
+     "Durvalumab",
+     "Gemcitabine",
+     "Local Consolidation Therapy",
+     "Nab-paclitaxel",
+     "Paclitaxel",
+     "Pemetrexed",
+     "Quality-of-Life Assessment",
+     "Questionnaire Administration"
+    ],
+    "conditions": [
+     "Stage III Lung Cancer AJCC v8",
+     "Stage III Lung Non-Small Cell Cancer AJCC v7",
+     "Stage IIIA Lung Cancer AJCC v8",
+     "Stage IIIA Lung Non-Small Cell Cancer AJCC v7",
+     "Stage IIIB Lung Cancer AJCC v8",
+     "Stage IIIB Lung Non-Small Cell Cancer AJCC v7",
+     "Stage IIIC Lung Cancer AJCC v8"
+    ]
+   },
+   {
+    "nct_id": "NCT05633667",
+    "title": "Study of Novel Treatment Combinations in Patients With Lung Cancer",
+    "status": "ACTIVE_NOT_RECRUITING",
+    "start": "2023-03-16",
+    "phases": [
+     "PHASE2"
+    ],
+    "interventions": [
+     "Zimberelimab (ZIM)",
+     "Domvanalimab (DOM)",
+     "Sacituzumab govitecan-hziy (SG)",
+     "Etrumadenant (ETRUMA)",
+     "Carboplatin",
+     "Cisplatin",
+     "Pemetrexed",
+     "Paclitaxel",
+     "Nab-paclitaxel",
+     "Docetaxel",
+     "Nivolumab"
+    ],
+    "conditions": [
+     "Lung Cancer",
+     "Advanced or Metastatic Non-Small-Cell Lung Cancer",
+     "Resectable Non-Small-Cell Lung Cancer"
+    ]
+   },
+   {
+    "nct_id": "NCT05613413",
+    "title": "A Pilot Phase II Study of Maintenance Cabozantinib Plus Pembrolizumab for Patients With Metastatic Squamous Non-Small Cell Lung Cancer (sqNSCLC)",
+    "status": "RECRUITING",
+    "start": "2022-12-28",
+    "phases": [
+     "PHASE2"
+    ],
+    "interventions": [
+     "Pacliltaxel or Nab-paclitaxel",
+     "Carboplatin or Cisplatin",
+     "Pembrolizumab",
+     "Cabozantinib"
+    ],
+    "conditions": [
+     "Metastatic Squamous Non-Small Cell Lung Carcinoma"
+    ]
+   },
+   {
+    "nct_id": "NCT07547332",
+    "title": "Nab-Paclitaxel Combined With Local Therapy in Relapsed SCLC",
+    "status": "NOT_YET_RECRUITING",
+    "start": "2026-04-06",
+    "phases": [
+     "PHASE2"
+    ],
+    "interventions": [
+     "Albumin-bound Paclitaxel Combined with Local Therapy",
+     "Albumin-Bound Paclitaxel /nab-Paclitaxel"
+    ],
+    "conditions": [
+     "Small Cell Lung Cancer",
+     "Extensive Stage Small Cell Lung Cancer (ES-SCLC)"
+    ]
+   },
+   {
+    "nct_id": "NCT07885709",
+    "title": "MRD and Imaging Guided Adaptive Neoadjuvant Therapy for Resectable NSCLC",
+    "status": "NOT_YET_RECRUITING",
+    "start": "2026-11-01",
+    "phases": [
+     "PHASE2"
+    ],
+    "interventions": [
+     "PD-1 inhibitor",
+     "Carboplatin",
+     "Nab-paclitaxel",
+     "Pemetrexed",
+     "Anlotinib"
+    ],
+    "conditions": [
+     "Non-Small Cell Lung Cancer (NSCLC)"
+    ]
+   }
+  ]
+ }
+}

@@ -143,7 +143,109 @@
      "quote": "Clinical Chemistry Parameter Abnormalities"
     }
    }
+  },
+  {
+   "outcome_index": 4,
+   "j2": {
+    "experimental_group_ids": [
+     "OG000",
+     "OG001"
+    ],
+    "control_group_id": null,
+    "pooled_control_group_ids": [],
+    "evidence": [
+     {
+      "path": "resultsSection.outcomeMeasuresModule.outcomeMeasures[4].groups[0].title",
+      "quote": "OLE Period: Placebo/Tolebrutinib"
+     },
+     {
+      "path": "resultsSection.outcomeMeasuresModule.outcomeMeasures[4].groups[1].title",
+      "quote": "OLE Period: Tolebrutinib/Tolebrutinib"
+     }
+    ]
+   },
+   "j3": {
+    "comparison_type": "NO_CONTROL",
+    "evidence": {
+     "path": "resultsSection.outcomeMeasuresModule.outcomeMeasures[4].groups[0].description",
+     "quote": "received tolebrutinib 60 mg orally once daily along with SoC"
+    }
+   },
+   "j4": {
+    "better": "LOWER",
+    "favorable_category_index": null,
+    "evidence": {
+     "path": "resultsSection.outcomeMeasuresModule.outcomeMeasures[4].title",
+     "quote": "Number of Participants With Electrocardiogram (ECG) Abnormalities"
+    }
+   },
+   "j5": {
+    "class_index": null,
+    "evidence": null
+   },
+   "j6": [],
+   "j7": {
+    "outcome_type": "SAFETY",
+    "evidence": {
+     "path": "resultsSection.outcomeMeasuresModule.outcomeMeasures[4].title",
+     "quote": "Number of Participants With Electrocardiogram (ECG) Abnormalities"
+    }
+   }
+  },
+  {
+   "outcome_index": 5,
+   "j2": {
+    "experimental_group_ids": [
+     "OG000",
+     "OG001"
+    ],
+    "control_group_id": null,
+    "pooled_control_group_ids": [],
+    "evidence": [
+     {
+      "path": "resultsSection.outcomeMeasuresModule.outcomeMeasures[5].groups[0].title",
+      "quote": "OLE Period: Placebo/Tolebrutinib"
+     },
+     {
+      "path": "resultsSection.outcomeMeasuresModule.outcomeMeasures[5].groups[1].title",
+      "quote": "OLE Period: Tolebrutinib/Tolebrutinib"
+     }
+    ]
+   },
+   "j3": {
+    "comparison_type": "NO_CONTROL",
+    "evidence": {
+     "path": "resultsSection.outcomeMeasuresModule.outcomeMeasures[5].groups[0].description",
+     "quote": "received tolebrutinib 60 mg orally once daily along with SoC"
+    }
+   },
+   "j4": {
+    "better": "LOWER",
+    "favorable_category_index": null,
+    "evidence": {
+     "path": "resultsSection.outcomeMeasuresModule.outcomeMeasures[5].title",
+     "quote": "Number of Participants With Vital Signs Abnormalities"
+    }
+   },
+   "j5": {
+    "class_index": null,
+    "evidence": null
+   },
+   "j6": [],
+   "j7": {
+    "outcome_type": "SAFETY",
+    "evidence": {
+     "path": "resultsSection.outcomeMeasuresModule.outcomeMeasures[5].title",
+     "quote": "Number of Participants With Vital Signs Abnormalities"
+    }
+   }
   }
  ],
- "notes": "OLE-only groups, both on active drug; judged no control."
+ "notes": "OLE-only groups, both on active drug; judged no control.",
+ "rounds": [
+  {
+   "round": "r2",
+   "agent": "A"
+  }
+ ]
 }

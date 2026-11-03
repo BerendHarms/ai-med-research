@@ -1,0 +1,283 @@
+{
+ "nct_id": "NCT05047185",
+ "title": "Dose-ranging Study of Oral PHA-022121 for Prophylaxis Against Angioedema Attacks in Patients With Hereditary Angioedema Type I or Type II",
+ "official_title": "A Phase II, Double-blind, Placebo-controlled, Randomized, Dose-ranging, Parallel Group Study to Evaluate the Safety and Efficacy of PHA-022121 Administered Orally for Prophylaxis Against Angioedema Attacks in Patients With Hereditary Angioedema Due to C1-Inhibitor Deficiency (Type I or Type II)",
+ "conditions": [
+  "Hereditary Angioedema",
+  "Hereditary Angioedema Type I",
+  "Hereditary Angioedema Type II",
+  "Hereditary Angioedema Types I and II",
+  "Hereditary Angioedema Attack",
+  "Hereditary Angioedema With C1 Esterase Inhibitor Deficiency",
+  "Hereditary Angioedema - Type 1",
+  "Hereditary Angioedema - Type 2",
+  "C1 Esterase Inhibitor Deficiency",
+  "C1 Inhibitor Deficiency"
+ ],
+ "phases": [
+  "PHASE2"
+ ],
+ "sponsor": {
+  "name": "Pharvaris Netherlands B.V.",
+  "class": "INDUSTRY"
+ },
+ "start": "2022-04-19",
+ "completion": "2025-06-30",
+ "why_stopped": "Sponsor decision. All remaining participants (21 total) were rolled over from Part 2 to study PHA022121-C307 (NCT06679881).",
+ "enrollment": {
+  "count": 34,
+  "type": "ACTUAL"
+ },
+ "arm_groups": [
+  {
+   "label": "Part 1: Low dose",
+   "type": "EXPERIMENTAL",
+   "description": "BID low dose of deucrictibant",
+   "interventionNames": [
+    "Drug: Deucrictibant low dose"
+   ]
+  },
+  {
+   "label": "Part 1: High dose",
+   "type": "EXPERIMENTAL",
+   "description": "BID high dose of deucrictibant",
+   "interventionNames": [
+    "Drug: Deucrictibant high dose"
+   ]
+  },
+  {
+   "label": "Part 1: Placebo",
+   "type": "PLACEBO_COMPARATOR",
+   "description": "BID placebo",
+   "interventionNames": [
+    "Drug: Placebo"
+   ]
+  },
+  {
+   "label": "Part 2: Open-label",
+   "type": "EXPERIMENTAL",
+   "description": "BID high dose of deucrictibant",
+   "interventionNames": [
+    "Drug: Deucrictibant high dose"
+   ]
+  }
+ ],
+ "interventions": [
+  {
+   "type": "DRUG",
+   "name": "Deucrictibant low dose",
+   "other_names": []
+  },
+  {
+   "type": "DRUG",
+   "name": "Deucrictibant high dose",
+   "other_names": []
+  }
+ ],
+ "signal": {
+  "outcome_index": 0,
+  "title": "Number of Investigator-confirmed Hereditary Angioedema (HAE) Attacks (Expressed as the Normalized Number of Attacks Per Month [4 Weeks] of Exposure) During the Treatment Period in Part 1",
+  "time_frame": "Up to Day 84",
+  "param_type": "LEAST_SQUARES_MEAN",
+  "unit": "attacks per month",
+  "groups": {
+   "OG000": "Placebo",
+   "OG001": "Deucrictibant 10 mg BID",
+   "OG002": "Deucrictibant 20 mg BID"
+  },
+  "comparisons": [
+   {
+    "level": "A",
+    "groups": [
+     "OG001"
+    ],
+    "controls": [
+     "OG000"
+    ],
+    "significant": true,
+    "direction": 1,
+    "p": null,
+    "p_raw": "0.0010",
+    "test": "posted_p",
+    "ci": null
+   },
+   {
+    "level": "A",
+    "groups": [
+     "OG002"
+    ],
+    "controls": [
+     "OG000"
+    ],
+    "significant": true,
+    "direction": 1,
+    "p": null,
+    "p_raw": "0.0008",
+    "test": "posted_p",
+    "ci": null
+   }
+  ],
+  "threshold": 0.025
+ },
+ "j1_subtype": "UNSPECIFIED_SPONSOR_DECISION",
+ "openfda": {
+  "Deucrictibant low dose": {
+   "drugsfda": {
+    "_http_error": 404
+   },
+   "labels": {
+    "_http_error": 404
+   }
+  },
+  "Deucrictibant high dose": {
+   "drugsfda": {
+    "_http_error": 404
+   },
+   "labels": {
+    "_http_error": 404
+   }
+  }
+ },
+ "later_studies": {
+  "Deucrictibant low dose | Hereditary Angioedema": [
+   {
+    "nct_id": "NCT05396105",
+    "title": "Extension Study of Oral PHA-022121 for Acute Treatment of Angioedema Attacks in Patients With Hereditary Angioedema",
+    "status": "ENROLLING_BY_INVITATION",
+    "start": "2022-12-28",
+    "phases": [
+     "PHASE2",
+     "PHASE3"
+    ],
+    "interventions": [
+     "deucrictibant",
+     "deucrictibant"
+    ],
+    "conditions": [
+     "Hereditary Angioedema",
+     "Hereditary Angioedema Type I",
+     "Hereditary Angioedema Type II",
+     "Hereditary Angioedema Types I and II",
+     "Hereditary Angioedema Attack",
+     "Hereditary Angioedema With C1 Esterase Inhibitor Deficiency",
+     "Hereditary Angioedema - Type 1",
+     "Hereditary Angioedema - Type 2",
+     "Hereditary Angioedema - Type 3",
+     "C1 Esterase Inhibitor [C1-INH] Deficiency",
+     "C1 Esterase Inhibitor Deficiency",
+     "C1 Esterase Inhibitor, Deficiency of",
+     "C1 Inhibitor Deficiency",
+     "Hereditary Angioedema Type III",
+     "Hereditary Angioedema (HAE)",
+     "Hereditary Angioedema Type I and II",
+     "HAE With Normal C1 Esterase Inhibitor"
+    ]
+   }
+  ],
+  "Deucrictibant low dose | Hereditary Angioedema Type I": [
+   {
+    "nct_id": "NCT05396105",
+    "title": "Extension Study of Oral PHA-022121 for Acute Treatment of Angioedema Attacks in Patients With Hereditary Angioedema",
+    "status": "ENROLLING_BY_INVITATION",
+    "start": "2022-12-28",
+    "phases": [
+     "PHASE2",
+     "PHASE3"
+    ],
+    "interventions": [
+     "deucrictibant",
+     "deucrictibant"
+    ],
+    "conditions": [
+     "Hereditary Angioedema",
+     "Hereditary Angioedema Type I",
+     "Hereditary Angioedema Type II",
+     "Hereditary Angioedema Types I and II",
+     "Hereditary Angioedema Attack",
+     "Hereditary Angioedema With C1 Esterase Inhibitor Deficiency",
+     "Hereditary Angioedema - Type 1",
+     "Hereditary Angioedema - Type 2",
+     "Hereditary Angioedema - Type 3",
+     "C1 Esterase Inhibitor [C1-INH] Deficiency",
+     "C1 Esterase Inhibitor Deficiency",
+     "C1 Esterase Inhibitor, Deficiency of",
+     "C1 Inhibitor Deficiency",
+     "Hereditary Angioedema Type III",
+     "Hereditary Angioedema (HAE)",
+     "Hereditary Angioedema Type I and II",
+     "HAE With Normal C1 Esterase Inhibitor"
+    ]
+   }
+  ],
+  "Deucrictibant high dose | Hereditary Angioedema": [
+   {
+    "nct_id": "NCT05396105",
+    "title": "Extension Study of Oral PHA-022121 for Acute Treatment of Angioedema Attacks in Patients With Hereditary Angioedema",
+    "status": "ENROLLING_BY_INVITATION",
+    "start": "2022-12-28",
+    "phases": [
+     "PHASE2",
+     "PHASE3"
+    ],
+    "interventions": [
+     "deucrictibant",
+     "deucrictibant"
+    ],
+    "conditions": [
+     "Hereditary Angioedema",
+     "Hereditary Angioedema Type I",
+     "Hereditary Angioedema Type II",
+     "Hereditary Angioedema Types I and II",
+     "Hereditary Angioedema Attack",
+     "Hereditary Angioedema With C1 Esterase Inhibitor Deficiency",
+     "Hereditary Angioedema - Type 1",
+     "Hereditary Angioedema - Type 2",
+     "Hereditary Angioedema - Type 3",
+     "C1 Esterase Inhibitor [C1-INH] Deficiency",
+     "C1 Esterase Inhibitor Deficiency",
+     "C1 Esterase Inhibitor, Deficiency of",
+     "C1 Inhibitor Deficiency",
+     "Hereditary Angioedema Type III",
+     "Hereditary Angioedema (HAE)",
+     "Hereditary Angioedema Type I and II",
+     "HAE With Normal C1 Esterase Inhibitor"
+    ]
+   }
+  ],
+  "Deucrictibant high dose | Hereditary Angioedema Type I": [
+   {
+    "nct_id": "NCT05396105",
+    "title": "Extension Study of Oral PHA-022121 for Acute Treatment of Angioedema Attacks in Patients With Hereditary Angioedema",
+    "status": "ENROLLING_BY_INVITATION",
+    "start": "2022-12-28",
+    "phases": [
+     "PHASE2",
+     "PHASE3"
+    ],
+    "interventions": [
+     "deucrictibant",
+     "deucrictibant"
+    ],
+    "conditions": [
+     "Hereditary Angioedema",
+     "Hereditary Angioedema Type I",
+     "Hereditary Angioedema Type II",
+     "Hereditary Angioedema Types I and II",
+     "Hereditary Angioedema Attack",
+     "Hereditary Angioedema With C1 Esterase Inhibitor Deficiency",
+     "Hereditary Angioedema - Type 1",
+     "Hereditary Angioedema - Type 2",
+     "Hereditary Angioedema - Type 3",
+     "C1 Esterase Inhibitor [C1-INH] Deficiency",
+     "C1 Esterase Inhibitor Deficiency",
+     "C1 Esterase Inhibitor, Deficiency of",
+     "C1 Inhibitor Deficiency",
+     "Hereditary Angioedema Type III",
+     "Hereditary Angioedema (HAE)",
+     "Hereditary Angioedema Type I and II",
+     "HAE With Normal C1 Esterase Inhibitor"
+    ]
+   }
+  ]
+ }
+}

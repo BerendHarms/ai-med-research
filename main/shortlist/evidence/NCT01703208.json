@@ -1,0 +1,236 @@
+{
+ "nct_id": "NCT01703208",
+ "title": "A Study to Assess Cardiovascular Outcomes Following Treatment With Omarigliptin (MK-3102) in Participants With Type 2 Diabetes Mellitus (MK-3102-018)",
+ "official_title": "A Randomized, Double-blind, Placebo-controlled, Multicenter Study to Assess Cardiovascular Outcomes Following Treatment With MK-3102 in Subjects With Type 2 Diabetes Mellitus",
+ "conditions": [
+  "Type 2 Diabetes Mellitus"
+ ],
+ "phases": [
+  "PHASE3"
+ ],
+ "sponsor": {
+  "name": "Merck Sharp & Dohme LLC",
+  "class": "INDUSTRY"
+ },
+ "start": "2012-10-05",
+ "completion": "2017-03-22",
+ "why_stopped": "The study was terminated for business reasons and not due to any safety or efficacy concerns related to omarigliptin",
+ "enrollment": {
+  "count": 4202,
+  "type": "ACTUAL"
+ },
+ "arm_groups": [
+  {
+   "label": "Omarigliptin",
+   "type": "EXPERIMENTAL",
+   "description": "Omarigliptin (MK-3102) 25 mg capsule or tablet administered orally once weekly",
+   "interventionNames": [
+    "Drug: Omarigliptin"
+   ]
+  },
+  {
+   "label": "Placebo",
+   "type": "PLACEBO_COMPARATOR",
+   "description": "Matching placebo to omarigliptin capsule or tablet administered orally once weekly",
+   "interventionNames": [
+    "Drug: Placebo"
+   ]
+  }
+ ],
+ "interventions": [
+  {
+   "type": "DRUG",
+   "name": "Omarigliptin",
+   "other_names": []
+  }
+ ],
+ "signal": {
+  "outcome_index": 3,
+  "title": "Change From Baseline in Hemoglobin A1C (A1C) at Week 18",
+  "time_frame": "Baseline and Week 18",
+  "param_type": "LEAST_SQUARES_MEAN",
+  "unit": "Percent",
+  "groups": {
+   "OG000": "Omarigliptin 25 mg",
+   "OG001": "Placebo"
+  },
+  "comparisons": [],
+  "threshold": null
+ },
+ "j1_subtype": "EXPLICIT_BUSINESS",
+ "openfda": {
+  "Omarigliptin": {
+   "drugsfda": {
+    "_http_error": 404
+   },
+   "labels": {
+    "_http_error": 404
+   }
+  }
+ },
+ "later_studies": {
+  "Omarigliptin | Type 2 Diabetes Mellitus": [
+   {
+    "nct_id": "NCT02906709",
+    "title": "Omarigliptin Add-on to Insulin in Japanese Participants With Type 2 Diabetes Mellitus (T2DM, MK-3102-039)",
+    "status": "COMPLETED",
+    "start": "2016-10-17",
+    "phases": [
+     "PHASE4"
+    ],
+    "interventions": [
+     "Omarigliptin",
+     "Placebo",
+     "Insulin"
+    ],
+    "conditions": [
+     "Type 2 Diabetes Mellitus"
+    ]
+   },
+   {
+    "nct_id": "NCT01841697",
+    "title": "Study to Evaluate the Safety and Efficacy of the Addition of Omarigliptin (MK-3102) Compared With the Addition of Sitagliptin in Participants With Type 2 Diabetes Mellitus With Inadequate Glycemic Control on Metformin (MK-3102-026)",
+    "status": "COMPLETED",
+    "start": "2013-06-13",
+    "phases": [
+     "PHASE3"
+    ],
+    "interventions": [
+     "Omarigliptin",
+     "Sitagliptin",
+     "Placebo to omarigliptin",
+     "Placebo to Sitagliptin",
+     "Open-label Metformin",
+     "Open-label Glimepiride"
+    ],
+    "conditions": [
+     "Type 2 Diabetes"
+    ]
+   },
+   {
+    "nct_id": "NCT01717313",
+    "title": "A Study to Assess the Safety and Efficacy of Omarigliptin (MK-3102) in Participants With Type 2 Diabetes Mellitus (T2DM) and Inadequate Glycemic Control (MK-3102-011)",
+    "status": "COMPLETED",
+    "start": "2012-12-05",
+    "phases": [
+     "PHASE3"
+    ],
+    "interventions": [
+     "Omarigliptin",
+     "Placebo to Omarigliptin",
+     "Metformin",
+     "Placebo to metformin",
+     "Glimepiride"
+    ],
+    "conditions": [
+     "Type 2 Diabetes Mellitus"
+    ]
+   },
+   {
+    "nct_id": "NCT03362398",
+    "title": "Omarigliptin & Trelagliptin in Twelve Healthy Egyptian Volunteers",
+    "status": "COMPLETED",
+    "start": "2017-11-20",
+    "phases": [
+     "NA"
+    ],
+    "interventions": [
+     "Omarigliptin 25 mg",
+     "Trelagliptin 100 mg"
+    ],
+    "conditions": [
+     "Diabetes Mellitus, Type 2"
+    ]
+   },
+   {
+    "nct_id": "NCT01814748",
+    "title": "A Study of the Safety and Efficacy of Omarigliptin (MK-3102) in \u226518 and <45 Year-Old Participants With Type 2 Diabetes Mellitus and Inadequate Glycemic Control (MK-3102-028)",
+    "status": "COMPLETED",
+    "start": "2013-05-03",
+    "phases": [
+     "PHASE3"
+    ],
+    "interventions": [
+     "Omarigliptin",
+     "Placebo to omarigliptin",
+     "Metformin"
+    ],
+    "conditions": [
+     "Diabetes Mellitus"
+    ]
+   },
+   {
+    "nct_id": "NCT01697592",
+    "title": "Omarigliptin (MK-3102) Clinical Trial - Add-on to Oral Antihyperglycemic Agent Study in Japanese Participants With Type 2 Diabetes Mellitus (MK-3102-015)",
+    "status": "COMPLETED",
+    "start": "2012-10-24",
+    "phases": [
+     "PHASE3"
+    ],
+    "interventions": [
+     "Omarigliptin",
+     "Matching placebo to omarigliptin"
+    ],
+    "conditions": [
+     "Type 2 Diabetes Mellitus"
+    ]
+   },
+   {
+    "nct_id": "NCT01704261",
+    "title": "Addition of Omarigliptin (MK-3102) to Participants With Type 2 Diabetes Mellitus Who Have Inadequate Glycemic Control on Combination Therapy With Glimepiride and Metformin (MK-3102-022)",
+    "status": "COMPLETED",
+    "start": "2012-10-18",
+    "phases": [
+     "PHASE3"
+    ],
+    "interventions": [
+     "Omarigliptin",
+     "Matching placebo to Omarigliptin",
+     "Glimepiride",
+     "Metformin"
+    ],
+    "conditions": [
+     "Type 2 Diabetes Mellitus"
+    ]
+   },
+   {
+    "nct_id": "NCT01755156",
+    "title": "A Study to Evaluate the Safety, Tolerability, and Efficacy of the Addition of Omarigliptin (MK-3102) to Participants With Type 2 Diabetes Mellitus Who Have Inadequate Glycemic Control on Metformin Therapy (MK-3102-024)",
+    "status": "COMPLETED",
+    "start": "2013-01-11",
+    "phases": [
+     "PHASE3"
+    ],
+    "interventions": [
+     "Omarigliptin",
+     "Matching placebo to omarigliptin",
+     "Glimepiride",
+     "Matching placebo to glimepiride",
+     "Insulin glargine",
+     "Metformin"
+    ],
+    "conditions": [
+     "Type 2 Diabetes Mellitus"
+    ]
+   },
+   {
+    "nct_id": "NCT01703221",
+    "title": "Omarigliptin (MK-3102) Clinical Trial - Placebo- and Sitagliptin-Controlled Monotherapy Study in Japanese Patients With Type 2 Diabetes Mellitus (MK-3102-020)",
+    "status": "COMPLETED",
+    "start": "2012-10-24",
+    "phases": [
+     "PHASE3"
+    ],
+    "interventions": [
+     "Omarigliptin",
+     "Sitagliptin",
+     "Placebo to omarigliptin",
+     "Placebo to sitagliptin"
+    ],
+    "conditions": [
+     "Type 2 Diabetes Mellitus"
+    ]
+   }
+  ]
+ }
+}

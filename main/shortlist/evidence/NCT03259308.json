@@ -1,0 +1,151 @@
+{
+ "nct_id": "NCT03259308",
+ "title": "Efficacy and Safety Study of SHP647 as Induction Therapy in Participants With Moderate to Severe Ulcerative Colitis",
+ "official_title": "A Phase 3 Randomized, Double-blind, Placebo-controlled, Parallel-group Efficacy and Safety Study of SHP647 as Induction Therapy in Subjects With Moderate to Severe Ulcerative Colitis (FIGARO UC 302)",
+ "conditions": [
+  "Ulcerative Colitis"
+ ],
+ "phases": [
+  "PHASE3"
+ ],
+ "sponsor": {
+  "name": "Shire",
+  "class": "INDUSTRY"
+ },
+ "start": "2017-12-05",
+ "completion": "2020-10-06",
+ "why_stopped": "Sponsor decision to discontinue the SHP647 (ontamalimab) clinical trial development program for inflammatory bowel diseases (IBD) early.",
+ "enrollment": {
+  "count": 279,
+  "type": "ACTUAL"
+ },
+ "arm_groups": [
+  {
+   "label": "Ontamalimab 25 mg",
+   "type": "EXPERIMENTAL",
+   "description": "Participants will receive 25 milligram (mg) of ontamalimab subcutaneous (SC) injection using a prefilled syringe (PFS) on Week 0, Week 4 and Week 8.",
+   "interventionNames": [
+    "Drug: Ontamalimab"
+   ]
+  },
+  {
+   "label": "Ontamalimab 75 mg",
+   "type": "EXPERIMENTAL",
+   "description": "Participants will receive 75 mg of ontamalimab SC injection using PFS on Week 0, Week 4 and Week 8.",
+   "interventionNames": [
+    "Drug: Ontamalimab"
+   ]
+  },
+  {
+   "label": "Placebo",
+   "type": "PLACEBO_COMPARATOR",
+   "description": "Participants will receive placebo matched to ontamalimab SC injection using PFS on Week 0, Week 4, and Week 8.",
+   "interventionNames": [
+    "Drug: Placebo"
+   ]
+  }
+ ],
+ "interventions": [
+  {
+   "type": "DRUG",
+   "name": "Ontamalimab",
+   "other_names": [
+    "SHP647",
+    "PF- 00547659"
+   ]
+  }
+ ],
+ "signal": {
+  "outcome_index": 0,
+  "title": "Number of Participants With Remission Based on Composite Score at Week 12",
+  "time_frame": "At Week 12",
+  "param_type": "COUNT_OF_PARTICIPANTS",
+  "unit": "Participants",
+  "groups": {
+   "OG000": "Placebo",
+   "OG001": "Ontamalimab 25 mg",
+   "OG002": "Ontamalimab 75 mg"
+  },
+  "comparisons": [
+   {
+    "level": "A",
+    "groups": [
+     "OG001"
+    ],
+    "controls": [
+     "OG000"
+    ],
+    "significant": false,
+    "direction": 1,
+    "p": null,
+    "p_raw": "0.027",
+    "test": "posted_p",
+    "ci": null
+   },
+   {
+    "level": "A",
+    "groups": [
+     "OG002"
+    ],
+    "controls": [
+     "OG000"
+    ],
+    "significant": true,
+    "direction": 1,
+    "p": null,
+    "p_raw": "0.014",
+    "test": "posted_p",
+    "ci": null
+   }
+  ],
+  "threshold": 0.025
+ },
+ "j1_subtype": "EXPLICIT_BUSINESS",
+ "openfda": {
+  "Ontamalimab": {
+   "drugsfda": {
+    "_http_error": 404
+   },
+   "labels": {
+    "_http_error": 404
+   }
+  }
+ },
+ "later_studies": {
+  "Ontamalimab | Ulcerative Colitis": [
+   {
+    "nct_id": "NCT03290781",
+    "title": "An Efficacy and Safety Study of Ontamalimab as Maintenance Therapy in Participants With Moderate to Severe Ulcerative Colitis",
+    "status": "COMPLETED",
+    "start": "2018-04-04",
+    "phases": [
+     "PHASE3"
+    ],
+    "interventions": [
+     "Ontamalimab",
+     "Placebo"
+    ],
+    "conditions": [
+     "Ulcerative Colitis"
+    ]
+   },
+   {
+    "nct_id": "NCT03283085",
+    "title": "A Safety Extension Study of Ontamalimab in Participants With Moderate to Severe Ulcerative Colitis or Crohn's Disease (AIDA)",
+    "status": "COMPLETED",
+    "start": "2018-02-27",
+    "phases": [
+     "PHASE3"
+    ],
+    "interventions": [
+     "25 mg Ontamalimab",
+     "75 mg Ontamalimab"
+    ],
+    "conditions": [
+     "Crohn's Disease",
+     "Ulcerative Colitis"
+    ]
+   }
+  ]
+ }
+}

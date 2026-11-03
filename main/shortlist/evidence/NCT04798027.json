@@ -1,0 +1,517 @@
+{
+ "nct_id": "NCT04798027",
+ "title": "Study of mRNA Vaccine Formulation Against COVID-19 in Healthy Adults 18 Years of Age and Older",
+ "official_title": "Immunogenicity and Safety of the First-in-Human SARS-CoV-2 mRNA Vaccine Formulation in Healthy Adults 18 Years of Age and Older",
+ "conditions": [
+  "COVID-19"
+ ],
+ "phases": [
+  "PHASE1",
+  "PHASE2"
+ ],
+ "sponsor": {
+  "name": "Sanofi Pasteur, a Sanofi Company",
+  "class": "INDUSTRY"
+ },
+ "start": "2021-03-12",
+ "completion": "2022-06-27",
+ "why_stopped": "Sponsor's decision not to pursue further development of this product given the wide availability of authorized/approved mRNA COVID-19 vaccines",
+ "enrollment": {
+  "count": 182,
+  "type": "ACTUAL"
+ },
+ "arm_groups": [
+  {
+   "label": "Sentinel Cohort: SARS-CoV-2 Vaccine Ultra Low dose",
+   "type": "EXPERIMENTAL",
+   "description": "Participants received two intramuscular (IM) injections of severe acute respiratory syndrome coronavirus-2 (SARS-CoV-2) Vaccine ultra-low dose on Day 1 and at Day 22, respectively.",
+   "interventionNames": [
+    "Biological: SARS-CoV-2 mRNA vaccine formulation 1"
+   ]
+  },
+  {
+   "label": "Sentinel Cohort: SARS-CoV-2 Vaccine Low dose",
+   "type": "EXPERIMENTAL",
+   "description": "Participants received two IM injections of SARS-CoV-2 Vaccine low dose on Day 1 and at Day 22, respectively.",
+   "interventionNames": [
+    "Biological: SARS-CoV-2 mRNA vaccine formulation 2"
+   ]
+  },
+  {
+   "label": "Sentinel Cohort: SARS-CoV-2 Vaccine Medium dose",
+   "type": "EXPERIMENTAL",
+   "description": "Participants received two IM injections of SARS-CoV-2 Vaccine medium dose on Day 1 and at Day 22, respectively.",
+   "interventionNames": [
+    "Biological: SARS-CoV-2 mRNA vaccine formulation 3"
+   ]
+  },
+  {
+   "label": "FEC Cohort 1: SARS-CoV-2 Vaccine Ultra Low dose",
+   "type": "EXPERIMENTAL",
+   "description": "Participants received a single IM injection of SARS-CoV-2 Vaccine ultra-low dose on Day 1.",
+   "interventionNames": [
+    "Biological: SARS-CoV-2 mRNA vaccine formulation 1"
+   ]
+  },
+  {
+   "label": "FEC Cohort 1: SARS-CoV-2 Vaccine Low dose",
+   "type": "EXPERIMENTAL",
+   "description": "Participants received a single IM injection of SARS-CoV-2 Vaccine low dose on Day 1.",
+   "interventionNames": [
+    "Biological: SARS-CoV-2 mRNA vaccine formulation 2"
+   ]
+  },
+  {
+   "label": "FEC Cohort 1: Placebo",
+   "type": "PLACEBO_COMPARATOR",
+   "description": "Participants received a single IM injection of placebo matched to SARS-CoV-2 Vaccine on Day 1.",
+   "interventionNames": [
+    "Biological: Placebo (0.9% normal saline)"
+   ]
+  },
+  {
+   "label": "FEC Cohort 2: SARS-CoV-2 Vaccine Ultra Low dose",
+   "type": "EXPERIMENTAL",
+   "description": "Participants received two IM injections of SARS-CoV-2 Vaccine ultra-low dose on Day 1 and at Day 22, respectively.",
+   "interventionNames": [
+    "Biological: SARS-CoV-2 mRNA vaccine formulation 1"
+   ]
+  },
+  {
+   "label": "FEC Cohort 2: SARS-CoV-2 Vaccine Low dose",
+   "type": "EXPERIMENTAL",
+   "description": "Participants received two IM injections of SARS-CoV-2 Vaccine low dose on Day 1 and at Day 22, respectively.",
+   "interventionNames": [
+    "Biological: SARS-CoV-2 mRNA vaccine formulation 2"
+   ]
+  },
+  {
+   "label": "FEC Cohort 2: Placebo",
+   "type": "PLACEBO_COMPARATOR",
+   "description": "Participants received two IM injections of placebo matched to SARS-CoV-2 Vaccine on Day 1 and at Day 22, respectively.",
+   "interventionNames": [
+    "Biological: Placebo (0.9% normal saline)"
+   ]
+  }
+ ],
+ "interventions": [
+  {
+   "type": "BIOLOGICAL",
+   "name": "SARS-CoV-2 mRNA vaccine formulation 1",
+   "other_names": []
+  },
+  {
+   "type": "BIOLOGICAL",
+   "name": "SARS-CoV-2 mRNA vaccine formulation 2",
+   "other_names": []
+  },
+  {
+   "type": "BIOLOGICAL",
+   "name": "SARS-CoV-2 mRNA vaccine formulation 3",
+   "other_names": []
+  }
+ ],
+ "signal": {
+  "outcome_index": 7,
+  "title": "Geometric Mean Titers (GMTs) of Neutralizing Antibodies Against SARS-CoV-2 Recombinant Protein Vaccine at Day 22",
+  "time_frame": "Day 22 (post-vaccination)",
+  "param_type": "GEOMETRIC_MEAN",
+  "unit": "titer",
+  "groups": {
+   "OG000": "Cohort 1: SARS-CoV-2 Vaccine Ultra Low Dose",
+   "OG001": "Cohort 1: SARS-CoV-2 Vaccine Low Dose",
+   "OG002": "Cohort 1: Placebo",
+   "OG003": "Cohort 2: SARS-CoV-2 Vaccine Ultra Low Dose",
+   "OG004": "Cohort 2: SARS-CoV-2 Vaccine Low Dose",
+   "OG005": "Cohort 2: SARS-CoV-2 Vaccine Medium Dose",
+   "OG006": "Cohort 2: Placebo"
+  },
+  "comparisons": [],
+  "threshold": null
+ },
+ "j1_subtype": "EXPLICIT_BUSINESS",
+ "openfda": {
+  "SARS-CoV-2 mRNA vaccine formulation 1": {
+   "drugsfda": {
+    "_http_error": 404
+   },
+   "labels": {
+    "_http_error": 404
+   }
+  },
+  "SARS-CoV-2 mRNA vaccine formulation 2": {
+   "drugsfda": {
+    "_http_error": 404
+   },
+   "labels": {
+    "_http_error": 404
+   }
+  },
+  "SARS-CoV-2 mRNA vaccine formulation 3": {
+   "drugsfda": {
+    "_http_error": 404
+   },
+   "labels": {
+    "_http_error": 404
+   }
+  }
+ },
+ "later_studies": {
+  "SARS-CoV-2 mRNA vaccine formulation 1 | COVID-19": [
+   {
+    "nct_id": "NCT07266558",
+    "title": "A Study to Evaluate the Efficacy and Safety of mRNA-1283 and mRNA-1273 in Participants 50 to 64 Years of Age Without High-Risk Conditions for Severe Coronavirus Disease 2019 (COVID-19)",
+    "status": "ACTIVE_NOT_RECRUITING",
+    "start": "2025-11-26",
+    "phases": [
+     "PHASE4"
+    ],
+    "interventions": [
+     "mRNA-1273",
+     "mRNA-1283",
+     "Placebo"
+    ],
+    "conditions": [
+     "SARS-CoV-2"
+    ]
+   },
+   {
+    "nct_id": "NCT04848584",
+    "title": "Pfizer-BioNTech COVID-19 Vaccine Effectiveness Study - Kaiser Permanente Southern California",
+    "status": "COMPLETED",
+    "start": "2021-05-15",
+    "phases": null,
+    "interventions": [
+     "Primary Exposure Status of Pfizer-BioNTech COVID-19 Vaccine",
+     "BNT162b2 BA.4/5 bivalent",
+     "XBB.1.5-adapted vaccinated"
+    ],
+    "conditions": [
+     "COVID-19"
+    ]
+   },
+   {
+    "nct_id": "NCT05585632",
+    "title": "A Safety, Reactogenicity, and Immunogenicity Study of mRNA-1045 (Influenza and Respiratory Syncytial Virus [RSV]) or mRNA-1230 (Influenza, RSV, and Severe Acute Respiratory Syndrome Coronavirus 2 [SARS-CoV-2]) Vaccine in Adults 50 to 75 Years Old",
+    "status": "COMPLETED",
+    "start": "2022-10-14",
+    "phases": [
+     "PHASE1"
+    ],
+    "interventions": [
+     "mRNA-1010",
+     "mRNA-1345",
+     "mRNA-1273.214",
+     "mRNA-1045",
+     "mRNA-1230"
+    ],
+    "conditions": [
+     "SARS-CoV-2",
+     "Influenza",
+     "RSV"
+    ]
+   },
+   {
+    "nct_id": "NCT07863635",
+    "title": "A Study to Investigate the Immunogenicity and Safety of mRNA COVID-19 Variant-containing Formulations",
+    "status": "RECRUITING",
+    "start": "2026-10-09",
+    "phases": [
+     "PHASE4"
+    ],
+    "interventions": [
+     "mRNA-1273",
+     "mRNA-1283"
+    ],
+    "conditions": [
+     "SARS-CoV-2"
+    ]
+   },
+   {
+    "nct_id": "NCT05289037",
+    "title": "COVID-19 Variant Immunologic Landscape Trial (COVAIL Trial)",
+    "status": "COMPLETED",
+    "start": "2022-03-30",
+    "phases": [
+     "PHASE2"
+    ],
+    "interventions": [
+     "AS03",
+     "BNT162b2",
+     "BNT162b2 (B.1.1.529)",
+     "BNT162b2 (B.1.351)",
+     "BNT162b2 bivalent (wildtype and Omicron BA.1)",
+     "BNT162b2 bivalent (wildtype and Omicron BA.4/BA.5)",
+     "CoV2 preS dTM [B.1.351]",
+     "CoV2 preS dTM/D614",
+     "CoV2 preS dTM/D614+B.1.351",
+     "mRNA-1273",
+     "mRNA-1273.351",
+     "mRNA-1273.529",
+     "mRNA-1273.617.2",
+     "Sodium Chloride, 0.9%"
+    ],
+    "conditions": [
+     "COVID-19"
+    ]
+   },
+   {
+    "nct_id": "NCT05960097",
+    "title": "A Study on the Safety and Immune Response of Investigational COVID-19 mRNA Vaccines in Healthy Adults",
+    "status": "COMPLETED",
+    "start": "2023-08-01",
+    "phases": [
+     "PHASE2"
+    ],
+    "interventions": [
+     "CV0701 mRNA COVID-19 Vaccine (Low dose)",
+     "CV0701 mRNA COVID-19 Vaccine (Medium dose)",
+     "CV0701 mRNA COVID-19 Vaccine (High dose)",
+     "CV0601 mRNA COVID-19 Vaccine",
+     "Control vaccine",
+     "CV0801 mRNA COVID-19 Vaccine"
+    ],
+    "conditions": [
+     "SARS-CoV-2",
+     "COVID-19"
+    ]
+   },
+   {
+    "nct_id": "NCT05571735",
+    "title": "Immunogenicity of COVID-19 Vaccines in Tuberculosis Patients",
+    "status": "RECRUITING",
+    "start": "2023-04-15",
+    "phases": null,
+    "interventions": [
+     "Pfizer-BioNTech COVID-19 vaccine",
+     "AstraZeneca vaccine",
+     "Janssen Ad26.COV2.S COVID-19 vaccine"
+    ],
+    "conditions": [
+     "Covid-19 Pandemics",
+     "Tuberculosis"
+    ]
+   },
+   {
+    "nct_id": "NCT04969276",
+    "title": "Study of a Quadrivalent High-Dose Influenza Vaccine and a Moderna COVID-19 Vaccine Administered Either Concomitantly or Singly in Participants 65 Years of Age and Older Previously Vaccinated With a 2-dose Schedule of Moderna COVID-19 Vaccine",
+    "status": "COMPLETED",
+    "start": "2021-07-16",
+    "phases": [
+     "PHASE2"
+    ],
+    "interventions": [
+     "Quadrivalent Inactivated Influenza High Dose",
+     "COVID-19 mRNA Vaccine (nucleoside modified)"
+    ],
+    "conditions": [
+     "Influenza Immunization",
+     "Healthy Volunteers"
+    ]
+   }
+  ],
+  "SARS-CoV-2 mRNA vaccine formulation 2 | COVID-19": [
+   {
+    "nct_id": "NCT04848584",
+    "title": "Pfizer-BioNTech COVID-19 Vaccine Effectiveness Study - Kaiser Permanente Southern California",
+    "status": "COMPLETED",
+    "start": "2021-05-15",
+    "phases": null,
+    "interventions": [
+     "Primary Exposure Status of Pfizer-BioNTech COVID-19 Vaccine",
+     "BNT162b2 BA.4/5 bivalent",
+     "XBB.1.5-adapted vaccinated"
+    ],
+    "conditions": [
+     "COVID-19"
+    ]
+   },
+   {
+    "nct_id": "NCT05585632",
+    "title": "A Safety, Reactogenicity, and Immunogenicity Study of mRNA-1045 (Influenza and Respiratory Syncytial Virus [RSV]) or mRNA-1230 (Influenza, RSV, and Severe Acute Respiratory Syndrome Coronavirus 2 [SARS-CoV-2]) Vaccine in Adults 50 to 75 Years Old",
+    "status": "COMPLETED",
+    "start": "2022-10-14",
+    "phases": [
+     "PHASE1"
+    ],
+    "interventions": [
+     "mRNA-1010",
+     "mRNA-1345",
+     "mRNA-1273.214",
+     "mRNA-1045",
+     "mRNA-1230"
+    ],
+    "conditions": [
+     "SARS-CoV-2",
+     "Influenza",
+     "RSV"
+    ]
+   },
+   {
+    "nct_id": "NCT04816669",
+    "title": "A Study to Evaluate Safety, Tolerability, & Immunogenicity of Multiple Formulations of BNT162b2 Against COVID-19 in Healthy Adults",
+    "status": "COMPLETED",
+    "start": "2021-04-01",
+    "phases": [
+     "PHASE3"
+    ],
+    "interventions": [
+     "BNT162b2"
+    ],
+    "conditions": [
+     "SARS-CoV-2 Infection",
+     "COVID-19"
+    ]
+   },
+   {
+    "nct_id": "NCT05289037",
+    "title": "COVID-19 Variant Immunologic Landscape Trial (COVAIL Trial)",
+    "status": "COMPLETED",
+    "start": "2022-03-30",
+    "phases": [
+     "PHASE2"
+    ],
+    "interventions": [
+     "AS03",
+     "BNT162b2",
+     "BNT162b2 (B.1.1.529)",
+     "BNT162b2 (B.1.351)",
+     "BNT162b2 bivalent (wildtype and Omicron BA.1)",
+     "BNT162b2 bivalent (wildtype and Omicron BA.4/BA.5)",
+     "CoV2 preS dTM [B.1.351]",
+     "CoV2 preS dTM/D614",
+     "CoV2 preS dTM/D614+B.1.351",
+     "mRNA-1273",
+     "mRNA-1273.351",
+     "mRNA-1273.529",
+     "mRNA-1273.617.2",
+     "Sodium Chloride, 0.9%"
+    ],
+    "conditions": [
+     "COVID-19"
+    ]
+   },
+   {
+    "nct_id": "NCT05960097",
+    "title": "A Study on the Safety and Immune Response of Investigational COVID-19 mRNA Vaccines in Healthy Adults",
+    "status": "COMPLETED",
+    "start": "2023-08-01",
+    "phases": [
+     "PHASE2"
+    ],
+    "interventions": [
+     "CV0701 mRNA COVID-19 Vaccine (Low dose)",
+     "CV0701 mRNA COVID-19 Vaccine (Medium dose)",
+     "CV0701 mRNA COVID-19 Vaccine (High dose)",
+     "CV0601 mRNA COVID-19 Vaccine",
+     "Control vaccine",
+     "CV0801 mRNA COVID-19 Vaccine"
+    ],
+    "conditions": [
+     "SARS-CoV-2",
+     "COVID-19"
+    ]
+   },
+   {
+    "nct_id": "NCT05571735",
+    "title": "Immunogenicity of COVID-19 Vaccines in Tuberculosis Patients",
+    "status": "RECRUITING",
+    "start": "2023-04-15",
+    "phases": null,
+    "interventions": [
+     "Pfizer-BioNTech COVID-19 vaccine",
+     "AstraZeneca vaccine",
+     "Janssen Ad26.COV2.S COVID-19 vaccine"
+    ],
+    "conditions": [
+     "Covid-19 Pandemics",
+     "Tuberculosis"
+    ]
+   },
+   {
+    "nct_id": "NCT04969276",
+    "title": "Study of a Quadrivalent High-Dose Influenza Vaccine and a Moderna COVID-19 Vaccine Administered Either Concomitantly or Singly in Participants 65 Years of Age and Older Previously Vaccinated With a 2-dose Schedule of Moderna COVID-19 Vaccine",
+    "status": "COMPLETED",
+    "start": "2021-07-16",
+    "phases": [
+     "PHASE2"
+    ],
+    "interventions": [
+     "Quadrivalent Inactivated Influenza High Dose",
+     "COVID-19 mRNA Vaccine (nucleoside modified)"
+    ],
+    "conditions": [
+     "Influenza Immunization",
+     "Healthy Volunteers"
+    ]
+   }
+  ],
+  "SARS-CoV-2 mRNA vaccine formulation 3 | COVID-19": [
+   {
+    "nct_id": "NCT07222384",
+    "title": "A Study to Learn About BNT162b2 (LP.8.1)-Adapted Vaccine Against SARS-CoV-2 in Children 5 Through 11 Years of Age That Are Considered at Higher Risk of Severe COVID-19",
+    "status": "COMPLETED",
+    "start": "2025-10-30",
+    "phases": [
+     "PHASE3"
+    ],
+    "interventions": [
+     "BNT162b2 (2025/2026 formulation)"
+    ],
+    "conditions": [
+     "COVID-19",
+     "SARS-COV-2 Infection"
+    ]
+   },
+   {
+    "nct_id": "NCT04816669",
+    "title": "A Study to Evaluate Safety, Tolerability, & Immunogenicity of Multiple Formulations of BNT162b2 Against COVID-19 in Healthy Adults",
+    "status": "COMPLETED",
+    "start": "2021-04-01",
+    "phases": [
+     "PHASE3"
+    ],
+    "interventions": [
+     "BNT162b2"
+    ],
+    "conditions": [
+     "SARS-CoV-2 Infection",
+     "COVID-19"
+    ]
+   },
+   {
+    "nct_id": "NCT05571735",
+    "title": "Immunogenicity of COVID-19 Vaccines in Tuberculosis Patients",
+    "status": "RECRUITING",
+    "start": "2023-04-15",
+    "phases": null,
+    "interventions": [
+     "Pfizer-BioNTech COVID-19 vaccine",
+     "AstraZeneca vaccine",
+     "Janssen Ad26.COV2.S COVID-19 vaccine"
+    ],
+    "conditions": [
+     "Covid-19 Pandemics",
+     "Tuberculosis"
+    ]
+   },
+   {
+    "nct_id": "NCT04969276",
+    "title": "Study of a Quadrivalent High-Dose Influenza Vaccine and a Moderna COVID-19 Vaccine Administered Either Concomitantly or Singly in Participants 65 Years of Age and Older Previously Vaccinated With a 2-dose Schedule of Moderna COVID-19 Vaccine",
+    "status": "COMPLETED",
+    "start": "2021-07-16",
+    "phases": [
+     "PHASE2"
+    ],
+    "interventions": [
+     "Quadrivalent Inactivated Influenza High Dose",
+     "COVID-19 mRNA Vaccine (nucleoside modified)"
+    ],
+    "conditions": [
+     "Influenza Immunization",
+     "Healthy Volunteers"
+    ]
+   }
+  ]
+ }
+}

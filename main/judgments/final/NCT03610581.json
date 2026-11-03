@@ -140,7 +140,53 @@
      "quote": "Number of Participants With Unsolicited AEs"
     }
    }
+  },
+  {
+   "outcome_index": 3,
+   "j2": {
+    "experimental_group_ids": [
+     "OG000"
+    ],
+    "control_group_id": "OG001",
+    "pooled_control_group_ids": [],
+    "evidence": [
+     {
+      "path": "resultsSection.outcomeMeasuresModule.outcomeMeasures[3].groups[1].title",
+      "quote": "Placebo"
+     }
+    ]
+   },
+   "j3": {
+    "comparison_type": "SUPERIORITY",
+    "evidence": null
+   },
+   "j4": {
+    "better": "LOWER",
+    "favorable_category_index": null,
+    "evidence": {
+     "path": "resultsSection.outcomeMeasuresModule.outcomeMeasures[3].title",
+     "quote": "Number of Participants With Serious Adverse Events (SAEs)"
+    }
+   },
+   "j5": {
+    "class_index": null,
+    "evidence": null
+   },
+   "j6": [],
+   "j7": {
+    "outcome_type": "SAFETY",
+    "evidence": {
+     "path": "resultsSection.outcomeMeasuresModule.outcomeMeasures[3].title",
+     "quote": "Number of Participants With Serious Adverse Events (SAEs)"
+    }
+   }
   }
  ],
- "notes": ""
+ "notes": "",
+ "rounds": [
+  {
+   "round": "r2",
+   "agent": "A"
+  }
+ ]
 }

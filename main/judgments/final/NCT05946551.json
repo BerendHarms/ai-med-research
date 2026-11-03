@@ -131,7 +131,281 @@
      "quote": "Any Difficulty Using the REDCap Interface"
     }
    }
+  },
+  {
+   "outcome_index": 3,
+   "j2": {
+    "experimental_group_ids": [
+     "OG000"
+    ],
+    "control_group_id": "OG001",
+    "pooled_control_group_ids": [],
+    "evidence": [
+     {
+      "path": "resultsSection.outcomeMeasuresModule.outcomeMeasures[3].groups[0].title",
+      "quote": "[INTERVENTION_2] Treatment Arm"
+     },
+     {
+      "path": "resultsSection.outcomeMeasuresModule.outcomeMeasures[3].groups[1].title",
+      "quote": "Placebo Arm"
+     }
+    ]
+   },
+   "j3": {
+    "comparison_type": "SUPERIORITY",
+    "evidence": null
+   },
+   "j4": {
+    "better": "HIGHER",
+    "favorable_category_index": null,
+    "evidence": {
+     "path": "resultsSection.outcomeMeasuresModule.outcomeMeasures[3].title",
+     "quote": "Number of Participants That Prefer Participating in This Virtual Study"
+    }
+   },
+   "j5": {
+    "class_index": null,
+    "evidence": null
+   },
+   "j6": [],
+   "j7": {
+    "outcome_type": "OTHER",
+    "evidence": {
+     "path": "resultsSection.outcomeMeasuresModule.outcomeMeasures[3].description",
+     "quote": "will be recorded as part of the end-of-study survey"
+    }
+   }
+  },
+  {
+   "outcome_index": 4,
+   "j2": {
+    "experimental_group_ids": [
+     "OG000"
+    ],
+    "control_group_id": "OG001",
+    "pooled_control_group_ids": [],
+    "evidence": [
+     {
+      "path": "resultsSection.outcomeMeasuresModule.outcomeMeasures[4].groups[0].title",
+      "quote": "[INTERVENTION_2] Treatment Arm"
+     },
+     {
+      "path": "resultsSection.outcomeMeasuresModule.outcomeMeasures[4].groups[1].title",
+      "quote": "Placebo Arm"
+     }
+    ]
+   },
+   "j3": {
+    "comparison_type": "SUPERIORITY",
+    "evidence": null
+   },
+   "j4": {
+    "better": "HIGHER",
+    "favorable_category_index": null,
+    "evidence": {
+     "path": "resultsSection.outcomeMeasuresModule.outcomeMeasures[4].title",
+     "quote": "Number of Participants Satisfied With Their Opportunities to Interact"
+    }
+   },
+   "j5": {
+    "class_index": null,
+    "evidence": null
+   },
+   "j6": [],
+   "j7": {
+    "outcome_type": "OTHER",
+    "evidence": {
+     "path": "resultsSection.outcomeMeasuresModule.outcomeMeasures[4].description",
+     "quote": "will be recorded as part of the end-of-study survey"
+    }
+   }
+  },
+  {
+   "outcome_index": 5,
+   "j2": {
+    "experimental_group_ids": [
+     "OG000"
+    ],
+    "control_group_id": "OG001",
+    "pooled_control_group_ids": [],
+    "evidence": [
+     {
+      "path": "resultsSection.outcomeMeasuresModule.outcomeMeasures[5].groups[0].title",
+      "quote": "[INTERVENTION_2] Treatment Arm"
+     },
+     {
+      "path": "resultsSection.outcomeMeasuresModule.outcomeMeasures[5].groups[1].title",
+      "quote": "Placebo Arm"
+     }
+    ]
+   },
+   "j3": {
+    "comparison_type": "SUPERIORITY",
+    "evidence": null
+   },
+   "j4": {
+    "better": "HIGHER",
+    "favorable_category_index": null,
+    "evidence": {
+     "path": "resultsSection.outcomeMeasuresModule.outcomeMeasures[5].title",
+     "quote": "Number of Participants That Felt They Could Reach Study Staff"
+    }
+   },
+   "j5": {
+    "class_index": null,
+    "evidence": null
+   },
+   "j6": [],
+   "j7": {
+    "outcome_type": "OTHER",
+    "evidence": {
+     "path": "resultsSection.outcomeMeasuresModule.outcomeMeasures[5].description",
+     "quote": "will be recorded as part of the end-of-study survey"
+    }
+   }
+  },
+  {
+   "outcome_index": 6,
+   "j2": {
+    "experimental_group_ids": [
+     "OG000"
+    ],
+    "control_group_id": "OG001",
+    "pooled_control_group_ids": [],
+    "evidence": [
+     {
+      "path": "resultsSection.outcomeMeasuresModule.outcomeMeasures[6].groups[0].title",
+      "quote": "[INTERVENTION_2] Treatment Arm"
+     },
+     {
+      "path": "resultsSection.outcomeMeasuresModule.outcomeMeasures[6].groups[1].title",
+      "quote": "Placebo Arm"
+     }
+    ]
+   },
+   "j3": {
+    "comparison_type": "SUPERIORITY",
+    "evidence": null
+   },
+   "j4": {
+    "better": "HIGHER",
+    "favorable_category_index": null,
+    "evidence": {
+     "path": "resultsSection.outcomeMeasuresModule.outcomeMeasures[6].title",
+     "quote": "Felt That Study Staff Was Available and Easy to Contact"
+    }
+   },
+   "j5": {
+    "class_index": null,
+    "evidence": null
+   },
+   "j6": [],
+   "j7": {
+    "outcome_type": "OTHER",
+    "evidence": {
+     "path": "resultsSection.outcomeMeasuresModule.outcomeMeasures[6].description",
+     "quote": "recorded as part of the end-of-study survey"
+    }
+   }
+  },
+  {
+   "outcome_index": 7,
+   "j2": {
+    "experimental_group_ids": [
+     "OG000"
+    ],
+    "control_group_id": "OG001",
+    "pooled_control_group_ids": [],
+    "evidence": [
+     {
+      "path": "resultsSection.outcomeMeasuresModule.outcomeMeasures[7].groups[0].title",
+      "quote": "[INTERVENTION_2] Treatment Arm"
+     },
+     {
+      "path": "resultsSection.outcomeMeasuresModule.outcomeMeasures[7].groups[1].title",
+      "quote": "Placebo Arm"
+     }
+    ]
+   },
+   "j3": {
+    "comparison_type": "SUPERIORITY",
+    "evidence": null
+   },
+   "j4": {
+    "better": "HIGHER",
+    "favorable_category_index": null,
+    "evidence": {
+     "path": "resultsSection.outcomeMeasuresModule.outcomeMeasures[7].title",
+     "quote": "Amount of Information Collected in Each Series of Surveys Was Acceptable"
+    }
+   },
+   "j5": {
+    "class_index": null,
+    "evidence": null
+   },
+   "j6": [],
+   "j7": {
+    "outcome_type": "OTHER",
+    "evidence": {
+     "path": "resultsSection.outcomeMeasuresModule.outcomeMeasures[7].description",
+     "quote": "recorded as part of the end-of-study survey"
+    }
+   }
+  },
+  {
+   "outcome_index": 8,
+   "j2": {
+    "experimental_group_ids": [
+     "OG000"
+    ],
+    "control_group_id": "OG001",
+    "pooled_control_group_ids": [],
+    "evidence": [
+     {
+      "path": "resultsSection.outcomeMeasuresModule.outcomeMeasures[8].groups[0].title",
+      "quote": "[INTERVENTION_2] Treatment Arm"
+     },
+     {
+      "path": "resultsSection.outcomeMeasuresModule.outcomeMeasures[8].groups[1].title",
+      "quote": "Placebo Arm"
+     }
+    ]
+   },
+   "j3": {
+    "comparison_type": "SUPERIORITY",
+    "evidence": null
+   },
+   "j4": {
+    "better": "HIGHER",
+    "favorable_category_index": null,
+    "evidence": {
+     "path": "resultsSection.outcomeMeasuresModule.outcomeMeasures[8].title",
+     "quote": "Frequency in Which the Information Was Collected Was Acceptable"
+    }
+   },
+   "j5": {
+    "class_index": null,
+    "evidence": null
+   },
+   "j6": [],
+   "j7": {
+    "outcome_type": "OTHER",
+    "evidence": {
+     "path": "resultsSection.outcomeMeasuresModule.outcomeMeasures[8].description",
+     "quote": "recorded as part of the end-of-study survey"
+    }
+   }
   }
  ],
- "notes": ""
+ "notes": "",
+ "rounds": [
+  {
+   "round": "r2",
+   "agent": "ADJUDICATOR"
+  },
+  {
+   "round": "r3",
+   "agent": "ADJUDICATOR"
+  }
+ ]
 }

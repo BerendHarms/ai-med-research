@@ -1,0 +1,439 @@
+{
+ "nct_id": "NCT03330119",
+ "title": "Determining the Effect of an \"Alternate Recovery Protocol\" Versus Current Standard of Care After Cesarean Section",
+ "official_title": "Determining the Effect of an \"Alternate Recovery Protocol\" Versus Current Standard of Care After Cesarean Section",
+ "conditions": [
+  "Pregnancy Related",
+  "Narcotic Use"
+ ],
+ "phases": [
+  "PHASE3"
+ ],
+ "sponsor": {
+  "name": "Brest, Norman A., M.D.",
+  "class": "OTHER"
+ },
+ "start": "2017-10-04",
+ "completion": "2018-06-20",
+ "why_stopped": "Lack of Funding/ Resident in charge graduated",
+ "enrollment": {
+  "count": 1494,
+  "type": "ACTUAL"
+ },
+ "arm_groups": [
+  {
+   "label": "Alternate Management",
+   "type": "EXPERIMENTAL",
+   "interventionNames": [
+    "Drug: Alternate Management"
+   ]
+  },
+  {
+   "label": "Control",
+   "type": "PLACEBO_COMPARATOR",
+   "description": "The regular Lankenau cesarean section order set.",
+   "interventionNames": [
+    "Drug: Control"
+   ]
+  }
+ ],
+ "interventions": [
+  {
+   "type": "DRUG",
+   "name": "Alternate Management",
+   "other_names": [
+    "Enhanced Recovery"
+   ]
+  }
+ ],
+ "signal": {
+  "outcome_index": 0,
+  "title": "Narcotic Utilization",
+  "time_frame": "From time of consent until hospital discharge (3 days)",
+  "param_type": "MEAN",
+  "unit": "MME",
+  "groups": {
+   "OG000": "Alternate Management",
+   "OG001": "Control"
+  },
+  "comparisons": [
+   {
+    "level": "B",
+    "groups": [
+     "OG000"
+    ],
+    "controls": [
+     "OG001"
+    ],
+    "significant": true,
+    "direction": 1,
+    "p": 4.325492650247621e-05,
+    "p_raw": null,
+    "test": "welch_t",
+    "ci": null
+   }
+  ],
+  "threshold": 0.05
+ },
+ "j1_subtype": "FUNDING",
+ "openfda": {
+  "Alternate Management": {
+   "drugsfda": {
+    "_http_error": 404
+   },
+   "labels": {
+    "_http_error": 404
+   }
+  },
+  "Enhanced Recovery": {
+   "drugsfda": {
+    "_http_error": 404
+   },
+   "labels": {
+    "_http_error": 404
+   }
+  }
+ },
+ "later_studies": {
+  "Alternate Management | Pregnancy Related": [
+   {
+    "nct_id": "NCT07186504",
+    "title": "Adapted Physical Activity and Pelvic Floor Function for Pelvic Girdle Pain During Pregnancy",
+    "status": "NOT_YET_RECRUITING",
+    "start": "2025-09-30",
+    "phases": [
+     "NA"
+    ],
+    "interventions": [
+     "Adapted Physical Activity",
+     "Pelvic Floor Rehabilitation",
+     "Standard Care (in control arm)",
+     "Educational Flyer"
+    ],
+    "conditions": [
+     "Pelvic Girdle Pain",
+     "Pregnancy",
+     "Pelvic Floor Dysfunctions"
+    ]
+   },
+   {
+    "nct_id": "NCT06795243",
+    "title": "Efficacy of Physical Therapy Treatment in Endometriosis and Its Relationship to Adherence Rates.",
+    "status": "RECRUITING",
+    "start": "2025-05-01",
+    "phases": [
+     "NA"
+    ],
+    "interventions": [
+     "PAIN NEUROSCIENCE EDUCATION AND THERAPEUTIC EXERCISE PROGRAM",
+     "USUAL CARE"
+    ],
+    "conditions": [
+     "Endometriosis",
+     "Endometriosis Related Pain",
+     "Endometriosis, Pain",
+     "Endometriosis-related Pain",
+     "Pain",
+     "Pain Intensity Assessment",
+     "Pain Management",
+     "Pain, Chronic Disease",
+     "Pain Score",
+     "Therapeutic Exercise",
+     "Exercise Adherence",
+     "Adherence, Treatment",
+     "Treatment Adherence and Compliance",
+     "Quality of Life"
+    ]
+   }
+  ],
+  "Alternate Management | Narcotic Use": [
+   {
+    "nct_id": "NCT06367387",
+    "title": "Pain Self-Management and Patient-Oriented Dosing for Pain and in Retention Opioid Treatment",
+    "status": "ACTIVE_NOT_RECRUITING",
+    "start": "2024-05-28",
+    "phases": [
+     "PHASE4"
+    ],
+    "interventions": [
+     "Patient-Oriented Dosing (POD)",
+     "Pain Self-Management (PSM)",
+     "Usual Care",
+     "Standard Buprenorphine Dosing Condition"
+    ],
+    "conditions": [
+     "Opioid Use Disorder",
+     "Chronic Pain"
+    ]
+   },
+   {
+    "nct_id": "NCT07439666",
+    "title": "NEUROCUPLE\u2122 as an Opioid Alternative Following Total Knee Arthroplasty",
+    "status": "NOT_YET_RECRUITING",
+    "start": "2026-12",
+    "phases": [
+     "NA"
+    ],
+    "interventions": [
+     "NEUROCUPLE\u2122 Patch",
+     "Sham patch",
+     "Enhanced Recovery After Surgery (ERAS) Standard of Care"
+    ],
+    "conditions": [
+     "Total Knee Arthroplasty Postoperative Pain",
+     "Opioid Reduction After TKA"
+    ]
+   },
+   {
+    "nct_id": "NCT07711795",
+    "title": "Mindfulness Texting for Medication Adherence and Chronic Pain Management",
+    "status": "RECRUITING",
+    "start": "2025-04-23",
+    "phases": [
+     "NA"
+    ],
+    "interventions": [
+     "Mindfulness text messages"
+    ],
+    "conditions": [
+     "Opioid Use Disorder (OUD)",
+     "Chronic Pain"
+    ]
+   },
+   {
+    "nct_id": "NCT05834478",
+    "title": "Non-invasive Vagal Nerve Stimulation in Opioid Use Disorders UH3",
+    "status": "RECRUITING",
+    "start": "2024-02-20",
+    "phases": [
+     "PHASE3"
+    ],
+    "interventions": [
+     "Transcutaneous Cervical Vagal Nerve Stimulation",
+     "Sham Stimulation",
+     "[F-18]Fallypride"
+    ],
+    "conditions": [
+     "Withdrawal Symptoms",
+     "Opioid Use Disorder",
+     "Opioid Use"
+    ]
+   },
+   {
+    "nct_id": "NCT05593341",
+    "title": "Opioid Education in Total Knee Arthroplasty",
+    "status": "COMPLETED",
+    "start": "2022-09-27",
+    "phases": [
+     "NA"
+    ],
+    "interventions": [
+     "Opioid education in person",
+     "Opioid education via video"
+    ],
+    "conditions": [
+     "Arthropathy of Knee",
+     "Post Operative Pain",
+     "Opioid Use",
+     "Opioid Abuse",
+     "Opioid Misuse"
+    ]
+   },
+   {
+    "nct_id": "NCT07737652",
+    "title": "Microcurrent Neurofeedback as an Adjunct to Standard Care for Substance Use Disorders",
+    "status": "COMPLETED",
+    "start": "2025-10-06",
+    "phases": [
+     "NA"
+    ],
+    "interventions": [
+     "Microcurrent Neurofeedback (MCN)",
+     "Standard Care for Substance Use Disorder"
+    ],
+    "conditions": [
+     "Depression",
+     "Anxiety",
+     "Substance Use Disorder (SUD)",
+     "Post Traumatic Stress Disorder"
+    ]
+   },
+   {
+    "nct_id": "NCT04408313",
+    "title": "Extended Release Naltrexone Versus Extended Release Buprenorphine With Individuals Leaving Jail",
+    "status": "ACTIVE_NOT_RECRUITING",
+    "start": "2020-10-28",
+    "phases": [
+     "PHASE2",
+     "PHASE3"
+    ],
+    "interventions": [
+     "XR-B",
+     "XR-NTX"
+    ],
+    "conditions": [
+     "Opioid-use Disorder"
+    ]
+   },
+   {
+    "nct_id": "NCT04365465",
+    "title": "BRIDGE Percutaneous Nerve Stimulation for Cesarean Delivery Pain Control",
+    "status": "COMPLETED",
+    "start": "2020-08-17",
+    "phases": [
+     "NA"
+    ],
+    "interventions": [
+     "NSS-2 Bridge",
+     "Inactive NSS-2 Bridge",
+     "Active control"
+    ],
+    "conditions": [
+     "Opioid-use Disorder",
+     "Pain, Postoperative"
+    ]
+   },
+   {
+    "nct_id": "NCT05414942",
+    "title": "Opioid Reduction Program for Total Knee Replacement Patients",
+    "status": "COMPLETED",
+    "start": "2021-08-01",
+    "phases": [
+     "NA"
+    ],
+    "interventions": [
+     "Opioid Reduction Program"
+    ],
+    "conditions": [
+     "Knee Injuries",
+     "Knee Injuries and Disorders",
+     "Opioid Use"
+    ]
+   },
+   {
+    "nct_id": "NCT06100172",
+    "title": "Transcutaneous Auricular Neurostimulation After Lumbar Surgery",
+    "status": "RECRUITING",
+    "start": "2024-10-29",
+    "phases": [
+     "NA"
+    ],
+    "interventions": [
+     "Sparrow Ascent Transcutaneous Auricular Neurostimulation (tAN)",
+     "Sham Control Device"
+    ],
+    "conditions": [
+     "Pain, Postoperative",
+     "Opioid Use",
+     "Lumbar Spine Injury"
+    ]
+   },
+   {
+    "nct_id": "NCT03584789",
+    "title": "De-Implementing Opioids for Dental Extractions",
+    "status": "COMPLETED",
+    "start": "2020-02-17",
+    "phases": [
+     "NA"
+    ],
+    "interventions": [
+     "Clinical Decision Support",
+     "Patient education"
+    ],
+    "conditions": [
+     "Tooth Extraction"
+    ]
+   },
+   {
+    "nct_id": "NCT06454903",
+    "title": "Developing a Smartphone Application to Support Veteran Opioid Use Disorder Treatment",
+    "status": "RECRUITING",
+    "start": "2025-04-02",
+    "phases": [
+     "NA"
+    ],
+    "interventions": [
+     "ACT to RECOVER",
+     "Smartphone-based Symptom-Monitoring"
+    ],
+    "conditions": [
+     "Opioid-Related Disorders",
+     "Psychosocial Functioning",
+     "Quality of Life"
+    ]
+   },
+   {
+    "nct_id": "NCT04436926",
+    "title": "Opioid Approach Bias Modification",
+    "status": "COMPLETED",
+    "start": "2021-03-01",
+    "phases": [
+     "NA"
+    ],
+    "interventions": [
+     "opioid approach bias modification",
+     "sham training"
+    ],
+    "conditions": [
+     "Opioid Use",
+     "Chronic Pain"
+    ]
+   },
+   {
+    "nct_id": "NCT06489535",
+    "title": "Retention and Re-Engagement in Treatment for Addiction Following Serious Injection Related Infections (RETAIN)",
+    "status": "COMPLETED",
+    "start": "2025-01-06",
+    "phases": [
+     "NA"
+    ],
+    "interventions": [
+     "RETAIN",
+     "Unrelated videos"
+    ],
+    "conditions": [
+     "Opioid Use Disorder",
+     "Bloodstream Infection",
+     "Osteomyelitis",
+     "Endocarditis",
+     "Septic Arthritis",
+     "Epidural Abscess"
+    ]
+   },
+   {
+    "nct_id": "NCT04225468",
+    "title": "Safe Options for ACL Recovery",
+    "status": "COMPLETED",
+    "start": "2020-02-12",
+    "phases": [
+     "NA"
+    ],
+    "interventions": [
+     "ACL Opioid Exposure Reduction Program"
+    ],
+    "conditions": [
+     "Anterior Cruciate Ligament Injuries",
+     "Opioid Use"
+    ]
+   },
+   {
+    "nct_id": "NCT03611374",
+    "title": "Regional Anesthesia for Cardiothoracic Enhanced Recovery (RACER) Study",
+    "status": "COMPLETED",
+    "start": "2019-06-07",
+    "phases": [
+     "NA"
+    ],
+    "interventions": [
+     "Bilateral Erector Spinae Plane Block (ESPB)"
+    ],
+    "conditions": [
+     "Congenital Heart Defect",
+     "Congenital Heart Disease",
+     "Anesthesia, Local",
+     "Opioid Use"
+    ]
+   }
+  ]
+ }
+}

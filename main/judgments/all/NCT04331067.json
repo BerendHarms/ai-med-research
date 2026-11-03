@@ -1,0 +1,137 @@
+{
+ "nct_id": "NCT04331067",
+ "schema_version": "1.3",
+ "agent": "A",
+ "model": "claude-sonnet-5-5",
+ "j1": {
+  "category": "BUSINESS_FUNDING",
+  "subtype": "UNSPECIFIED_SPONSOR_DECISION",
+  "evidence": {
+   "path": "protocolSection.statusModule.whyStopped",
+   "quote": "BMS terminated the study"
+  }
+ },
+ "outcomes": [
+  {
+   "outcome_index": 0,
+   "j2": {
+    "experimental_group_ids": [
+     "OG001"
+    ],
+    "control_group_id": "OG000",
+    "pooled_control_group_ids": [],
+    "evidence": [
+     {
+      "path": "resultsSection.outcomeMeasuresModule.outcomeMeasures[0].groups[0].title",
+      "quote": "Arm A and Unrandomized Arm: Neoadjuvant Chemo"
+     }
+    ]
+   },
+   "j3": {
+    "comparison_type": "SUPERIORITY",
+    "evidence": null
+   },
+   "j4": {
+    "better": "HIGHER",
+    "favorable_category_index": null,
+    "evidence": {
+     "path": "resultsSection.outcomeMeasuresModule.outcomeMeasures[0].title",
+     "quote": "Percent Change in [INTERVENTION_5] Infiltrating Lymphocytes (TILs)"
+    }
+   },
+   "j5": {
+    "class_index": null,
+    "evidence": null
+   },
+   "j6": [],
+   "j7": {
+    "outcome_type": "PHARMACOKINETIC",
+    "evidence": {
+     "path": "resultsSection.outcomeMeasuresModule.outcomeMeasures[0].title",
+     "quote": "Percent Change in [INTERVENTION_5] Infiltrating Lymphocytes (TILs)"
+    }
+   }
+  },
+  {
+   "outcome_index": 1,
+   "j2": {
+    "experimental_group_ids": [
+     "OG001"
+    ],
+    "control_group_id": "OG000",
+    "pooled_control_group_ids": [],
+    "evidence": [
+     {
+      "path": "resultsSection.outcomeMeasuresModule.outcomeMeasures[1].groups[0].title",
+      "quote": "Arm A and Unrandomized Arm: Neoadjuvant Chemo"
+     }
+    ]
+   },
+   "j3": {
+    "comparison_type": "SUPERIORITY",
+    "evidence": null
+   },
+   "j4": {
+    "better": "LOWER",
+    "favorable_category_index": null,
+    "evidence": {
+     "path": "resultsSection.outcomeMeasuresModule.outcomeMeasures[1].title",
+     "quote": "Associated Macrophages (TAMs)"
+    }
+   },
+   "j5": {
+    "class_index": null,
+    "evidence": null
+   },
+   "j6": [],
+   "j7": {
+    "outcome_type": "PHARMACOKINETIC",
+    "evidence": {
+     "path": "resultsSection.outcomeMeasuresModule.outcomeMeasures[1].title",
+     "quote": "Associated Macrophages (TAMs)"
+    }
+   }
+  },
+  {
+   "outcome_index": 2,
+   "j2": {
+    "experimental_group_ids": [
+     "OG001"
+    ],
+    "control_group_id": "OG000",
+    "pooled_control_group_ids": [],
+    "evidence": [
+     {
+      "path": "resultsSection.outcomeMeasuresModule.outcomeMeasures[2].groups[0].title",
+      "quote": "Arm A: Neoadjuvant Chemo"
+     }
+    ]
+   },
+   "j3": {
+    "comparison_type": "SUPERIORITY",
+    "evidence": null
+   },
+   "j4": {
+    "better": "LOWER",
+    "favorable_category_index": null,
+    "evidence": {
+     "path": "resultsSection.outcomeMeasuresModule.outcomeMeasures[2].title",
+     "quote": "Incidence of Adverse Events"
+    }
+   },
+   "j5": {
+    "class_index": null,
+    "evidence": null
+   },
+   "j6": [],
+   "j7": {
+    "outcome_type": "SAFETY",
+    "evidence": {
+     "path": "resultsSection.outcomeMeasuresModule.outcomeMeasures[2].title",
+     "quote": "Incidence of Adverse Events"
+    }
+   }
+  }
+ ],
+ "notes": "Outcomes 0,1: TIL/TAM are pharmacodynamic markers (typed PHARMACOKINETIC); TAM direction (lower better) assumed."
+}

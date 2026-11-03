@@ -1,0 +1,2107 @@
+{
+ "nct_id": "NCT02470585",
+ "title": "Veliparib With Carboplatin and Paclitaxel and as Continuation Maintenance Therapy in Adults With Newly Diagnosed Stage III or IV, High-grade Serous, Epithelial Ovarian, Fallopian Tube, or Primary Peritoneal Cancer",
+ "official_title": "A Phase 3 Placebo-Controlled Study of Carboplatin/Paclitaxel With or Without Concurrent and Continuation Maintenance Veliparib (PARP Inhibitor) in Subjects With Previously Untreated Stages III or IV High-Grade Serous Epithelial Ovarian, Fallopian Tube, or Primary Peritoneal Cancer",
+ "conditions": [
+  "Ovarian Cancer",
+  "Ovarian Neoplasm"
+ ],
+ "phases": [
+  "PHASE3"
+ ],
+ "sponsor": {
+  "name": "AbbVie",
+  "class": "INDUSTRY"
+ },
+ "start": "2015-07-14",
+ "completion": "2023-10-05",
+ "why_stopped": "Business decision not related to patient safety",
+ "enrollment": {
+  "count": 1140,
+  "type": "ACTUAL"
+ },
+ "arm_groups": [
+  {
+   "label": "Placebo + Carboplatin + Paclitaxel -> Placebo",
+   "type": "ACTIVE_COMPARATOR",
+   "description": "Participants will receive placebo to veliparib orally twice a day in combination with carboplatin/paclitaxel for six 21-day cycles followed by placebo monotherapy continuous dosing for an additional thirty 21-day cycles.",
+   "interventionNames": [
+    "Drug: Paclitaxel",
+    "Drug: Carboplatin",
+    "Other: Placebo to Veliparib"
+   ]
+  },
+  {
+   "label": "Veliparib + Carboplatin + Paclitaxel -> Placebo",
+   "type": "EXPERIMENTAL",
+   "description": "Participants will receive 150 mg veliparib orally twice a day in combination with carboplatin/paclitaxel for six 21-day cycles followed by placebo monotherapy continuous dosing for an additional thirty 21-day cycles.",
+   "interventionNames": [
+    "Drug: Veliparib",
+    "Drug: Paclitaxel",
+    "Drug: Carboplatin",
+    "Other: Placebo to Veliparib"
+   ]
+  },
+  {
+   "label": "Veliparib + Carboplatin + Paclitaxel -> Veliparib",
+   "type": "EXPERIMENTAL",
+   "description": "Participants will receive 150 mg veliparib orally twice a day in combination with carboplatin/paclitaxel for six 21-day cycles followed by 300/400 mg veliparib monotherapy orally twice a day for an additional thirty 21-day cycles.",
+   "interventionNames": [
+    "Drug: Veliparib",
+    "Drug: Paclitaxel",
+    "Drug: Carboplatin"
+   ]
+  }
+ ],
+ "interventions": [
+  {
+   "type": "DRUG",
+   "name": "Veliparib",
+   "other_names": [
+    "ABT-888"
+   ]
+  },
+  {
+   "type": "DRUG",
+   "name": "Paclitaxel",
+   "other_names": []
+  },
+  {
+   "type": "DRUG",
+   "name": "Carboplatin",
+   "other_names": []
+  }
+ ],
+ "signal": {
+  "outcome_index": 0,
+  "title": "Progression-Free Survival (PFS) in the BRCA-deficient Population (Arm 3 vs Arm 1)",
+  "time_frame": "From randomization until the primary analysis data cut-off date of 03 May 2019, the median duration of follow-up was 28 months.",
+  "param_type": "MEDIAN",
+  "unit": "months",
+  "groups": {
+   "OG000": "Placebo + Carboplatin + Paclitaxel -> Placebo",
+   "OG001": "Veliparib + Carboplatin + Paclitaxel -> Placebo",
+   "OG002": "Veliparib + Carboplatin + Paclitaxel -> Veliparib"
+  },
+  "comparisons": [
+   {
+    "level": "A",
+    "groups": [
+     "OG002"
+    ],
+    "controls": [
+     "OG000"
+    ],
+    "significant": true,
+    "direction": 1,
+    "p": null,
+    "p_raw": "<0.001",
+    "test": "posted_p",
+    "ci": null
+   },
+   {
+    "level": "B",
+    "groups": [
+     "OG001"
+    ],
+    "controls": null,
+    "significant": null,
+    "direction": null,
+    "p": null,
+    "p_raw": null,
+    "test": null,
+    "ci": null
+   }
+  ],
+  "threshold": 0.025
+ },
+ "j1_subtype": "EXPLICIT_BUSINESS",
+ "openfda": {
+  "Veliparib": {
+   "drugsfda": {
+    "_http_error": 404
+   },
+   "labels": {
+    "_http_error": 404
+   }
+  },
+  "Paclitaxel": {
+   "drugsfda": [
+    {
+     "application": "ANDA212700",
+     "sponsor": "HENGRUI PHARMA",
+     "brand": [
+      "PACLITAXEL"
+     ],
+     "products": [
+      "PACLITAXEL"
+     ],
+     "first_approval": "20241008"
+    },
+    {
+     "application": "ANDA213434",
+     "sponsor": "MSN",
+     "brand": [
+      "PACLITAXEL"
+     ],
+     "products": [
+      "PACLITAXEL"
+     ],
+     "first_approval": "20200824"
+    },
+    {
+     "application": "NDA216338",
+     "sponsor": "TEVA PHARMS INC",
+     "brand": [
+      "PACLITAXEL"
+     ],
+     "products": [
+      "PACLITAXEL"
+     ],
+     "first_approval": "20230511"
+    },
+    {
+     "application": "ANDA216355",
+     "sponsor": "SHUANGCHENG",
+     "brand": [
+      "PACLITAXEL PROTEIN-BOUND PARTICLES FOR INJECTABLE SUSPENSION (ALBUMIN-BOUND)"
+     ],
+     "products": [
+      "PACLITAXEL"
+     ],
+     "first_approval": "20250515"
+    },
+    {
+     "application": "ANDA209657",
+     "sponsor": "CIPLA",
+     "brand": [
+      "PACLITAXEL 100MG PER VIAL",
+      "PACLITAXEL PROTEIN-BOUND PARTICLES"
+     ],
+     "products": [
+      "PACLITAXEL"
+     ],
+     "first_approval": "20250410"
+    }
+   ],
+   "labels": [
+    {
+     "generic": [
+      "PACLITAXEL"
+     ],
+     "brand": [
+      "Paclitaxel"
+     ],
+     "indications": "INDICATIONS AND USAGE Paclitaxel Injection, USP is indicated as subsequent therapy for the treatment of advanced carcinoma of the ovary. As first-line therapy, Paclitaxel Injection, USP is indicated in combination with cisplatin. Paclitaxel Injection, USP is indicated for the adjuvant treatment of node-positive breast cancer administered sequentially to standard doxorubicin-containing combination chemotherapy. In the clinical trial, there was an overall favorable effect on disease-free and overall survival in the total population of patients with receptor-positive and receptor-negative tumors, but the benefit has been specifically demonstrated by available data (median follow-up 30 months) only in the patients with estrogen and progesterone receptor-negative tumors (see CLINICAL STUDIES, Breast Carcinoma ). Paclitaxel Injection, USP is indicated for the treatment of breast cancer after failure of combination chemotherapy for metastatic disease or relapse within 6 months of adjuvant chemotherapy. Prior therapy should have included an anthracycline unless clinically contraindicated. Paclitaxel Injection, USP, in combination with cisplatin, is indicated for the first-line treatment of non-small cell lung cancer in patients who are not candidates for potentially curative surgery and/or radiation therapy. Paclitaxel Injection, USP is indicated for the second-line treatment of AIDS-related Kaposi's sarcoma."
+    },
+    {
+     "generic": [
+      "PACLITAXEL PROTEIN-BOUND PARTICLES"
+     ],
+     "brand": [
+      "Paclitaxel 100mg per vial"
+     ],
+     "indications": "1 INDICATIONS AND USAGE Paclitaxel is a microtubule inhibitor indicated for the treatment of: Metastatic breast cancer, after failure of combination chemotherapy for metastatic disease or relapse within 6 months of adjuvant chemotherapy. Prior therapy should have included an anthracycline unless clinically contraindicated. ( 1.1 ) Locally advanced or metastatic non-small cell lung cancer (NSCLC), as first-line treatment in combination with carboplatin, in patients who are not candidates for curative surgery or radiation therapy. ( 1.2 ) Metastatic adenocarcinoma of the pancreas as first-line treatment, in combination with gemcitabine. ( 1.3 ) 1.1 Metastatic Breast Cancer Paclitaxel protein-bound particles for injectable suspension (albumin-bound) is indicated for the treatment of breast cancer after failure of combination chemotherapy for metastatic disease or relapse within 6 months of adjuvant chemotherapy. Prior therapy should have included an anthracycline unless clinically contraindicated. 1.2 Non-Small Cell Lung Cancer Paclitaxel protein-bound particles for injectable suspension (albumin-bound) is indicated for the first-line treatment of locally advanced or metastatic non-small cell lung cancer, in combination with carboplatin, in patients who are not candidates for curative surgery or radiation therapy. 1.3 Adenocarcinoma of the Pancreas Paclitaxel protein-bound particles for injectable suspension (albumin-bound) is indicated for the first-line treatment of patients w"
+    },
+    {
+     "generic": [
+      "PACLITAXEL"
+     ],
+     "brand": [
+      "Paclitaxel"
+     ],
+     "indications": "1 INDICATIONS AND USAGE Metastatic breast cancer, after failure of combination chemotherapy for metastatic disease or relapse within 6 months of adjuvant chemotherapy. Prior therapy should have included an anthracycline unless clinically contraindicated. (1.1) Locally advanced or metastatic non-small cell lung cancer (NSCLC), as first-line treatment in combination with carboplatin, in patients who are not candidates for curative surgery or radiation therapy. (1.2) Metastatic adenocarcinoma of the pancreas as first-line treatment, in combination with gemcitabine. (1.3) 1.1 Metastatic Breast Cancer Paclitaxel protein-bound particles for injectable suspension (albumin-bound) is indicated for the treatment of breast cancer after failure of combination chemotherapy for metastatic disease or relapse within 6 months of adjuvant chemotherapy. Prior therapy should have included an anthracycline unless clinically contraindicated. 1.2 Non-Small Cell Lung Cancer Paclitaxel protein-bound particles for injectable suspension (albumin-bound) is indicated for the first-line treatment of locally advanced or metastatic non-small cell lung cancer, in combination with carboplatin, in patients who are not candidates for curative surgery or radiation therapy. 1.3 Adenocarcinoma of the Pancreas Paclitaxel protein-bound particles for injectable suspension (albumin-bound) is indicated for the first-line treatment of patients with metastatic adenocarcinoma of the pancreas, in combination with gemcitabi"
+    }
+   ]
+  },
+  "Carboplatin": {
+   "drugsfda": [
+    {
+     "application": "NDA219921",
+     "sponsor": "AVYXA HOLDINGS",
+     "brand": [
+      "KYXATA"
+     ],
+     "products": [
+      "KYXATA",
+      "KYXATA",
+      "KYXATA"
+     ],
+     "first_approval": "20250808"
+    },
+    {
+     "application": "ANDA205487",
+     "sponsor": "EUGIA PHARMA",
+     "brand": [
+      "CARBOPLATIN"
+     ],
+     "products": [
+      "CARBOPLATIN",
+      "CARBOPLATIN",
+      "CARBOPLATIN",
+      "CARBOPLATIN"
+     ],
+     "first_approval": "20160328"
+    },
+    {
+     "application": "ANDA076517",
+     "sponsor": "HOSPIRA",
+     "brand": [
+      "CARBOPLATIN"
+     ],
+     "products": [
+      "CARBOPLATIN",
+      "CARBOPLATIN",
+      "CARBOPLATIN"
+     ],
+     "first_approval": "20041014"
+    },
+    {
+     "application": "ANDA206775",
+     "sponsor": "ACCORD HLTHCARE",
+     "brand": [
+      "CARBOPLATIN"
+     ],
+     "products": [
+      "CARBOPLATIN",
+      "CARBOPLATIN",
+      "CARBOPLATIN",
+      "CARBOPLATIN",
+      "CARBOPLATIN"
+     ],
+     "first_approval": "20170209"
+    },
+    {
+     "application": "ANDA077059",
+     "sponsor": "HOSPIRA",
+     "brand": [
+      "CARBOPLATIN"
+     ],
+     "products": [
+      "CARBOPLATIN"
+     ],
+     "first_approval": "20041123"
+    }
+   ],
+   "labels": [
+    {
+     "generic": [
+      "CARBOPLATIN"
+     ],
+     "brand": [
+      "CARBOPLATIN"
+     ],
+     "indications": "INDICATIONS Initial Treatment of Advanced Ovarian Carcinoma Carboplatin injection is indicated for the initial treatment of advanced ovarian carcinoma in established combination with other approved chemotherapeutic agents. One established combination regimen consists of carboplatin and cyclophosphamide. Two randomized controlled studies conducted by the NCIC and SWOG with carboplatin versus cisplatin, both in combination with cyclophosphamide, have demonstrated equivalent overall survival between the two groups (see CLINICAL STUDIES ). There is limited statistical power to demonstrate equivalence in overall pathologic complete response rates and long-term survival (\u2265 3 years) because of the small number of patients with these outcomes: the small number of patients with residual tumor < 2 cm after initial surgery also limits the statistical power to demonstrate equivalence in this subgroup. Secondary Treatment of Advanced Ovarian Carcinoma Carboplatin injection is indicated for the palliative treatment of patients with ovarian carcinoma recurrent after prior chemotherapy, including patients who have been previously treated with cisplatin. Within the group of patients previously treated with cisplatin, those who have developed progressive disease while receiving cisplatin therapy may have a decreased response rate."
+    },
+    {
+     "generic": [
+      "CARBOPLATIN"
+     ],
+     "brand": [
+      "Carboplatin"
+     ],
+     "indications": "INDICATIONS Initial Treatment of Advanced Ovarian Carcinoma Carboplatin Injection is indicated for the initial treatment of advanced ovarian carcinoma in established combination with other approved chemotherapeutic agents. One established combination regimen consists of Carboplatin Injection and cyclophosphamide. Two randomized controlled studies conducted by the NCIC and SWOG with carboplatin versus cisplatin, both in combination with cyclophosphamide, have demonstrated equivalent overall survival between the two groups (see CLINICAL STUDIES ). There is limited statistical power to demonstrate equivalence in overall pathologic complete response rates and long-term survival (\u2265 3 years) because of the small number of patients with these outcomes: the small number of patients with residual tumor <2 cm after initial surgery also limits the statistical power to demonstrate equivalence in this subgroup. Secondary Treatment of Advanced Ovarian Carcinoma Carboplatin Injection is indicated for the palliative treatment of patients with ovarian carcinoma recurrent after prior chemotherapy, including patients who have been previously treated with cisplatin. Within the group of patients previously treated with cisplatin, those who have developed progressive disease while receiving cisplatin therapy may have a decreased response rate."
+    },
+    {
+     "generic": [
+      "CARBOPLATIN"
+     ],
+     "brand": [
+      "Carboplatin"
+     ],
+     "indications": "INDICATIONS Initial Treatment of Advanced Ovarian Carcinoma Carboplatin injection is indicated for the initial treatment of advanced ovarian carcinoma in established combination with other approved chemotherapeutic agents. One established combination regimen consists of carboplatin and cyclophosphamide. Two randomized controlled studies conducted by the NCIC and SWOG with carboplatin versus cisplatin, both in combination with cyclophosphamide, have demonstrated equivalent overall survival between the two groups (see CLINICAL STUDIES ). There is limited statistical power to demonstrate equivalence in overall pathologic complete response rates and long-term survival (\u2265 3 years) because of the small number of patients with these outcomes: the small number of patients with residual tumor < 2 cm after initial surgery also limits the statistical power to demonstrate equivalence in this subgroup. Secondary Treatment of Advanced Ovarian Carcinoma Carboplatin injection is indicated for the palliative treatment of patients with ovarian carcinoma recurrent after prior chemotherapy, including patients who have been previously treated with cisplatin. Within the group of patients previously treated with cisplatin, those who have developed progressive disease while receiving cisplatin therapy may have a decreased response rate."
+    }
+   ]
+  }
+ },
+ "later_studies": {
+  "Veliparib | Ovarian Cancer": [],
+  "Veliparib | Ovarian Neoplasm": [],
+  "Paclitaxel | Ovarian Cancer": [
+   {
+    "nct_id": "NCT03353831",
+    "title": "Atezolizumab With Bevacizumab and Chemotherapy vs Bevacizumab and Chemotherapy in Early Relapse Ovarian Cancer",
+    "status": "COMPLETED",
+    "start": "2018-09-11",
+    "phases": [
+     "PHASE3"
+    ],
+    "interventions": [
+     "Bevacizumab",
+     "Atezolizumab",
+     "Chemotherapy",
+     "Placebos"
+    ],
+    "conditions": [
+     "Recurrent Ovarian Carcinoma"
+    ]
+   },
+   {
+    "nct_id": "NCT03430700",
+    "title": "Trial of Pembrolizumab Following Weekly Paclitaxel for Platinum-resistant Ovarian, Fallopian Tube or Peritoneal Cancer",
+    "status": "COMPLETED",
+    "start": "2019-05-16",
+    "phases": [
+     "PHASE2"
+    ],
+    "interventions": [
+     "Pembrolizumab"
+    ],
+    "conditions": [
+     "Ovarian Cancer",
+     "Fallopian Tube Cancer",
+     "Peritoneal Cancer"
+    ]
+   },
+   {
+    "nct_id": "NCT06404671",
+    "title": "Timing of Surgery After Neoadjuvant Chemotherapy for Advanced Ovarian Cancer",
+    "status": "RECRUITING",
+    "start": "2023-09-15",
+    "phases": [
+     "NA"
+    ],
+    "interventions": [
+     "Delayed interval cytoreductive surgery (DICS)",
+     "Early interval cytoreductive surgery (EICS)"
+    ],
+    "conditions": [
+     "Ovarian Epithelial Cancer"
+    ]
+   },
+   {
+    "nct_id": "NCT03989336",
+    "title": "A Study of the Pan-immunotherapy in Patients With Relapsed/Refractory Ovarian Cancer",
+    "status": "COMPLETED",
+    "start": "2020-12-23",
+    "phases": [
+     "PHASE2"
+    ],
+    "interventions": [
+     "Manganese Chloride",
+     "nab-paclitaxel",
+     "Platinum chemotherapy",
+     "Sintilimab"
+    ],
+    "conditions": [
+     "Ovarian Cancer"
+    ]
+   },
+   {
+    "nct_id": "NCT02855944",
+    "title": "ARIEL4: A Study of Rucaparib Versus Chemotherapy BRCA Mutant Ovarian, Fallopian Tube, or Primary Peritoneal Cancer Patients",
+    "status": "COMPLETED",
+    "start": "2017-03-01",
+    "phases": [
+     "PHASE3"
+    ],
+    "interventions": [
+     "Chemotherapy",
+     "Rucaparib"
+    ],
+    "conditions": [
+     "Ovarian Cancer",
+     "Epithelial Ovarian Cancer",
+     "Fallopian Tube Cancer",
+     "Peritoneal Cancer"
+    ]
+   },
+   {
+    "nct_id": "NCT07068178",
+    "title": "Evaluating the Efficacy of Hyperthermic Intraperitoneal Treatment to Enhance the Sensitivity of Immune Checkpoint Inhibitor in Patients With Advanced Ovarian Cancer\uff1a A Single-arm Study",
+    "status": "NOT_YET_RECRUITING",
+    "start": "2025-08",
+    "phases": [
+     "PHASE2"
+    ],
+    "interventions": [
+     "ICI-HIPET"
+    ],
+    "conditions": [
+     "HIPEC",
+     "Ovarian Serous Adenocarcinoma"
+    ]
+   },
+   {
+    "nct_id": "NCT07105553",
+    "title": "Glove Compression for Chemotherapy-Induced Neuropathy",
+    "status": "COMPLETED",
+    "start": "2024-01-01",
+    "phases": [
+     "NA"
+    ],
+    "interventions": [
+     "Surgical Glove Compression"
+    ],
+    "conditions": [
+     "Chemotherapy-induced Peripheral Neuropathy (CIPN)",
+     "Gynecologic Cancers",
+     "Ovarian Cancer (OvCa)",
+     "Endometrial Cancer"
+    ]
+   },
+   {
+    "nct_id": "NCT04931342",
+    "title": "A Study Evaluating the Efficacy and Safety of Biomarker-Driven Therapies in Patients With Persistent or Recurrent Rare Epithelial Ovarian Tumors",
+    "status": "ACTIVE_NOT_RECRUITING",
+    "start": "2021-10-07",
+    "phases": [
+     "PHASE2"
+    ],
+    "interventions": [
+     "Ipatasertib",
+     "Cobimetinib",
+     "Trastuzumab Emtansine",
+     "Atezolizumab",
+     "Bevacizumab",
+     "Paclitaxel",
+     "Giredestrant",
+     "Abemaciclib",
+     "Inavolisib",
+     "Palbociclib",
+     "Letrozole",
+     "Olaparib",
+     "Luteinizing Hormone-Releasing Hormone (LHRH) Agonists",
+     "Cyclophosphamide",
+     "Inavolisib"
+    ],
+    "conditions": [
+     "Ovarian Cancer"
+    ]
+   },
+   {
+    "nct_id": "NCT06434610",
+    "title": "A Study of B013 in Combination With Paclitaxel in Patients With Platinum-resistant Recurrent Ovarian Cancer.",
+    "status": "RECRUITING",
+    "start": "2024-07-11",
+    "phases": [
+     "PHASE2"
+    ],
+    "interventions": [
+     "B013",
+     "Paclitaxel",
+     "Placebo"
+    ],
+    "conditions": [
+     "Platinum-resistant Recurrent Ovarian Cancer"
+    ]
+   },
+   {
+    "nct_id": "NCT03602859",
+    "title": "A Comparison of Platinum-based Therapy With TSR-042 and Niraparib Versus Standard of Care (SOC) Platinum-based Therapy as First-line Treatment of Stage III or IV Nonmucinous Epithelial Ovarian Cancer",
+    "status": "ACTIVE_NOT_RECRUITING",
+    "start": "2018-10-11",
+    "phases": [
+     "PHASE3"
+    ],
+    "interventions": [
+     "Niraparib",
+     "Dostarlimab (TSR-042)",
+     "Standard of care",
+     "Dostarlimab-Placebo",
+     "Niraparib-Placebo"
+    ],
+    "conditions": [
+     "Ovarian Neoplasms",
+     "Ovarian, Fallopian Tube and Primary Peritoneal Carcinoma"
+    ]
+   },
+   {
+    "nct_id": "NCT05185947",
+    "title": "Intravenous and Intraperitoneal Paclitaxel and Oral Nilotinib for Peritoneal Carcinomatosis",
+    "status": "COMPLETED",
+    "start": "2022-10-13",
+    "phases": [
+     "PHASE2"
+    ],
+    "interventions": [
+     "Paclitaxel",
+     "Nilotinib",
+     "ECG",
+     "CT Scan CAP",
+     "Laparoscopy",
+     "Peritoneal biopsies + ascites washings"
+    ],
+    "conditions": [
+     "Gynecologic Cancer",
+     "Gynecologic Neoplasms",
+     "Peritoneal Carcinomatosis",
+     "Peritoneal Neoplasms",
+     "Ovarian Cancer",
+     "Ovarian Neoplasms",
+     "Colorectal Cancer",
+     "Colorectal Neoplasms",
+     "Appendiceal Cancer",
+     "Appendiceal Neoplasms",
+     "Cholangiocarcinoma",
+     "Breast Cancer"
+    ]
+   },
+   {
+    "nct_id": "NCT04781088",
+    "title": "Lenvatinib, Pembrolizumab, and Paclitaxel for Treatment of Recurrent Endometrial, Epithelial Ovarian, Fallopian Tube, or Primary Peritoneal Cancer",
+    "status": "ACTIVE_NOT_RECRUITING",
+    "start": "2021-09-01",
+    "phases": [
+     "PHASE2"
+    ],
+    "interventions": [
+     "Lenvatinib",
+     "Paclitaxel",
+     "Pembrolizumab"
+    ],
+    "conditions": [
+     "Platinum-Resistant Fallopian Tube Carcinoma",
+     "Platinum-Resistant Ovarian Carcinoma",
+     "Platinum-Resistant Primary Peritoneal Carcinoma",
+     "Recurrent Endometrial Carcinoma",
+     "Recurrent Fallopian Tube Carcinoma",
+     "Recurrent Ovarian Carcinoma",
+     "Recurrent Primary Peritoneal Carcinoma"
+    ]
+   },
+   {
+    "nct_id": "NCT07171528",
+    "title": "Secondary Cytoreductive Surgery After Chemotherapy for Recurrent Epithelial Ovarian Cancer",
+    "status": "RECRUITING",
+    "start": "2025-09-10",
+    "phases": [
+     "PHASE2"
+    ],
+    "interventions": [
+     "Secondary Cytoreductive Surgery"
+    ],
+    "conditions": [
+     "Ovarian Cancer"
+    ]
+   },
+   {
+    "nct_id": "NCT05824975",
+    "title": "A Study to Evaluate the Safety and Therapeutic Activity of GI-102 As a Single Agent and in Combination with Conventional Anti-cancer Drugs, Pembrolizumab or Trastuzumab Deruxtecan(T-DXd) in Patients with Advanced Solid Tumors (KEYNOTE-G08)",
+    "status": "RECRUITING",
+    "start": "2023-05-30",
+    "phases": [
+     "PHASE1",
+     "PHASE2"
+    ],
+    "interventions": [
+     "GI-102 subcutaneous (SC)",
+     "GI-102",
+     "doxorubicin",
+     "paclitaxel",
+     "bevacizumab",
+     "eribulin",
+     "trastuzumab deruxtecan (T-DXd)",
+     "pembrolizumab",
+     "GI-102"
+    ],
+    "conditions": [
+     "Advanced Solid Tumor",
+     "Metastatic Solid Tumor",
+     "Soft Tissue Sarcoma (STS)",
+     "Platinum-resistant Ovarian Cancer (PROC)",
+     "Hepatocellular Carcinoma (HCC)",
+     "Colorectal Cancer (CRC)",
+     "HER2 Negative Breast Cancer",
+     "Cutaneous Melanoma",
+     "Renal Cell Carcinoma (RCC)"
+    ]
+   },
+   {
+    "nct_id": "NCT06492070",
+    "title": "Cryocompression With or Without Cilostazol for the Prevention of Paclitaxel-induced Neuropathy in Patients With Gynecological Cancers",
+    "status": "RECRUITING",
+    "start": "2024-08-01",
+    "phases": [
+     "PHASE2"
+    ],
+    "interventions": [
+     "Best Practice",
+     "Cilostazol",
+     "Cryocompression Therapy",
+     "Paclitaxel",
+     "Quality-of-Life Assessment"
+    ],
+    "conditions": [
+     "Cervical Carcinoma",
+     "Fallopian Tube Carcinoma",
+     "Malignant Solid Neoplasm",
+     "Malignant Uterine Neoplasm",
+     "Ovarian Carcinoma",
+     "Primary Peritoneal Carcinoma",
+     "Vulvar Carcinoma"
+    ]
+   },
+   {
+    "nct_id": "NCT03574779",
+    "title": "A Study to Evaluate the Efficacy and Safety of Novel Treatment Combinations in Participants With Ovarian Cancer",
+    "status": "COMPLETED",
+    "start": "2018-11-15",
+    "phases": [
+     "PHASE2"
+    ],
+    "interventions": [
+     "Niraparib",
+     "TSR-042",
+     "Bevacizumab",
+     "Carboplatin",
+     "Paclitaxel"
+    ],
+    "conditions": [
+     "Ovarian Neoplasms"
+    ]
+   },
+   {
+    "nct_id": "NCT05200260",
+    "title": "Surgery Combined With Maintenance Targeted Therapy in the Treatment of Advanced Ovarian Cancer",
+    "status": "RECRUITING",
+    "start": "2022-07-13",
+    "phases": [
+     "PHASE2"
+    ],
+    "interventions": [
+     "Primary debulking surgery",
+     "Neoadjuvant chemotherapy",
+     "PARP inhibitor",
+     "Bevacizumab"
+    ],
+    "conditions": [
+     "Ovarian Cancer",
+     "Fallopian Tube Cancer",
+     "Primary Peritoneal Carcinoma"
+    ]
+   },
+   {
+    "nct_id": "NCT03901118",
+    "title": "Chiauranib in Combination With Chemotherapy in Patients With Ovarian Cancer",
+    "status": "COMPLETED",
+    "start": "2019-07-01",
+    "phases": [
+     "PHASE2"
+    ],
+    "interventions": [
+     "chiauranib",
+     "etoposide",
+     "paclitaxel"
+    ],
+    "conditions": [
+     "Ovarian Cancer"
+    ]
+   },
+   {
+    "nct_id": "NCT04644068",
+    "title": "Study of AZD5305 as Monotherapy and in Combination With Anti-cancer Agents in Patients With Advanced Solid Malignancies",
+    "status": "ACTIVE_NOT_RECRUITING",
+    "start": "2020-11-12",
+    "phases": [
+     "PHASE1",
+     "PHASE2"
+    ],
+    "interventions": [
+     "AZD5305",
+     "Paclitaxel",
+     "Carboplatin",
+     "T- Dxd",
+     "Dato-DXd",
+     "Camizestrant"
+    ],
+    "conditions": [
+     "Ovarian Cancer",
+     "Breast Cancer",
+     "Pancreatic Cancer",
+     "Prostate Cancer",
+     "Additional Indications Below for Module 4 and 5",
+     "Non-small Cell Lung Cancer",
+     "Colorectal Cancer",
+     "Bladder Cancer",
+     "Gastric Cancer",
+     "Biliary Cancer",
+     "Cervical Cancer",
+     "Endometrial Cancer",
+     "Small Cell Lung Cancer Only in Module 5"
+    ]
+   },
+   {
+    "nct_id": "NCT03314935",
+    "title": "A Phase 1/2 Study of INCB001158 in Combination With Chemotherapy in Subjects With Solid Tumors",
+    "status": "COMPLETED",
+    "start": "2017-11-21",
+    "phases": [
+     "PHASE1",
+     "PHASE2"
+    ],
+    "interventions": [
+     "INCB001158",
+     "Oxaliplatin",
+     "Leucovorin",
+     "5-Fluorouracil",
+     "Gemcitabine",
+     "Cisplatin",
+     "Paclitaxel"
+    ],
+    "conditions": [
+     "Biliary Tract Cancer (BTC)",
+     "Colorectal Cancer (CRC)",
+     "Endometrial Cancer",
+     "Gastroesophageal Cancer (GC)",
+     "Ovarian Cancer",
+     "Solid Tumors"
+    ]
+   },
+   {
+    "nct_id": "NCT04608409",
+    "title": "Dose Escalation of Lapatinib With Paclitaxel in Ovarian Cancer",
+    "status": "COMPLETED",
+    "start": "2021-03-17",
+    "phases": [
+     "PHASE1"
+    ],
+    "interventions": [
+     "Lapatinib and Paclitaxel"
+    ],
+    "conditions": [
+     "Ovarian Cancer"
+    ]
+   },
+   {
+    "nct_id": "NCT03657966",
+    "title": "DCVAC/OvCa After Standard-of-care Chemotherapy in Women With Relapse of Platinum-sensitive Epithelial Ovarian Cancer",
+    "status": "COMPLETED",
+    "start": "2017-11-23",
+    "phases": [
+     "PHASE2"
+    ],
+    "interventions": [
+     "DCVAC/OvCa",
+     "Standard of Care Chemotherapy"
+    ],
+    "conditions": [
+     "Ovarian Cancer Recurrent"
+    ]
+   }
+  ],
+  "Paclitaxel | Ovarian Neoplasm": [
+   {
+    "nct_id": "NCT03353831",
+    "title": "Atezolizumab With Bevacizumab and Chemotherapy vs Bevacizumab and Chemotherapy in Early Relapse Ovarian Cancer",
+    "status": "COMPLETED",
+    "start": "2018-09-11",
+    "phases": [
+     "PHASE3"
+    ],
+    "interventions": [
+     "Bevacizumab",
+     "Atezolizumab",
+     "Chemotherapy",
+     "Placebos"
+    ],
+    "conditions": [
+     "Recurrent Ovarian Carcinoma"
+    ]
+   },
+   {
+    "nct_id": "NCT03430700",
+    "title": "Trial of Pembrolizumab Following Weekly Paclitaxel for Platinum-resistant Ovarian, Fallopian Tube or Peritoneal Cancer",
+    "status": "COMPLETED",
+    "start": "2019-05-16",
+    "phases": [
+     "PHASE2"
+    ],
+    "interventions": [
+     "Pembrolizumab"
+    ],
+    "conditions": [
+     "Ovarian Cancer",
+     "Fallopian Tube Cancer",
+     "Peritoneal Cancer"
+    ]
+   },
+   {
+    "nct_id": "NCT06404671",
+    "title": "Timing of Surgery After Neoadjuvant Chemotherapy for Advanced Ovarian Cancer",
+    "status": "RECRUITING",
+    "start": "2023-09-15",
+    "phases": [
+     "NA"
+    ],
+    "interventions": [
+     "Delayed interval cytoreductive surgery (DICS)",
+     "Early interval cytoreductive surgery (EICS)"
+    ],
+    "conditions": [
+     "Ovarian Epithelial Cancer"
+    ]
+   },
+   {
+    "nct_id": "NCT03989336",
+    "title": "A Study of the Pan-immunotherapy in Patients With Relapsed/Refractory Ovarian Cancer",
+    "status": "COMPLETED",
+    "start": "2020-12-23",
+    "phases": [
+     "PHASE2"
+    ],
+    "interventions": [
+     "Manganese Chloride",
+     "nab-paclitaxel",
+     "Platinum chemotherapy",
+     "Sintilimab"
+    ],
+    "conditions": [
+     "Ovarian Cancer"
+    ]
+   },
+   {
+    "nct_id": "NCT02855944",
+    "title": "ARIEL4: A Study of Rucaparib Versus Chemotherapy BRCA Mutant Ovarian, Fallopian Tube, or Primary Peritoneal Cancer Patients",
+    "status": "COMPLETED",
+    "start": "2017-03-01",
+    "phases": [
+     "PHASE3"
+    ],
+    "interventions": [
+     "Chemotherapy",
+     "Rucaparib"
+    ],
+    "conditions": [
+     "Ovarian Cancer",
+     "Epithelial Ovarian Cancer",
+     "Fallopian Tube Cancer",
+     "Peritoneal Cancer"
+    ]
+   },
+   {
+    "nct_id": "NCT07068178",
+    "title": "Evaluating the Efficacy of Hyperthermic Intraperitoneal Treatment to Enhance the Sensitivity of Immune Checkpoint Inhibitor in Patients With Advanced Ovarian Cancer\uff1a A Single-arm Study",
+    "status": "NOT_YET_RECRUITING",
+    "start": "2025-08",
+    "phases": [
+     "PHASE2"
+    ],
+    "interventions": [
+     "ICI-HIPET"
+    ],
+    "conditions": [
+     "HIPEC",
+     "Ovarian Serous Adenocarcinoma"
+    ]
+   },
+   {
+    "nct_id": "NCT07105553",
+    "title": "Glove Compression for Chemotherapy-Induced Neuropathy",
+    "status": "COMPLETED",
+    "start": "2024-01-01",
+    "phases": [
+     "NA"
+    ],
+    "interventions": [
+     "Surgical Glove Compression"
+    ],
+    "conditions": [
+     "Chemotherapy-induced Peripheral Neuropathy (CIPN)",
+     "Gynecologic Cancers",
+     "Ovarian Cancer (OvCa)",
+     "Endometrial Cancer"
+    ]
+   },
+   {
+    "nct_id": "NCT04931342",
+    "title": "A Study Evaluating the Efficacy and Safety of Biomarker-Driven Therapies in Patients With Persistent or Recurrent Rare Epithelial Ovarian Tumors",
+    "status": "ACTIVE_NOT_RECRUITING",
+    "start": "2021-10-07",
+    "phases": [
+     "PHASE2"
+    ],
+    "interventions": [
+     "Ipatasertib",
+     "Cobimetinib",
+     "Trastuzumab Emtansine",
+     "Atezolizumab",
+     "Bevacizumab",
+     "Paclitaxel",
+     "Giredestrant",
+     "Abemaciclib",
+     "Inavolisib",
+     "Palbociclib",
+     "Letrozole",
+     "Olaparib",
+     "Luteinizing Hormone-Releasing Hormone (LHRH) Agonists",
+     "Cyclophosphamide",
+     "Inavolisib"
+    ],
+    "conditions": [
+     "Ovarian Cancer"
+    ]
+   },
+   {
+    "nct_id": "NCT06434610",
+    "title": "A Study of B013 in Combination With Paclitaxel in Patients With Platinum-resistant Recurrent Ovarian Cancer.",
+    "status": "RECRUITING",
+    "start": "2024-07-11",
+    "phases": [
+     "PHASE2"
+    ],
+    "interventions": [
+     "B013",
+     "Paclitaxel",
+     "Placebo"
+    ],
+    "conditions": [
+     "Platinum-resistant Recurrent Ovarian Cancer"
+    ]
+   },
+   {
+    "nct_id": "NCT03602859",
+    "title": "A Comparison of Platinum-based Therapy With TSR-042 and Niraparib Versus Standard of Care (SOC) Platinum-based Therapy as First-line Treatment of Stage III or IV Nonmucinous Epithelial Ovarian Cancer",
+    "status": "ACTIVE_NOT_RECRUITING",
+    "start": "2018-10-11",
+    "phases": [
+     "PHASE3"
+    ],
+    "interventions": [
+     "Niraparib",
+     "Dostarlimab (TSR-042)",
+     "Standard of care",
+     "Dostarlimab-Placebo",
+     "Niraparib-Placebo"
+    ],
+    "conditions": [
+     "Ovarian Neoplasms",
+     "Ovarian, Fallopian Tube and Primary Peritoneal Carcinoma"
+    ]
+   },
+   {
+    "nct_id": "NCT05185947",
+    "title": "Intravenous and Intraperitoneal Paclitaxel and Oral Nilotinib for Peritoneal Carcinomatosis",
+    "status": "COMPLETED",
+    "start": "2022-10-13",
+    "phases": [
+     "PHASE2"
+    ],
+    "interventions": [
+     "Paclitaxel",
+     "Nilotinib",
+     "ECG",
+     "CT Scan CAP",
+     "Laparoscopy",
+     "Peritoneal biopsies + ascites washings"
+    ],
+    "conditions": [
+     "Gynecologic Cancer",
+     "Gynecologic Neoplasms",
+     "Peritoneal Carcinomatosis",
+     "Peritoneal Neoplasms",
+     "Ovarian Cancer",
+     "Ovarian Neoplasms",
+     "Colorectal Cancer",
+     "Colorectal Neoplasms",
+     "Appendiceal Cancer",
+     "Appendiceal Neoplasms",
+     "Cholangiocarcinoma",
+     "Breast Cancer"
+    ]
+   },
+   {
+    "nct_id": "NCT04781088",
+    "title": "Lenvatinib, Pembrolizumab, and Paclitaxel for Treatment of Recurrent Endometrial, Epithelial Ovarian, Fallopian Tube, or Primary Peritoneal Cancer",
+    "status": "ACTIVE_NOT_RECRUITING",
+    "start": "2021-09-01",
+    "phases": [
+     "PHASE2"
+    ],
+    "interventions": [
+     "Lenvatinib",
+     "Paclitaxel",
+     "Pembrolizumab"
+    ],
+    "conditions": [
+     "Platinum-Resistant Fallopian Tube Carcinoma",
+     "Platinum-Resistant Ovarian Carcinoma",
+     "Platinum-Resistant Primary Peritoneal Carcinoma",
+     "Recurrent Endometrial Carcinoma",
+     "Recurrent Fallopian Tube Carcinoma",
+     "Recurrent Ovarian Carcinoma",
+     "Recurrent Primary Peritoneal Carcinoma"
+    ]
+   },
+   {
+    "nct_id": "NCT07171528",
+    "title": "Secondary Cytoreductive Surgery After Chemotherapy for Recurrent Epithelial Ovarian Cancer",
+    "status": "RECRUITING",
+    "start": "2025-09-10",
+    "phases": [
+     "PHASE2"
+    ],
+    "interventions": [
+     "Secondary Cytoreductive Surgery"
+    ],
+    "conditions": [
+     "Ovarian Cancer"
+    ]
+   },
+   {
+    "nct_id": "NCT05824975",
+    "title": "A Study to Evaluate the Safety and Therapeutic Activity of GI-102 As a Single Agent and in Combination with Conventional Anti-cancer Drugs, Pembrolizumab or Trastuzumab Deruxtecan(T-DXd) in Patients with Advanced Solid Tumors (KEYNOTE-G08)",
+    "status": "RECRUITING",
+    "start": "2023-05-30",
+    "phases": [
+     "PHASE1",
+     "PHASE2"
+    ],
+    "interventions": [
+     "GI-102 subcutaneous (SC)",
+     "GI-102",
+     "doxorubicin",
+     "paclitaxel",
+     "bevacizumab",
+     "eribulin",
+     "trastuzumab deruxtecan (T-DXd)",
+     "pembrolizumab",
+     "GI-102"
+    ],
+    "conditions": [
+     "Advanced Solid Tumor",
+     "Metastatic Solid Tumor",
+     "Soft Tissue Sarcoma (STS)",
+     "Platinum-resistant Ovarian Cancer (PROC)",
+     "Hepatocellular Carcinoma (HCC)",
+     "Colorectal Cancer (CRC)",
+     "HER2 Negative Breast Cancer",
+     "Cutaneous Melanoma",
+     "Renal Cell Carcinoma (RCC)"
+    ]
+   },
+   {
+    "nct_id": "NCT06492070",
+    "title": "Cryocompression With or Without Cilostazol for the Prevention of Paclitaxel-induced Neuropathy in Patients With Gynecological Cancers",
+    "status": "RECRUITING",
+    "start": "2024-08-01",
+    "phases": [
+     "PHASE2"
+    ],
+    "interventions": [
+     "Best Practice",
+     "Cilostazol",
+     "Cryocompression Therapy",
+     "Paclitaxel",
+     "Quality-of-Life Assessment"
+    ],
+    "conditions": [
+     "Cervical Carcinoma",
+     "Fallopian Tube Carcinoma",
+     "Malignant Solid Neoplasm",
+     "Malignant Uterine Neoplasm",
+     "Ovarian Carcinoma",
+     "Primary Peritoneal Carcinoma",
+     "Vulvar Carcinoma"
+    ]
+   },
+   {
+    "nct_id": "NCT03574779",
+    "title": "A Study to Evaluate the Efficacy and Safety of Novel Treatment Combinations in Participants With Ovarian Cancer",
+    "status": "COMPLETED",
+    "start": "2018-11-15",
+    "phases": [
+     "PHASE2"
+    ],
+    "interventions": [
+     "Niraparib",
+     "TSR-042",
+     "Bevacizumab",
+     "Carboplatin",
+     "Paclitaxel"
+    ],
+    "conditions": [
+     "Ovarian Neoplasms"
+    ]
+   },
+   {
+    "nct_id": "NCT05200260",
+    "title": "Surgery Combined With Maintenance Targeted Therapy in the Treatment of Advanced Ovarian Cancer",
+    "status": "RECRUITING",
+    "start": "2022-07-13",
+    "phases": [
+     "PHASE2"
+    ],
+    "interventions": [
+     "Primary debulking surgery",
+     "Neoadjuvant chemotherapy",
+     "PARP inhibitor",
+     "Bevacizumab"
+    ],
+    "conditions": [
+     "Ovarian Cancer",
+     "Fallopian Tube Cancer",
+     "Primary Peritoneal Carcinoma"
+    ]
+   },
+   {
+    "nct_id": "NCT03901118",
+    "title": "Chiauranib in Combination With Chemotherapy in Patients With Ovarian Cancer",
+    "status": "COMPLETED",
+    "start": "2019-07-01",
+    "phases": [
+     "PHASE2"
+    ],
+    "interventions": [
+     "chiauranib",
+     "etoposide",
+     "paclitaxel"
+    ],
+    "conditions": [
+     "Ovarian Cancer"
+    ]
+   },
+   {
+    "nct_id": "NCT04644068",
+    "title": "Study of AZD5305 as Monotherapy and in Combination With Anti-cancer Agents in Patients With Advanced Solid Malignancies",
+    "status": "ACTIVE_NOT_RECRUITING",
+    "start": "2020-11-12",
+    "phases": [
+     "PHASE1",
+     "PHASE2"
+    ],
+    "interventions": [
+     "AZD5305",
+     "Paclitaxel",
+     "Carboplatin",
+     "T- Dxd",
+     "Dato-DXd",
+     "Camizestrant"
+    ],
+    "conditions": [
+     "Ovarian Cancer",
+     "Breast Cancer",
+     "Pancreatic Cancer",
+     "Prostate Cancer",
+     "Additional Indications Below for Module 4 and 5",
+     "Non-small Cell Lung Cancer",
+     "Colorectal Cancer",
+     "Bladder Cancer",
+     "Gastric Cancer",
+     "Biliary Cancer",
+     "Cervical Cancer",
+     "Endometrial Cancer",
+     "Small Cell Lung Cancer Only in Module 5"
+    ]
+   },
+   {
+    "nct_id": "NCT03314935",
+    "title": "A Phase 1/2 Study of INCB001158 in Combination With Chemotherapy in Subjects With Solid Tumors",
+    "status": "COMPLETED",
+    "start": "2017-11-21",
+    "phases": [
+     "PHASE1",
+     "PHASE2"
+    ],
+    "interventions": [
+     "INCB001158",
+     "Oxaliplatin",
+     "Leucovorin",
+     "5-Fluorouracil",
+     "Gemcitabine",
+     "Cisplatin",
+     "Paclitaxel"
+    ],
+    "conditions": [
+     "Biliary Tract Cancer (BTC)",
+     "Colorectal Cancer (CRC)",
+     "Endometrial Cancer",
+     "Gastroesophageal Cancer (GC)",
+     "Ovarian Cancer",
+     "Solid Tumors"
+    ]
+   },
+   {
+    "nct_id": "NCT04608409",
+    "title": "Dose Escalation of Lapatinib With Paclitaxel in Ovarian Cancer",
+    "status": "COMPLETED",
+    "start": "2021-03-17",
+    "phases": [
+     "PHASE1"
+    ],
+    "interventions": [
+     "Lapatinib and Paclitaxel"
+    ],
+    "conditions": [
+     "Ovarian Cancer"
+    ]
+   },
+   {
+    "nct_id": "NCT03657966",
+    "title": "DCVAC/OvCa After Standard-of-care Chemotherapy in Women With Relapse of Platinum-sensitive Epithelial Ovarian Cancer",
+    "status": "COMPLETED",
+    "start": "2017-11-23",
+    "phases": [
+     "PHASE2"
+    ],
+    "interventions": [
+     "DCVAC/OvCa",
+     "Standard of Care Chemotherapy"
+    ],
+    "conditions": [
+     "Ovarian Cancer Recurrent"
+    ]
+   }
+  ],
+  "Carboplatin | Ovarian Cancer": [
+   {
+    "nct_id": "NCT06404671",
+    "title": "Timing of Surgery After Neoadjuvant Chemotherapy for Advanced Ovarian Cancer",
+    "status": "RECRUITING",
+    "start": "2023-09-15",
+    "phases": [
+     "NA"
+    ],
+    "interventions": [
+     "Delayed interval cytoreductive surgery (DICS)",
+     "Early interval cytoreductive surgery (EICS)"
+    ],
+    "conditions": [
+     "Ovarian Epithelial Cancer"
+    ]
+   },
+   {
+    "nct_id": "NCT03704467",
+    "title": "Phase Ib/II Study of Carboplatin + M6620 + Avelumab in PARPi-resistant Ovarian Cancer",
+    "status": "COMPLETED",
+    "start": "2019-03-04",
+    "phases": [
+     "PHASE1"
+    ],
+    "interventions": [
+     "M6620",
+     "Avelumab",
+     "Carboplatin"
+    ],
+    "conditions": [
+     "Ovarian Cancer"
+    ]
+   },
+   {
+    "nct_id": "NCT03989336",
+    "title": "A Study of the Pan-immunotherapy in Patients With Relapsed/Refractory Ovarian Cancer",
+    "status": "COMPLETED",
+    "start": "2020-12-23",
+    "phases": [
+     "PHASE2"
+    ],
+    "interventions": [
+     "Manganese Chloride",
+     "nab-paclitaxel",
+     "Platinum chemotherapy",
+     "Sintilimab"
+    ],
+    "conditions": [
+     "Ovarian Cancer"
+    ]
+   },
+   {
+    "nct_id": "NCT02855944",
+    "title": "ARIEL4: A Study of Rucaparib Versus Chemotherapy BRCA Mutant Ovarian, Fallopian Tube, or Primary Peritoneal Cancer Patients",
+    "status": "COMPLETED",
+    "start": "2017-03-01",
+    "phases": [
+     "PHASE3"
+    ],
+    "interventions": [
+     "Chemotherapy",
+     "Rucaparib"
+    ],
+    "conditions": [
+     "Ovarian Cancer",
+     "Epithelial Ovarian Cancer",
+     "Fallopian Tube Cancer",
+     "Peritoneal Cancer"
+    ]
+   },
+   {
+    "nct_id": "NCT07068178",
+    "title": "Evaluating the Efficacy of Hyperthermic Intraperitoneal Treatment to Enhance the Sensitivity of Immune Checkpoint Inhibitor in Patients With Advanced Ovarian Cancer\uff1a A Single-arm Study",
+    "status": "NOT_YET_RECRUITING",
+    "start": "2025-08",
+    "phases": [
+     "PHASE2"
+    ],
+    "interventions": [
+     "ICI-HIPET"
+    ],
+    "conditions": [
+     "HIPEC",
+     "Ovarian Serous Adenocarcinoma"
+    ]
+   },
+   {
+    "nct_id": "NCT06087289",
+    "title": "A Study to Evaluate the Safety of KAND567, in Combination With Carboplatin Therapy, in Women With Recurrent Epithelial Ovarian, Fallopian Tube, or Primary Peritoneal Cancer",
+    "status": "COMPLETED",
+    "start": "2023-04-26",
+    "phases": [
+     "PHASE1",
+     "PHASE2"
+    ],
+    "interventions": [
+     "KAND567",
+     "Carboplatin"
+    ],
+    "conditions": [
+     "Epithelial Ovarian Cancer",
+     "Fallopian Tube Cancer",
+     "Peritoneal Cancer"
+    ]
+   },
+   {
+    "nct_id": "NCT02897375",
+    "title": "Palbociclib With Cisplatin or Carboplatin in Advanced Solid Tumors",
+    "status": "COMPLETED",
+    "start": "2016-10-24",
+    "phases": [
+     "PHASE1"
+    ],
+    "interventions": [
+     "Carboplatin",
+     "Cisplatin",
+     "Palbociclib"
+    ],
+    "conditions": [
+     "Solid Neoplasm",
+     "Stage III Pancreatic Cancer",
+     "Stage IIIA Breast Cancer",
+     "Stage IIIA Non-Small Cell Lung Cancer",
+     "Stage IIIB Breast Cancer",
+     "Stage IIIB Non-Small Cell Lung Cancer",
+     "Stage IIIC Breast Cancer",
+     "Stage IV Breast Cancer",
+     "Stage IV Non-Small Cell Lung Cancer",
+     "Stage IVA Pancreatic Cancer",
+     "Stage IVB Pancreatic Cancer",
+     "Sarcoma",
+     "Colorectal Cancer",
+     "Head and Neck Cancer",
+     "Cancer of Unknown Primary",
+     "Bladder Cancer",
+     "Ovarian Cancer"
+    ]
+   },
+   {
+    "nct_id": "NCT03029598",
+    "title": "Pembrolizumab and Carboplatin in Treating Patients With Relapsed or Refractory Ovarian, Fallopian Tube, or Primary Peritoneal Cancer",
+    "status": "COMPLETED",
+    "start": "2017-03-14",
+    "phases": [
+     "PHASE1",
+     "PHASE2"
+    ],
+    "interventions": [
+     "Carboplatin",
+     "Laboratory Biomarker Analysis",
+     "Pembrolizumab"
+    ],
+    "conditions": [
+     "Recurrent Fallopian Tube Carcinoma",
+     "Recurrent Ovarian Carcinoma",
+     "Recurrent Primary Peritoneal Carcinoma"
+    ]
+   },
+   {
+    "nct_id": "NCT04954599",
+    "title": "Phase 1/2 Clinical Trial of CP-506 (HAP) in Monotherapy or With Carboplatin or ICI",
+    "status": "RECRUITING",
+    "start": "2023-05-30",
+    "phases": [
+     "PHASE1",
+     "PHASE2"
+    ],
+    "interventions": [
+     "CP-506",
+     "Carboplatin",
+     "Immune checkpoint inhibitor"
+    ],
+    "conditions": [
+     "Unspecified Adult Solid Tumor, Protocol Specific"
+    ]
+   },
+   {
+    "nct_id": "NCT03602859",
+    "title": "A Comparison of Platinum-based Therapy With TSR-042 and Niraparib Versus Standard of Care (SOC) Platinum-based Therapy as First-line Treatment of Stage III or IV Nonmucinous Epithelial Ovarian Cancer",
+    "status": "ACTIVE_NOT_RECRUITING",
+    "start": "2018-10-11",
+    "phases": [
+     "PHASE3"
+    ],
+    "interventions": [
+     "Niraparib",
+     "Dostarlimab (TSR-042)",
+     "Standard of care",
+     "Dostarlimab-Placebo",
+     "Niraparib-Placebo"
+    ],
+    "conditions": [
+     "Ovarian Neoplasms",
+     "Ovarian, Fallopian Tube and Primary Peritoneal Carcinoma"
+    ]
+   },
+   {
+    "nct_id": "NCT07171528",
+    "title": "Secondary Cytoreductive Surgery After Chemotherapy for Recurrent Epithelial Ovarian Cancer",
+    "status": "RECRUITING",
+    "start": "2025-09-10",
+    "phases": [
+     "PHASE2"
+    ],
+    "interventions": [
+     "Secondary Cytoreductive Surgery"
+    ],
+    "conditions": [
+     "Ovarian Cancer"
+    ]
+   },
+   {
+    "nct_id": "NCT03574779",
+    "title": "A Study to Evaluate the Efficacy and Safety of Novel Treatment Combinations in Participants With Ovarian Cancer",
+    "status": "COMPLETED",
+    "start": "2018-11-15",
+    "phases": [
+     "PHASE2"
+    ],
+    "interventions": [
+     "Niraparib",
+     "TSR-042",
+     "Bevacizumab",
+     "Carboplatin",
+     "Paclitaxel"
+    ],
+    "conditions": [
+     "Ovarian Neoplasms"
+    ]
+   },
+   {
+    "nct_id": "NCT05200260",
+    "title": "Surgery Combined With Maintenance Targeted Therapy in the Treatment of Advanced Ovarian Cancer",
+    "status": "RECRUITING",
+    "start": "2022-07-13",
+    "phases": [
+     "PHASE2"
+    ],
+    "interventions": [
+     "Primary debulking surgery",
+     "Neoadjuvant chemotherapy",
+     "PARP inhibitor",
+     "Bevacizumab"
+    ],
+    "conditions": [
+     "Ovarian Cancer",
+     "Fallopian Tube Cancer",
+     "Primary Peritoneal Carcinoma"
+    ]
+   },
+   {
+    "nct_id": "NCT04644068",
+    "title": "Study of AZD5305 as Monotherapy and in Combination With Anti-cancer Agents in Patients With Advanced Solid Malignancies",
+    "status": "ACTIVE_NOT_RECRUITING",
+    "start": "2020-11-12",
+    "phases": [
+     "PHASE1",
+     "PHASE2"
+    ],
+    "interventions": [
+     "AZD5305",
+     "Paclitaxel",
+     "Carboplatin",
+     "T- Dxd",
+     "Dato-DXd",
+     "Camizestrant"
+    ],
+    "conditions": [
+     "Ovarian Cancer",
+     "Breast Cancer",
+     "Pancreatic Cancer",
+     "Prostate Cancer",
+     "Additional Indications Below for Module 4 and 5",
+     "Non-small Cell Lung Cancer",
+     "Colorectal Cancer",
+     "Bladder Cancer",
+     "Gastric Cancer",
+     "Biliary Cancer",
+     "Cervical Cancer",
+     "Endometrial Cancer",
+     "Small Cell Lung Cancer Only in Module 5"
+    ]
+   },
+   {
+    "nct_id": "NCT03657966",
+    "title": "DCVAC/OvCa After Standard-of-care Chemotherapy in Women With Relapse of Platinum-sensitive Epithelial Ovarian Cancer",
+    "status": "COMPLETED",
+    "start": "2017-11-23",
+    "phases": [
+     "PHASE2"
+    ],
+    "interventions": [
+     "DCVAC/OvCa",
+     "Standard of Care Chemotherapy"
+    ],
+    "conditions": [
+     "Ovarian Cancer Recurrent"
+    ]
+   },
+   {
+    "nct_id": "NCT07453394",
+    "title": "QLS5132 Combination Therapy in Advanced Solid Tumors",
+    "status": "NOT_YET_RECRUITING",
+    "start": "2026-04",
+    "phases": [
+     "PHASE1",
+     "PHASE2"
+    ],
+    "interventions": [
+     "QLS5132; Bevacizumab",
+     "QLS5132; Platinum; Bevacizumab",
+     "QLS5132; Olaparib; Bevacizumab",
+     "QLS5132; QL1706; QL2107",
+     "QLS5132; QL1706; QL2107; Carboplatin; Cisplatin; Oxaliplatin"
+    ],
+    "conditions": [
+     "Gastric Cancer (GC)",
+     "Non-small Cell Lung Cancer (NSCLC)",
+     "Endometrial Cancer",
+     "Advanced Solid Tumors",
+     "Ovarian Cancer"
+    ]
+   },
+   {
+    "nct_id": "NCT07213804",
+    "title": "A Three-Part Phase 3 Study of Sofetabart Mipitecan in Participants With Platinum-Resistant (Part A) and Platinum-Sensitive (Parts B and C) Ovarian Cancer",
+    "status": "RECRUITING",
+    "start": "2025-10-22",
+    "phases": [
+     "PHASE3"
+    ],
+    "interventions": [
+     "Sofetabart Mipitecan",
+     "Paclitaxel",
+     "Topotecan",
+     "Gemcitabine",
+     "Pegylated liposomal doxorubicin (PLD)",
+     "MIRV",
+     "Bevacizumab",
+     "Carboplatin"
+    ],
+    "conditions": [
+     "Ovarian Neoplasms",
+     "Fallopian Tube Neoplasms",
+     "Peritoneal Neoplasms",
+     "Neoplasm Metastasis"
+    ]
+   },
+   {
+    "nct_id": "NCT04389632",
+    "title": "A Study of Sigvotatug Vedotin in Advanced Solid Tumors",
+    "status": "RECRUITING",
+    "start": "2020-06-08",
+    "phases": [
+     "PHASE1"
+    ],
+    "interventions": [
+     "sigvotatug vedotin",
+     "pembrolizumab",
+     "cisplatin",
+     "carboplatin"
+    ],
+    "conditions": [
+     "Carcinoma, Non-Small Cell Lung",
+     "Squamous Cell Carcinoma of Head and Neck",
+     "HER2 Negative Breast Neoplasms",
+     "Esophageal Squamous Cell Carcinoma",
+     "Esophageal Adenocarcinoma",
+     "Gastroesophageal Junction Adenocarcinoma",
+     "Ovarian Neoplasms",
+     "Cutaneous Squamous Cell Cancer",
+     "Exocrine Pancreatic Adenocarcinoma",
+     "Urinary Bladder Neoplasms",
+     "Uterine Cervical Neoplasms",
+     "Stomach Neoplasms"
+    ]
+   },
+   {
+    "nct_id": "NCT04095364",
+    "title": "Letrozole With or Without Paclitaxel and Carboplatin in Treating Patients With Stage II-IV Ovarian, Fallopian Tube, or Primary Peritoneal Cancer",
+    "status": "ACTIVE_NOT_RECRUITING",
+    "start": "2019-09-20",
+    "phases": [
+     "PHASE3"
+    ],
+    "interventions": [
+     "Biopsy Procedure",
+     "Biospecimen Collection",
+     "Carboplatin",
+     "Imaging Procedure",
+     "Letrozole",
+     "Paclitaxel"
+    ],
+    "conditions": [
+     "Low Grade Fallopian Tube Serous Adenocarcinoma",
+     "Ovarian Low Grade Serous Adenocarcinoma",
+     "Primary Peritoneal Low Grade Serous Adenocarcinoma",
+     "Stage II Fallopian Tube Cancer AJCC v8",
+     "Stage II Ovarian Cancer AJCC v8",
+     "Stage II Primary Peritoneal Cancer AJCC v8",
+     "Stage III Fallopian Tube Cancer AJCC v8",
+     "Stage III Ovarian Cancer AJCC v8",
+     "Stage III Primary Peritoneal Cancer AJCC v8",
+     "Stage IV Fallopian Tube Cancer AJCC v8",
+     "Stage IV Ovarian Cancer AJCC v8",
+     "Stage IV Primary Peritoneal Cancer AJCC v8"
+    ]
+   },
+   {
+    "nct_id": "NCT03393884",
+    "title": "Study of IMNN-001 (Also Known as GEN-1) With NACT for Treatment of Ovarian Cancer (OVATION 2)",
+    "status": "ACTIVE_NOT_RECRUITING",
+    "start": "2018-09-05",
+    "phases": [
+     "PHASE1",
+     "PHASE2"
+    ],
+    "interventions": [
+     "IMNN-001",
+     "Carboplatin",
+     "Paclitaxel"
+    ],
+    "conditions": [
+     "Epithelial Ovarian Cancer",
+     "Fallopian Tube Cancer",
+     "Primary Peritoneal Cancer"
+    ]
+   }
+  ],
+  "Carboplatin | Ovarian Neoplasm": [
+   {
+    "nct_id": "NCT06404671",
+    "title": "Timing of Surgery After Neoadjuvant Chemotherapy for Advanced Ovarian Cancer",
+    "status": "RECRUITING",
+    "start": "2023-09-15",
+    "phases": [
+     "NA"
+    ],
+    "interventions": [
+     "Delayed interval cytoreductive surgery (DICS)",
+     "Early interval cytoreductive surgery (EICS)"
+    ],
+    "conditions": [
+     "Ovarian Epithelial Cancer"
+    ]
+   },
+   {
+    "nct_id": "NCT03704467",
+    "title": "Phase Ib/II Study of Carboplatin + M6620 + Avelumab in PARPi-resistant Ovarian Cancer",
+    "status": "COMPLETED",
+    "start": "2019-03-04",
+    "phases": [
+     "PHASE1"
+    ],
+    "interventions": [
+     "M6620",
+     "Avelumab",
+     "Carboplatin"
+    ],
+    "conditions": [
+     "Ovarian Cancer"
+    ]
+   },
+   {
+    "nct_id": "NCT03989336",
+    "title": "A Study of the Pan-immunotherapy in Patients With Relapsed/Refractory Ovarian Cancer",
+    "status": "COMPLETED",
+    "start": "2020-12-23",
+    "phases": [
+     "PHASE2"
+    ],
+    "interventions": [
+     "Manganese Chloride",
+     "nab-paclitaxel",
+     "Platinum chemotherapy",
+     "Sintilimab"
+    ],
+    "conditions": [
+     "Ovarian Cancer"
+    ]
+   },
+   {
+    "nct_id": "NCT02855944",
+    "title": "ARIEL4: A Study of Rucaparib Versus Chemotherapy BRCA Mutant Ovarian, Fallopian Tube, or Primary Peritoneal Cancer Patients",
+    "status": "COMPLETED",
+    "start": "2017-03-01",
+    "phases": [
+     "PHASE3"
+    ],
+    "interventions": [
+     "Chemotherapy",
+     "Rucaparib"
+    ],
+    "conditions": [
+     "Ovarian Cancer",
+     "Epithelial Ovarian Cancer",
+     "Fallopian Tube Cancer",
+     "Peritoneal Cancer"
+    ]
+   },
+   {
+    "nct_id": "NCT07068178",
+    "title": "Evaluating the Efficacy of Hyperthermic Intraperitoneal Treatment to Enhance the Sensitivity of Immune Checkpoint Inhibitor in Patients With Advanced Ovarian Cancer\uff1a A Single-arm Study",
+    "status": "NOT_YET_RECRUITING",
+    "start": "2025-08",
+    "phases": [
+     "PHASE2"
+    ],
+    "interventions": [
+     "ICI-HIPET"
+    ],
+    "conditions": [
+     "HIPEC",
+     "Ovarian Serous Adenocarcinoma"
+    ]
+   },
+   {
+    "nct_id": "NCT06087289",
+    "title": "A Study to Evaluate the Safety of KAND567, in Combination With Carboplatin Therapy, in Women With Recurrent Epithelial Ovarian, Fallopian Tube, or Primary Peritoneal Cancer",
+    "status": "COMPLETED",
+    "start": "2023-04-26",
+    "phases": [
+     "PHASE1",
+     "PHASE2"
+    ],
+    "interventions": [
+     "KAND567",
+     "Carboplatin"
+    ],
+    "conditions": [
+     "Epithelial Ovarian Cancer",
+     "Fallopian Tube Cancer",
+     "Peritoneal Cancer"
+    ]
+   },
+   {
+    "nct_id": "NCT02897375",
+    "title": "Palbociclib With Cisplatin or Carboplatin in Advanced Solid Tumors",
+    "status": "COMPLETED",
+    "start": "2016-10-24",
+    "phases": [
+     "PHASE1"
+    ],
+    "interventions": [
+     "Carboplatin",
+     "Cisplatin",
+     "Palbociclib"
+    ],
+    "conditions": [
+     "Solid Neoplasm",
+     "Stage III Pancreatic Cancer",
+     "Stage IIIA Breast Cancer",
+     "Stage IIIA Non-Small Cell Lung Cancer",
+     "Stage IIIB Breast Cancer",
+     "Stage IIIB Non-Small Cell Lung Cancer",
+     "Stage IIIC Breast Cancer",
+     "Stage IV Breast Cancer",
+     "Stage IV Non-Small Cell Lung Cancer",
+     "Stage IVA Pancreatic Cancer",
+     "Stage IVB Pancreatic Cancer",
+     "Sarcoma",
+     "Colorectal Cancer",
+     "Head and Neck Cancer",
+     "Cancer of Unknown Primary",
+     "Bladder Cancer",
+     "Ovarian Cancer"
+    ]
+   },
+   {
+    "nct_id": "NCT03029598",
+    "title": "Pembrolizumab and Carboplatin in Treating Patients With Relapsed or Refractory Ovarian, Fallopian Tube, or Primary Peritoneal Cancer",
+    "status": "COMPLETED",
+    "start": "2017-03-14",
+    "phases": [
+     "PHASE1",
+     "PHASE2"
+    ],
+    "interventions": [
+     "Carboplatin",
+     "Laboratory Biomarker Analysis",
+     "Pembrolizumab"
+    ],
+    "conditions": [
+     "Recurrent Fallopian Tube Carcinoma",
+     "Recurrent Ovarian Carcinoma",
+     "Recurrent Primary Peritoneal Carcinoma"
+    ]
+   },
+   {
+    "nct_id": "NCT04954599",
+    "title": "Phase 1/2 Clinical Trial of CP-506 (HAP) in Monotherapy or With Carboplatin or ICI",
+    "status": "RECRUITING",
+    "start": "2023-05-30",
+    "phases": [
+     "PHASE1",
+     "PHASE2"
+    ],
+    "interventions": [
+     "CP-506",
+     "Carboplatin",
+     "Immune checkpoint inhibitor"
+    ],
+    "conditions": [
+     "Unspecified Adult Solid Tumor, Protocol Specific"
+    ]
+   },
+   {
+    "nct_id": "NCT03602859",
+    "title": "A Comparison of Platinum-based Therapy With TSR-042 and Niraparib Versus Standard of Care (SOC) Platinum-based Therapy as First-line Treatment of Stage III or IV Nonmucinous Epithelial Ovarian Cancer",
+    "status": "ACTIVE_NOT_RECRUITING",
+    "start": "2018-10-11",
+    "phases": [
+     "PHASE3"
+    ],
+    "interventions": [
+     "Niraparib",
+     "Dostarlimab (TSR-042)",
+     "Standard of care",
+     "Dostarlimab-Placebo",
+     "Niraparib-Placebo"
+    ],
+    "conditions": [
+     "Ovarian Neoplasms",
+     "Ovarian, Fallopian Tube and Primary Peritoneal Carcinoma"
+    ]
+   },
+   {
+    "nct_id": "NCT07171528",
+    "title": "Secondary Cytoreductive Surgery After Chemotherapy for Recurrent Epithelial Ovarian Cancer",
+    "status": "RECRUITING",
+    "start": "2025-09-10",
+    "phases": [
+     "PHASE2"
+    ],
+    "interventions": [
+     "Secondary Cytoreductive Surgery"
+    ],
+    "conditions": [
+     "Ovarian Cancer"
+    ]
+   },
+   {
+    "nct_id": "NCT03574779",
+    "title": "A Study to Evaluate the Efficacy and Safety of Novel Treatment Combinations in Participants With Ovarian Cancer",
+    "status": "COMPLETED",
+    "start": "2018-11-15",
+    "phases": [
+     "PHASE2"
+    ],
+    "interventions": [
+     "Niraparib",
+     "TSR-042",
+     "Bevacizumab",
+     "Carboplatin",
+     "Paclitaxel"
+    ],
+    "conditions": [
+     "Ovarian Neoplasms"
+    ]
+   },
+   {
+    "nct_id": "NCT05200260",
+    "title": "Surgery Combined With Maintenance Targeted Therapy in the Treatment of Advanced Ovarian Cancer",
+    "status": "RECRUITING",
+    "start": "2022-07-13",
+    "phases": [
+     "PHASE2"
+    ],
+    "interventions": [
+     "Primary debulking surgery",
+     "Neoadjuvant chemotherapy",
+     "PARP inhibitor",
+     "Bevacizumab"
+    ],
+    "conditions": [
+     "Ovarian Cancer",
+     "Fallopian Tube Cancer",
+     "Primary Peritoneal Carcinoma"
+    ]
+   },
+   {
+    "nct_id": "NCT04644068",
+    "title": "Study of AZD5305 as Monotherapy and in Combination With Anti-cancer Agents in Patients With Advanced Solid Malignancies",
+    "status": "ACTIVE_NOT_RECRUITING",
+    "start": "2020-11-12",
+    "phases": [
+     "PHASE1",
+     "PHASE2"
+    ],
+    "interventions": [
+     "AZD5305",
+     "Paclitaxel",
+     "Carboplatin",
+     "T- Dxd",
+     "Dato-DXd",
+     "Camizestrant"
+    ],
+    "conditions": [
+     "Ovarian Cancer",
+     "Breast Cancer",
+     "Pancreatic Cancer",
+     "Prostate Cancer",
+     "Additional Indications Below for Module 4 and 5",
+     "Non-small Cell Lung Cancer",
+     "Colorectal Cancer",
+     "Bladder Cancer",
+     "Gastric Cancer",
+     "Biliary Cancer",
+     "Cervical Cancer",
+     "Endometrial Cancer",
+     "Small Cell Lung Cancer Only in Module 5"
+    ]
+   },
+   {
+    "nct_id": "NCT03657966",
+    "title": "DCVAC/OvCa After Standard-of-care Chemotherapy in Women With Relapse of Platinum-sensitive Epithelial Ovarian Cancer",
+    "status": "COMPLETED",
+    "start": "2017-11-23",
+    "phases": [
+     "PHASE2"
+    ],
+    "interventions": [
+     "DCVAC/OvCa",
+     "Standard of Care Chemotherapy"
+    ],
+    "conditions": [
+     "Ovarian Cancer Recurrent"
+    ]
+   },
+   {
+    "nct_id": "NCT07453394",
+    "title": "QLS5132 Combination Therapy in Advanced Solid Tumors",
+    "status": "NOT_YET_RECRUITING",
+    "start": "2026-04",
+    "phases": [
+     "PHASE1",
+     "PHASE2"
+    ],
+    "interventions": [
+     "QLS5132; Bevacizumab",
+     "QLS5132; Platinum; Bevacizumab",
+     "QLS5132; Olaparib; Bevacizumab",
+     "QLS5132; QL1706; QL2107",
+     "QLS5132; QL1706; QL2107; Carboplatin; Cisplatin; Oxaliplatin"
+    ],
+    "conditions": [
+     "Gastric Cancer (GC)",
+     "Non-small Cell Lung Cancer (NSCLC)",
+     "Endometrial Cancer",
+     "Advanced Solid Tumors",
+     "Ovarian Cancer"
+    ]
+   },
+   {
+    "nct_id": "NCT07213804",
+    "title": "A Three-Part Phase 3 Study of Sofetabart Mipitecan in Participants With Platinum-Resistant (Part A) and Platinum-Sensitive (Parts B and C) Ovarian Cancer",
+    "status": "RECRUITING",
+    "start": "2025-10-22",
+    "phases": [
+     "PHASE3"
+    ],
+    "interventions": [
+     "Sofetabart Mipitecan",
+     "Paclitaxel",
+     "Topotecan",
+     "Gemcitabine",
+     "Pegylated liposomal doxorubicin (PLD)",
+     "MIRV",
+     "Bevacizumab",
+     "Carboplatin"
+    ],
+    "conditions": [
+     "Ovarian Neoplasms",
+     "Fallopian Tube Neoplasms",
+     "Peritoneal Neoplasms",
+     "Neoplasm Metastasis"
+    ]
+   },
+   {
+    "nct_id": "NCT04389632",
+    "title": "A Study of Sigvotatug Vedotin in Advanced Solid Tumors",
+    "status": "RECRUITING",
+    "start": "2020-06-08",
+    "phases": [
+     "PHASE1"
+    ],
+    "interventions": [
+     "sigvotatug vedotin",
+     "pembrolizumab",
+     "cisplatin",
+     "carboplatin"
+    ],
+    "conditions": [
+     "Carcinoma, Non-Small Cell Lung",
+     "Squamous Cell Carcinoma of Head and Neck",
+     "HER2 Negative Breast Neoplasms",
+     "Esophageal Squamous Cell Carcinoma",
+     "Esophageal Adenocarcinoma",
+     "Gastroesophageal Junction Adenocarcinoma",
+     "Ovarian Neoplasms",
+     "Cutaneous Squamous Cell Cancer",
+     "Exocrine Pancreatic Adenocarcinoma",
+     "Urinary Bladder Neoplasms",
+     "Uterine Cervical Neoplasms",
+     "Stomach Neoplasms"
+    ]
+   },
+   {
+    "nct_id": "NCT04095364",
+    "title": "Letrozole With or Without Paclitaxel and Carboplatin in Treating Patients With Stage II-IV Ovarian, Fallopian Tube, or Primary Peritoneal Cancer",
+    "status": "ACTIVE_NOT_RECRUITING",
+    "start": "2019-09-20",
+    "phases": [
+     "PHASE3"
+    ],
+    "interventions": [
+     "Biopsy Procedure",
+     "Biospecimen Collection",
+     "Carboplatin",
+     "Imaging Procedure",
+     "Letrozole",
+     "Paclitaxel"
+    ],
+    "conditions": [
+     "Low Grade Fallopian Tube Serous Adenocarcinoma",
+     "Ovarian Low Grade Serous Adenocarcinoma",
+     "Primary Peritoneal Low Grade Serous Adenocarcinoma",
+     "Stage II Fallopian Tube Cancer AJCC v8",
+     "Stage II Ovarian Cancer AJCC v8",
+     "Stage II Primary Peritoneal Cancer AJCC v8",
+     "Stage III Fallopian Tube Cancer AJCC v8",
+     "Stage III Ovarian Cancer AJCC v8",
+     "Stage III Primary Peritoneal Cancer AJCC v8",
+     "Stage IV Fallopian Tube Cancer AJCC v8",
+     "Stage IV Ovarian Cancer AJCC v8",
+     "Stage IV Primary Peritoneal Cancer AJCC v8"
+    ]
+   },
+   {
+    "nct_id": "NCT03393884",
+    "title": "Study of IMNN-001 (Also Known as GEN-1) With NACT for Treatment of Ovarian Cancer (OVATION 2)",
+    "status": "ACTIVE_NOT_RECRUITING",
+    "start": "2018-09-05",
+    "phases": [
+     "PHASE1",
+     "PHASE2"
+    ],
+    "interventions": [
+     "IMNN-001",
+     "Carboplatin",
+     "Paclitaxel"
+    ],
+    "conditions": [
+     "Epithelial Ovarian Cancer",
+     "Fallopian Tube Cancer",
+     "Primary Peritoneal Cancer"
+    ]
+   }
+  ]
+ }
+}

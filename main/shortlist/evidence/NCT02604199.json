@@ -1,0 +1,1173 @@
+{
+ "nct_id": "NCT02604199",
+ "title": "A Multi-dose Study of ARC-520 in Patients With Hepatitis B 'e' Antigen (HBeAg) Negative, Chronic Hepatitis B Virus (HBV) Infection",
+ "official_title": "A Multicenter, Randomized, Double-blind, Placebo-controlled, Multi-dose Study to Determine the Depth of Hepatitis B Surface Antigen (HBsAg) Reduction Following Intravenous ARC-520 in Combination With Entecavir or Tenofovir in Patients With HBeAg Negative, Chronic Hepatitis B Virus (HBV) Infection",
+ "conditions": [
+  "Hepatitis B"
+ ],
+ "phases": [
+  "PHASE2"
+ ],
+ "sponsor": {
+  "name": "Arrowhead Pharmaceuticals",
+  "class": "INDUSTRY"
+ },
+ "start": "2015-09",
+ "completion": "2017-01",
+ "why_stopped": "Company decision to discontinue trial",
+ "enrollment": {
+  "count": 58,
+  "type": "ACTUAL"
+ },
+ "arm_groups": [
+  {
+   "label": "PBO Low Dose",
+   "type": "PLACEBO_COMPARATOR",
+   "description": "0.9% normal saline, once every 4 weeks for 4 doses plus daily oral entecavir (0.5 or 1.0 mg/day) or tenofovir (300 mg) throughout the study period",
+   "interventionNames": [
+    "Other: placebo",
+    "Drug: entecavir",
+    "Drug: tenofovir",
+    "Drug: antihistamine"
+   ]
+  },
+  {
+   "label": "PBO High Dose",
+   "type": "PLACEBO_COMPARATOR",
+   "description": "0.9% normal saline, once every 4 weeks for 4 doses plus daily oral entecavir (0.5 or 1.0 mg/day) or tenofovir (300 mg) throughout the study period",
+   "interventionNames": [
+    "Other: placebo",
+    "Drug: entecavir",
+    "Drug: tenofovir",
+    "Drug: antihistamine"
+   ]
+  },
+  {
+   "label": "ARC-520 Injection 1 mg/kg",
+   "type": "EXPERIMENTAL",
+   "description": "Intravenous ARC-520 at 1.0 mg/kg, once every 4 weeks for 4 doses plus daily oral entecavir (0.5 or 1.0 mg/day) or tenofovir (300 mg) throughout the study period",
+   "interventionNames": [
+    "Drug: ARC-520 Injection",
+    "Drug: entecavir",
+    "Drug: tenofovir",
+    "Drug: antihistamine"
+   ]
+  },
+  {
+   "label": "ARC-520 Injection 2 mg/kg",
+   "type": "EXPERIMENTAL",
+   "description": "Intravenous ARC-520 at 2.0 mg/kg, once every 4 weeks for 4 doses plus daily oral entecavir (0.5 or 1.0 mg/day) or tenofovir (300 mg) throughout the study period",
+   "interventionNames": [
+    "Drug: ARC-520 Injection",
+    "Drug: entecavir",
+    "Drug: tenofovir",
+    "Drug: antihistamine"
+   ]
+  }
+ ],
+ "interventions": [
+  {
+   "type": "DRUG",
+   "name": "ARC-520 Injection",
+   "other_names": []
+  },
+  {
+   "type": "DRUG",
+   "name": "entecavir",
+   "other_names": []
+  },
+  {
+   "type": "DRUG",
+   "name": "tenofovir",
+   "other_names": []
+  },
+  {
+   "type": "DRUG",
+   "name": "antihistamine",
+   "other_names": []
+  }
+ ],
+ "signal": {
+  "outcome_index": 0,
+  "title": "Change From Baseline in Quantitative Hepatitis B Surface Antigen (Log qHBsAg) at Day 113",
+  "time_frame": "Baseline, Day 113",
+  "param_type": "LEAST_SQUARES_MEAN",
+  "unit": "log IU/mL",
+  "groups": {
+   "OG000": "Placebo",
+   "OG001": "ARC-520 Injection 1 mg/kg",
+   "OG002": "ARC-520 Injection 2 mg/kg"
+  },
+  "comparisons": [
+   {
+    "level": "A",
+    "groups": [
+     "OG001"
+    ],
+    "controls": [
+     "OG000"
+    ],
+    "significant": false,
+    "direction": 1,
+    "p": null,
+    "p_raw": "0.0810",
+    "test": "posted_p",
+    "ci": null
+   },
+   {
+    "level": "A",
+    "groups": [
+     "OG002"
+    ],
+    "controls": [
+     "OG000"
+    ],
+    "significant": true,
+    "direction": 1,
+    "p": null,
+    "p_raw": "<.0001",
+    "test": "posted_p",
+    "ci": null
+   }
+  ],
+  "threshold": 0.025
+ },
+ "j1_subtype": "UNSPECIFIED_SPONSOR_DECISION",
+ "openfda": {
+  "ARC-520 Injection": {
+   "drugsfda": {
+    "_http_error": 404
+   },
+   "labels": {
+    "_http_error": 404
+   }
+  },
+  "entecavir": {
+   "drugsfda": [
+    {
+     "application": "ANDA206217",
+     "sponsor": "AUROBINDO PHARMA",
+     "brand": [
+      "ENTECAVIR"
+     ],
+     "products": [
+      "ENTECAVIR",
+      "ENTECAVIR"
+     ],
+     "first_approval": "20150826"
+    },
+    {
+     "application": "ANDA206652",
+     "sponsor": "AMNEAL PHARMS",
+     "brand": [
+      "ENTECAVIR"
+     ],
+     "products": [
+      "ENTECAVIR",
+      "ENTECAVIR"
+     ],
+     "first_approval": "20151112"
+    },
+    {
+     "application": "ANDA208195",
+     "sponsor": "YUNG SHIN PHARM",
+     "brand": [
+      "ENTECAVIR"
+     ],
+     "products": [
+      "ENTECAVIR",
+      "ENTECAVIR"
+     ],
+     "first_approval": "20211110"
+    },
+    {
+     "application": "ANDA206745",
+     "sponsor": "ZYDUS PHARMS",
+     "brand": [
+      "ENTECAVIR"
+     ],
+     "products": [
+      "ENTECAVIR",
+      "ENTECAVIR"
+     ],
+     "first_approval": "20170623"
+    },
+    {
+     "application": "ANDA216857",
+     "sponsor": "CONBA USA",
+     "brand": [
+      "ENTECAVIR"
+     ],
+     "products": [
+      "ENTECAVIR",
+      "ENTECAVIR"
+     ],
+     "first_approval": "20241223"
+    }
+   ],
+   "labels": [
+    {
+     "generic": [
+      "ENTECAVIR"
+     ],
+     "brand": [
+      "Entecavir"
+     ],
+     "indications": "1 INDICATIONS AND USAGE Entecavir tablets are indicated for the treatment of chronic hepatitis B virus infection in adults and pediatric patients 2 years of age and older with evidence of active viral replication and either evidence of persistent elevations in serum aminotransferases (ALT or AST) or histologically active disease. Entecavir tablets are a hepatitis B virus nucleoside analogue reverse transcriptase inhibitor indicated for the treatment of chronic hepatitis B virus infection in adults and children at least 2 years of age with evidence of active viral replication and either evidence of persistent elevations in serum aminotransferases (ALT or AST) or histologically active disease. ( 1 )"
+    },
+    {
+     "generic": [
+      "ENTECAVIR"
+     ],
+     "brand": [
+      "Entecavir"
+     ],
+     "indications": "1 INDICATIONS AND USAGE Entecavir tablets are indicated for the treatment of chronic hepatitis B virus infection in adults and pediatric patients 2 years of age and older with evidence of active viral replication and either evidence of persistent elevations in serum aminotransferases (ALT or AST) or histologically active disease. Entecavir is a hepatitis B virus nucleoside analogue reverse transcriptase inhibitor indicated for the treatment of chronic hepatitis B virus infection in adults and children at least 2 years of age with evidence of active viral replication and either evidence of persistent elevations in serum aminotransferases (ALT or AST) or histologically active disease. (1)"
+    },
+    {
+     "generic": [
+      "ENTECAVIR"
+     ],
+     "brand": [
+      "BARACLUDE"
+     ],
+     "indications": "1 INDICATIONS AND USAGE BARACLUDE \u00ae (entecavir) is indicated for the treatment of chronic hepatitis B virus infection in adults and pediatric patients 2 years of age and older with evidence of active viral replication and either evidence of persistent elevations in serum aminotransferases (ALT or AST) or histologically active disease. BARACLUDE is a hepatitis B virus nucleoside analogue reverse transcriptase inhibitor indicated for the treatment of chronic hepatitis B virus infection in adults and children at least 2 years of age with evidence of active viral replication and either evidence of persistent elevations in serum aminotransferases (ALT or AST) or histologically active disease. (1)"
+    }
+   ]
+  },
+  "tenofovir": {
+   "drugsfda": [
+    {
+     "application": "NDA202123",
+     "sponsor": "GILEAD SCIENCES INC",
+     "brand": [
+      "COMPLERA"
+     ],
+     "products": [
+      "COMPLERA"
+     ],
+     "first_approval": "20110810"
+    },
+    {
+     "application": "ANDA090742",
+     "sponsor": "STRIDES PHARMA",
+     "brand": [
+      "TENOFOVIR DISOPROXIL FUMARATE"
+     ],
+     "products": [
+      "TENOFOVIR DISOPROXIL FUMARATE"
+     ],
+     "first_approval": "20161207"
+    },
+    {
+     "application": "ANDA078800",
+     "sponsor": "CIPLA",
+     "brand": [
+      "TENOFOVIR DISOPROXIL FUMARATE"
+     ],
+     "products": [
+      "TENOFOVIR DISOPROXIL FUMARATE"
+     ],
+     "first_approval": "20180126"
+    },
+    {
+     "application": "ANDA213038",
+     "sponsor": "LAURUS",
+     "brand": [
+      "EFAVIRENZ, LAMIVUDINE AND TENOFOVIR DISOPROXIL FUMARATE"
+     ],
+     "products": [
+      "EFAVIRENZ, LAMIVUDINE AND TENOFOVIR DISOPROXIL FUMARATE"
+     ],
+     "first_approval": "20200514"
+    },
+    {
+     "application": "ANDA211640",
+     "sponsor": "AUROBINDO PHARMA LTD",
+     "brand": [
+      "EMTRICITABINE AND TENOFOVIR DISOPROXIL FUMARATE"
+     ],
+     "products": [
+      "EMTRICITABINE AND TENOFOVIR DISOPROXIL FUMARATE",
+      "EMTRICITABINE AND TENOFOVIR DISOPROXIL FUMARATE",
+      "EMTRICITABINE AND TENOFOVIR DISOPROXIL FUMARATE"
+     ],
+     "first_approval": "20230309"
+    }
+   ],
+   "labels": [
+    {
+     "generic": [
+      "BICTEGRAVIR SODIUM, EMTRICITABINE, AND TENOFOVIR ALAFENAMIDE FUMARATE"
+     ],
+     "brand": [
+      "Biktarvy"
+     ],
+     "indications": "1 INDICATIONS AND USAGE BIKTARVY is indicated as a complete regimen for the treatment of human immunodeficiency virus type 1 (HIV-1) infection in adults and pediatric patients weighing at least 14 kg: who have no antiretroviral treatment history or to replace the current antiretroviral regimen in those who are virologically-suppressed (HIV-1 RNA less than 50 copies per mL) on a stable antiretroviral regimen with no known or suspected substitutions associated with resistance to bictegravir or tenofovir. BIKTARVY is a three-drug combination of bictegravir (BIC), a human immunodeficiency virus type 1 (HIV-1) integrase strand transfer inhibitor (INSTI), and emtricitabine (FTC) and tenofovir alafenamide (TAF), both HIV-1 nucleoside analog reverse transcriptase inhibitors (NRTIs), and is indicated as a complete regimen for the treatment of HIV-1 infection in adults and pediatric patients weighing at least 14 kg: who have no antiretroviral treatment history or to replace the current antiretroviral regimen in those who are virologically suppressed (HIV-1 RNA less than 50 copies per mL) on a stable antiretroviral regimen with no known or suspected substitutions associated with resistance to bictegravir or tenofovir. ( 1 )"
+    },
+    {
+     "generic": [
+      "EMTRICITABINE AND TENOFOVIR ALAFENAMIDE"
+     ],
+     "brand": [
+      "DESCOVY"
+     ],
+     "indications": "1 INDICATIONS AND USAGE HIV-1 Treatment ( 1.1 ): DESCOVY is a two-drug combination of emtricitabine (FTC) and tenofovir alafenamide (TAF), both HIV nucleoside analog reverse transcriptase inhibitors (NRTIs), and is indicated: in combination with other antiretroviral agents for the treatment of HIV-1 infection in adults and adolescent patients weighing at least 35 kg. for the treatment of HIV-1 infection in pediatric patients weighing at least 14 kg to less than 35 kg in combination with other antiretroviral agents, including darunavir and cobicistat but not other protease inhibitors that require a CYP3A inhibitor. HIV-1 PrEP ( 1.2 ): DESCOVY is indicated in at-risk adults and adolescents weighing at least 35 kg for pre-exposure prophylaxis (PrEP) to reduce the risk of HIV-1 infection from sexual acquisition, excluding individuals at risk from receptive vaginal sex. Individuals must have a negative HIV-1 test immediately prior to initiating DESCOVY for HIV-1 PrEP. Limitations of Use ( 1.2 ): The indication does not include use of DESCOVY in individuals at risk of HIV-1 from receptive vaginal sex because effectiveness in this population has not been evaluated. 1.1 Treatment of HIV-1 Infection DESCOVY is indicated in combination with other antiretroviral agents for the treatment of HIV-1 infection in adults and adolescent patients weighing at least 35 kg. DESCOVY is indicated for the treatment of HIV-1 infection in pediatric patients weighing at least 14 kg to less than 35 kg in"
+    },
+    {
+     "generic": [
+      "TENOFOVIR DISOPROXIL FUMARATE"
+     ],
+     "brand": [
+      "Tenofovir Disoproxil Fumarate"
+     ],
+     "indications": "1 INDICATIONS & USAGE Tenofovir disoproxil fumarate tablets are a nucleotide analog HIV-1 reverse transcriptase inhibitor and an HBV reverse transcriptase inhibitor. \u2022 Tenofovir disoproxil fumarate tablets are indicated in combination with other antiretroviral agents for the treatment of HIV-1 infection in adults and pediatric patients 2 years of age and older. (1) \u2022 Tenofovir disoproxil fumarate tablets are indicated for the treatment of chronic hepatitis B in adults and pediatric patients 12 years of age and older. (1) 1.1 HIV-1 Infection Tenofovir disoproxil fumarate tablets are indicated in combination with other antiretroviral agents for the treatment of HIV-1 infection in adults and pediatric patients 2 years of age and older. The following points should be considered when initiating therapy with tenofovir disoproxil fumarate tablets for the treatment of HIV-1 infection: \u2022 Tenofovir disoproxil fumarate tablets should not be used in combination with ATRIPLA \u00ae , BIKTARVY \u00ae , COMPLERA \u00ae , DESCOVY \u00ae , GENVOYA \u00ae , ODEFSEY \u00ae , STRIBILD \u00ae , TRUVADA \u00ae , or VEMLIDY \u00ae [See Warnings and Precautions (5.4)]. 1.2 Chronic Hepatitis B Tenofovir disoproxil fumarate tablets are indicated for the treatment of chronic hepatitis B in adults and pediatric patients 12 years of age and older. The following points should be considered when initiating therapy with tenofovir disoproxil fumarate tablets for the treatment of chronic hepatitis B infection: \u2022 The indication in adults is based on safe"
+    }
+   ]
+  },
+  "antihistamine": {
+   "drugsfda": [
+    {
+     "application": "ANDA076301",
+     "sponsor": "PERRIGO",
+     "brand": [
+      "LORATADINE ANTIHISTAMINE",
+      "LORATADINE",
+      "CAREONE ALLERGY RELIEF 24 HOUR",
+      "GOOD SENSE ALLERGY RELIEF",
+      "TOPCARE ALLERGY RELIEF 24 HOUR",
+      "MEMBERS MARK ALLERGY RELIEF",
+      "EQUATE ALLERGY RELIEF",
+      "GOOD NEIGHBOR PHARMACY LORATADINE",
+      "BERKLEY AND JENSEN ALLERGY RELIEF",
+      "DG HEALTH ALLERGY RELIEF",
+      "GOODNOW ALLERGY RELIEF",
+      "ALLERGY RELIEF",
+      "FOSTER AND THRIVE ALLERGY RELIEF",
+      "BASIC CARE ALLERGY RELIEF",
+      "KIRKLAND SIGNATURE ALLERCLEAR",
+      "EXCHANGE SELECT ALLERGY RELIEF",
+      "LEADER ALLERGY RELIEF"
+     ],
+     "products": [
+      "LORATADINE"
+     ],
+     "first_approval": "20040625"
+    }
+   ],
+   "labels": [
+    {
+     "generic": [
+      "LORATADINE"
+     ],
+     "brand": [
+      "Loratadine antihistamine"
+     ],
+     "indications": "Uses temporarily relieves these symptoms due to hay fever or other upper respiratory allergies: runny nose itchy, watery eyes sneezing itching of the nose or throat"
+    },
+    {
+     "generic": [
+      "LORATADINE"
+     ],
+     "brand": [
+      "Loratadine antihistamine"
+     ],
+     "indications": "Uses temporarily relieves these symptoms due to hay fever or other upper respiratory allergies: \u2022 runny nose \u2022 itchy, watery eyes \u2022 sneezing \u2022 itching of the nose or throat"
+    },
+    {
+     "generic": [
+      "LORATADINE"
+     ],
+     "brand": [
+      "Loratadine antihistamine"
+     ],
+     "indications": "Uses temporarily relieves these symptoms due to hay fever or other upper respiratory allergies: runny nose itchy, watery eyes sneezing itching of the nose or throat"
+    }
+   ]
+  }
+ },
+ "later_studies": {
+  "ARC-520 Injection | Hepatitis B": [],
+  "entecavir | Hepatitis B": [
+   {
+    "nct_id": "NCT03982186",
+    "title": "A Study of Different Combination Regimens Including JNJ-73763989 and/or JNJ-56136379 for the Treatment of Chronic Hepatitis B Virus Infection",
+    "status": "COMPLETED",
+    "start": "2019-08-01",
+    "phases": [
+     "PHASE2"
+    ],
+    "interventions": [
+     "JNJ-73763989",
+     "Placebo for JNJ-73763989",
+     "JNJ-56136379",
+     "Placebo for JNJ-56136379",
+     "Nucleos(t)ide Analog (NA)"
+    ],
+    "conditions": [
+     "Hepatitis B, Chronic"
+    ]
+   },
+   {
+    "nct_id": "NCT04638439",
+    "title": "The Safety and Efficacy of Sequential Treatment of Ropeginterferon Alfa-2b (P1101) and Anti-PD1 in Interferon-Naive Adults With Chronic Hepatitis B or D Infection",
+    "status": "COMPLETED",
+    "start": "2022-08-17",
+    "phases": [
+     "PHASE1"
+    ],
+    "interventions": [
+     "P1101 + Nivolumab + Entecavir"
+    ],
+    "conditions": [
+     "Chronic Hepatitis B Infection",
+     "Chronic Hepatitis D Infection"
+    ]
+   },
+   {
+    "nct_id": "NCT04202653",
+    "title": "Combination of ETV, TQ-A3334 and TQ-B2450 for CHB (Neptune Study)",
+    "status": "COMPLETED",
+    "start": "2020-01-01",
+    "phases": [
+     "PHASE2"
+    ],
+    "interventions": [
+     "ETV",
+     "TQ-A3334",
+     "TQ-B2450"
+    ],
+    "conditions": [
+     "Chronic Hepatitis b"
+    ]
+   },
+   {
+    "nct_id": "NCT03426618",
+    "title": "A Real-World Observational Study for the Safety and Efficacy of Baraclude in Korean Pediatric Patients With Chronic Hepatitis B",
+    "status": "COMPLETED",
+    "start": "2018-01-12",
+    "phases": null,
+    "interventions": [
+     "Non-interventional"
+    ],
+    "conditions": [
+     "Hepatitis B"
+    ]
+   },
+   {
+    "nct_id": "NCT05115942",
+    "title": "Hydronidone for the Treatment of Liver Fibrosis Associated with Chronic Viral Hepatitis B Phase 3 Trial.",
+    "status": "COMPLETED",
+    "start": "2021-12-30",
+    "phases": [
+     "PHASE3"
+    ],
+    "interventions": [
+     "Hydronidone capsules",
+     "The placebo capsules"
+    ],
+    "conditions": [
+     "Liver Fibrosis"
+    ]
+   },
+   {
+    "nct_id": "NCT07459426",
+    "title": "Entecavir Resistance-Associated Mutations in Chronic HBV Patients in Turkey (STREAM Study)",
+    "status": "RECRUITING",
+    "start": "2026-03-15",
+    "phases": null,
+    "interventions": [
+     "Viral genetic material from blood samples using advanced sequencing technology"
+    ],
+    "conditions": [
+     "Hepatitis B, Chronic"
+    ]
+   },
+   {
+    "nct_id": "NCT03905655",
+    "title": "Study of Nitazoxanide Compared to Placebo in Subjects With HBeAG-Negative Chronic Hepatitis B",
+    "status": "COMPLETED",
+    "start": "2019-10-22",
+    "phases": [
+     "PHASE2"
+    ],
+    "interventions": [
+     "Placebo Oral Tablet",
+     "Nitazoxanide"
+    ],
+    "conditions": [
+     "Chronic Hepatitis B"
+    ]
+   },
+   {
+    "nct_id": "NCT04182321",
+    "title": "Metformin as Add-on to the Standard Therapy in Patients With Chronic Hepatitis B",
+    "status": "COMPLETED",
+    "start": "2020-03-13",
+    "phases": [
+     "NA"
+    ],
+    "interventions": [
+     "Metformin & Entecavir",
+     "Placebo & Entecavir"
+    ],
+    "conditions": [
+     "Chronic Hepatitis B"
+    ]
+   },
+   {
+    "nct_id": "NCT04365933",
+    "title": "A Study of the Oral Farnesoid X Receptor Modulator EYP001a to Assess Its Safety and Anti-viral Effect in Chronic Hepatitis B Patients in Combination With Pegylated Interferon alpha2a Alone and With Entecavir",
+    "status": "COMPLETED",
+    "start": "2020-05-25",
+    "phases": [
+     "PHASE2"
+    ],
+    "interventions": [
+     "EYP001a",
+     "Entecavir",
+     "Pegylated interferon alpha2a"
+    ],
+    "conditions": [
+     "Hepatitis B, Chronic"
+    ]
+   },
+   {
+    "nct_id": "NCT07095855",
+    "title": "A Phase III Study to Evaluate the Efficacy and Safety of ZM-H1505R in Patients With CHB",
+    "status": "NOT_YET_RECRUITING",
+    "start": "2025-08",
+    "phases": [
+     "PHASE3"
+    ],
+    "interventions": [
+     "ZM-H1505R 100mg",
+     "ZM-H1505R Placebo",
+     "NAs \uff08\"Entecavir\"or\"Tenofovir\"or\"Tenofovir alafenamide\"or\"TMF\"\uff09 treatments"
+    ],
+    "conditions": [
+     "Chronic Hepatitis B"
+    ]
+   },
+   {
+    "nct_id": "NCT03491553",
+    "title": "Safety, Tolerability and Antiviral Activity of Selgantolimod in Virally-Suppressed Participants With Chronic Hepatitis B",
+    "status": "COMPLETED",
+    "start": "2018-04-06",
+    "phases": [
+     "PHASE2"
+    ],
+    "interventions": [
+     "Selgantolimod",
+     "Placebo",
+     "Hepatitis B virus (HBV) OAV Therapy"
+    ],
+    "conditions": [
+     "Chronic Hepatitis B"
+    ]
+   },
+   {
+    "nct_id": "NCT04536337",
+    "title": "A Study of ALG-000184 Drug to Evaluate Safety, Tolerability, Pharmacokinetics and Pharmacodynamics After Single and Multiple Doses in Healthy Volunteers and CHB Subjects",
+    "status": "COMPLETED",
+    "start": "2020-10-22",
+    "phases": [
+     "PHASE1"
+    ],
+    "interventions": [
+     "ALG-000184",
+     "Placebo",
+     "Entecavir"
+    ],
+    "conditions": [
+     "Chronic Hepatitis B"
+    ]
+   },
+   {
+    "nct_id": "NCT07189377",
+    "title": "Combined Light, ExVivo, and Antivirals for Recipients of Lungs From HBV Donors",
+    "status": "RECRUITING",
+    "start": "2025-09-24",
+    "phases": [
+     "PHASE4"
+    ],
+    "interventions": [
+     "Entecavir",
+     "HBIG",
+     "EVLP UV Light Treatment"
+    ],
+    "conditions": [
+     "Hepatitis B Virus (HBV)",
+     "Lung Transplant Recipient"
+    ]
+   },
+   {
+    "nct_id": "NCT04942886",
+    "title": "Prophylactic Entecavir for HBV Reactivation in Past HBV Infected Patients With Hematopoietic Stem Cell Transplantation",
+    "status": "ENROLLING_BY_INVITATION",
+    "start": "2021-08-21",
+    "phases": [
+     "NA"
+    ],
+    "interventions": [
+     "Baracle Tab.\u00ae"
+    ],
+    "conditions": [
+     "Hepatitis B Reactivation",
+     "Hematopoietic Stem Cell Transplantation",
+     "Antiviral Drug",
+     "HBV"
+    ]
+   },
+   {
+    "nct_id": "NCT03345498",
+    "title": "Entecavir for Decompensated HBV Cirrhosis",
+    "status": "COMPLETED",
+    "start": "2017-01-01",
+    "phases": null,
+    "interventions": [
+     "Entecavir"
+    ],
+    "conditions": [
+     "Hepatitis B",
+     "Liver Cirrhosis"
+    ]
+   },
+   {
+    "nct_id": "NCT03109730",
+    "title": "Phase 1b/2a Study of ABI-H0731 in Patients With Chronic Hepatitis B",
+    "status": "COMPLETED",
+    "start": "2017-06-15",
+    "phases": [
+     "PHASE1",
+     "PHASE2"
+    ],
+    "interventions": [
+     "ABI-H0731",
+     "Placebo for ABI-H0731",
+     "Entecavir",
+     "Tenofovir Disoproxil Fumarate",
+     "Pegasys"
+    ],
+    "conditions": [
+     "Chronic Hepatitis B"
+    ]
+   },
+   {
+    "nct_id": "NCT05937178",
+    "title": "Real-world Study Optimizing Nucleotide-analogues",
+    "status": "RECRUITING",
+    "start": "2023-01-31",
+    "phases": null,
+    "interventions": [
+     "ETV/TAF/TDF/TMF/IFN",
+     "ETV/TAF/TDF/TMF"
+    ],
+    "conditions": [
+     "Hepatitis B, Chronic"
+    ]
+   },
+   {
+    "nct_id": "NCT04294498",
+    "title": "Durvalumab for Advanced Hepatocellular Carcinoma in Patients With Active Chronic Hepatitis B Virus Infection",
+    "status": "COMPLETED",
+    "start": "2020-11-02",
+    "phases": [
+     "PHASE2"
+    ],
+    "interventions": [
+     "Durvalumab"
+    ],
+    "conditions": [
+     "Advanced Hepatocellular Carcinoma"
+    ]
+   },
+   {
+    "nct_id": "NCT07573943",
+    "title": "ASC22 Combined With Peg-IFNa in Achieving Functional Cure in Patients With Chronic Hepatitis B Virus Infection",
+    "status": "RECRUITING",
+    "start": "2024-05-21",
+    "phases": [
+     "PHASE4"
+    ],
+    "interventions": [
+     "Anti-PD-L1 antibody (ASC22)",
+     "Nucleotide analogs",
+     "Peg-IFN\u03b1"
+    ],
+    "conditions": [
+     "Chronic Hepatitis b"
+    ]
+   },
+   {
+    "nct_id": "NCT07145268",
+    "title": "Zinc Sulphate in Treatment Fibrosis in HBV Patient Receiving Antiviral Therapy",
+    "status": "NOT_YET_RECRUITING",
+    "start": "2025-09-01",
+    "phases": [
+     "PHASE2"
+    ],
+    "interventions": [
+     "Entecavir (ETV)",
+     "Zinc (zinc sulphate)"
+    ],
+    "conditions": [
+     "Liver Fibroses",
+     "HBV (Hepatitis B Virus)"
+    ]
+   },
+   {
+    "nct_id": "NCT05123599",
+    "title": "A Study of JNJ-73763989, JNJ-64300535, and Nucleos(t)Ide Analogs in Virologically Suppressed, Hepatitis B e Antigen (HBeAg)- Negative Participants With Chronic Hepatitis B Virus Infection",
+    "status": "COMPLETED",
+    "start": "2021-12-06",
+    "phases": [
+     "PHASE1"
+    ],
+    "interventions": [
+     "JNJ-73763989",
+     "JNJ-64300535",
+     "ETV monohydrate",
+     "Tenofovir disoproxil",
+     "TAF"
+    ],
+    "conditions": [
+     "Hepatitis B, Chronic"
+    ]
+   },
+   {
+    "nct_id": "NCT02850848",
+    "title": "Pharmacokinetics of Two Formulations of Entecavir",
+    "status": "COMPLETED",
+    "start": "2015-12",
+    "phases": [
+     "PHASE4"
+    ],
+    "interventions": [
+     "Entigin Film Coated Tablet 0.5mg",
+     "(Baraclude 0.5mg Tablets"
+    ],
+    "conditions": [
+     "Hepatitis B"
+    ]
+   },
+   {
+    "nct_id": "NCT07169656",
+    "title": "Observation Study on Reducing the Risk of Liver Cancer Associated With Hepatitis B (Zhiyuan) Project.",
+    "status": "RECRUITING",
+    "start": "2024-06-03",
+    "phases": null,
+    "interventions": [
+     "ETV,TDF,TAF,TMF",
+     "Peginterferon \u03b1-2b injection"
+    ],
+    "conditions": [
+     "Chronic Hepatitis b"
+    ]
+   },
+   {
+    "nct_id": "NCT05017116",
+    "title": "A Single and Repeated Dose Escalation of RBD1016 in Subjects with Chronic Hepatitis B Virus (HBV) Infection",
+    "status": "COMPLETED",
+    "start": "2021-08-09",
+    "phases": [
+     "PHASE1"
+    ],
+    "interventions": [
+     "RBD1016",
+     "Placebo",
+     "Entecavir"
+    ],
+    "conditions": [
+     "Chronic Hepatitis B"
+    ]
+   }
+  ],
+  "tenofovir | Hepatitis B": [
+   {
+    "nct_id": "NCT04496882",
+    "title": "Chronic Hepatitis b Patients Switch to tAf After Discontinuation of Nucleoside Analogue",
+    "status": "ACTIVE_NOT_RECRUITING",
+    "start": "2020-09-09",
+    "phases": [
+     "PHASE4"
+    ],
+    "interventions": [
+     "Vemlidy"
+    ],
+    "conditions": [
+     "Chronic Hepatitis b",
+     "Hepatitis B Reactivation"
+    ]
+   },
+   {
+    "nct_id": "NCT03982186",
+    "title": "A Study of Different Combination Regimens Including JNJ-73763989 and/or JNJ-56136379 for the Treatment of Chronic Hepatitis B Virus Infection",
+    "status": "COMPLETED",
+    "start": "2019-08-01",
+    "phases": [
+     "PHASE2"
+    ],
+    "interventions": [
+     "JNJ-73763989",
+     "Placebo for JNJ-73763989",
+     "JNJ-56136379",
+     "Placebo for JNJ-56136379",
+     "Nucleos(t)ide Analog (NA)"
+    ],
+    "conditions": [
+     "Hepatitis B, Chronic"
+    ]
+   },
+   {
+    "nct_id": "NCT07459426",
+    "title": "Entecavir Resistance-Associated Mutations in Chronic HBV Patients in Turkey (STREAM Study)",
+    "status": "RECRUITING",
+    "start": "2026-03-15",
+    "phases": null,
+    "interventions": [
+     "Viral genetic material from blood samples using advanced sequencing technology"
+    ],
+    "conditions": [
+     "Hepatitis B, Chronic"
+    ]
+   },
+   {
+    "nct_id": "NCT06544551",
+    "title": "Efficacy and Safety Study of Peginterferon Alfacon-2 to Treat Chronic Hepatitis B Virus Infection",
+    "status": "COMPLETED",
+    "start": "2021-12-28",
+    "phases": [
+     "PHASE3"
+    ],
+    "interventions": [
+     "Peginterferon Alfacon-2",
+     "Peginterferon Alfacon-2 placebo"
+    ],
+    "conditions": [
+     "Chronic Hepatitis B Virus Infection"
+    ]
+   },
+   {
+    "nct_id": "NCT04891770",
+    "title": "Study to Evaluate the Safety and Efficacy of Selgantolimod (SLGN)-Containing Combination Therapies for the Treatment of Chronic Hepatitis B (CHB)",
+    "status": "COMPLETED",
+    "start": "2021-08-14",
+    "phases": [
+     "PHASE2"
+    ],
+    "interventions": [
+     "Tenofovir Alafenamide",
+     "VIR-2218",
+     "Nivolumab",
+     "Selgantolimod"
+    ],
+    "conditions": [
+     "Chronic Hepatitis B"
+    ]
+   },
+   {
+    "nct_id": "NCT03905655",
+    "title": "Study of Nitazoxanide Compared to Placebo in Subjects With HBeAG-Negative Chronic Hepatitis B",
+    "status": "COMPLETED",
+    "start": "2019-10-22",
+    "phases": [
+     "PHASE2"
+    ],
+    "interventions": [
+     "Placebo Oral Tablet",
+     "Nitazoxanide"
+    ],
+    "conditions": [
+     "Chronic Hepatitis B"
+    ]
+   },
+   {
+    "nct_id": "NCT04289987",
+    "title": "A Study to Evaluate the Efficacy and Safety of Therapeutic Hepatitis B Vaccine",
+    "status": "COMPLETED",
+    "start": "2020-02-19",
+    "phases": [
+     "PHASE2"
+    ],
+    "interventions": [
+     "CVI-HBV-002",
+     "Normal Saline(placebo)"
+    ],
+    "conditions": [
+     "Hepatitis B, Chronic"
+    ]
+   },
+   {
+    "nct_id": "NCT06589518",
+    "title": "To Evaluate the Efficacy and Safety of Tenofovir Alafenamide Conversion in Liver Transplant Patients",
+    "status": "NOT_YET_RECRUITING",
+    "start": "2025-03-01",
+    "phases": [
+     "PHASE2"
+    ],
+    "interventions": [
+     "Tenofovir Alafenamide Citrate"
+    ],
+    "conditions": [
+     "Hepatitis B Virus",
+     "Liver Transplant",
+     "Renal Insufficiency"
+    ]
+   },
+   {
+    "nct_id": "NCT03546621",
+    "title": "A Multicenter, Open-label, Randomized Clinical Study to Assess Efficacy and Safety of 3 Doses of Myrcludex B for 24 Weeks in Combination With Tenofovir Compared to Tenofovir Alone to Suppress HBV Replication in Patients With Chronic Hepatitis D",
+    "status": "COMPLETED",
+    "start": "2016-02-16",
+    "phases": [
+     "PHASE2"
+    ],
+    "interventions": [
+     "Myrcludex B",
+     "Myrcludex-B",
+     "Myrcludex-B",
+     "Tenofovir"
+    ],
+    "conditions": [
+     "Chronic Hepatitis D Infection With Hepatitis B"
+    ]
+   },
+   {
+    "nct_id": "NCT03471624",
+    "title": "Treatment Outcomes in Chronic Hepatitis B Patients on Sequential Therapy With Tenofovir Alafenamide (TAF)",
+    "status": "COMPLETED",
+    "start": "2018-05-01",
+    "phases": [
+     "PHASE4"
+    ],
+    "interventions": [
+     "Tenofovir Alafenamide"
+    ],
+    "conditions": [
+     "Hepatitis B, Chronic"
+    ]
+   },
+   {
+    "nct_id": "NCT07095855",
+    "title": "A Phase III Study to Evaluate the Efficacy and Safety of ZM-H1505R in Patients With CHB",
+    "status": "NOT_YET_RECRUITING",
+    "start": "2025-08",
+    "phases": [
+     "PHASE3"
+    ],
+    "interventions": [
+     "ZM-H1505R 100mg",
+     "ZM-H1505R Placebo",
+     "NAs \uff08\"Entecavir\"or\"Tenofovir\"or\"Tenofovir alafenamide\"or\"TMF\"\uff09 treatments"
+    ],
+    "conditions": [
+     "Chronic Hepatitis B"
+    ]
+   },
+   {
+    "nct_id": "NCT03491553",
+    "title": "Safety, Tolerability and Antiviral Activity of Selgantolimod in Virally-Suppressed Participants With Chronic Hepatitis B",
+    "status": "COMPLETED",
+    "start": "2018-04-06",
+    "phases": [
+     "PHASE2"
+    ],
+    "interventions": [
+     "Selgantolimod",
+     "Placebo",
+     "Hepatitis B virus (HBV) OAV Therapy"
+    ],
+    "conditions": [
+     "Chronic Hepatitis B"
+    ]
+   },
+   {
+    "nct_id": "NCT05853718",
+    "title": "Study of Tenofovir Alafenamide in HBV-Infected Pregnant Women",
+    "status": "RECRUITING",
+    "start": "2021-05-06",
+    "phases": [
+     "PHASE4"
+    ],
+    "interventions": [
+     "Tenofovir Alafenamide Tablets"
+    ],
+    "conditions": [
+     "Chronic Hepatitis b",
+     "Tenofovir Alafenamide Fumarate"
+    ]
+   },
+   {
+    "nct_id": "NCT04114890",
+    "title": "Tenofovir in Pregnancy to Prevent Mother to Child Transmission of Hepatitis B.",
+    "status": "COMPLETED",
+    "start": "2021-01-08",
+    "phases": [
+     "PHASE2"
+    ],
+    "interventions": [
+     "Tenofovir Disoproxil Fumarate"
+    ],
+    "conditions": [
+     "Hepatitis B",
+     "Tenofovir",
+     "Pregnancy"
+    ]
+   },
+   {
+    "nct_id": "NCT05355467",
+    "title": "Efficacy and Safety of Ricovir\u00ae in Maintaining Durability of Viral Response in Chronic Hepatitis B Patients Who Have Been Treated With Viread\u00ae and Have Undetectable HBV DNA in Serum",
+    "status": "COMPLETED",
+    "start": "2019-08-21",
+    "phases": [
+     "PHASE4"
+    ],
+    "interventions": [
+     "Tenofovir disoproxil fumarate",
+     "Historical Data"
+    ],
+    "conditions": [
+     "Chronic Hepatitis B Infection"
+    ]
+   },
+   {
+    "nct_id": "NCT02589457",
+    "title": "Study to Compare the Safety and Pharmacokinetics of CKD-390 Tablet With Viread\u00ae Tablet",
+    "status": "COMPLETED",
+    "start": "2015-10",
+    "phases": [
+     "PHASE1"
+    ],
+    "interventions": [
+     "CKD-390",
+     "Viread\u00ae tablet"
+    ],
+    "conditions": [
+     "Chronic Hepatitis B"
+    ]
+   },
+   {
+    "nct_id": "NCT05490836",
+    "title": "Functional Cure Rate of Peg-IFN\u03b1-2b Combined With TAF in HBeAg Negative CHB Patients",
+    "status": "COMPLETED",
+    "start": "2022-09-01",
+    "phases": [
+     "NA"
+    ],
+    "interventions": [
+     "PEG IFN \u03b1-2b; TAF",
+     "PEG IFN \u03b1-2b; TAF"
+    ],
+    "conditions": [
+     "Chronic Hepatitis B"
+    ]
+   },
+   {
+    "nct_id": "NCT03753074",
+    "title": "Effectiveness of TAF in Reducing Clinical Events in CHB Patients Beyond Treatment Indications by Current Guidelines",
+    "status": "ACTIVE_NOT_RECRUITING",
+    "start": "2019-02-18",
+    "phases": [
+     "PHASE4"
+    ],
+    "interventions": [
+     "Tenofovir Alafenamide"
+    ],
+    "conditions": [
+     "Chronic Hepatitis b"
+    ]
+   },
+   {
+    "nct_id": "NCT03596697",
+    "title": "A Study in Healthy Volunteers",
+    "status": "COMPLETED",
+    "start": "2019-07-09",
+    "phases": [
+     "PHASE1"
+    ],
+    "interventions": [
+     "CRV431",
+     "Placebo",
+     "TDF"
+    ],
+    "conditions": [
+     "Hepatitis B",
+     "Infectious Disease",
+     "Liver Diseases"
+    ]
+   },
+   {
+    "nct_id": "NCT02579382",
+    "title": "Study to Evaluate the Safety, Tolerability, and Efficacy of Vesatolimod in Combination With Tenofovir Disoproxil Fumarate (TDF) in Adults With Chronic Hepatitis B (CHB) Infection Who Are Currently Not Being Treated",
+    "status": "COMPLETED",
+    "start": "2015-11-10",
+    "phases": [
+     "PHASE2"
+    ],
+    "interventions": [
+     "TDF",
+     "Vesatolimod",
+     "Placebo"
+    ],
+    "conditions": [
+     "Chronic Hepatitis B"
+    ]
+   },
+   {
+    "nct_id": "NCT02565719",
+    "title": "REP 2139-Mg and REP 2165-Mg Combination Therapy in Chronic Hepatitis B Infection",
+    "status": "COMPLETED",
+    "start": "2016-03",
+    "phases": [
+     "PHASE2"
+    ],
+    "interventions": [
+     "REP 2139-Mg",
+     "Pegasys",
+     "Viread",
+     "REP 2165-Mg"
+    ],
+    "conditions": [
+     "Chronic Hepatitis B"
+    ]
+   },
+   {
+    "nct_id": "NCT03115736",
+    "title": "TAF for HIV-HBV With Renal Dysfunction",
+    "status": "COMPLETED",
+    "start": "2017-05-23",
+    "phases": [
+     "PHASE2"
+    ],
+    "interventions": [
+     "Tenofovir Alafenamide"
+    ],
+    "conditions": [
+     "HIV and Hepatitis B Coinfection"
+    ]
+   },
+   {
+    "nct_id": "NCT03109730",
+    "title": "Phase 1b/2a Study of ABI-H0731 in Patients With Chronic Hepatitis B",
+    "status": "COMPLETED",
+    "start": "2017-06-15",
+    "phases": [
+     "PHASE1",
+     "PHASE2"
+    ],
+    "interventions": [
+     "ABI-H0731",
+     "Placebo for ABI-H0731",
+     "Entecavir",
+     "Tenofovir Disoproxil Fumarate",
+     "Pegasys"
+    ],
+    "conditions": [
+     "Chronic Hepatitis B"
+    ]
+   }
+  ],
+  "antihistamine | Hepatitis B": []
+ }
+}

@@ -1,0 +1,42 @@
+{
+ "nct_id": "NCT04536077",
+ "per_outcome": [
+  {
+   "outcome_index": 0,
+   "category": "NOT_ASSESSABLE",
+   "reason": "DIRECTION_UNCLEAR",
+   "m": 1,
+   "threshold": 0.05,
+   "class_index": 0,
+   "comparisons": [
+    {
+     "level": "B",
+     "groups": [
+      "OG001"
+     ],
+     "controls": [
+      "OG000"
+     ],
+     "significant": true,
+     "p": 0.017641043805276743,
+     "direction": null,
+     "test": "welch_t",
+     "t": 3.7790460276586155,
+     "df": 4.2199848597730565
+    }
+   ]
+  }
+ ],
+ "strict_first": {
+  "category": "NOT_ASSESSABLE",
+  "reason": "DIRECTION_UNCLEAR"
+ },
+ "category": "NOT_ASSESSABLE",
+ "reason": "DIRECTION_UNCLEAR",
+ "outcome_index": null,
+ "efficacy_only": {
+  "category": "NOT_ASSESSABLE",
+  "reason": "NO_EFFICACY_OUTCOME",
+  "outcome_index": null
+ }
+}

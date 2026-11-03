@@ -1,0 +1,158 @@
+{
+ "nct_id": "NCT02310568",
+ "title": "POC Study in Partially Responsive Generalized Anxiety Disorder",
+ "official_title": "An 8-week, Randomized, Phase 2, Double-blind, Sequential Parallel-group Comparison Study Of Two Dose Levels Of Pf 06372865 Compared To Placebo As An Adjunctive Treatment In Outpatients With Inadequate Response To Standard Of Care For Generalized Anxiety Disorder",
+ "conditions": [
+  "Generalized Anxiety Disorder"
+ ],
+ "phases": [
+  "PHASE2"
+ ],
+ "sponsor": {
+  "name": "Pfizer",
+  "class": "INDUSTRY"
+ },
+ "start": "2014-11",
+ "completion": "2015-10",
+ "why_stopped": "Study recruitment was terminated on 24 June 2015, due to a Pfizer business decision. This study was not terminated for reasons of safety or efficacy",
+ "enrollment": {
+  "count": 90,
+  "type": "ACTUAL"
+ },
+ "arm_groups": [
+  {
+   "label": "PF 06372865 2.5 mg BID then placebo.",
+   "type": "EXPERIMENTAL",
+   "description": "PF 06372865 2.5 mg tablet 2 times daily for 4 weeks (Stage 1), followed by placebo 2 times daily for 4 weeks (Stage 2).",
+   "interventionNames": [
+    "Drug: PF-06372865."
+   ]
+  },
+  {
+   "label": "PF 06372865 7.5 mg BID then placebo.",
+   "type": "EXPERIMENTAL",
+   "description": "PF 06372865 2.5 mg tablet 2 times daily for one week, then PF 06372865 7.5 mg tablet 2 times daily for 3 weeks (Stage 1), followed by placebo (2 times daily) for 4 weeks (Stage 2).",
+   "interventionNames": [
+    "Drug: PF-06372865."
+   ]
+  },
+  {
+   "label": "Placebo then PF 06372865 2.5 mg BID.",
+   "type": "EXPERIMENTAL",
+   "description": "Placebo 2 times daily for 4 weeks (Stage 1), followed by PF 06372865 2.5 mg tablet 2 times daily for 4 weeks",
+   "interventionNames": [
+    "Drug: PF-06372865."
+   ]
+  },
+  {
+   "label": "Placebo then PF 06372865 7.5 mg BID.",
+   "type": "EXPERIMENTAL",
+   "description": "Placebo 2 times daily for 4 weeks (Stage 1), followed by PF 06372865 2.5 mg tablet 2 times daily for one week, then PF 06372865 7.5 mg tablet 2 times daily for 3 weeks (Stage 2).",
+   "interventionNames": [
+    "Drug: PF-06372865."
+   ]
+  },
+  {
+   "label": "Placebo followed by placebo.",
+   "type": "PLACEBO_COMPARATOR",
+   "description": "Placebo 2 times daily for 4 weeks (Stage 1) followed by Placebo 2 times daily for 4 weeks (Stage 2).",
+   "interventionNames": [
+    "Drug: PF-06372865."
+   ]
+  }
+ ],
+ "interventions": [
+  {
+   "type": "DRUG",
+   "name": "PF-06372865.",
+   "other_names": []
+  }
+ ],
+ "signal": {
+  "outcome_index": 0,
+  "title": "Hamilton Anxiety Rating Scale (HAM-A) Total Scores at Baseline: Stage 1 and 2",
+  "time_frame": "Stage 1: Baseline (Day 1 ), Stage 2: Baseline (Day 28)",
+  "param_type": "MEAN",
+  "unit": "units on a scale",
+  "groups": {
+   "OG000": "Placebo (Stage 1)",
+   "OG001": "PF-06372865 2.5 mg (Stage 1)",
+   "OG002": "PF-06372865 7.5 mg (Stage 1)",
+   "OG003": "Placebo (Stage 2)",
+   "OG004": "PF-06372865 2.5 mg (Stage 2)",
+   "OG005": "PF-06372865 7.5 mg (Stage 2)"
+  },
+  "comparisons": [
+   {
+    "level": "B",
+    "groups": [
+     "OG001"
+    ],
+    "controls": [
+     "OG000",
+     "OG003"
+    ],
+    "significant": false,
+    "direction": 1,
+    "p": 0.3265535955641389,
+    "p_raw": null,
+    "test": "welch_t",
+    "ci": null
+   },
+   {
+    "level": "B",
+    "groups": [
+     "OG002"
+    ],
+    "controls": [
+     "OG000",
+     "OG003"
+    ],
+    "significant": false,
+    "direction": 1,
+    "p": 0.13174118305019855,
+    "p_raw": null,
+    "test": "welch_t",
+    "ci": null
+   },
+   {
+    "level": "B",
+    "groups": [
+     "OG004"
+    ],
+    "controls": [
+     "OG000",
+     "OG003"
+    ],
+    "significant": true,
+    "direction": 1,
+    "p": 0.009139897555273937,
+    "p_raw": null,
+    "test": "welch_t",
+    "ci": null
+   },
+   {
+    "level": "B",
+    "groups": [
+     "OG005"
+    ],
+    "controls": [
+     "OG000",
+     "OG003"
+    ],
+    "significant": false,
+    "direction": 1,
+    "p": 0.014328909171577479,
+    "p_raw": null,
+    "test": "welch_t",
+    "ci": null
+   }
+  ],
+  "threshold": 0.0125
+ },
+ "j1_subtype": "EXPLICIT_BUSINESS",
+ "openfda": {},
+ "later_studies": {
+  "PF-06372865. | Generalized Anxiety Disorder": []
+ }
+}

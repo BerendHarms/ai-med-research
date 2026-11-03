@@ -1,0 +1,122 @@
+{
+ "nct_id": "NCT05339087",
+ "title": "Efficacy and Safety of Riociguat in Incipient Pulmonary Vascular Disease as an Indicator for Early PAH",
+ "official_title": "Efficacy and Safety of Riociguat (MK-4836) in Incipient Pulmonary Vascular Disease as an Indicator for Early Pulmonary Arterial Hypertension Double-blind, Randomized, Multicenter, Multinational, Placebo-controlled Phase IIa Study (ESRA)",
+ "conditions": [
+  "Pulmonary Vascular Disorder",
+  "Primary Pulmonary Hypertension",
+  "Systemic Sclerosis",
+  "Other Systemic Involvement of Connective Tissue"
+ ],
+ "phases": [
+  "PHASE2"
+ ],
+ "sponsor": {
+  "name": "Heidelberg University",
+  "class": "OTHER"
+ },
+ "start": "2022-10-24",
+ "completion": "2025-07-31",
+ "why_stopped": "Strategic re-prioritization by the IMP supplier. Decision not safety-related.",
+ "enrollment": {
+  "count": 35,
+  "type": "ACTUAL"
+ },
+ "arm_groups": [
+  {
+   "label": "Riociguat",
+   "type": "EXPERIMENTAL",
+   "description": "patients will undergo a titration phase starting with 1mg riociguat oral tablets tid (three times daily) up to a maximum dosage of 2.5mg tid that will be continued for the remainder of the study.",
+   "interventionNames": [
+    "Drug: Riociguat Oral Tablet"
+   ]
+  },
+  {
+   "label": "Placebo",
+   "type": "PLACEBO_COMPARATOR",
+   "description": "Placebo tablets with the same treatment regimen (tid) as the verum therapy will be provided. Patients will undergo a sham titration phase with sham doses individually adjusted as in the experimental arm",
+   "interventionNames": [
+    "Other: Placebo"
+   ]
+  }
+ ],
+ "interventions": [
+  {
+   "type": "DRUG",
+   "name": "Riociguat Oral Tablet",
+   "other_names": [
+    "MK-4836",
+    "ATC Code: C02KX05"
+   ]
+  }
+ ],
+ "signal": {
+  "outcome_index": 0,
+  "title": "Change of Pulmonary Vascular Resistance (PVR)",
+  "time_frame": "baseline, 24 weeks",
+  "param_type": "MEAN",
+  "unit": "WU",
+  "groups": {
+   "OG000": "Riociguat",
+   "OG001": "Placebo"
+  },
+  "comparisons": [
+   {
+    "level": "A",
+    "groups": [
+     "OG000"
+    ],
+    "controls": [
+     "OG001"
+    ],
+    "significant": true,
+    "direction": 1,
+    "p": null,
+    "p_raw": "0.043",
+    "test": "posted_p",
+    "ci": null
+   }
+  ],
+  "threshold": 0.05
+ },
+ "j1_subtype": "EXPLICIT_BUSINESS",
+ "openfda": {
+  "Riociguat Oral Tablet": {
+   "drugsfda": {
+    "_http_error": 404
+   },
+   "labels": {
+    "_http_error": 404
+   }
+  },
+  "ATC Code: C02KX05": {
+   "drugsfda": {
+    "_http_error": 404
+   },
+   "labels": {
+    "_http_error": 404
+   }
+  }
+ },
+ "later_studies": {
+  "Riociguat Oral Tablet | Pulmonary Vascular Disorder": [],
+  "Riociguat Oral Tablet | Primary Pulmonary Hypertension": [
+   {
+    "nct_id": "NCT06180096",
+    "title": "Bioequivalence Study of Riociguat 2.5 mg Film Coated Tablets and Adempas (Riociguat) 2.5 mg Film Coated Tablets",
+    "status": "COMPLETED",
+    "start": "2023-03-07",
+    "phases": [
+     "PHASE1"
+    ],
+    "interventions": [
+     "Riociguat film coated tablets",
+     "Adempas Filmtabletten"
+    ],
+    "conditions": [
+     "Pulmonary Arterial Hypertension"
+    ]
+   }
+  ]
+ }
+}

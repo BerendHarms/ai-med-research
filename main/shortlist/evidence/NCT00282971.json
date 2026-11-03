@@ -1,0 +1,154 @@
+{
+ "nct_id": "NCT00282971",
+ "title": "A Clinical Trial Assessing The Impact Of Inhaled Insulin On Glucose Control In Patients With Type 2 Diabetes Mellitus",
+ "official_title": "A Six Month, Open-label Outpatient, Parallel Group Trial Assessing The Impact Of Inhaled Insulin (Exubera(Registered)) On Glycemic Control In Patients With Type 2 Diabetes Mellitus Who Are Poorly Controlled On Two Oral Anti-diabetic Agents",
+ "conditions": [
+  "Diabetes Mellitus Type 2"
+ ],
+ "phases": [
+  "PHASE3"
+ ],
+ "sponsor": {
+  "name": "Pfizer",
+  "class": "INDUSTRY"
+ },
+ "start": "2006-03-06",
+ "completion": "2008-02-19",
+ "why_stopped": "Terminated as marketing of this product will be discontinued",
+ "enrollment": {
+  "count": 354,
+  "type": "ACTUAL"
+ },
+ "arm_groups": [
+  {
+   "label": "Inhaled Insulin",
+   "type": "EXPERIMENTAL",
+   "description": "Inhaled insulin plus oral therapy",
+   "interventionNames": [
+    "Drug: Inhaled Insulin (Exubera)"
+   ]
+  },
+  {
+   "label": "Standard of Care",
+   "type": "OTHER",
+   "description": "Standard of Care: All licensed diabetes drugs can be prescribed per discretion of investigators",
+   "interventionNames": [
+    "Other: Standard of Care"
+   ]
+  }
+ ],
+ "interventions": [
+  {
+   "type": "DRUG",
+   "name": "Inhaled Insulin (Exubera)",
+   "other_names": []
+  }
+ ],
+ "signal": {
+  "outcome_index": 0,
+  "title": "Percentage Change From Baseline in Glycosylated Hemoglobin (HbA1c) at Week 24",
+  "time_frame": "4, 12 and 24 weeks",
+  "param_type": "MEAN",
+  "unit": "percentage change",
+  "groups": {
+   "OG000": "Inhaled Insulin",
+   "OG001": "Standard of Care"
+  },
+  "comparisons": [
+   {
+    "level": "B",
+    "groups": [
+     "OG000"
+    ],
+    "controls": [
+     "OG001"
+    ],
+    "significant": true,
+    "direction": 1,
+    "p": 1.1358024314010781e-05,
+    "p_raw": null,
+    "test": "welch_t",
+    "ci": null
+   }
+  ],
+  "threshold": 0.05
+ },
+ "j1_subtype": "EXPLICIT_BUSINESS",
+ "openfda": {
+  "Inhaled Insulin (Exubera)": {
+   "drugsfda": {
+    "_http_error": 404
+   },
+   "labels": {
+    "_http_error": 404
+   }
+  }
+ },
+ "later_studies": {
+  "Inhaled Insulin (Exubera) | Diabetes Mellitus Type 2": [
+   {
+    "nct_id": "NCT00418522",
+    "title": "This Study Is To Determine If Inhaled Insulin Is Effective In Treating Type 2 Diabetes Mellitus",
+    "status": "COMPLETED",
+    "start": "2007-03",
+    "phases": [
+     "PHASE4"
+    ],
+    "interventions": [
+     "Insulin glargine",
+     "Inhaled Insulin (Exubera)"
+    ],
+    "conditions": [
+     "Diabetes Mellitus, Type 2"
+    ]
+   },
+   {
+    "nct_id": "NCT00315952",
+    "title": "Study to Estimate the Effects of Inhaled Versus Intravenous (IV) Infusion of Human Insulin in Subjects With Type 1 Diabetes",
+    "status": "COMPLETED",
+    "start": "2006-04",
+    "phases": [
+     "PHASE4"
+    ],
+    "interventions": [
+     "Exubera"
+    ],
+    "conditions": [
+     "Type 1 Diabetes Mellitus"
+    ]
+   },
+   {
+    "nct_id": "NCT00367445",
+    "title": "A Clinical Trial Comparing Short-Term Efficacy and Safety of Exubera and Lantus",
+    "status": "COMPLETED",
+    "start": "2006-09",
+    "phases": [
+     "PHASE4"
+    ],
+    "interventions": [
+     "Inhaled Human Insulin (Exubera)",
+     "Insulin Glargine (Lantus)"
+    ],
+    "conditions": [
+     "Diabetes Mellitus, Type 2"
+    ]
+   },
+   {
+    "nct_id": "NCT00391027",
+    "title": "A Clinical Trial Comparing the Efficacy and Safety of Exubera\u00ae and Lantus\u00ae",
+    "status": "COMPLETED",
+    "start": "2006-12",
+    "phases": [
+     "PHASE4"
+    ],
+    "interventions": [
+     "Insulin Glargine (Lantus\u00ae)",
+     "Inhaled Human Insulin (Exubera\u00ae)"
+    ],
+    "conditions": [
+     "Diabetes Mellitus, Type 2"
+    ]
+   }
+  ]
+ }
+}

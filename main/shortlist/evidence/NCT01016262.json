@@ -1,0 +1,208 @@
+{
+ "nct_id": "NCT01016262",
+ "title": "Efficacy and Safety Study of MAX-002 Suppository Versus Placebo and Active Medicine in Mild to Moderate Ulcerative Proctitis",
+ "official_title": "A Multicenter, Double-blind, Controlled, Randomized, Parallel Group Comparison Phase IIIa Treatment Investigation on the Efficacy and Safety of MAX-002 Suppository Versus Placebo and Active Medicine in Mild to Moderate Ulcerative Proctitis",
+ "conditions": [
+  "Proctitis, Ulcerative"
+ ],
+ "phases": [
+  "PHASE3"
+ ],
+ "sponsor": {
+  "name": "Forest Laboratories",
+  "class": "INDUSTRY"
+ },
+ "start": "2009-11-30",
+ "completion": "2011-09-30",
+ "why_stopped": "The decision was taken solely for business/administrative reasons, no safety considerations entered into this. Ongoing randomized patients to complete.",
+ "enrollment": {
+  "count": 119,
+  "type": "ACTUAL"
+ },
+ "arm_groups": [
+  {
+   "label": "MAX-002",
+   "type": "EXPERIMENTAL",
+   "interventionNames": [
+    "Drug: MAX-002"
+   ]
+  },
+  {
+   "label": "Placebo",
+   "type": "PLACEBO_COMPARATOR",
+   "interventionNames": [
+    "Drug: Placebo"
+   ]
+  },
+  {
+   "label": "Canasa\u00ae",
+   "type": "ACTIVE_COMPARATOR",
+   "interventionNames": [
+    "Drug: Canasa\u00ae"
+   ]
+  }
+ ],
+ "interventions": [
+  {
+   "type": "DRUG",
+   "name": "MAX-002",
+   "other_names": [
+    "Mesalamine"
+   ]
+  },
+  {
+   "type": "DRUG",
+   "name": "Canasa\u00ae",
+   "other_names": [
+    "Mesalamine"
+   ]
+  }
+ ],
+ "signal": {
+  "outcome_index": 0,
+  "title": "Percentage of Participants Who Were Responders at Week 6",
+  "time_frame": "Week 6",
+  "param_type": "NUMBER",
+  "unit": "percentage of participants",
+  "groups": {
+   "OG000": "MAX-002 (Double-blind Phase)",
+   "OG001": "Canasa\u00ae (Double-blind Phase)",
+   "OG002": "Placebo (Double-blind Phase)"
+  },
+  "comparisons": [
+   {
+    "level": "A",
+    "groups": [
+     "OG000"
+    ],
+    "controls": [
+     "OG002"
+    ],
+    "significant": true,
+    "direction": 1,
+    "p": null,
+    "p_raw": "0.0047",
+    "test": "posted_p",
+    "ci": null
+   }
+  ],
+  "threshold": 0.05
+ },
+ "j1_subtype": "EXPLICIT_BUSINESS",
+ "openfda": {
+  "Mesalamine": {
+   "drugsfda": [
+    {
+     "application": "ANDA207448",
+     "sponsor": "RISING",
+     "brand": [
+      "MESALAMINE"
+     ],
+     "products": [
+      "MESALAMINE"
+     ],
+     "first_approval": "20190419"
+    },
+    {
+     "application": "ANDA214585",
+     "sponsor": "SUN PHARM",
+     "brand": [
+      "MESALAMINE"
+     ],
+     "products": [
+      "MESALAMINE"
+     ],
+     "first_approval": "20220511"
+    },
+    {
+     "application": "ANDA217533",
+     "sponsor": "AMTA",
+     "brand": [
+      "MESALAMINE"
+     ],
+     "products": [
+      "MESALAMINE"
+     ],
+     "first_approval": "20230606"
+    },
+    {
+     "application": "ANDA218410",
+     "sponsor": "NOVAST LABS",
+     "brand": [
+      "MESALAMINE"
+     ],
+     "products": [
+      "MESALAMINE"
+     ],
+     "first_approval": "20240822"
+    },
+    {
+     "application": "NDA022301",
+     "sponsor": "SALIX",
+     "brand": [
+      "MESALAMINE"
+     ],
+     "products": [
+      "APRISO"
+     ],
+     "first_approval": "20081031"
+    }
+   ],
+   "labels": [
+    {
+     "generic": [
+      "MESALAMINE"
+     ],
+     "brand": [
+      "Mesalamine"
+     ],
+     "indications": ""
+    },
+    {
+     "generic": [
+      "MESALAMINE"
+     ],
+     "brand": [
+      "Mesalamine"
+     ],
+     "indications": "1 INDICATIONS AND USAGE Mesalamine delayed-release tablets are indicated for the: \u00b7 induction and maintenance of remission in adult patients with mildly to moderately active ulcerative colitis. \u00b7 treatment of mildly to moderately active ulcerative colitis in pediatric patients weighing at least 24 kg. Mesalamine delayed-release tablet is an aminosalicylate indicated for the: \u2022 induction and maintenance of remission in adult patients with mildly to moderately active ulcerative colitis. ( 1 ) \u2022 treatment of mildly to moderately active ulcerative colitis in pediatric patients weighing at least 24 kg. ( 1 )"
+    },
+    {
+     "generic": [
+      "MESALAMINE"
+     ],
+     "brand": [
+      "MESALAMINE"
+     ],
+     "indications": "1 INDICATIONS AND USAGE Mesalamine delayed-release tablets are indicated for the: induction and maintenance of remission in adult patients with mildly to moderately active ulcerative colitis. treatment of mildly to moderately active ulcerative colitis in pediatric patients weighing at least 24 kg. Mesalamine delayed-release tablets are an aminosalicylate indicated for the: induction and maintenance of remission in adult patients with mildly to moderately active ulcerative colitis. ( 1 ) treatment of mildly to moderately active ulcerative colitis in pediatric patients weighing at least 24 kg. (1)"
+    }
+   ]
+  },
+  "Canasa\u00ae": {
+   "drugsfda": {
+    "_http_error": 400
+   },
+   "labels": {
+    "_http_error": 400
+   }
+  }
+ },
+ "later_studies": {
+  "MAX-002 | Proctitis, Ulcerative": [],
+  "Canasa\u00ae | Proctitis, Ulcerative": [
+   {
+    "nct_id": "NCT02368743",
+    "title": "QUality of Life in pAtients With Mild to modeRate Active procTitis Treated by mesalaZine (Pentasa\u00ae)",
+    "status": "COMPLETED",
+    "start": "2015-12",
+    "phases": null,
+    "interventions": [
+     "mesalazine"
+    ],
+    "conditions": [
+     "Distal Ulcerative Colitis"
+    ]
+   }
+  ]
+ }
+}

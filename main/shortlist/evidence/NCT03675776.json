@@ -1,0 +1,114 @@
+{
+ "nct_id": "NCT03675776",
+ "title": "Study of Rapastinel as Monotherapy in Patients With Major Depressive Disorder (MDD)",
+ "official_title": "A Randomized, Double-blind, Placebo-controlled, Multicenter Study of Rapastinel as Monotherapy in Patients With Major Depressive Disorder",
+ "conditions": [
+  "Depressive Disorder, Major"
+ ],
+ "phases": [
+  "PHASE3"
+ ],
+ "sponsor": {
+  "name": "Naurex, Inc, an affiliate of Allergan plc",
+  "class": "INDUSTRY"
+ },
+ "start": "2018-10-30",
+ "completion": "2019-07-11",
+ "why_stopped": "Business decision to stop the program.",
+ "enrollment": {
+  "count": 50,
+  "type": "ACTUAL"
+ },
+ "arm_groups": [
+  {
+   "label": "Rapastinel 450mg",
+   "type": "EXPERIMENTAL",
+   "description": "Rapastinel (prefilled syringe, weekly intravenous IV administration).",
+   "interventionNames": [
+    "Drug: Rapastinel"
+   ]
+  },
+  {
+   "label": "Rapastinel 225mg",
+   "type": "EXPERIMENTAL",
+   "description": "Rapastinel (prefilled syringe, weekly intravenous IV administration).",
+   "interventionNames": [
+    "Drug: Rapastinel"
+   ]
+  },
+  {
+   "label": "Placebo",
+   "type": "PLACEBO_COMPARATOR",
+   "description": "Placebo (prefilled syringe, weekly IV administration).",
+   "interventionNames": [
+    "Drug: Placebo"
+   ]
+  }
+ ],
+ "interventions": [
+  {
+   "type": "DRUG",
+   "name": "Rapastinel",
+   "other_names": []
+  }
+ ],
+ "signal": {
+  "outcome_index": 0,
+  "title": "Change From Baseline on Montgomery-Asberg Depression Rating Scale (MADRS) Total Score at End of Double-blind Treatment (End of Week 6).",
+  "time_frame": "Baseline to end of Week 6",
+  "param_type": "MEAN",
+  "unit": "Score on a scale",
+  "groups": {
+   "OG000": "Placebo",
+   "OG001": "Rapastinel 225mg",
+   "OG002": "Rapastinel 450mg"
+  },
+  "comparisons": [
+   {
+    "level": "B",
+    "groups": [
+     "OG001"
+    ],
+    "controls": [
+     "OG000"
+    ],
+    "significant": true,
+    "direction": 1,
+    "p": 0.006577614623171921,
+    "p_raw": null,
+    "test": "welch_t",
+    "ci": null
+   },
+   {
+    "level": "B",
+    "groups": [
+     "OG002"
+    ],
+    "controls": [
+     "OG000"
+    ],
+    "significant": false,
+    "direction": 1,
+    "p": 0.6558420367387583,
+    "p_raw": null,
+    "test": "welch_t",
+    "ci": null
+   }
+  ],
+  "threshold": 0.025
+ },
+ "j1_subtype": "EXPLICIT_BUSINESS",
+ "openfda": {
+  "Rapastinel": {
+   "drugsfda": {
+    "_http_error": 404
+   },
+   "labels": {
+    "_http_error": 404
+   }
+  }
+ },
+ "later_studies": {
+  "Rapastinel | Depressive Disorder, Major": []
+ }
+}

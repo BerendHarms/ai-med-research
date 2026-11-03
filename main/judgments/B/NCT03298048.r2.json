@@ -1,0 +1,38 @@
+{
+  "nct_id": "NCT03298048",
+  "schema_version": "1.3",
+  "agent": "B",
+  "model": "claude-opus-5-5",
+  "j1": {"category": "BUSINESS_FUNDING", "subtype": "EXPLICIT_BUSINESS", "evidence": {"path": "protocolSection.statusModule.whyStopped", "quote": "no longer considering FMT product development for C. difficile."}},
+  "outcomes": [
+    {
+      "outcome_index": 3,
+      "j2": {"experimental_group_ids": ["OG000", "OG001", "OG002"], "control_group_id": null, "pooled_control_group_ids": [],
+             "evidence": [
+               {"path": "resultsSection.outcomeMeasuresModule.outcomeMeasures[3].groups[0].description", "quote": "collected from 50g stool for 2 consecutive days"},
+               {"path": "resultsSection.outcomeMeasuresModule.outcomeMeasures[3].groups[1].description", "quote": "collected from 100g stool on the 1st day of treatment"},
+               {"path": "resultsSection.outcomeMeasuresModule.outcomeMeasures[3].groups[2].description", "quote": "collected from 100g stool for 2 consecutive days"}
+             ]},
+      "j3": {"comparison_type": "NO_CONTROL", "evidence": {"path": "protocolSection.identificationModule.briefTitle", "quote": "Dose Ranging Study of the Safety and Efficacy"}},
+      "j4": {"better": "LOWER", "favorable_category_index": null, "evidence": {"path": "resultsSection.outcomeMeasuresModule.outcomeMeasures[3].title", "quote": "Safety as Assessed by Number of Participants With Bloating"}},
+      "j5": {"class_index": null, "evidence": null},
+      "j6": [],
+      "j7": {"outcome_type": "SAFETY", "evidence": {"path": "resultsSection.outcomeMeasuresModule.outcomeMeasures[3].title", "quote": "Safety as Assessed by Number of Participants With Bloating"}}
+    },
+    {
+      "outcome_index": 4,
+      "j2": {"experimental_group_ids": ["OG000", "OG001", "OG002"], "control_group_id": null, "pooled_control_group_ids": [],
+             "evidence": [
+               {"path": "resultsSection.outcomeMeasuresModule.outcomeMeasures[4].groups[0].description", "quote": "collected from 50g stool for 2 consecutive days"},
+               {"path": "resultsSection.outcomeMeasuresModule.outcomeMeasures[4].groups[1].description", "quote": "collected from 100g stool on the 1st day of treatment"},
+               {"path": "resultsSection.outcomeMeasuresModule.outcomeMeasures[4].groups[2].description", "quote": "collected from 100g stool for 2 consecutive days"}
+             ]},
+      "j3": {"comparison_type": "NO_CONTROL", "evidence": {"path": "protocolSection.identificationModule.briefTitle", "quote": "Dose Ranging Study of the Safety and Efficacy"}},
+      "j4": {"better": "LOWER", "favorable_category_index": null, "evidence": {"path": "resultsSection.outcomeMeasuresModule.outcomeMeasures[4].title", "quote": "Safety as Assessed by Number of Participants With Constipation"}},
+      "j5": {"class_index": null, "evidence": null},
+      "j6": [],
+      "j7": {"outcome_type": "SAFETY", "evidence": {"path": "resultsSection.outcomeMeasuresModule.outcomeMeasures[4].title", "quote": "Safety as Assessed by Number of Participants With Constipation"}}
+    }
+  ],
+  "notes": "J2: three dose levels of the same product (arms typed ACTIVE_COMPARATOR), no placebo or separate comparator, so NO_CONTROL. J1: end of product development read as program end."
+}

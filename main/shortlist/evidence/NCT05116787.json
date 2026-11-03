@@ -1,0 +1,91 @@
+{
+ "nct_id": "NCT05116787",
+ "title": "BCX9930 for the Treatment of Paroxysmal Nocturnal Hemoglobinuria (PNH) in Participants Not Receiving Other Complement Inhibitor Therapy",
+ "official_title": "A Randomized, Double-Blind, Multicenter, Placebo-Controlled, Parallel-Group Study to Evaluate the Efficacy, Safety, and Tolerability of Oral BCX9930 Monotherapy for the Treatment of Paroxysmal Nocturnal Hemoglobinuria",
+ "conditions": [
+  "Paroxysmal Nocturnal Hemoglobinuria (PNH)"
+ ],
+ "phases": [
+  "PHASE2"
+ ],
+ "sponsor": {
+  "name": "BioCryst Pharmaceuticals",
+  "class": "INDUSTRY"
+ },
+ "start": "2021-10-26",
+ "completion": "2023-09-18",
+ "why_stopped": "Sponsor decision",
+ "enrollment": {
+  "count": 12,
+  "type": "ACTUAL"
+ },
+ "arm_groups": [
+  {
+   "label": "BCX9930/BCX9930",
+   "type": "EXPERIMENTAL",
+   "description": "Participants received BCX9930 monotherapy in double blind manner (Part 1) for 12 weeks, then in an open-label manner for the remainder of the study (Part 2). After the sponsor decided to halt enrolment in the study permanently and terminate the study, participants on blinded study treatment were switched to open-label BCX9930 prior to Week 12. Initially participants were to receive BCX9930 500 mg twice daily (BID) orally. Per protocol amendment, participants who previously received 500 mg BID and remained on study treatment were dose adjusted to 400 mg BID. For all newly enrolled participants, at the initiation of BCX9930 dosing, participants were administered a dose of 200 mg BID for the first 14 days of treatment before increasing to 400 mg BID. The maximum treatment duration in Part 1 was 12 weeks. The overall maximum duration on BCX9930 was 378 days.",
+   "interventionNames": [
+    "Drug: BCX9930 monotherapy"
+   ]
+  },
+  {
+   "label": "Placebo/BCX9930",
+   "type": "PLACEBO_COMPARATOR",
+   "description": "Participants received BCX9930 matching placebo in double blind manner for 12 weeks (Part 1). After the sponsor decided to halt enrolment in the study permanently and terminate the study, participants switched to open-label BCX9930 monotherapy (Part 2) prior to Week 12, if earlier. The maximum duration on Placebo in Part 1 was 12 weeks. The maximum treatment duration on BCX9930 was 281 days.",
+   "interventionNames": [
+    "Drug: Placebo",
+    "Drug: BCX9930 monotherapy"
+   ]
+  }
+ ],
+ "interventions": [
+  {
+   "type": "DRUG",
+   "name": "BCX9930 monotherapy",
+   "other_names": []
+  }
+ ],
+ "signal": {
+  "outcome_index": 0,
+  "title": "Part 1: Change From Baseline in Hemoglobin at Week 12",
+  "time_frame": "Baseline, Week 12",
+  "param_type": "MEAN",
+  "unit": "grams per deciliter (g/dL)",
+  "groups": {
+   "OG000": "BCX9930",
+   "OG001": "Placebo"
+  },
+  "comparisons": [
+   {
+    "level": "B",
+    "groups": [
+     "OG000"
+    ],
+    "controls": [
+     "OG001"
+    ],
+    "significant": true,
+    "direction": 1,
+    "p": 0.0007013987192888534,
+    "p_raw": null,
+    "test": "welch_t",
+    "ci": null
+   }
+  ],
+  "threshold": 0.05
+ },
+ "j1_subtype": "UNSPECIFIED_SPONSOR_DECISION",
+ "openfda": {
+  "BCX9930 monotherapy": {
+   "drugsfda": {
+    "_http_error": 404
+   },
+   "labels": {
+    "_http_error": 404
+   }
+  }
+ },
+ "later_studies": {
+  "BCX9930 monotherapy | Paroxysmal Nocturnal Hemoglobinuria (PNH)": []
+ }
+}

@@ -143,7 +143,57 @@
      "quote": "Efficacy of IV [INTERVENTION_1] in treating chronic liver disease"
     }
    }
+  },
+  {
+   "outcome_index": 3,
+   "j2": {
+    "experimental_group_ids": [
+     "OG000",
+     "OG001"
+    ],
+    "control_group_id": null,
+    "pooled_control_group_ids": [],
+    "evidence": [
+     {
+      "path": "resultsSection.outcomeMeasuresModule.outcomeMeasures[3].groups[1].title",
+      "quote": "at 1000 mg/kg"
+     }
+    ]
+   },
+   "j3": {
+    "comparison_type": "NO_CONTROL",
+    "evidence": {
+     "path": "resultsSection.outcomeMeasuresModule.outcomeMeasures[3].groups[0].title",
+     "quote": "at 500 mg/kg"
+    }
+   },
+   "j4": {
+    "better": "HIGHER",
+    "favorable_category_index": null,
+    "evidence": {
+     "path": "resultsSection.outcomeMeasuresModule.outcomeMeasures[3].title",
+     "quote": "Participants With Reduction in C-Triol"
+    }
+   },
+   "j5": {
+    "class_index": null,
+    "evidence": null
+   },
+   "j6": [],
+   "j7": {
+    "outcome_type": "EFFICACY",
+    "evidence": {
+     "path": "resultsSection.outcomeMeasuresModule.outcomeMeasures[3].description",
+     "quote": "Efficacy of IV [INTERVENTION_1] in treating chronic liver disease"
+    }
+   }
   }
  ],
- "notes": "Outcomes 1-2: NPC1 pharmacodynamic biomarkers could be PHARMACOKINETIC; chose EFFICACY as description says efficacy in treating disease."
+ "notes": "Outcomes 1-2: NPC1 pharmacodynamic biomarkers could be PHARMACOKINETIC; chose EFFICACY as description says efficacy in treating disease.",
+ "rounds": [
+  {
+   "round": "r2",
+   "agent": "A"
+  }
+ ]
 }

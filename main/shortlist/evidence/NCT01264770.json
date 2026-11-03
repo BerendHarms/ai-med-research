@@ -1,0 +1,129 @@
+{
+ "nct_id": "NCT01264770",
+ "title": "Evaluation of Efficacy and Safety of Fostamatinib Monotherapy Compared With Adalimumab Monotherapy in Patients With Rheumatoid Arthritis (RA)",
+ "official_title": "(OSKIRA-4): A Phase IIB, Multi-Centre, Randomised, Double-Blind, Placebo-Controlled, Parallel Group Study of the Efficacy and Safety of Fostamatinib Disodium Monotherapy Compared With Adalimumab Monotherapy in Patients With Active Rheumatoid Arthritis",
+ "conditions": [
+  "Rheumatoid Arthritis"
+ ],
+ "phases": [
+  "PHASE2"
+ ],
+ "sponsor": {
+  "name": "AstraZeneca",
+  "class": "INDUSTRY"
+ },
+ "start": "2011-01",
+ "completion": "2013-08",
+ "why_stopped": "AZ decision to discontinue fostamatinib development in RA; rights to fostamatinib returned to Rigel Pharmaceuticals.",
+ "enrollment": {
+  "count": 644,
+  "type": "ACTUAL"
+ },
+ "arm_groups": [
+  {
+   "label": "Dosing Group A",
+   "type": "EXPERIMENTAL",
+   "description": "Oral treatment and subcutaneous injection",
+   "interventionNames": [
+    "Drug: Fostamatinib and placebo injections"
+   ]
+  },
+  {
+   "label": "Dosing Group B",
+   "type": "EXPERIMENTAL",
+   "description": "Oral treatment and subcutaneous injection",
+   "interventionNames": [
+    "Drug: Fostamatinib and placebo injections"
+   ]
+  },
+  {
+   "label": "Dosing Group C",
+   "type": "EXPERIMENTAL",
+   "description": "Oral treatment and subcutaneous injection",
+   "interventionNames": [
+    "Drug: Fostamatinib and placebo injections"
+   ]
+  },
+  {
+   "label": "Dosing Group D",
+   "type": "ACTIVE_COMPARATOR",
+   "description": "Oral treatment and subcutaneous injection",
+   "interventionNames": [
+    "Drug: Adalimumab and placebo of fostamatinib"
+   ]
+  },
+  {
+   "label": "Dosing Group E",
+   "type": "PLACEBO_COMPARATOR",
+   "description": "Oral treatment and subcutaneous injection",
+   "interventionNames": [
+    "Drug: Placebo of fostamatinib, fostamatinib, and placebo injections"
+   ]
+  }
+ ],
+ "interventions": [],
+ "signal": {
+  "outcome_index": 0,
+  "title": "DAS28-CRP Score - Change From Baseline to Week 6 Compared to Placebo",
+  "time_frame": "Baseline and 6 weeks",
+  "param_type": "MEAN",
+  "unit": "Units on a scale",
+  "groups": {
+   "OG000": "Dosing Group A",
+   "OG001": "Dosing Group B",
+   "OG002": "Dosing Group C",
+   "OG003": "Dosing Group E"
+  },
+  "comparisons": [
+   {
+    "level": "A",
+    "groups": [
+     "OG000"
+    ],
+    "controls": [
+     "OG003"
+    ],
+    "significant": true,
+    "direction": 1,
+    "p": null,
+    "p_raw": "0.006",
+    "test": "posted_p",
+    "ci": null
+   },
+   {
+    "level": "A",
+    "groups": [
+     "OG001"
+    ],
+    "controls": [
+     "OG003"
+    ],
+    "significant": false,
+    "direction": 1,
+    "p": null,
+    "p_raw": "0.022",
+    "test": "posted_p",
+    "ci": null
+   },
+   {
+    "level": "A",
+    "groups": [
+     "OG002"
+    ],
+    "controls": [
+     "OG003"
+    ],
+    "significant": false,
+    "direction": 1,
+    "p": null,
+    "p_raw": "0.280",
+    "test": "posted_p",
+    "ci": null
+   }
+  ],
+  "threshold": 0.016666666666666666
+ },
+ "j1_subtype": "EXPLICIT_BUSINESS",
+ "openfda": {},
+ "later_studies": {}
+}

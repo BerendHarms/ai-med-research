@@ -1,0 +1,350 @@
+{
+ "nct_id": "NCT03521934",
+ "title": "Effect of Sotagliflozin on Cardiovascular Events in Participants With Type 2 Diabetes Post Worsening Heart Failure (SOLOIST-WHF Trial)",
+ "official_title": "A Randomized, Double-blind, Placebo-controlled, Parallel-group, Multicenter Study to Evaluate the Effects of Sotagliflozin on Clinical Outcomes in Hemodynamically Stable Patients With Type 2 Diabetes POST Worsening Heart Failure",
+ "conditions": [
+  "Heart Failure",
+  "Type 2 Diabetes Mellitus"
+ ],
+ "phases": [
+  "PHASE3"
+ ],
+ "sponsor": {
+  "name": "Lexicon Pharmaceuticals",
+  "class": "INDUSTRY"
+ },
+ "start": "2018-06-15",
+ "completion": "2020-06-05",
+ "why_stopped": "Study terminated due to business decision",
+ "enrollment": {
+  "count": 1222,
+  "type": "ACTUAL"
+ },
+ "arm_groups": [
+  {
+   "label": "Sotagliflozin",
+   "type": "EXPERIMENTAL",
+   "description": "Sotagliflozin 200 mg tablet once daily, with possible up-titration in the first 8 months to 400 mg, for up to 21.2 months.",
+   "interventionNames": [
+    "Drug: Sotagliflozin"
+   ]
+  },
+  {
+   "label": "Placebo",
+   "type": "PLACEBO_COMPARATOR",
+   "description": "Matching placebo to sotagliflozin 200 mg once daily, with possible up-titration in the first 8 months to matching placebo to sotagliflozin 400 mg, for up to 21.6 months.",
+   "interventionNames": [
+    "Drug: Placebo"
+   ]
+  }
+ ],
+ "interventions": [
+  {
+   "type": "DRUG",
+   "name": "Sotagliflozin",
+   "other_names": [
+    "SAR439954"
+   ]
+  }
+ ],
+ "signal": {
+  "outcome_index": 0,
+  "title": "Number of Total Occurrences of Cardiovascular (CV) Death, Hospitalizations for Heart Failure (HHF) and Urgent Visits for Heart Failure (HF)",
+  "time_frame": "Up to 21.9 months",
+  "param_type": "NUMBER",
+  "unit": "events per 100-person years",
+  "groups": {
+   "OG000": "Sotagliflozin",
+   "OG001": "Placebo"
+  },
+  "comparisons": [
+   {
+    "level": "A",
+    "groups": [
+     "OG000"
+    ],
+    "controls": [
+     "OG001"
+    ],
+    "significant": true,
+    "direction": 1,
+    "p": null,
+    "p_raw": "< 0.001",
+    "test": "posted_p",
+    "ci": null
+   }
+  ],
+  "threshold": 0.05
+ },
+ "j1_subtype": "EXPLICIT_BUSINESS",
+ "openfda": {
+  "Sotagliflozin": {
+   "drugsfda": [
+    {
+     "application": "NDA216203",
+     "sponsor": "LEXICON PHARMS INC",
+     "brand": [
+      "INPEFA"
+     ],
+     "products": [
+      "INPEFA",
+      "INPEFA"
+     ],
+     "first_approval": "20230526"
+    }
+   ],
+   "labels": [
+    {
+     "generic": [
+      "SOTAGLIFLOZIN"
+     ],
+     "brand": [
+      "INPEFA"
+     ],
+     "indications": "1 INDICATIONS AND USAGE INPEFA is indicated to reduce the risk of cardiovascular death, hospitalization for heart failure, and urgent heart failure visit in adults with: heart failure or type 2 diabetes mellitus, chronic kidney disease, and other cardiovascular risk factors INPEFA is a sodium-glucose cotransporter 2 (SGLT2) inhibitor indicated to reduce the risk of cardiovascular death, hospitalization for heart failure, and urgent heart failure visit in adults with: heart failure ( 1 ) or type 2 diabetes mellitus, chronic kidney disease, and other cardiovascular risk factors ( 1 )"
+    }
+   ]
+  }
+ },
+ "later_studies": {
+  "Sotagliflozin | Heart Failure": [
+   {
+    "nct_id": "NCT07594145",
+    "title": "Precision T1D Platform - New Therapies for Cardio-Renal Complications",
+    "status": "NOT_YET_RECRUITING",
+    "start": "2026-11-01",
+    "phases": [
+     "PHASE2"
+    ],
+    "interventions": [
+     "Finerenone",
+     "Sotagliflozin"
+    ],
+    "conditions": [
+     "Type 1 Diabetes",
+     "T1D Heart Failure",
+     "Cardio-renal Vascular Function and Failure",
+     "Diabetic Chronic Kidney Disease"
+    ]
+   },
+   {
+    "nct_id": "NCT06082063",
+    "title": "Multifactorial Intervention to Reduce Cardiovascular Disease in Type 1 Diabetes",
+    "status": "RECRUITING",
+    "start": "2024-07-01",
+    "phases": [
+     "PHASE3"
+    ],
+    "interventions": [
+     "Aspirin tablet",
+     "Semaglutide",
+     "Sotagliflozin",
+     "Finerenone"
+    ],
+    "conditions": [
+     "Cardiovascular Diseases",
+     "Heart Failure",
+     "Type 1 Diabetes",
+     "Kidney Failure"
+    ]
+   },
+   {
+    "nct_id": "NCT06217302",
+    "title": "Sotagliflozin to Slow Kidney Function Decline in Persons With Type 1 Diabetes and Diabetic Kidney Disease",
+    "status": "RECRUITING",
+    "start": "2024-10-31",
+    "phases": [
+     "PHASE3"
+    ],
+    "interventions": [
+     "Sotagliflozin",
+     "Placebo"
+    ],
+    "conditions": [
+     "Diabetic Nephropathies",
+     "Kidney Failure, Chronic",
+     "Diabetes Mellitus Type 1",
+     "Heart Failure"
+    ]
+   },
+   {
+    "nct_id": "NCT05562063",
+    "title": "Sotagliflozin in Heart Failure With Preserved Ejection Fraction (HFpEF) Patients",
+    "status": "COMPLETED",
+    "start": "2022-10-26",
+    "phases": [
+     "PHASE4"
+    ],
+    "interventions": [
+     "Sotagliflozin",
+     "Placebo"
+    ],
+    "conditions": [
+     "Heart Failure With Preserved Ejection Fraction"
+    ]
+   },
+   {
+    "nct_id": "NCT06435156",
+    "title": "Sotagliflozin in Patients With Heart Failure Symptoms and Type 1 Diabetes",
+    "status": "RECRUITING",
+    "start": "2025-01-28",
+    "phases": [
+     "PHASE2"
+    ],
+    "interventions": [
+     "Sotagliflozin",
+     "Placebo"
+    ],
+    "conditions": [
+     "Type 1 Diabetes",
+     "Heart Failure"
+    ]
+   },
+   {
+    "nct_id": "NCT06618976",
+    "title": "Antithrombotic Activities of Sotagliflozin vs. Empagliflozin",
+    "status": "COMPLETED",
+    "start": "2025-02-25",
+    "phases": [
+     "PHASE4"
+    ],
+    "interventions": [
+     "Sotagliflozin",
+     "Empagliflozin"
+    ],
+    "conditions": [
+     "Thrombosis"
+    ]
+   }
+  ],
+  "Sotagliflozin | Type 2 Diabetes Mellitus": [
+   {
+    "nct_id": "NCT07325201",
+    "title": "Mitigating DKA in Type 1 Diabetes for Safe Use of SGLT Inhibitors Using Dual Continuous Ketone and Glucose Monitoring.",
+    "status": "NOT_YET_RECRUITING",
+    "start": "2027-01",
+    "phases": [
+     "PHASE2"
+    ],
+    "interventions": [
+     "Sotagliflozin initiation"
+    ],
+    "conditions": [
+     "Type 1 Diabetes Mellitus",
+     "Chronic Kidney Disease (CKD) With Diabetes Mellitus (DM)",
+     "Chronic Kidney Disease",
+     "Diabetic Ketoacidosis",
+     "Ketones"
+    ]
+   },
+   {
+    "nct_id": "NCT07547878",
+    "title": "Rapid and Simultaneous Initiation of Four Guideline-Directed CKD Therapies (RAPID-CKD)",
+    "status": "ENROLLING_BY_INVITATION",
+    "start": "2026-04-08",
+    "phases": [
+     "PHASE4"
+    ],
+    "interventions": [
+     "Finerenone",
+     "Semaglutide",
+     "Lotensin",
+     "Capoten",
+     "Enalapril",
+     "Monopril",
+     "Lisinopril",
+     "Univasc",
+     "Aceon",
+     "Accupril",
+     "Altace",
+     "Mavik",
+     "Edarbi",
+     "Atacand",
+     "Avapro",
+     "Cozaar",
+     "Benicar",
+     "Micardis",
+     "Diovan",
+     "Invokana",
+     "Farxiga",
+     "Jardiance",
+     "Ertugliflozin",
+     "Brenzavvy",
+     "Sotagliflozin"
+    ],
+    "conditions": [
+     "Chronic Kidney Disease",
+     "Type 2 Diabetes"
+    ]
+   },
+   {
+    "nct_id": "NCT03802487",
+    "title": "Study To Determine Bioavailability of Sotagliflozin in Healthy Male and Female Subjects",
+    "status": "COMPLETED",
+    "start": "2019-01-14",
+    "phases": [
+     "PHASE1"
+    ],
+    "interventions": [
+     "Sotagliflozin (SAR439954)",
+     "14C-microtracer",
+     "Charcoal"
+    ],
+    "conditions": [
+     "Type 2 Diabetes Mellitus",
+     "Healthy Subjects"
+    ]
+   },
+   {
+    "nct_id": "NCT07421518",
+    "title": "Ketone Monitoring Approaches for Diabetic Ketoacidosis Risk Mitigation in People With T1D on Adjunctive SGLT-2 Inhibitors",
+    "status": "NOT_YET_RECRUITING",
+    "start": "2026-06",
+    "phases": [
+     "PHASE2"
+    ],
+    "interventions": [
+     "SGLT-2 inhibitor (Sotagliflozin)",
+     "Insulin withdrawal test (IWT)"
+    ],
+    "conditions": [
+     "Type 1 Diabetes",
+     "Type 2 Diabetes"
+    ]
+   },
+   {
+    "nct_id": "NCT06435156",
+    "title": "Sotagliflozin in Patients With Heart Failure Symptoms and Type 1 Diabetes",
+    "status": "RECRUITING",
+    "start": "2025-01-28",
+    "phases": [
+     "PHASE2"
+    ],
+    "interventions": [
+     "Sotagliflozin",
+     "Placebo"
+    ],
+    "conditions": [
+     "Type 1 Diabetes",
+     "Heart Failure"
+    ]
+   },
+   {
+    "nct_id": "NCT03776227",
+    "title": "A Bioequivalence Study Testing Two Formulations of Sotagliflozin in Healthy Male and Female Subjects Under Fasted Conditions",
+    "status": "COMPLETED",
+    "start": "2019-01-25",
+    "phases": [
+     "PHASE1"
+    ],
+    "interventions": [
+     "sotagliflozin (SAR439954)"
+    ],
+    "conditions": [
+     "Type 2 Diabetes Mellitus",
+     "Healthy Subjects"
+    ]
+   }
+  ]
+ }
+}

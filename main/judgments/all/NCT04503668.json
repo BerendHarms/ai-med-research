@@ -1,0 +1,57 @@
+{
+ "nct_id": "NCT04503668",
+ "schema_version": "1.3",
+ "agent": "A",
+ "model": "claude-sonnet-5-5",
+ "j1": {
+  "category": "ENROLLMENT",
+  "subtype": null,
+  "evidence": {
+   "path": "protocolSection.statusModule.whyStopped",
+   "quote": "Lack of Patient Population"
+  }
+ },
+ "outcomes": [
+  {
+   "outcome_index": 0,
+   "j2": {
+    "experimental_group_ids": [
+     "OG001"
+    ],
+    "control_group_id": "OG000",
+    "pooled_control_group_ids": [],
+    "evidence": [
+     {
+      "path": "resultsSection.outcomeMeasuresModule.outcomeMeasures[0].groups[0].description",
+      "quote": "will be given on day 1 of each 3-week chemotherapy cycle"
+     }
+    ]
+   },
+   "j3": {
+    "comparison_type": "SUPERIORITY",
+    "evidence": null
+   },
+   "j4": {
+    "better": "HIGHER",
+    "favorable_category_index": null,
+    "evidence": {
+     "path": "resultsSection.outcomeMeasuresModule.outcomeMeasures[0].description",
+     "quote": "no episodes of vomiting and no use of rescue antiemetic medications"
+    }
+   },
+   "j5": {
+    "class_index": null,
+    "evidence": null
+   },
+   "j6": [],
+   "j7": {
+    "outcome_type": "EFFICACY",
+    "evidence": {
+     "path": "resultsSection.outcomeMeasuresModule.outcomeMeasures[0].title",
+     "quote": "Rate of Complete Response in the Overall Time Period"
+    }
+   }
+  }
+ ],
+ "notes": "J1: lack of patient population read as insufficient enrollment."
+}

@@ -1,0 +1,52 @@
+{
+ "nct_id": "NCT04631601",
+ "per_outcome": [
+  {
+   "outcome_index": 28,
+   "category": "NOT_ASSESSABLE",
+   "reason": "NO_CONTROL"
+  },
+  {
+   "outcome_index": 29,
+   "category": "NOT_ASSESSABLE",
+   "reason": "NO_CONTROL"
+  },
+  {
+   "outcome_index": 30,
+   "category": "NOT_ASSESSABLE",
+   "reason": "NO_CONTROL"
+  },
+  {
+   "outcome_index": 31,
+   "category": "NOT_ASSESSABLE",
+   "reason": "NO_CONTROL"
+  },
+  {
+   "outcome_index": 32,
+   "category": "NOT_ASSESSABLE",
+   "reason": "NO_CONTROL"
+  },
+  {
+   "outcome_index": 33,
+   "category": "NOT_ASSESSABLE",
+   "reason": "NO_CONTROL"
+  },
+  {
+   "outcome_index": 34,
+   "category": "NOT_ASSESSABLE",
+   "reason": "NO_CONTROL"
+  }
+ ],
+ "strict_first": {
+  "category": "NOT_ASSESSABLE",
+  "reason": "NO_CONTROL"
+ },
+ "category": "NOT_ASSESSABLE",
+ "reason": "NO_CONTROL",
+ "outcome_index": null,
+ "efficacy_only": {
+  "category": "NOT_ASSESSABLE",
+  "reason": "NO_EFFICACY_OUTCOME",
+  "outcome_index": null
+ }
+}

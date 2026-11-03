@@ -1,0 +1,69 @@
+{
+ "nct_id": "NCT04783389",
+ "per_outcome": [
+  {
+   "outcome_index": 0,
+   "category": "NOT_ASSESSABLE",
+   "reason": "NO_DISPERSION",
+   "m": 2,
+   "threshold": 0.025,
+   "class_index": 0,
+   "comparisons": [
+    {
+     "level": "B",
+     "groups": [
+      "OG000"
+     ],
+     "significant": null,
+     "reason": "NO_DISPERSION"
+    },
+    {
+     "level": "B",
+     "groups": [
+      "OG001"
+     ],
+     "significant": null,
+     "reason": "NO_RESULTS_DATA"
+    }
+   ]
+  },
+  {
+   "outcome_index": 1,
+   "category": "NOT_ASSESSABLE",
+   "reason": "NO_RESULTS_DATA",
+   "m": 2,
+   "threshold": 0.025,
+   "class_index": 0,
+   "comparisons": [
+    {
+     "level": "B",
+     "groups": [
+      "OG000"
+     ],
+     "significant": null,
+     "reason": "NO_RESULTS_DATA"
+    },
+    {
+     "level": "B",
+     "groups": [
+      "OG001"
+     ],
+     "significant": null,
+     "reason": "NO_DISPERSION"
+    }
+   ]
+  }
+ ],
+ "strict_first": {
+  "category": "NOT_ASSESSABLE",
+  "reason": "NO_DISPERSION"
+ },
+ "category": "NOT_ASSESSABLE",
+ "reason": "NO_DISPERSION",
+ "outcome_index": null,
+ "efficacy_only": {
+  "category": "NOT_ASSESSABLE",
+  "reason": "NO_ASSESSABLE_EFFICACY_OUTCOME",
+  "outcome_index": null
+ }
+}

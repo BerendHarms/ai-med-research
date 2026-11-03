@@ -1,0 +1,114 @@
+{
+ "nct_id": "NCT05156125",
+ "title": "VTX002 Versus Placebo for the Treatment of Moderately to Severely Active Ulcerative Colitis",
+ "official_title": "A Phase 2, Multicenter, Randomized, Double-Blind, Placebo-Controlled, Parallel-Group Study to Evaluate the Clinical Efficacy and Safety of VTX002 in Subjects With Moderately to Severely Active Ulcerative Colitis",
+ "conditions": [
+  "Colitis, Ulcerative"
+ ],
+ "phases": [
+  "PHASE2"
+ ],
+ "sponsor": {
+  "name": "Oppilan Pharma Ltd",
+  "class": "INDUSTRY"
+ },
+ "start": "2021-11-30",
+ "completion": "2025-03-13",
+ "why_stopped": "The Induction and Long-Term Extension Periods were completed and analyzed as planned. The Sponsor decided to terminate clinical conduct in the Open-Label Extension Period. The decision to terminate the study was not due to safety concerns.",
+ "enrollment": {
+  "count": 213,
+  "type": "ACTUAL"
+ },
+ "arm_groups": [
+  {
+   "label": "VTX002 Dose A",
+   "type": "EXPERIMENTAL",
+   "description": "VTX002 Dose A tablet administered orally once daily",
+   "interventionNames": [
+    "Drug: VTX002"
+   ]
+  },
+  {
+   "label": "VTX002 Dose B",
+   "type": "EXPERIMENTAL",
+   "description": "VTX002 Dose B tablet administered orally once daily",
+   "interventionNames": [
+    "Drug: VTX002"
+   ]
+  },
+  {
+   "label": "Placebo",
+   "type": "PLACEBO_COMPARATOR",
+   "description": "Placebo tablet administered orally once daily",
+   "interventionNames": [
+    "Drug: Placebo"
+   ]
+  }
+ ],
+ "interventions": [
+  {
+   "type": "DRUG",
+   "name": "VTX002",
+   "other_names": [
+    "OPL-002"
+   ]
+  },
+  {
+   "type": "DRUG",
+   "name": "VTX002",
+   "other_names": [
+    "OPL-002"
+   ]
+  }
+ ],
+ "signal": {
+  "outcome_index": 0,
+  "title": "Clinical Remission at 13 Weeks",
+  "time_frame": "Day 1 of Induction treatment period to Week 13",
+  "param_type": "COUNT_OF_PARTICIPANTS",
+  "unit": "Participants",
+  "groups": {
+   "OG000": "VTX002 60 mg Once Daily",
+   "OG001": "VTX002 30 mg Once Daily",
+   "OG002": "Placebo Once Daily"
+  },
+  "comparisons": [
+   {
+    "level": "A",
+    "groups": [
+     "OG000"
+    ],
+    "controls": [
+     "OG002"
+    ],
+    "significant": true,
+    "direction": 1,
+    "p": null,
+    "p_raw": "0.0184",
+    "test": "posted_p",
+    "ci": null
+   },
+   {
+    "level": "A",
+    "groups": [
+     "OG001"
+    ],
+    "controls": [
+     "OG002"
+    ],
+    "significant": false,
+    "direction": 1,
+    "p": null,
+    "p_raw": "0.0410",
+    "test": "posted_p",
+    "ci": null
+   }
+  ],
+  "threshold": 0.025
+ },
+ "j1_subtype": "UNSPECIFIED_SPONSOR_DECISION",
+ "openfda": {},
+ "later_studies": {
+  "VTX002 | Colitis, Ulcerative": []
+ }
+}

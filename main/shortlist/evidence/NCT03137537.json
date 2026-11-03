@@ -1,0 +1,217 @@
+{
+ "nct_id": "NCT03137537",
+ "title": "Ivabradine in the Management of Cardiac Autonomic Dysfunction Associated With Thoracic Radiation Therapy.",
+ "official_title": "Ivabradine in the Management of Cardiac Autonomic Dysfunction Associated With Thoracic Radiation Therapy.",
+ "conditions": [
+  "Lymphoma",
+  "Autonomic Imbalance",
+  "Cancer Survivorship"
+ ],
+ "phases": [
+  "PHASE2"
+ ],
+ "sponsor": {
+  "name": "Dana-Farber Cancer Institute",
+  "class": "OTHER"
+ },
+ "start": "2018-02-27",
+ "completion": "2020-11-18",
+ "why_stopped": "Funding terminated",
+ "enrollment": {
+  "count": 23,
+  "type": "ACTUAL"
+ },
+ "arm_groups": [
+  {
+   "label": "Ivabradine",
+   "type": "EXPERIMENTAL",
+   "description": "* Ivabradine will be administered for a total of 6 weeks\n* Ivabradine is taken orally twice daily\n* Dosage will be adjusted according to physician determination",
+   "interventionNames": [
+    "Drug: Ivabradine"
+   ]
+  },
+  {
+   "label": "Placebo Oral Tablet",
+   "type": "PLACEBO_COMPARATOR",
+   "description": "* Placebo will be administered for a total of 6 weeks\n* Placebo is taken orally twice daily\n* Dosage will be adjusted according to physician determination",
+   "interventionNames": [
+    "Drug: Placebo Oral Tablet"
+   ]
+  }
+ ],
+ "interventions": [
+  {
+   "type": "DRUG",
+   "name": "Ivabradine",
+   "other_names": [
+    "Corlanor"
+   ]
+  }
+ ],
+ "signal": {
+  "outcome_index": 0,
+  "title": "To Investigate Whether Ivabradine Lowers Resting HR, Compared To Placebo, In Survivors Of Lymphoma",
+  "time_frame": "6 weeks",
+  "param_type": "MEDIAN",
+  "unit": "bpm",
+  "groups": {
+   "OG000": "Ivabradine",
+   "OG001": "Placebo Oral Tablet"
+  },
+  "comparisons": [
+   {
+    "level": "A",
+    "groups": [
+     "OG000"
+    ],
+    "controls": [
+     "OG001"
+    ],
+    "significant": true,
+    "direction": 1,
+    "p": null,
+    "p_raw": "<0.001",
+    "test": "posted_p",
+    "ci": null
+   }
+  ],
+  "threshold": 0.05
+ },
+ "j1_subtype": "FUNDING",
+ "openfda": {
+  "Ivabradine": {
+   "drugsfda": [
+    {
+     "application": "NDA209964",
+     "sponsor": "AMGEN INC",
+     "brand": [
+      "CORLANOR"
+     ],
+     "products": [
+      "CORLANOR"
+     ],
+     "first_approval": "20190422"
+    },
+    {
+     "application": "ANDA213442",
+     "sponsor": "ZYDUS PHARMS",
+     "brand": [
+      "IVABRADINE"
+     ],
+     "products": [
+      "IVABRADINE HYDROCHLORIDE",
+      "IVABRADINE HYDROCHLORIDE"
+     ],
+     "first_approval": "20231129"
+    },
+    {
+     "application": "ANDA213483",
+     "sponsor": "MSN",
+     "brand": [
+      "IVABRADINE"
+     ],
+     "products": [
+      "IVABRADINE HYDROCHLORIDE",
+      "IVABRADINE HYDROCHLORIDE"
+     ],
+     "first_approval": "20250428"
+    },
+    {
+     "application": "ANDA215238",
+     "sponsor": "ALEMBIC",
+     "brand": [
+      "IVABRADINE"
+     ],
+     "products": [
+      "IVABRADINE HYDROCHLORIDE",
+      "IVABRADINE HYDROCHLORIDE"
+     ],
+     "first_approval": "20241108"
+    },
+    {
+     "application": "ANDA214051",
+     "sponsor": "INGENUS PHARMS LLC",
+     "brand": [
+      "IVABRADINE"
+     ],
+     "products": [
+      "IVABRADINE HYDROCHLORIDE",
+      "IVABRADINE HYDROCHLORIDE"
+     ],
+     "first_approval": "20211230"
+    }
+   ],
+   "labels": [
+    {
+     "generic": [
+      "IVABRADINE"
+     ],
+     "brand": [
+      "IVABRADINE"
+     ],
+     "indications": "1 INDICATIONS AND USAGE Ivabradine is a hyperpolarization-activated cyclic nucleotide-gated channel blocker indicated: To reduce the risk of hospitalization for worsening heart failure in adult patients with stable, symptomatic chronic heart failure with reduced left ventricular ejection fraction. ( 1.1 ) 1.1 Heart Failure in Adult Patients Ivabradine tablets are indicated to reduce the risk of hospitalization for worsening heart failure in adult patients with stable, symptomatic chronic heart failure with left ventricular ejection fraction \u2264 35%, who are in sinus rhythm with resting heart rate \u2265 70 beats per minute and either are on maximally tolerated doses of beta-blockers or have a contraindication to beta-blocker use."
+    },
+    {
+     "generic": [
+      "IVABRADINE"
+     ],
+     "brand": [
+      "ivabradine"
+     ],
+     "indications": ""
+    },
+    {
+     "generic": [
+      "IVABRADINE"
+     ],
+     "brand": [
+      "IVABRADINE"
+     ],
+     "indications": "1 INDICATIONS AND USAGE Ivabradine is a hyperpolarization-activated cyclic nucleotide-gated channel blocker indicated: To reduce the risk of hospitalization for worsening heart failure in adult patients with stable, symptomatic chronic heart failure with reduced left ventricular ejection fraction. ( 1.1 ) 1.1 Heart Failure in Adult Patients Ivabradine tablets are indicated to reduce the risk of hospitalization for worsening heart failure in adult patients with stable, symptomatic chronic heart failure with left ventricular ejection fraction \u2264 35%, who are in sinus rhythm with resting heart rate \u2265 70 beats per minute and either are on maximally tolerated doses of beta-blockers or have a contraindication to beta-blocker use."
+    }
+   ]
+  },
+  "Corlanor": {
+   "drugsfda": [
+    {
+     "application": "NDA209964",
+     "sponsor": "AMGEN INC",
+     "brand": [
+      "CORLANOR"
+     ],
+     "products": [
+      "CORLANOR"
+     ],
+     "first_approval": "20190422"
+    },
+    {
+     "application": "NDA206143",
+     "sponsor": "AMGEN INC",
+     "brand": [
+      "CORLANOR"
+     ],
+     "products": [
+      "CORLANOR",
+      "CORLANOR"
+     ],
+     "first_approval": "20150415"
+    }
+   ],
+   "labels": [
+    {
+     "generic": [
+      "IVABRADINE"
+     ],
+     "brand": [
+      "Corlanor"
+     ],
+     "indications": "1. INDICATIONS AND USAGE Corlanor (ivabradine) is a hyperpolarization-activated cyclic nucleotide-gated channel blocker indicated: To reduce the risk of hospitalization for worsening heart failure in adult patients with stable, symptomatic chronic heart failure with reduced left ventricular ejection fraction. ( 1.1 ) For the treatment of stable symptomatic heart failure due to dilated cardiomyopathy in pediatric patients ages 6 months and older. ( 1.2 ) 1.1 Heart Failure in Adult Patients Corlanor is indicated to reduce the risk of hospitalization for worsening heart failure in adult patients with stable, symptomatic chronic heart failure with left ventricular ejection fraction \u2264 35%, who are in sinus rhythm with resting heart rate \u2265 70 beats per minute and either are on maximally tolerated doses of beta-blockers or have a contraindication to beta-blocker use. 1.2 Heart Failure in Pediatric Patients Corlanor is indicated for the treatment of stable symptomatic heart failure due to dilated cardiomyopathy (DCM) in pediatric patients aged 6 months and older, who are in sinus rhythm with an elevated heart rate."
+    }
+   ]
+  }
+ },
+ "later_studies": {
+  "Ivabradine | Lymphoma": [],
+  "Ivabradine | Autonomic Imbalance": []
+ }
+}

@@ -1,0 +1,73 @@
+{
+ "nct_id": "NCT03600805",
+ "per_outcome": [
+  {
+   "outcome_index": 0,
+   "category": "NEGATIVE",
+   "reason": null,
+   "m": 2,
+   "threshold": 0.025,
+   "class_index": 0,
+   "comparisons": [
+    {
+     "level": "B",
+     "groups": [
+      "OG002"
+     ],
+     "controls": [
+      "OG001"
+     ],
+     "significant": false,
+     "p": 0.19230769230769232,
+     "direction": 1,
+     "test": "fisher",
+     "table": [
+      [
+       3,
+       4
+      ],
+      [
+       0,
+       6
+      ]
+     ]
+    },
+    {
+     "level": "B",
+     "groups": [
+      "OG003"
+     ],
+     "controls": [
+      "OG001"
+     ],
+     "significant": false,
+     "p": 0.10928055432699396,
+     "direction": 1,
+     "test": "fisher",
+     "table": [
+      [
+       6,
+       7
+      ],
+      [
+       0,
+       6
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "strict_first": {
+  "category": "NEGATIVE",
+  "reason": null
+ },
+ "category": "NEGATIVE",
+ "reason": null,
+ "outcome_index": 0,
+ "efficacy_only": {
+  "category": "NEGATIVE",
+  "reason": null,
+  "outcome_index": 0
+ }
+}

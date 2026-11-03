@@ -1,0 +1,3171 @@
+[
+ {
+  "nct_id": "NCT00044083",
+  "title": "Clinical Trial of Tolcapone for Cognition in Schizophrenia",
+  "conditions": [
+   "Schizophrenia"
+  ],
+  "interventions": [
+   "Tolcapone"
+  ],
+  "sponsor": "National Institute of Mental Health (NIMH)",
+  "sponsor_class": "NIH",
+  "phases": [
+   "PHASE2"
+  ],
+  "start": "2002-08",
+  "why_stopped": "Scientific Director request to use resources for other studies",
+  "enrollment": 210,
+  "outcome": "N-Back Task Performance",
+  "test": "posted_p",
+  "p": "0.0034",
+  "level": "A",
+  "fda_application_names": [
+   "Tolcapone",
+   "Tasmar"
+  ],
+  "label_mentions_condition": false,
+  "later_live_studies": [],
+  "provisional_shortlist": true
+ },
+ {
+  "nct_id": "NCT00282971",
+  "title": "A Clinical Trial Assessing The Impact Of Inhaled Insulin On Glucose Control In Patients With Type 2 Diabetes Mellitus",
+  "conditions": [
+   "Diabetes Mellitus Type 2"
+  ],
+  "interventions": [
+   "Inhaled Insulin (Exubera)"
+  ],
+  "sponsor": "Pfizer",
+  "sponsor_class": "INDUSTRY",
+  "phases": [
+   "PHASE3"
+  ],
+  "start": "2006-03-06",
+  "why_stopped": "Terminated as marketing of this product will be discontinued",
+  "enrollment": 354,
+  "outcome": "Percentage Change From Baseline in Glycosylated Hemoglobin (HbA1c) at Week 24",
+  "test": "welch_t",
+  "p": 1.1358024314010781e-05,
+  "level": "B",
+  "fda_application_names": [],
+  "label_mentions_condition": false,
+  "later_live_studies": [
+   "NCT00315952",
+   "NCT00367445",
+   "NCT00391027",
+   "NCT00418522"
+  ],
+  "provisional_shortlist": false
+ },
+ {
+  "nct_id": "NCT00283842",
+  "title": "Study Evaluating Desvenlafaxine Succinate Sustained-release (DVS SR) in Adult Outpatients With Pain Associated With Diabetic Peripheral Neuropathy",
+  "conditions": [
+   "Diabetic Neuropathies",
+   "Pain"
+  ],
+  "interventions": [
+   "DVS SR"
+  ],
+  "sponsor": "Wyeth is now a wholly owned subsidiary of Pfizer",
+  "sponsor_class": "INDUSTRY",
+  "phases": [
+   "PHASE3"
+  ],
+  "start": "2006-03",
+  "why_stopped": "business reasons",
+  "enrollment": 408,
+  "outcome": "Change in Mean Pain Severity Score From Baseline to 13 Weeks",
+  "test": "welch_t",
+  "p": 0.0005521895304170859,
+  "level": "B",
+  "fda_application_names": [],
+  "label_mentions_condition": false,
+  "later_live_studies": [
+   "NCT00369343",
+   "NCT00456898"
+  ],
+  "provisional_shortlist": false
+ },
+ {
+  "nct_id": "NCT00423176",
+  "title": "The Study of Nasonex\u00ae Compared With Placebo for the Relief of Symptoms Associated With Acute Bacterial Sinusitis When Used With Antibiotics (Study P04824AM3)",
+  "conditions": [
+   "Sinusitis"
+  ],
+  "interventions": [
+   "MFNS and antibiotic"
+  ],
+  "sponsor": "Organon and Co",
+  "sponsor_class": "INDUSTRY",
+  "phases": [
+   "PHASE3"
+  ],
+  "start": "2006-12",
+  "why_stopped": "Based on business priorities. Not related to any safety or efficacy issue \\& took place before data were unblinded or analyzed",
+  "enrollment": 237,
+  "outcome": "Baseline Change in AM/PM PRIOR Major Symptoms Score (Mss) Minus Sinus Headache Averaged Over Days 1 to 29.",
+  "test": "welch_t",
+  "p": 0.04548172571854483,
+  "level": "B",
+  "fda_application_names": [],
+  "label_mentions_condition": false,
+  "later_live_studies": [],
+  "provisional_shortlist": true
+ },
+ {
+  "nct_id": "NCT00550862",
+  "title": "Study of INT 747 in Combination With URSO in Patients With Primay Biliary Cirrhosis (PBC)",
+  "conditions": [
+   "Liver Cirrhosis, Biliary"
+  ],
+  "interventions": [
+   "INT-747",
+   "Ursodeoxycholic Acid (URSO)"
+  ],
+  "sponsor": "Intercept Pharmaceuticals",
+  "sponsor_class": "INDUSTRY",
+  "phases": [
+   "PHASE2"
+  ],
+  "start": "2007-10",
+  "why_stopped": "Study stopped by sponsor due to administrative reasons",
+  "enrollment": 165,
+  "outcome": "Double-blind Phase: Percent Change From Baseline in Serum Alkaline Phosphatase (ALP)",
+  "test": "posted_p",
+  "p": "<0.0001",
+  "level": "A",
+  "fda_application_names": [],
+  "label_mentions_condition": false,
+  "later_live_studies": [
+   "NCT00570765",
+   "NCT01088607",
+   "NCT01389973",
+   "NCT01473524",
+   "NCT01510860",
+   "NCT01654731",
+   "NCT01857284",
+   "NCT01865812",
+   "NCT01899703",
+   "NCT01904058",
+   "NCT02026401",
+   "NCT02078882",
+   "NCT02823353",
+   "NCT02823366",
+   "NCT02955602",
+   "NCT03124108",
+   "NCT03188146",
+   "NCT03226067",
+   "NCT03253276",
+   "NCT03322943",
+   "NCT03394924",
+   "NCT03489889",
+   "NCT03602560",
+   "NCT03665519",
+   "NCT03954327",
+   "NCT04053023",
+   "NCT04526665",
+   "NCT04620733",
+   "NCT04650243",
+   "NCT05239468",
+   "NCT05292872",
+   "NCT05450887",
+   "NCT05749822",
+   "NCT05751967",
+   "NCT06060665",
+   "NCT06174402",
+   "NCT06247735",
+   "NCT06309589",
+   "NCT06365424",
+   "NCT06383403",
+   "NCT06591455",
+   "NCT06591468",
+   "NCT06715319",
+   "NCT06755151",
+   "NCT06755541",
+   "NCT07122206",
+   "NCT07282353",
+   "NCT07296458",
+   "NCT07424677",
+   "NCT07795151"
+  ],
+  "provisional_shortlist": false
+ },
+ {
+  "nct_id": "NCT00572156",
+  "title": "rhGH and rhIGF-1 Combination Therapy in Children With Short Stature Associated With IGF-1 Deficiency",
+  "conditions": [
+   "Insulin-like Growth Factor-1 Deficiency"
+  ],
+  "interventions": [
+   "NutropinAq\u00ae (Somatropin [rDNA origin])",
+   "Increlex\u00ae (Mecasermin [rDNA origin] injection) + NutropinAq\u00ae (Somatropin [rDNA origin])",
+   "Increlex\u00ae (Mecasermin [rDNA origin] injection) + NutropinAq\u00ae (Somatropin [rDNA origin])",
+   "Increlex\u00ae (Mecasermin [rDNA origin] injection) + NutropinAq\u00ae (Somatropin [rDNA origin])"
+  ],
+  "sponsor": "Ipsen",
+  "sponsor_class": "INDUSTRY",
+  "phases": [
+   "PHASE2"
+  ],
+  "start": "2007-12",
+  "why_stopped": "The study was prematurely terminated due to strategic reasons.",
+  "enrollment": 106,
+  "outcome": "Height Velocity",
+  "test": "welch_t",
+  "p": 0.000858806709029107,
+  "level": "B",
+  "fda_application_names": [
+   "Increlex"
+  ],
+  "label_mentions_condition": true,
+  "later_live_studies": [],
+  "provisional_shortlist": false
+ },
+ {
+  "nct_id": "NCT00611455",
+  "title": "Investigating Clinical Efficacy of Ofatumumab in Adult Rheumatoid Arthritis (RA) Patients Who Had an Inadequate Response to MTX Therapy",
+  "conditions": [
+   "Arthritis, Rheumatoid"
+  ],
+  "interventions": [
+   "ofatumumab"
+  ],
+  "sponsor": "GlaxoSmithKline",
+  "sponsor_class": "INDUSTRY",
+  "phases": [
+   "PHASE3"
+  ],
+  "start": "2008-01-01",
+  "why_stopped": "Ofatumumab IV trials in RA were prematurely terminated because GSK refocused clinical development of autoimmune indications on the subcutaneous delivery.",
+  "enrollment": 265,
+  "outcome": "Number of Participants With a 20% Improvement From Baseline in Their American College of Rheumatology (ACR) Score (ACR20) at Week 24",
+  "test": "posted_p",
+  "p": "<0.001",
+  "level": "A",
+  "fda_application_names": [
+   "ofatumumab"
+  ],
+  "label_mentions_condition": false,
+  "later_live_studies": [
+   "NCT00686868"
+  ],
+  "provisional_shortlist": false
+ },
+ {
+  "nct_id": "NCT00678587",
+  "title": "Eltrombopag To Reduce The Need For Platelet Transfusion In Subjects With Chronic Liver Disease And Thrombocytopenia Undergoing Elective Invasive Procedures",
+  "conditions": [
+   "Non-alcoholic Steatohepatitis",
+   "Chronic Liver Disease",
+   "HCV",
+   "NASH - Nonalcoholic Steatohepatitis",
+   "HIV Infection",
+   "Thrombocytopenia",
+   "Hepatitis C Virus",
+   "HBV",
+   "Human Immunodeficiency Virus",
+   "Liver Diseases",
+   "Hepatitis B Virus"
+  ],
+  "interventions": [
+   "Eltrombopag"
+  ],
+  "sponsor": "GlaxoSmithKline",
+  "sponsor_class": "INDUSTRY",
+  "phases": [
+   "PHASE3"
+  ],
+  "start": "2008-06",
+  "why_stopped": "GSK decision",
+  "enrollment": 292,
+  "outcome": "Number of Participants With Chronic Liver Disease and Thrombocytopenia (Platelets <50 Gi/L) Who do Not Require a Platelet Transfusion Prior to, During, and up to 7 Days Following Elective Invasive Procedures",
+  "test": "posted_p",
+  "p": "<0.0001",
+  "level": "A",
+  "fda_application_names": [
+   "Eltrombopag"
+  ],
+  "label_mentions_condition": true,
+  "later_live_studies": [
+   "NCT00861601",
+   "NCT01636778",
+   "NCT01762761"
+  ],
+  "provisional_shortlist": false
+ },
+ {
+  "nct_id": "NCT00893789",
+  "title": "Study to Evaluate the Efficacy and Safety of Armodafinil as Treatment for Patients With Excessive Sleepiness Associated With Mild or Moderate Closed Traumatic Brain Injury",
+  "conditions": [
+   "Traumatic Brain Injury"
+  ],
+  "interventions": [
+   "Armodafinil",
+   "Armodafinil",
+   "Armodafinil"
+  ],
+  "sponsor": "Cephalon, Inc.",
+  "sponsor_class": "INDUSTRY",
+  "phases": [
+   "PHASE3"
+  ],
+  "start": "2009-04-30",
+  "why_stopped": "Study has been stopped by sponsor decision.",
+  "enrollment": 117,
+  "outcome": "Change From Baseline in Multiple Sleep Latency Test (MSLT) at Endpoint (Last Postbaseline Observation Up to Week 12)",
+  "test": "posted_p",
+  "p": "0.0010",
+  "level": "A",
+  "fda_application_names": [
+   "Armodafinil"
+  ],
+  "label_mentions_condition": false,
+  "later_live_studies": [],
+  "provisional_shortlist": true
+ },
+ {
+  "nct_id": "NCT01016262",
+  "title": "Efficacy and Safety Study of MAX-002 Suppository Versus Placebo and Active Medicine in Mild to Moderate Ulcerative Proctitis",
+  "conditions": [
+   "Proctitis, Ulcerative"
+  ],
+  "interventions": [
+   "MAX-002",
+   "Canasa\u00ae"
+  ],
+  "sponsor": "Forest Laboratories",
+  "sponsor_class": "INDUSTRY",
+  "phases": [
+   "PHASE3"
+  ],
+  "start": "2009-11-30",
+  "why_stopped": "The decision was taken solely for business/administrative reasons, no safety considerations entered into this. Ongoing randomized patients to complete.",
+  "enrollment": 119,
+  "outcome": "Percentage of Participants Who Were Responders at Week 6",
+  "test": "posted_p",
+  "p": "0.0047",
+  "level": "A",
+  "fda_application_names": [
+   "Mesalamine"
+  ],
+  "label_mentions_condition": true,
+  "later_live_studies": [
+   "NCT02368743"
+  ],
+  "provisional_shortlist": false
+ },
+ {
+  "nct_id": "NCT01039376",
+  "title": "Ofatumumab Maintenance Treatment vs No Further Treatment in Relapsed CLL Responding to Induction Therapy",
+  "conditions": [
+   "Leukaemia, Lymphocytic, Chronic"
+  ],
+  "interventions": [
+   "Ofatumumab"
+  ],
+  "sponsor": "Novartis Pharmaceuticals",
+  "sponsor_class": "INDUSTRY",
+  "phases": [
+   "PHASE3"
+  ],
+  "start": "2010-05-06",
+  "why_stopped": "Sponsor decision",
+  "enrollment": 480,
+  "outcome": "Progression-free Survival, as Assessed by the Investigator",
+  "test": "posted_p",
+  "p": "<0.0001",
+  "level": "A",
+  "fda_application_names": [
+   "Ofatumumab"
+  ],
+  "label_mentions_condition": false,
+  "later_live_studies": [
+   "NCT01110031",
+   "NCT01113632",
+   "NCT01145209",
+   "NCT01171378",
+   "NCT01191190",
+   "NCT01217749",
+   "NCT01239394",
+   "NCT01243190",
+   "NCT01244451",
+   "NCT01310101",
+   "NCT01313689",
+   "NCT01361711",
+   "NCT01444716",
+   "NCT01453062",
+   "NCT01455051",
+   "NCT01496976",
+   "NCT01497496",
+   "NCT01515176",
+   "NCT01520922",
+   "NCT01532700",
+   "NCT01563055",
+   "NCT01578707",
+   "NCT01580228",
+   "NCT01681563",
+   "NCT01716208",
+   "NCT01762202",
+   "NCT01809847",
+   "NCT01848145",
+   "NCT02004522",
+   "NCT02049515",
+   "NCT02135133",
+   "NCT02388048",
+   "NCT02689141"
+  ],
+  "provisional_shortlist": false
+ },
+ {
+  "nct_id": "NCT01264770",
+  "title": "Evaluation of Efficacy and Safety of Fostamatinib Monotherapy Compared With Adalimumab Monotherapy in Patients With Rheumatoid Arthritis (RA)",
+  "conditions": [
+   "Rheumatoid Arthritis"
+  ],
+  "interventions": [],
+  "sponsor": "AstraZeneca",
+  "sponsor_class": "INDUSTRY",
+  "phases": [
+   "PHASE2"
+  ],
+  "start": "2011-01",
+  "why_stopped": "AZ decision to discontinue fostamatinib development in RA; rights to fostamatinib returned to Rigel Pharmaceuticals.",
+  "enrollment": 644,
+  "outcome": "DAS28-CRP Score - Change From Baseline to Week 6 Compared to Placebo",
+  "test": "posted_p",
+  "p": "0.006",
+  "level": "A",
+  "fda_application_names": [],
+  "label_mentions_condition": false,
+  "later_live_studies": [],
+  "provisional_shortlist": true
+ },
+ {
+  "nct_id": "NCT01351753",
+  "title": "Drug Therapy Induced Weight Loss to Improve Blood Vessel Function in Subjects With Obesity",
+  "conditions": [
+   "Obesity",
+   "Metabolic Syndrome X"
+  ],
+  "interventions": [
+   "Metformin",
+   "Orlistat",
+   "Topiramate"
+  ],
+  "sponsor": "University of Iowa",
+  "sponsor_class": "OTHER",
+  "phases": [
+   "PHASE2"
+  ],
+  "start": "2011-03",
+  "why_stopped": "Lack of funding",
+  "enrollment": 128,
+  "outcome": "Weight (Percent Change From Baseline)",
+  "test": "welch_t",
+  "p": 0.008435470816040206,
+  "level": "B",
+  "fda_application_names": [
+   "Metformin",
+   "Orlistat",
+   "Topiramate"
+  ],
+  "label_mentions_condition": true,
+  "later_live_studies": [
+   "NCT01234649",
+   "NCT01320228",
+   "NCT01384279",
+   "NCT01487993",
+   "NCT01622257",
+   "NCT01697566",
+   "NCT01725126",
+   "NCT01755676",
+   "NCT01775813",
+   "NCT01797757",
+   "NCT01834404",
+   "NCT01859013",
+   "NCT01911468",
+   "NCT01922934",
+   "NCT02017561",
+   "NCT02033876",
+   "NCT02037672",
+   "NCT02069379",
+   "NCT02183935",
+   "NCT02188654",
+   "NCT02229214",
+   "NCT02252081",
+   "NCT02273804",
+   "NCT02301416",
+   "NCT02338193",
+   "NCT02432209",
+   "NCT02597101",
+   "NCT02629627",
+   "NCT02633488",
+   "NCT02635386",
+   "NCT02644577",
+   "NCT02714062",
+   "NCT02751307",
+   "NCT02773927",
+   "NCT02778776",
+   "NCT02878798",
+   "NCT02910817",
+   "NCT02960711",
+   "NCT02993861",
+   "NCT03041129",
+   "NCT03297879",
+   "NCT03336086",
+   "NCT03355469",
+   "NCT03374956",
+   "NCT03444584",
+   "NCT03451734",
+   "NCT03675191",
+   "NCT03736551",
+   "NCT03799198",
+   "NCT03898037",
+   "NCT03922945",
+   "NCT03956290",
+   "NCT04043702",
+   "NCT04095104",
+   "NCT04194424",
+   "NCT04298203",
+   "NCT04377451",
+   "NCT04392284",
+   "NCT04521751",
+   "NCT04621929",
+   "NCT04721873",
+   "NCT04829903",
+   "NCT04881799",
+   "NCT04986631",
+   "NCT05053841",
+   "NCT05055219",
+   "NCT05215418",
+   "NCT05275608",
+   "NCT05343767",
+   "NCT05378503",
+   "NCT05400863",
+   "NCT05496075",
+   "NCT05503927",
+   "NCT05571319",
+   "NCT05572749",
+   "NCT05579249",
+   "NCT05663749",
+   "NCT05756764",
+   "NCT05975580",
+   "NCT06299891",
+   "NCT06357273",
+   "NCT06460896",
+   "NCT06625736",
+   "NCT06742710",
+   "NCT06806345",
+   "NCT06854614",
+   "NCT06860841",
+   "NCT06889454",
+   "NCT06896981",
+   "NCT06993428",
+   "NCT07027969",
+   "NCT07058155",
+   "NCT07139405",
+   "NCT07172269",
+   "NCT07188545",
+   "NCT07209527",
+   "NCT07301437",
+   "NCT07326839",
+   "NCT07331389",
+   "NCT07362030",
+   "NCT07380841",
+   "NCT07437001",
+   "NCT07531108",
+   "NCT07550816",
+   "NCT07588750",
+   "NCT07659444",
+   "NCT07702669",
+   "NCT07728812",
+   "NCT07734558",
+   "NCT07759674",
+   "NCT07770711",
+   "NCT07785934",
+   "NCT07817069",
+   "NCT07832084",
+   "NCT07866066"
+  ],
+  "provisional_shortlist": false
+ },
+ {
+  "nct_id": "NCT01477853",
+  "title": "A Study of the Co-administration of Sitagliptin and Atorvastatin in Inadequately Controlled Type 2 Diabetes Mellitus (MK-0431E-211)",
+  "conditions": [
+   "Type 2 Diabetes Mellitus"
+  ],
+  "interventions": [
+   "Sitagliptin",
+   "Atorvastatin",
+   "Metformin (open-label)",
+   "Glimepiride (open-label)",
+   "Glimepiride (double-blind)"
+  ],
+  "sponsor": "Merck Sharp & Dohme LLC",
+  "sponsor_class": "INDUSTRY",
+  "phases": [
+   "PHASE3"
+  ],
+  "start": "2011-10-24",
+  "why_stopped": "The study was terminated early by the Sponsor for business reasons.",
+  "enrollment": 166,
+  "outcome": "Change From Baseline in Hemoglobin A1C (A1C) at Week 16",
+  "test": "welch_t",
+  "p": 0.002881295017028067,
+  "level": "B",
+  "fda_application_names": [
+   "Sitagliptin",
+   "Januvia",
+   "Atorvastatin",
+   "Lipitor"
+  ],
+  "label_mentions_condition": true,
+  "later_live_studies": [
+   "NCT00522158",
+   "NCT01459809",
+   "NCT01475461",
+   "NCT01476475",
+   "NCT01494987",
+   "NCT01495013",
+   "NCT01513590",
+   "NCT01544309",
+   "NCT01588795",
+   "NCT01590771",
+   "NCT01610934",
+   "NCT01649466",
+   "NCT01652729",
+   "NCT01664624",
+   "NCT01673178",
+   "NCT01682759",
+   "NCT01697592",
+   "NCT01699737",
+   "NCT01699932",
+   "NCT01703286",
+   "NCT01704261",
+   "NCT01709305",
+   "NCT01717313",
+   "NCT01744236",
+   "NCT01747083",
+   "NCT01755156",
+   "NCT01768559",
+   "NCT01841697",
+   "NCT01890629",
+   "NCT01901861",
+   "NCT01930188",
+   "NCT01958671",
+   "NCT01999218",
+   "NCT02008682",
+   "NCT02022254",
+   "NCT02033889",
+   "NCT02036515",
+   "NCT02039245",
+   "NCT02058160",
+   "NCT02099110",
+   "NCT02106104",
+   "NCT02125682",
+   "NCT02226003",
+   "NCT02280486",
+   "NCT02312063",
+   "NCT02318693",
+   "NCT02324010",
+   "NCT02406443",
+   "NCT02419612",
+   "NCT02437084",
+   "NCT02476760",
+   "NCT02512523",
+   "NCT02518503",
+   "NCT02567994",
+   "NCT02586155",
+   "NCT02630706",
+   "NCT02653209",
+   "NCT02655757",
+   "NCT02689362",
+   "NCT02842359",
+   "NCT02849080",
+   "NCT02941367",
+   "NCT02947620",
+   "NCT02973477",
+   "NCT03018444",
+   "NCT03115112",
+   "NCT03332771",
+   "NCT03492580",
+   "NCT03784703",
+   "NCT03790839",
+   "NCT03798054",
+   "NCT04017221",
+   "NCT04090580",
+   "NCT04237493",
+   "NCT04304261",
+   "NCT04323189",
+   "NCT04369664",
+   "NCT04537923",
+   "NCT05306990",
+   "NCT05327595",
+   "NCT05359341",
+   "NCT05365438",
+   "NCT05367063",
+   "NCT05680129",
+   "NCT05730634",
+   "NCT05806723",
+   "NCT06257966",
+   "NCT06293742",
+   "NCT06483243",
+   "NCT06659744",
+   "NCT06723691",
+   "NCT06863532",
+   "NCT06948747",
+   "NCT07057271",
+   "NCT07064486",
+   "NCT07093476",
+   "NCT07213895",
+   "NCT07288749",
+   "NCT07359105",
+   "NCT07365358",
+   "NCT07374328",
+   "NCT07519265",
+   "NCT07531108",
+   "NCT07534592",
+   "NCT07653477",
+   "NCT07866066",
+   "NCT07872358",
+   "NCT07907965"
+  ],
+  "provisional_shortlist": false
+ },
+ {
+  "nct_id": "NCT01496430",
+  "title": "Efficacy and Safety of Azilsartan Medoxomil Used in Combination With Metformin in Participants With Hypertension and Diabetes",
+  "conditions": [
+   "Hypertension",
+   "Diabetes"
+  ],
+  "interventions": [
+   "Azilsartan medoxomil",
+   "Azilsartan medoxomil"
+  ],
+  "sponsor": "Takeda",
+  "sponsor_class": "INDUSTRY",
+  "phases": [
+   "PHASE3"
+  ],
+  "start": "2012-01",
+  "why_stopped": "Business Decision; No Safety Or Efficacy Concerns. (See below)",
+  "enrollment": 105,
+  "outcome": "Change From Baseline in Trough Sitting Clinic Systolic Blood Pressure",
+  "test": "posted_p",
+  "p": "0.007",
+  "level": "A",
+  "fda_application_names": [
+   "Azilsartan medoxomil"
+  ],
+  "label_mentions_condition": true,
+  "later_live_studies": [
+   "NCT01609959",
+   "NCT01762501",
+   "NCT01774591",
+   "NCT02072330",
+   "NCT02079805",
+   "NCT02092025",
+   "NCT02100319",
+   "NCT02181816",
+   "NCT02203916",
+   "NCT02235909",
+   "NCT02451150",
+   "NCT02480764",
+   "NCT02517866",
+   "NCT02609490",
+   "NCT02756819",
+   "NCT02786082",
+   "NCT02791438",
+   "NCT03006796",
+   "NCT03539627",
+   "NCT04467931",
+   "NCT04470817",
+   "NCT04470830",
+   "NCT04668157",
+   "NCT05107960",
+   "NCT05498675",
+   "NCT06990204",
+   "NCT07547878",
+   "NCT07683585"
+  ],
+  "provisional_shortlist": false
+ },
+ {
+  "nct_id": "NCT01516957",
+  "title": "AMG 827 in Subjects With Psoriatic Arthritis",
+  "conditions": [
+   "Psoriatic Arthritis"
+  ],
+  "interventions": [
+   "AMG 827 140",
+   "AMG 827 280",
+   "AMG 827 210"
+  ],
+  "sponsor": "Bausch Health Americas, Inc.",
+  "sponsor_class": "INDUSTRY",
+  "phases": [
+   "PHASE2"
+  ],
+  "start": "2011-10",
+  "why_stopped": "Sponsor decision",
+  "enrollment": 168,
+  "outcome": "To Evaluate the Efficacy of AMG 827 in Psoriatic Arthritis as Measured by the Proportion of Subjects Achieving an American College of Rheumatology (ACR) 20%",
+  "test": "fisher",
+  "p": 0.010105079824120436,
+  "level": "B",
+  "fda_application_names": [],
+  "label_mentions_condition": false,
+  "later_live_studies": [
+   "NCT02024646"
+  ],
+  "provisional_shortlist": false
+ },
+ {
+  "nct_id": "NCT01703208",
+  "title": "A Study to Assess Cardiovascular Outcomes Following Treatment With Omarigliptin (MK-3102) in Participants With Type 2 Diabetes Mellitus (MK-3102-018)",
+  "conditions": [
+   "Type 2 Diabetes Mellitus"
+  ],
+  "interventions": [
+   "Omarigliptin"
+  ],
+  "sponsor": "Merck Sharp & Dohme LLC",
+  "sponsor_class": "INDUSTRY",
+  "phases": [
+   "PHASE3"
+  ],
+  "start": "2012-10-05",
+  "why_stopped": "The study was terminated for business reasons and not due to any safety or efficacy concerns related to omarigliptin",
+  "enrollment": 4202,
+  "outcome": "Change From Baseline in Hemoglobin A1C (A1C) at Week 18",
+  "test": null,
+  "p": null,
+  "level": null,
+  "fda_application_names": [],
+  "label_mentions_condition": false,
+  "later_live_studies": [
+   "NCT01697592",
+   "NCT01703221",
+   "NCT01704261",
+   "NCT01717313",
+   "NCT01755156",
+   "NCT01814748",
+   "NCT01841697",
+   "NCT02906709",
+   "NCT03362398"
+  ],
+  "provisional_shortlist": false
+ },
+ {
+  "nct_id": "NCT01708590",
+  "title": "Efficacy, Safety, and Withdrawal and Retreatment With Brodalumab in Moderate to Severe Plaque Psoriasis Subjects",
+  "conditions": [
+   "Psoriasis"
+  ],
+  "interventions": [
+   "210 mg brodalumab",
+   "140 mg brodalumab"
+  ],
+  "sponsor": "Bausch Health Americas, Inc.",
+  "sponsor_class": "INDUSTRY",
+  "phases": [
+   "PHASE3"
+  ],
+  "start": "2012-08",
+  "why_stopped": "Sponsor decision",
+  "enrollment": 661,
+  "outcome": "Percentage of Participants With Psoriasis Area and Severity Index (PASI) 75 at Week 12",
+  "test": "fisher",
+  "p": 4.105527013899803e-77,
+  "level": "B",
+  "fda_application_names": [
+   "Siliq"
+  ],
+  "label_mentions_condition": true,
+  "later_live_studies": [
+   "NCT01782937",
+   "NCT02024646",
+   "NCT02173392",
+   "NCT03240809",
+   "NCT03331835",
+   "NCT03403036",
+   "NCT04149587",
+   "NCT04183881",
+   "NCT04306315",
+   "NCT04340076",
+   "NCT07021495"
+  ],
+  "provisional_shortlist": false
+ },
+ {
+  "nct_id": "NCT01708603",
+  "title": "P3 Study Brodalumab in Treatment of Moderate to Severe Plaque Psoriasis",
+  "conditions": [
+   "Moderate to Severe Plaque Psoriasis"
+  ],
+  "interventions": [
+   "210 mg brodalumab",
+   "140 mg brodalumab",
+   "ustekinumab"
+  ],
+  "sponsor": "Bausch Health Americas, Inc.",
+  "sponsor_class": "INDUSTRY",
+  "phases": [
+   "PHASE3"
+  ],
+  "start": "2012-08",
+  "why_stopped": "Sponsor decision",
+  "enrollment": 1831,
+  "outcome": "Percentage of Participants With Static Physician Global Assessment (sPGA) Score Success (Score of 0 or 1) at Week 12",
+  "test": "fisher",
+  "p": 1.120489036747319e-117,
+  "level": "B",
+  "fda_application_names": [
+   "ustekinumab"
+  ],
+  "label_mentions_condition": true,
+  "later_live_studies": [
+   "NCT02054481",
+   "NCT02074982",
+   "NCT02203032",
+   "NCT02561806",
+   "NCT02684357",
+   "NCT02684370",
+   "NCT02698475",
+   "NCT02826603",
+   "NCT03218488",
+   "NCT03331835",
+   "NCT03370133",
+   "NCT03403036",
+   "NCT04306315",
+   "NCT04435600",
+   "NCT04595409",
+   "NCT04607980",
+   "NCT04673786",
+   "NCT04728360",
+   "NCT04761627",
+   "NCT04785326",
+   "NCT04930042",
+   "NCT04967508",
+   "NCT05335356",
+   "NCT06425549",
+   "NCT06488664",
+   "NCT06738277",
+   "NCT06934226",
+   "NCT07116967"
+  ],
+  "provisional_shortlist": false
+ },
+ {
+  "nct_id": "NCT01708629",
+  "title": "Efficacy and Safety of Brodalumab Compared With Placebo and Ustekinumab in Moderate to Severe Plaque Psoriasis Subjects",
+  "conditions": [
+   "Plaque Psoriasis"
+  ],
+  "interventions": [
+   "210 mg brodalumab",
+   "140 mg brodalumab",
+   "ustekinumab"
+  ],
+  "sponsor": "Bausch Health Americas, Inc.",
+  "sponsor_class": "INDUSTRY",
+  "phases": [
+   "PHASE3"
+  ],
+  "start": "2012-09",
+  "why_stopped": "Sponsor decision",
+  "enrollment": 1881,
+  "outcome": "Percentage of Participants With Psoriasis Area Severity Index (PASI) 75 at Week 12",
+  "test": "fisher",
+  "p": 6.830942399071578e-133,
+  "level": "B",
+  "fda_application_names": [
+   "Siliq",
+   "ustekinumab",
+   "Stelara"
+  ],
+  "label_mentions_condition": true,
+  "later_live_studies": [
+   "NCT02054481",
+   "NCT02074982",
+   "NCT02203032",
+   "NCT02561806",
+   "NCT02684357",
+   "NCT02684370",
+   "NCT02698475",
+   "NCT02826603",
+   "NCT03218488",
+   "NCT03240809",
+   "NCT03331835",
+   "NCT03370133",
+   "NCT03403036",
+   "NCT03553823",
+   "NCT04183881",
+   "NCT04306315",
+   "NCT04435600",
+   "NCT04595409",
+   "NCT04607980",
+   "NCT04673786",
+   "NCT04728360",
+   "NCT04761627",
+   "NCT04785326",
+   "NCT04930042",
+   "NCT04967508",
+   "NCT05335356",
+   "NCT06425549",
+   "NCT06488664",
+   "NCT06738277",
+   "NCT06934226",
+   "NCT06997055",
+   "NCT07021495",
+   "NCT07116967"
+  ],
+  "provisional_shortlist": false
+ },
+ {
+  "nct_id": "NCT01858532",
+  "title": "Study Of Diabetic Nephropathy With Atrasentan",
+  "conditions": [
+   "Diabetic Nephropathy"
+  ],
+  "interventions": [
+   "Atrasentan"
+  ],
+  "sponsor": "AbbVie",
+  "sponsor_class": "INDUSTRY",
+  "phases": [
+   "PHASE3"
+  ],
+  "start": "2013-05-17",
+  "why_stopped": "Strategic considerations",
+  "enrollment": 5107,
+  "outcome": "Time to the First Occurrence of a Component of the Composite Renal Endpoint in the Intent-to-Treat (ITT) Responder Set (as Randomized)",
+  "test": "fisher",
+  "p": 0.04714271941677247,
+  "level": "B",
+  "fda_application_names": [
+   "Atrasentan"
+  ],
+  "label_mentions_condition": true,
+  "later_live_studies": [
+   "NCT02118714",
+   "NCT04573920"
+  ],
+  "provisional_shortlist": false
+ },
+ {
+  "nct_id": "NCT02057666",
+  "title": "Study Of Tasquinimod In Asian Chemo-Na\u00efve Patients With Metastatic Castrate-Resistant Prostate Cancer",
+  "conditions": [
+   "Prostatic Neoplasms, Castration-Resistant"
+  ],
+  "interventions": [
+   "Tasquinimod"
+  ],
+  "sponsor": "Ipsen",
+  "sponsor_class": "INDUSTRY",
+  "phases": [
+   "PHASE3"
+  ],
+  "start": "2014-01",
+  "why_stopped": "Development of tasquinimod in prostate cancer discontinued",
+  "enrollment": 146,
+  "outcome": "Time to Radiological Progression-Free Survival (PFS)",
+  "test": "posted_p",
+  "p": "0.027",
+  "level": "A",
+  "fda_application_names": [],
+  "label_mentions_condition": false,
+  "later_live_studies": [],
+  "provisional_shortlist": true
+ },
+ {
+  "nct_id": "NCT02092961",
+  "title": "Randomised Double-Blind, Placebo-Controlled, Parallel Group Study in Patients With Active Rheumatoid Arthritis:Magnetic Resonance Imaging Sub-Study",
+  "conditions": [
+   "Rheumatoid Arthritis"
+  ],
+  "interventions": [
+   "Fostamatinib",
+   "Adalimumab"
+  ],
+  "sponsor": "AstraZeneca",
+  "sponsor_class": "INDUSTRY",
+  "phases": [
+   "PHASE2"
+  ],
+  "start": "2011-02",
+  "why_stopped": "AZ decision to discontinue fostamatinib development in RA; rights to fostamatinib returned to Rigel Pharmaceuticals.",
+  "enrollment": 198,
+  "outcome": "OMERACT RAMRIS Synovitis Score - Comparison of Change From Baseline Between Fostamatinib and Placebo or Adalimumab (Van Elteren)",
+  "test": "posted_p",
+  "p": "0.022",
+  "level": "A",
+  "fda_application_names": [
+   "Fostamatinib",
+   "Adalimumab"
+  ],
+  "label_mentions_condition": true,
+  "later_live_studies": [
+   "NCT01276262",
+   "NCT01309854",
+   "NCT01311622",
+   "NCT01336218",
+   "NCT01355354",
+   "NCT01412021",
+   "NCT01561313",
+   "NCT01563978",
+   "NCT01592292",
+   "NCT01609205",
+   "NCT01692899",
+   "NCT01725230",
+   "NCT01736189",
+   "NCT01756235",
+   "NCT01981473",
+   "NCT02122406",
+   "NCT02167139",
+   "NCT02362074",
+   "NCT02405780",
+   "NCT02565810",
+   "NCT02620189",
+   "NCT02778789",
+   "NCT02889796",
+   "NCT02983227",
+   "NCT03223012",
+   "NCT03789292",
+   "NCT04089514",
+   "NCT04230213",
+   "NCT04752748",
+   "NCT04909801",
+   "NCT04985435",
+   "NCT05814627",
+   "NCT05913817",
+   "NCT06440629"
+  ],
+  "provisional_shortlist": false
+ },
+ {
+  "nct_id": "NCT02201524",
+  "title": "Study to Evaluate PF-04965842 in Patients With Moderate to Severe Psoriasis",
+  "conditions": [
+   "Plaque Psoriasis"
+  ],
+  "interventions": [
+   "PF-04965842",
+   "PF-04965842",
+   "PF-04965842"
+  ],
+  "sponsor": "Pfizer",
+  "sponsor_class": "INDUSTRY",
+  "phases": [
+   "PHASE2"
+  ],
+  "start": "2014-11",
+  "why_stopped": "Study terminated 26 June 2015 due to changes in the drug development portfolio. This study was not terminated for reasons of safety and/or efficacy",
+  "enrollment": 59,
+  "outcome": "Change From Baseline in Psoriasis Area and Severity Index (PASI) Score at Week 4",
+  "test": "welch_t",
+  "p": 0.01019467437426932,
+  "level": "B",
+  "fda_application_names": [],
+  "label_mentions_condition": false,
+  "later_live_studies": [],
+  "provisional_shortlist": true
+ },
+ {
+  "nct_id": "NCT02227784",
+  "title": "A Study of Evacetrapib (LY2484595) in Participants With High Cholesterol",
+  "conditions": [
+   "Hyperlipidemia"
+  ],
+  "interventions": [
+   "Evacetrapib",
+   "Atorvastatin",
+   "Ezetimibe"
+  ],
+  "sponsor": "Eli Lilly and Company",
+  "sponsor_class": "INDUSTRY",
+  "phases": [
+   "PHASE3"
+  ],
+  "start": "2014-10",
+  "why_stopped": "Study termination due to program termination.",
+  "enrollment": 366,
+  "outcome": "Percent Change From Baseline to 3 Months in Low-Density Lipoprotein Cholesterol (LDL-C)",
+  "test": "posted_p",
+  "p": "<0.001",
+  "level": "A",
+  "fda_application_names": [
+   "Atorvastatin",
+   "Ezetimibe"
+  ],
+  "label_mentions_condition": true,
+  "later_live_studies": [
+   "NCT02278471",
+   "NCT02392416",
+   "NCT02550288",
+   "NCT02634580",
+   "NCT02659397",
+   "NCT02668016",
+   "NCT02741245",
+   "NCT02890992",
+   "NCT03051100",
+   "NCT03360916",
+   "NCT03611010",
+   "NCT03768427",
+   "NCT03872232",
+   "NCT04358432",
+   "NCT04579367",
+   "NCT05088759",
+   "NCT05255458",
+   "NCT05661552",
+   "NCT05970679",
+   "NCT06225635",
+   "NCT07255820",
+   "NCT07307989",
+   "NCT07508254",
+   "NCT07674524"
+  ],
+  "provisional_shortlist": false
+ },
+ {
+  "nct_id": "NCT02310568",
+  "title": "POC Study in Partially Responsive Generalized Anxiety Disorder",
+  "conditions": [
+   "Generalized Anxiety Disorder"
+  ],
+  "interventions": [
+   "PF-06372865."
+  ],
+  "sponsor": "Pfizer",
+  "sponsor_class": "INDUSTRY",
+  "phases": [
+   "PHASE2"
+  ],
+  "start": "2014-11",
+  "why_stopped": "Study recruitment was terminated on 24 June 2015, due to a Pfizer business decision. This study was not terminated for reasons of safety or efficacy",
+  "enrollment": 90,
+  "outcome": "Hamilton Anxiety Rating Scale (HAM-A) Total Scores at Baseline: Stage 1 and 2",
+  "test": "welch_t",
+  "p": 0.009139897555273937,
+  "level": "B",
+  "fda_application_names": [],
+  "label_mentions_condition": false,
+  "later_live_studies": [],
+  "provisional_shortlist": true
+ },
+ {
+  "nct_id": "NCT02310581",
+  "title": "Buprenorphine Sublingual Spray for the Treatment of Moderate to Severe Pain",
+  "conditions": [
+   "Post-operative Pain"
+  ],
+  "interventions": [
+   "Buprenorphine Sublingual Spray"
+  ],
+  "sponsor": "INSYS Therapeutics Inc",
+  "sponsor_class": "INDUSTRY",
+  "phases": [
+   "PHASE3"
+  ],
+  "start": "2015-02-24",
+  "why_stopped": "Business decision",
+  "enrollment": 40,
+  "outcome": "Numeric Rating Scale (NRS) Summed Pain Intensity Difference (SPID) Over 0 to 48 Hours After Time 0 (NRS SPID-48)",
+  "test": "posted_p",
+  "p": "0.012",
+  "level": "A",
+  "fda_application_names": [],
+  "label_mentions_condition": false,
+  "later_live_studies": [
+   "NCT02634788",
+   "NCT03254459"
+  ],
+  "provisional_shortlist": false
+ },
+ {
+  "nct_id": "NCT02470585",
+  "title": "Veliparib With Carboplatin and Paclitaxel and as Continuation Maintenance Therapy in Adults With Newly Diagnosed Stage III or IV, High-grade Serous, Epithelial Ovarian, Fallopian Tube, or Primary Peritoneal Cancer",
+  "conditions": [
+   "Ovarian Cancer",
+   "Ovarian Neoplasm"
+  ],
+  "interventions": [
+   "Veliparib",
+   "Paclitaxel",
+   "Carboplatin"
+  ],
+  "sponsor": "AbbVie",
+  "sponsor_class": "INDUSTRY",
+  "phases": [
+   "PHASE3"
+  ],
+  "start": "2015-07-14",
+  "why_stopped": "Business decision not related to patient safety",
+  "enrollment": 1140,
+  "outcome": "Progression-Free Survival (PFS) in the BRCA-deficient Population (Arm 3 vs Arm 1)",
+  "test": "posted_p",
+  "p": "<0.001",
+  "level": "A",
+  "fda_application_names": [
+   "Paclitaxel",
+   "Carboplatin"
+  ],
+  "label_mentions_condition": true,
+  "later_live_studies": [
+   "NCT02855944",
+   "NCT02897375",
+   "NCT03029598",
+   "NCT03314935",
+   "NCT03353831",
+   "NCT03393884",
+   "NCT03430700",
+   "NCT03574779",
+   "NCT03602859",
+   "NCT03657966",
+   "NCT03704467",
+   "NCT03901118",
+   "NCT03989336",
+   "NCT04095364",
+   "NCT04389632",
+   "NCT04608409",
+   "NCT04644068",
+   "NCT04781088",
+   "NCT04931342",
+   "NCT04954599",
+   "NCT05185947",
+   "NCT05200260",
+   "NCT05824975",
+   "NCT06087289",
+   "NCT06404671",
+   "NCT06434610",
+   "NCT06492070",
+   "NCT07068178",
+   "NCT07105553",
+   "NCT07171528",
+   "NCT07213804",
+   "NCT07453394"
+  ],
+  "provisional_shortlist": false
+ },
+ {
+  "nct_id": "NCT02604199",
+  "title": "A Multi-dose Study of ARC-520 in Patients With Hepatitis B 'e' Antigen (HBeAg) Negative, Chronic Hepatitis B Virus (HBV) Infection",
+  "conditions": [
+   "Hepatitis B"
+  ],
+  "interventions": [
+   "ARC-520 Injection",
+   "entecavir",
+   "tenofovir",
+   "antihistamine"
+  ],
+  "sponsor": "Arrowhead Pharmaceuticals",
+  "sponsor_class": "INDUSTRY",
+  "phases": [
+   "PHASE2"
+  ],
+  "start": "2015-09",
+  "why_stopped": "Company decision to discontinue trial",
+  "enrollment": 58,
+  "outcome": "Change From Baseline in Quantitative Hepatitis B Surface Antigen (Log qHBsAg) at Day 113",
+  "test": "posted_p",
+  "p": "<.0001",
+  "level": "A",
+  "fda_application_names": [
+   "entecavir",
+   "tenofovir",
+   "antihistamine"
+  ],
+  "label_mentions_condition": true,
+  "later_live_studies": [
+   "NCT02565719",
+   "NCT02579382",
+   "NCT02589457",
+   "NCT02850848",
+   "NCT03109730",
+   "NCT03115736",
+   "NCT03345498",
+   "NCT03426618",
+   "NCT03471624",
+   "NCT03491553",
+   "NCT03546621",
+   "NCT03596697",
+   "NCT03753074",
+   "NCT03905655",
+   "NCT03982186",
+   "NCT04114890",
+   "NCT04182321",
+   "NCT04202653",
+   "NCT04289987",
+   "NCT04294498",
+   "NCT04365933",
+   "NCT04496882",
+   "NCT04536337",
+   "NCT04638439",
+   "NCT04891770",
+   "NCT04942886",
+   "NCT05017116",
+   "NCT05115942",
+   "NCT05123599",
+   "NCT05355467",
+   "NCT05490836",
+   "NCT05853718",
+   "NCT05937178",
+   "NCT06544551",
+   "NCT06589518",
+   "NCT07095855",
+   "NCT07145268",
+   "NCT07169656",
+   "NCT07189377",
+   "NCT07459426",
+   "NCT07573943"
+  ],
+  "provisional_shortlist": false
+ },
+ {
+  "nct_id": "NCT02604212",
+  "title": "A Multi-dose Study of ARC-520 in Patients With Hepatitis B 'e' Antigen (HBeAg) Positive, Chronic Hepatitis B Virus Infection",
+  "conditions": [
+   "Hepatitis B"
+  ],
+  "interventions": [
+   "ARC-520",
+   "entecavir",
+   "antihistamine",
+   "tenofovir"
+  ],
+  "sponsor": "Arrowhead Pharmaceuticals",
+  "sponsor_class": "INDUSTRY",
+  "phases": [
+   "PHASE2"
+  ],
+  "start": "2015-11",
+  "why_stopped": "Company decision to discontinue trial",
+  "enrollment": 32,
+  "outcome": "Change From Baseline in Quantitative Hepatitis B Surface Antigen (Log qHBsAg) at Day 113",
+  "test": "posted_p",
+  "p": "<.0001",
+  "level": "A",
+  "fda_application_names": [
+   "entecavir",
+   "antihistamine",
+   "tenofovir"
+  ],
+  "label_mentions_condition": true,
+  "later_live_studies": [
+   "NCT02565719",
+   "NCT02579382",
+   "NCT02850848",
+   "NCT03109730",
+   "NCT03115736",
+   "NCT03345498",
+   "NCT03426618",
+   "NCT03471624",
+   "NCT03491553",
+   "NCT03546621",
+   "NCT03596697",
+   "NCT03753074",
+   "NCT03905655",
+   "NCT03982186",
+   "NCT04114890",
+   "NCT04182321",
+   "NCT04202653",
+   "NCT04289987",
+   "NCT04294498",
+   "NCT04365933",
+   "NCT04496882",
+   "NCT04536337",
+   "NCT04638439",
+   "NCT04891770",
+   "NCT04942886",
+   "NCT05017116",
+   "NCT05115942",
+   "NCT05123599",
+   "NCT05355467",
+   "NCT05490836",
+   "NCT05853718",
+   "NCT05937178",
+   "NCT06544551",
+   "NCT06589518",
+   "NCT07095855",
+   "NCT07145268",
+   "NCT07169656",
+   "NCT07189377",
+   "NCT07459426",
+   "NCT07573943"
+  ],
+  "provisional_shortlist": false
+ },
+ {
+  "nct_id": "NCT02967692",
+  "title": "A Study of the Anti-PD1 Antibody PDR001, in Combination With Dabrafenib and Trametinib in Advanced Melanoma",
+  "conditions": [
+   "Melanoma"
+  ],
+  "interventions": [
+   "Spartalizumab",
+   "Dabrafenib",
+   "Trametinib"
+  ],
+  "sponsor": "Novartis Pharmaceuticals",
+  "sponsor_class": "INDUSTRY",
+  "phases": [
+   "PHASE3"
+  ],
+  "start": "2017-02-17",
+  "why_stopped": "Sponsor decision",
+  "enrollment": 568,
+  "outcome": "Randomized (Part 3): Progression-Free Survival (PFS) as Per Investigator's Assessment by RECIST 1.1",
+  "test": "posted_p",
+  "p": "0.042",
+  "level": "A",
+  "fda_application_names": [
+   "Dabrafenib",
+   "Trametinib"
+  ],
+  "label_mentions_condition": true,
+  "later_live_studies": [
+   "NCT02645149",
+   "NCT02858921",
+   "NCT03340506",
+   "NCT03352947",
+   "NCT03484923",
+   "NCT03501368",
+   "NCT03551626",
+   "NCT03563729",
+   "NCT03891953",
+   "NCT03944356",
+   "NCT04059224",
+   "NCT04417621",
+   "NCT04547946",
+   "NCT04557956",
+   "NCT04572451",
+   "NCT04760080",
+   "NCT04802876",
+   "NCT04949113",
+   "NCT05260684",
+   "NCT05585320",
+   "NCT05611229",
+   "NCT05668585",
+   "NCT05751928",
+   "NCT05806268",
+   "NCT05907304",
+   "NCT06337617",
+   "NCT06346067",
+   "NCT06377111",
+   "NCT06425926",
+   "NCT06557291",
+   "NCT07256184",
+   "NCT07440290",
+   "NCT07649252"
+  ],
+  "provisional_shortlist": false
+ },
+ {
+  "nct_id": "NCT03137537",
+  "title": "Ivabradine in the Management of Cardiac Autonomic Dysfunction Associated With Thoracic Radiation Therapy.",
+  "conditions": [
+   "Lymphoma",
+   "Autonomic Imbalance",
+   "Cancer Survivorship"
+  ],
+  "interventions": [
+   "Ivabradine"
+  ],
+  "sponsor": "Dana-Farber Cancer Institute",
+  "sponsor_class": "OTHER",
+  "phases": [
+   "PHASE2"
+  ],
+  "start": "2018-02-27",
+  "why_stopped": "Funding terminated",
+  "enrollment": 23,
+  "outcome": "To Investigate Whether Ivabradine Lowers Resting HR, Compared To Placebo, In Survivors Of Lymphoma",
+  "test": "posted_p",
+  "p": "<0.001",
+  "level": "A",
+  "fda_application_names": [
+   "Ivabradine",
+   "Corlanor"
+  ],
+  "label_mentions_condition": false,
+  "later_live_studies": [],
+  "provisional_shortlist": true
+ },
+ {
+  "nct_id": "NCT03207815",
+  "title": "Study to Evaluate the Efficacy and Safety of Filgotinib in Adults With Active Noninfectious Uveitis",
+  "conditions": [
+   "Noninfectious Uveitis"
+  ],
+  "interventions": [
+   "Filgotinib",
+   "Prednisone"
+  ],
+  "sponsor": "Gilead Sciences",
+  "sponsor_class": "INDUSTRY",
+  "phases": [
+   "PHASE2"
+  ],
+  "start": "2017-07-26",
+  "why_stopped": "Development program terminated",
+  "enrollment": 74,
+  "outcome": "Percentage of Participants Failing Treatment for Active NonInfectious Uveitis by Week 24",
+  "test": "posted_p",
+  "p": "0.0064",
+  "level": "A",
+  "fda_application_names": [
+   "Prednisone"
+  ],
+  "label_mentions_condition": false,
+  "later_live_studies": [
+   "NCT07861074"
+  ],
+  "provisional_shortlist": false
+ },
+ {
+  "nct_id": "NCT03259308",
+  "title": "Efficacy and Safety Study of SHP647 as Induction Therapy in Participants With Moderate to Severe Ulcerative Colitis",
+  "conditions": [
+   "Ulcerative Colitis"
+  ],
+  "interventions": [
+   "Ontamalimab"
+  ],
+  "sponsor": "Shire",
+  "sponsor_class": "INDUSTRY",
+  "phases": [
+   "PHASE3"
+  ],
+  "start": "2017-12-05",
+  "why_stopped": "Sponsor decision to discontinue the SHP647 (ontamalimab) clinical trial development program for inflammatory bowel diseases (IBD) early.",
+  "enrollment": 279,
+  "outcome": "Number of Participants With Remission Based on Composite Score at Week 12",
+  "test": "posted_p",
+  "p": "0.014",
+  "level": "A",
+  "fda_application_names": [],
+  "label_mentions_condition": false,
+  "later_live_studies": [
+   "NCT03283085",
+   "NCT03290781"
+  ],
+  "provisional_shortlist": false
+ },
+ {
+  "nct_id": "NCT03259334",
+  "title": "Efficacy and Safety Study of SHP647 as Induction Therapy in Participants With Moderate to Severe Ulcerative Colitis",
+  "conditions": [
+   "Ulcerative Colitis"
+  ],
+  "interventions": [
+   "Ontamalimab"
+  ],
+  "sponsor": "Shire",
+  "sponsor_class": "INDUSTRY",
+  "phases": [
+   "PHASE3"
+  ],
+  "start": "2018-02-09",
+  "why_stopped": "Sponsor decision to discontinue the SHP647 (ontamalimab) clinical trial development program for inflammatory bowel diseases (IBD) early.",
+  "enrollment": 380,
+  "outcome": "Number of Participants With Remission at Week 12",
+  "test": "posted_p",
+  "p": "0.018",
+  "level": "A",
+  "fda_application_names": [],
+  "label_mentions_condition": false,
+  "later_live_studies": [
+   "NCT03283085",
+   "NCT03290781"
+  ],
+  "provisional_shortlist": false
+ },
+ {
+  "nct_id": "NCT03315143",
+  "title": "Effect of Sotagliflozin on Cardiovascular and Renal Events in Participants With Type 2 Diabetes and Moderate Renal Impairment Who Are at Cardiovascular Risk",
+  "conditions": [
+   "Heart Failure",
+   "Type 2 Diabetes Mellitus",
+   "Chronic Kidney Diseases"
+  ],
+  "interventions": [
+   "Sotagliflozin"
+  ],
+  "sponsor": "Lexicon Pharmaceuticals",
+  "sponsor_class": "INDUSTRY",
+  "phases": [
+   "PHASE3"
+  ],
+  "start": "2017-12-19",
+  "why_stopped": "study terminated due to business decision",
+  "enrollment": 10584,
+  "outcome": "Number of Total Occurrences of Cardiovascular (CV) Death, Hospitalizations for Heart Failure (HHF) and Urgent Visits for Heart Failure (HF)",
+  "test": "posted_p",
+  "p": "<0.001",
+  "level": "A",
+  "fda_application_names": [
+   "Sotagliflozin"
+  ],
+  "label_mentions_condition": true,
+  "later_live_studies": [
+   "NCT03387657",
+   "NCT03462069",
+   "NCT03776227",
+   "NCT03802487",
+   "NCT05562063",
+   "NCT06082063",
+   "NCT06217302",
+   "NCT06435156",
+   "NCT06618976",
+   "NCT07325201",
+   "NCT07421518",
+   "NCT07547878",
+   "NCT07594145"
+  ],
+  "provisional_shortlist": false
+ },
+ {
+  "nct_id": "NCT03330119",
+  "title": "Determining the Effect of an \"Alternate Recovery Protocol\" Versus Current Standard of Care After Cesarean Section",
+  "conditions": [
+   "Pregnancy Related",
+   "Narcotic Use"
+  ],
+  "interventions": [
+   "Alternate Management"
+  ],
+  "sponsor": "Brest, Norman A., M.D.",
+  "sponsor_class": "OTHER",
+  "phases": [
+   "PHASE3"
+  ],
+  "start": "2017-10-04",
+  "why_stopped": "Lack of Funding/ Resident in charge graduated",
+  "enrollment": 1494,
+  "outcome": "Narcotic Utilization",
+  "test": "welch_t",
+  "p": 4.325492650247621e-05,
+  "level": "B",
+  "fda_application_names": [],
+  "label_mentions_condition": false,
+  "later_live_studies": [
+   "NCT03584789",
+   "NCT03611374",
+   "NCT04225468",
+   "NCT04365465",
+   "NCT04408313",
+   "NCT04436926",
+   "NCT05414942",
+   "NCT05593341",
+   "NCT05834478",
+   "NCT06100172",
+   "NCT06367387",
+   "NCT06454903",
+   "NCT06489535",
+   "NCT06795243",
+   "NCT07186504",
+   "NCT07439666",
+   "NCT07711795",
+   "NCT07737652"
+  ],
+  "provisional_shortlist": false
+ },
+ {
+  "nct_id": "NCT03386344",
+  "title": "Efficacy and Bone Safety of Sotagliflozin 400 and 200 mg Versus Placebo in Participants With Type 2 Diabetes Mellitus Who Have Inadequate Glycemic Control",
+  "conditions": [
+   "Type 2 Diabetes Mellitus"
+  ],
+  "interventions": [
+   "Sotagliflozin"
+  ],
+  "sponsor": "Lexicon Pharmaceuticals",
+  "sponsor_class": "INDUSTRY",
+  "phases": [
+   "PHASE3"
+  ],
+  "start": "2018-02-19",
+  "why_stopped": "Study terminated prematurely for financial reasons and Covid-19 pandemic.",
+  "enrollment": 376,
+  "outcome": "Change From Baseline in Hemoglobin A1c (HbA1c) at Week 26",
+  "test": "posted_p",
+  "p": "<0.0001",
+  "level": "A",
+  "fda_application_names": [
+   "Sotagliflozin"
+  ],
+  "label_mentions_condition": true,
+  "later_live_studies": [
+   "NCT03462069",
+   "NCT03776227",
+   "NCT03802487",
+   "NCT06435156",
+   "NCT07325201",
+   "NCT07421518",
+   "NCT07547878"
+  ],
+  "provisional_shortlist": false
+ },
+ {
+  "nct_id": "NCT03400943",
+  "title": "Assess Safety and Efficacy of Vilaprisan in Subjects With Uterine Fibroids (ASTEROID 3)",
+  "conditions": [
+   "Uterine Fibroids"
+  ],
+  "interventions": [
+   "Vilaprisan (BAY1002670)"
+  ],
+  "sponsor": "Bayer",
+  "sponsor_class": "INDUSTRY",
+  "phases": [
+   "PHASE3"
+  ],
+  "start": "2018-01-17",
+  "why_stopped": "Due to a change in the development program, the study was closed prematurely.",
+  "enrollment": 93,
+  "outcome": "Number of Participants With Amenorrhea",
+  "test": "posted_p",
+  "p": "<.0001",
+  "level": "A",
+  "fda_application_names": [],
+  "label_mentions_condition": false,
+  "later_live_studies": [
+   "NCT03411980"
+  ],
+  "provisional_shortlist": false
+ },
+ {
+  "nct_id": "NCT03400956",
+  "title": "Assess Safety and Efficacy of Vilaprisan in Subjects With Uterine Fibroids (ASTEROID 4)",
+  "conditions": [
+   "Uterine Fibroids"
+  ],
+  "interventions": [
+   "Vilaprisan (BAY1002670)"
+  ],
+  "sponsor": "Bayer",
+  "sponsor_class": "INDUSTRY",
+  "phases": [
+   "PHASE3"
+  ],
+  "start": "2018-01-24",
+  "why_stopped": "Due to a change in the development program, the study was closed prematurely.",
+  "enrollment": 103,
+  "outcome": "Number of Participants With Amenorrhea",
+  "test": "posted_p",
+  "p": "<.0001",
+  "level": "A",
+  "fda_application_names": [],
+  "label_mentions_condition": false,
+  "later_live_studies": [
+   "NCT03411980"
+  ],
+  "provisional_shortlist": false
+ },
+ {
+  "nct_id": "NCT03433755",
+  "title": "Safety and Efficacy of Evolocumab in Addition to Optimal Stable Background Statin Therapy in Chinese Participants With Primary Hypercholesterolemia and Mixed Dyslipidemia",
+  "conditions": [
+   "Primary Hypercholesterolemia",
+   "Mixed Dyslipidemia"
+  ],
+  "interventions": [
+   "evolocumab"
+  ],
+  "sponsor": "Amgen",
+  "sponsor_class": "INDUSTRY",
+  "phases": [
+   "PHASE3"
+  ],
+  "start": "2019-05-09",
+  "why_stopped": "Prematurely Discontinued Amgen decision",
+  "enrollment": 259,
+  "outcome": "Co-Primary Endpoint: Percent Change From Baseline in LDL-C: Mean of Weeks 10 and 12",
+  "test": "posted_p",
+  "p": "< 0.0001",
+  "level": "A",
+  "fda_application_names": [],
+  "label_mentions_condition": false,
+  "later_live_studies": [
+   "NCT07803679"
+  ],
+  "provisional_shortlist": false
+ },
+ {
+  "nct_id": "NCT03440372",
+  "title": "Induction Study #1 of Oral Ozanimod as Induction Therapy for Moderately to Severely Active Crohn's Disease",
+  "conditions": [
+   "Crohn Disease"
+  ],
+  "interventions": [
+   "Ozanimod"
+  ],
+  "sponsor": "Celgene",
+  "sponsor_class": "INDUSTRY",
+  "phases": [
+   "PHASE3"
+  ],
+  "start": "2018-02-27",
+  "why_stopped": "Business objectives have changed.",
+  "enrollment": 625,
+  "outcome": "Percent of Participants With a Crohn's Disease Activity Index (CDAI) Score < 150 at Week 12",
+  "test": "posted_p",
+  "p": "0.0049",
+  "level": "A",
+  "fda_application_names": [
+   "Ozanimod"
+  ],
+  "label_mentions_condition": false,
+  "later_live_studies": [
+   "NCT03440385",
+   "NCT06089590"
+  ],
+  "provisional_shortlist": false
+ },
+ {
+  "nct_id": "NCT03521934",
+  "title": "Effect of Sotagliflozin on Cardiovascular Events in Participants With Type 2 Diabetes Post Worsening Heart Failure (SOLOIST-WHF Trial)",
+  "conditions": [
+   "Heart Failure",
+   "Type 2 Diabetes Mellitus"
+  ],
+  "interventions": [
+   "Sotagliflozin"
+  ],
+  "sponsor": "Lexicon Pharmaceuticals",
+  "sponsor_class": "INDUSTRY",
+  "phases": [
+   "PHASE3"
+  ],
+  "start": "2018-06-15",
+  "why_stopped": "Study terminated due to business decision",
+  "enrollment": 1222,
+  "outcome": "Number of Total Occurrences of Cardiovascular (CV) Death, Hospitalizations for Heart Failure (HHF) and Urgent Visits for Heart Failure (HF)",
+  "test": "posted_p",
+  "p": "< 0.001",
+  "level": "A",
+  "fda_application_names": [
+   "Sotagliflozin"
+  ],
+  "label_mentions_condition": true,
+  "later_live_studies": [
+   "NCT03776227",
+   "NCT03802487",
+   "NCT05562063",
+   "NCT06082063",
+   "NCT06217302",
+   "NCT06435156",
+   "NCT06618976",
+   "NCT07325201",
+   "NCT07421518",
+   "NCT07547878",
+   "NCT07594145"
+  ],
+  "provisional_shortlist": false
+ },
+ {
+  "nct_id": "NCT03530345",
+  "title": "Efficacy and Safety of Intravenous Neridronic Acid in CRPS",
+  "conditions": [
+   "Complex Regional Pain Syndrome (CRPS)"
+  ],
+  "interventions": [
+   "Neridronic acid 100 mg"
+  ],
+  "sponsor": "Gr\u00fcnenthal GmbH",
+  "sponsor_class": "INDUSTRY",
+  "phases": [
+   "PHASE3"
+  ],
+  "start": "2018-05-30",
+  "why_stopped": "Sponsor decision",
+  "enrollment": 182,
+  "outcome": "Change From Baseline to Week 12 in the Average Pain Intensity Score (Weekly Average of Pain Values Recorded Daily in the Electronic Diary)",
+  "test": "posted_p",
+  "p": "0.0111",
+  "level": "A",
+  "fda_application_names": [],
+  "label_mentions_condition": false,
+  "later_live_studies": [],
+  "provisional_shortlist": true
+ },
+ {
+  "nct_id": "NCT03586284",
+  "title": "Systemic and Topical Antivirals for Control of Cytomegalovirus Anterior Uveitis: Treatment Outcomes",
+  "conditions": [
+   "Cytomegalovirus Anterior Uveitis"
+  ],
+  "interventions": [
+   "Valganciclovir Hydrochloride",
+   "Ganciclovir Sodium"
+  ],
+  "sponsor": "University of California, San Francisco",
+  "sponsor_class": "OTHER",
+  "phases": [
+   "PHASE2",
+   "PHASE3"
+  ],
+  "start": "2020-03-15",
+  "why_stopped": "Funding discontinued.",
+  "enrollment": 51,
+  "outcome": "Change in CMV Viral Load",
+  "test": "welch_t",
+  "p": 0.02361344758617549,
+  "level": "B",
+  "fda_application_names": [
+   "Valganciclovir Hydrochloride",
+   "Ganciclovir Sodium"
+  ],
+  "label_mentions_condition": true,
+  "later_live_studies": [
+   "NCT07513623"
+  ],
+  "provisional_shortlist": false
+ },
+ {
+  "nct_id": "NCT03616821",
+  "title": "Placebo-Controlled Study of Brazikumab in Participants With Moderately to Severely Active Ulcerative Colitis",
+  "conditions": [
+   "Ulcerative Colitis",
+   "IBD"
+  ],
+  "interventions": [
+   "Brazikumab"
+  ],
+  "sponsor": "AstraZeneca",
+  "sponsor_class": "INDUSTRY",
+  "phases": [
+   "PHASE2"
+  ],
+  "start": "2018-08-07",
+  "why_stopped": "Strategic decision to discontinue the development of brazikumab in inflammatory bowel disease.",
+  "enrollment": 242,
+  "outcome": "Clinical Remission",
+  "test": "fisher",
+  "p": 0.006351978452829262,
+  "level": "B",
+  "fda_application_names": [],
+  "label_mentions_condition": false,
+  "later_live_studies": [
+   "NCT05033431",
+   "NCT06089590"
+  ],
+  "provisional_shortlist": false
+ },
+ {
+  "nct_id": "NCT03675776",
+  "title": "Study of Rapastinel as Monotherapy in Patients With Major Depressive Disorder (MDD)",
+  "conditions": [
+   "Depressive Disorder, Major"
+  ],
+  "interventions": [
+   "Rapastinel"
+  ],
+  "sponsor": "Naurex, Inc, an affiliate of Allergan plc",
+  "sponsor_class": "INDUSTRY",
+  "phases": [
+   "PHASE3"
+  ],
+  "start": "2018-10-30",
+  "why_stopped": "Business decision to stop the program.",
+  "enrollment": 50,
+  "outcome": "Change From Baseline on Montgomery-Asberg Depression Rating Scale (MADRS) Total Score at End of Double-blind Treatment (End of Week 6).",
+  "test": "welch_t",
+  "p": 0.006577614623171921,
+  "level": "B",
+  "fda_application_names": [],
+  "label_mentions_condition": false,
+  "later_live_studies": [],
+  "provisional_shortlist": true
+ },
+ {
+  "nct_id": "NCT03702920",
+  "title": "Short-term Survival of Subjects With Acute-on-chronic Liver Failure After Plasma Exchange With Human Serum Albumin 5%",
+  "conditions": [
+   "Acute-On-Chronic Liver Failure"
+  ],
+  "interventions": [
+   "SMT + PE-A 5%"
+  ],
+  "sponsor": "Instituto Grifols, S.A.",
+  "sponsor_class": "INDUSTRY",
+  "phases": [
+   "PHASE3"
+  ],
+  "start": "2019-06-17",
+  "why_stopped": "Due to corporate business reasons only (non-safety related decision)",
+  "enrollment": 274,
+  "outcome": "Time to Death Without a Prior Liver Transplant Through Day 90 After Randomization",
+  "test": "posted_p",
+  "p": "0.021",
+  "level": "A",
+  "fda_application_names": [],
+  "label_mentions_condition": false,
+  "later_live_studies": [],
+  "provisional_shortlist": true
+ },
+ {
+  "nct_id": "NCT03713684",
+  "title": "Efficacy and Safety of Efpeglenatide Versus Placebo in Patients With Type 2 Diabetes Mellitus Inadequately Controlled With Basal Insulin Alone or in Combination With Oral Antidiabetic Drug(s)",
+  "conditions": [
+   "Type 2 Diabetes Mellitus"
+  ],
+  "interventions": [
+   "Efpeglenatide SAR439977",
+   "Background therapy"
+  ],
+  "sponsor": "Sanofi",
+  "sponsor_class": "INDUSTRY",
+  "phases": [
+   "PHASE3"
+  ],
+  "start": "2018-11-09",
+  "why_stopped": "Sponsor decision to cancel TRIAL, not related to safety concern",
+  "enrollment": 370,
+  "outcome": "Change From Baseline to Week 30 in HbA1c",
+  "test": "welch_t",
+  "p": 1.5762435559753506e-06,
+  "level": "B",
+  "fda_application_names": [],
+  "label_mentions_condition": false,
+  "later_live_studies": [
+   "NCT03842267",
+   "NCT04356742",
+   "NCT04460885",
+   "NCT05162014",
+   "NCT05378282",
+   "NCT05478252",
+   "NCT06571591",
+   "NCT06950528",
+   "NCT07083154",
+   "NCT07093476",
+   "NCT07580638",
+   "NCT07775846"
+  ],
+  "provisional_shortlist": false
+ },
+ {
+  "nct_id": "NCT03770728",
+  "title": "Efficacy and Safety of Efpeglenatide Versus Placebo in Patients With Type 2 Diabetes Mellitus Inadequately Controlled With Metformin Alone or in Combination With Sulfonylurea",
+  "conditions": [
+   "Type 2 Diabetes Mellitus"
+  ],
+  "interventions": [
+   "Efpeglenatide SAR439977",
+   "Background therapy: Metformin alone or in combination with SU"
+  ],
+  "sponsor": "Sanofi",
+  "sponsor_class": "INDUSTRY",
+  "phases": [
+   "PHASE3"
+  ],
+  "start": "2019-08-01",
+  "why_stopped": "Sponsor decision to cancel TRIAL, not related to safety concern",
+  "enrollment": 312,
+  "outcome": "Change From Baseline to Week 30 in HbA1c",
+  "test": "welch_t",
+  "p": 5.141838039076724e-05,
+  "level": "B",
+  "fda_application_names": [],
+  "label_mentions_condition": false,
+  "later_live_studies": [],
+  "provisional_shortlist": true
+ },
+ {
+  "nct_id": "NCT03982199",
+  "title": "A Study of an Ad26.RSV.preF-based Regimen in the Prevention of Reverse Transcriptase Polymerase Chain Reaction (RT-PCR)-Confirmed Respiratory Syncytial Virus (RSV)-Mediated Lower Respiratory Tract Disease in Adults Aged 65 Years and Older",
+  "conditions": [
+   "Respiratory Syncytial Viruses",
+   "Respiratory Tract Diseases"
+  ],
+  "interventions": [
+   "RSV Vaccine"
+  ],
+  "sponsor": "Janssen Vaccines & Prevention B.V.",
+  "sponsor_class": "INDUSTRY",
+  "phases": [
+   "PHASE2"
+  ],
+  "start": "2019-08-01",
+  "why_stopped": "The study was terminated early by the sponsor due to strategic reprioritization reasons.",
+  "enrollment": 5815,
+  "outcome": "Number of Participants With First Occurrence of Reverse Transcriptase Polymerase Chain Reaction (RT-PCR)-Confirmed Respiratory Syncytial Virus (RSV) Mediated Lower Respiratory Tract Disease (LRTD)",
+  "test": "posted_p",
+  "p": "0.00004",
+  "level": "A",
+  "fda_application_names": [],
+  "label_mentions_condition": false,
+  "later_live_studies": [
+   "NCT04032093",
+   "NCT04071158",
+   "NCT04354480",
+   "NCT04519073",
+   "NCT04681833",
+   "NCT04732871",
+   "NCT04785612",
+   "NCT04908683",
+   "NCT05007041",
+   "NCT05059301",
+   "NCT05397223",
+   "NCT05559476",
+   "NCT05568797",
+   "NCT05585632",
+   "NCT05687279",
+   "NCT05705440",
+   "NCT05788237",
+   "NCT05964582",
+   "NCT05970744",
+   "NCT06172660",
+   "NCT06251024",
+   "NCT06325657",
+   "NCT06389487",
+   "NCT06534892",
+   "NCT06551506",
+   "NCT06583031",
+   "NCT06593210",
+   "NCT06593587",
+   "NCT06698497",
+   "NCT07117487",
+   "NCT07122661",
+   "NCT07185399",
+   "NCT07208461",
+   "NCT07232706",
+   "NCT07235397",
+   "NCT07289542",
+   "NCT07295028",
+   "NCT07445763",
+   "NCT07508644",
+   "NCT07587801",
+   "NCT07628049",
+   "NCT07653100",
+   "NCT07712380",
+   "NCT07768345",
+   "NCT07807449",
+   "NCT07810010",
+   "NCT07863401",
+   "NCT07885956",
+   "NCT07893652",
+   "NCT07895394"
+  ],
+  "provisional_shortlist": false
+ },
+ {
+  "nct_id": "NCT04035668",
+  "title": "A Phase 2 Study to Evaluate the Safety and Efficacy of LOU064 in Patients With Moderate to Severe Sj\u00f6gren's Syndrome",
+  "conditions": [
+   "Sj\u00f6gren Syndrome"
+  ],
+  "interventions": [
+   "Remibrutinib"
+  ],
+  "sponsor": "Novartis Pharmaceuticals",
+  "sponsor_class": "INDUSTRY",
+  "phases": [
+   "PHASE2"
+  ],
+  "start": "2019-07-12",
+  "why_stopped": "Sponsor's decision",
+  "enrollment": 73,
+  "outcome": "Change From Baseline in EULAR Sj\u00f6gren's Syndrome Disease Activity Index (ESSDAI) Total Score at Week 24",
+  "test": "z",
+  "p": 0.0017776009773045054,
+  "level": "B",
+  "fda_application_names": [],
+  "label_mentions_condition": false,
+  "later_live_studies": [],
+  "provisional_shortlist": true
+ },
+ {
+  "nct_id": "NCT04115839",
+  "title": "Study to Evaluate the Efficacy and Safety of Filgotinib in Participants With Active Psoriatic Arthritis Who Have an Inadequate Response or Are Intolerant to Biologic DMARD Therapy",
+  "conditions": [
+   "Psoriatic Arthritis"
+  ],
+  "interventions": [
+   "Filgotinib"
+  ],
+  "sponsor": "Gilead Sciences",
+  "sponsor_class": "INDUSTRY",
+  "phases": [
+   "PHASE3"
+  ],
+  "start": "2019-11-13",
+  "why_stopped": "Development program terminated",
+  "enrollment": 106,
+  "outcome": "Percentage of Participants Who Achieved an American College of Rheumatology (ACR) 20% Improvement Response at Week 12",
+  "test": "posted_p",
+  "p": "0.022",
+  "level": "A",
+  "fda_application_names": [],
+  "label_mentions_condition": false,
+  "later_live_studies": [],
+  "provisional_shortlist": true
+ },
+ {
+  "nct_id": "NCT04167345",
+  "title": "Evaluation of the Efficacy and Safety of VX-814 in Subjects With the PiZZ Genotype",
+  "conditions": [
+   "Alpha 1-Antitrypsin Deficiency"
+  ],
+  "interventions": [
+   "VX-814"
+  ],
+  "sponsor": "Vertex Pharmaceuticals Incorporated",
+  "sponsor_class": "INDUSTRY",
+  "phases": [
+   "PHASE2"
+  ],
+  "start": "2020-01-13",
+  "why_stopped": "at Sponsor's discretion",
+  "enrollment": 48,
+  "outcome": "Change in Plasma Functional Alpha-1 Antitrypsin (AAT) Levels",
+  "test": "posted_p",
+  "p": "<.0001",
+  "level": "A",
+  "fda_application_names": [],
+  "label_mentions_condition": false,
+  "later_live_studies": [],
+  "provisional_shortlist": true
+ },
+ {
+  "nct_id": "NCT04222972",
+  "title": "A Study of Pralsetinib Versus Standard of Care for First-Line Treatment of Advanced Non-Small Cell Lung Cancer (NSCLC)",
+  "conditions": [
+   "RET-fusion Non Small Cell Lung Cancer",
+   "Lung Neoplasm",
+   "Carcinoma, Non-Small-Cell Lung",
+   "Respiratory Tract Neoplasms",
+   "Thoracic Neoplasms",
+   "Neoplasms by Site",
+   "Neoplasms",
+   "Lung Diseases",
+   "Respiratory Tract Disease",
+   "Carcinoma, Bronchogenic",
+   "Bronchial Diseases",
+   "Head and Neck Neoplasms",
+   "Adenocarcinoma",
+   "Carcinoma",
+   "Neoplasms by Histologic Type",
+   "Neoplasms, Germ Cell and Embryonal",
+   "Neoplasms, Nerve Tissue"
+  ],
+  "interventions": [
+   "Pralsetinib",
+   "Carboplatin",
+   "Cisplatin",
+   "Pemetrexed",
+   "Pembrolizumab",
+   "Gemcitabine",
+   "Paclitaxel",
+   "Nab-Paclitaxel"
+  ],
+  "sponsor": "Hoffmann-La Roche",
+  "sponsor_class": "INDUSTRY",
+  "phases": [
+   "PHASE3"
+  ],
+  "start": "2020-07-24",
+  "why_stopped": "Early termination of the study resulted from organizational and commercial decisions that led to the discontinuation of pralsetinib's global marketing and development in all territories (excluding US and Greater China).",
+  "enrollment": 223,
+  "outcome": "Arm A vs Arm B: Treatment Period: Progression-free Survival (PFS)",
+  "test": "posted_p",
+  "p": "0.0027",
+  "level": "A",
+  "fda_application_names": [
+   "Pralsetinib",
+   "Carboplatin",
+   "Cisplatin",
+   "Pemetrexed",
+   "Gemcitabine",
+   "Paclitaxel"
+  ],
+  "label_mentions_condition": true,
+  "later_live_studies": [
+   "NCT00004201",
+   "NCT03760575",
+   "NCT04205812",
+   "NCT04287829",
+   "NCT04302025",
+   "NCT04339218",
+   "NCT04564157",
+   "NCT04644068",
+   "NCT04728724",
+   "NCT04774380",
+   "NCT04790682",
+   "NCT04837716",
+   "NCT04846634",
+   "NCT04892953",
+   "NCT04909034",
+   "NCT04909164",
+   "NCT04952597",
+   "NCT04967417",
+   "NCT04977453",
+   "NCT04994795",
+   "NCT04999761",
+   "NCT05048797",
+   "NCT05092412",
+   "NCT05096663",
+   "NCT05116462",
+   "NCT05128487",
+   "NCT05273827",
+   "NCT05338970",
+   "NCT05358548",
+   "NCT05498428",
+   "NCT05544929",
+   "NCT05555732",
+   "NCT05613413",
+   "NCT05633667",
+   "NCT05635708",
+   "NCT05689671",
+   "NCT05786924",
+   "NCT05882513",
+   "NCT05891080",
+   "NCT06091943",
+   "NCT06109402",
+   "NCT06125041",
+   "NCT06216301",
+   "NCT06333951",
+   "NCT06382116",
+   "NCT06422403",
+   "NCT06431685",
+   "NCT06447662",
+   "NCT06448754",
+   "NCT06480864",
+   "NCT06483347",
+   "NCT06563999",
+   "NCT06586515",
+   "NCT06623422",
+   "NCT06627647",
+   "NCT06644768",
+   "NCT06688656",
+   "NCT06747169",
+   "NCT06767514",
+   "NCT06775275",
+   "NCT06812871",
+   "NCT06835569",
+   "NCT06837948",
+   "NCT06847334",
+   "NCT06853678",
+   "NCT06865339",
+   "NCT06869239",
+   "NCT06917079",
+   "NCT06970782",
+   "NCT06977074",
+   "NCT07009925",
+   "NCT07052669",
+   "NCT07061379",
+   "NCT07076693",
+   "NCT07134413",
+   "NCT07149363",
+   "NCT07251582",
+   "NCT07271602",
+   "NCT07287995",
+   "NCT07318883",
+   "NCT07365410",
+   "NCT07398937",
+   "NCT07410975",
+   "NCT07418879",
+   "NCT07458347",
+   "NCT07485179",
+   "NCT07547332",
+   "NCT07559929",
+   "NCT07603856",
+   "NCT07642024",
+   "NCT07647094",
+   "NCT07662811",
+   "NCT07691515",
+   "NCT07704658",
+   "NCT07739966",
+   "NCT07777822",
+   "NCT07807722",
+   "NCT07809256",
+   "NCT07858253",
+   "NCT07874464",
+   "NCT07878871",
+   "NCT07885709"
+  ],
+  "provisional_shortlist": false
+ },
+ {
+  "nct_id": "NCT04246177",
+  "title": "Safety and Efficacy of Lenvatinib (E7080/MK-7902) With Pembrolizumab (MK-3475) in Combination With Transarterial Chemoembolization (TACE) in Participants With Incurable/Non-metastatic Hepatocellular Carcinoma (MK-7902-012/E7080-G000-318/LEAP-012)",
+  "conditions": [
+   "Carcinoma, Hepatocellular"
+  ],
+  "interventions": [
+   "Lenvatinib",
+   "Pembrolizumab",
+   "TACE"
+  ],
+  "sponsor": "Merck Sharp & Dohme LLC",
+  "sponsor_class": "INDUSTRY",
+  "phases": [
+   "PHASE3"
+  ],
+  "start": "2020-05-22",
+  "why_stopped": "Business Reasons",
+  "enrollment": 480,
+  "outcome": "Progression Free Survival (PFS) Per Response Evaluation Criteria in Solid Tumors Version 1.1 (RECIST 1.1) as Assessed by Blinded Independent Central Review (BICR)",
+  "test": "posted_p",
+  "p": "0.0002",
+  "level": "A",
+  "fda_application_names": [],
+  "label_mentions_condition": false,
+  "later_live_studies": [
+   "NCT04401800",
+   "NCT04523493",
+   "NCT04592029",
+   "NCT04599777",
+   "NCT04615143",
+   "NCT04696055",
+   "NCT04712643",
+   "NCT04798781",
+   "NCT04823715",
+   "NCT04842565",
+   "NCT05007106",
+   "NCT05057845",
+   "NCT05091346",
+   "NCT05092373",
+   "NCT05104567",
+   "NCT05166239",
+   "NCT05185739",
+   "NCT05269381",
+   "NCT05301842",
+   "NCT05319431",
+   "NCT05332821",
+   "NCT05440708",
+   "NCT05444478",
+   "NCT05475613",
+   "NCT05738616",
+   "NCT05797805",
+   "NCT05824975",
+   "NCT05897138",
+   "NCT05901194",
+   "NCT05920863",
+   "NCT05985798",
+   "NCT06138769",
+   "NCT06233981",
+   "NCT06242470",
+   "NCT06245798",
+   "NCT06253598",
+   "NCT06327269",
+   "NCT06400160",
+   "NCT06406634",
+   "NCT06422403",
+   "NCT06492408",
+   "NCT06561399",
+   "NCT06564103",
+   "NCT06581497",
+   "NCT06600321",
+   "NCT06708650",
+   "NCT06740370",
+   "NCT06884982",
+   "NCT06904014",
+   "NCT06995105",
+   "NCT07014150",
+   "NCT07099274",
+   "NCT07100405",
+   "NCT07128251",
+   "NCT07131501",
+   "NCT07156617",
+   "NCT07219459",
+   "NCT07223424",
+   "NCT07268131",
+   "NCT07281664",
+   "NCT07282509",
+   "NCT07314372",
+   "NCT07378709",
+   "NCT07381634",
+   "NCT07412054",
+   "NCT07495579",
+   "NCT07501351",
+   "NCT07518706",
+   "NCT07594340",
+   "NCT07636148",
+   "NCT07691645",
+   "NCT07749859",
+   "NCT07776080",
+   "NCT07801287",
+   "NCT07849660",
+   "NCT07870772"
+  ],
+  "provisional_shortlist": false
+ },
+ {
+  "nct_id": "NCT04564339",
+  "title": "Study of Ravulizumab in Proliferative Lupus Nephritis (LN) or Immunoglobulin A Nephropathy (IgAN)",
+  "conditions": [
+   "Lupus Nephritis",
+   "Immunoglobulin A Nephropathy"
+  ],
+  "interventions": [
+   "Ravulizumab",
+   "Background Therapy"
+  ],
+  "sponsor": "Alexion Pharmaceuticals, Inc.",
+  "sponsor_class": "INDUSTRY",
+  "phases": [
+   "PHASE2"
+  ],
+  "start": "2021-01-19",
+  "why_stopped": "Sponsor Decision.",
+  "enrollment": 123,
+  "outcome": "IgAN Cohort: Percentage Change From Baseline in Proteinuria at Week 26 Measured by Absolute Protein (Based on 24-hour Urine Collections)",
+  "test": "posted_p",
+  "p": "0.0053",
+  "level": "A",
+  "fda_application_names": [
+   "Ravulizumab",
+   "Ultomiris"
+  ],
+  "label_mentions_condition": false,
+  "later_live_studies": [
+   "NCT05174221",
+   "NCT06291376",
+   "NCT06308978",
+   "NCT06406205",
+   "NCT06819826",
+   "NCT06963827",
+   "NCT07024563",
+   "NCT07201129",
+   "NCT07340463",
+   "NCT07719140"
+  ],
+  "provisional_shortlist": false
+ },
+ {
+  "nct_id": "NCT04572243",
+  "title": "A Study of Lorcaserin as Adjunctive Treatment in Participants With Dravet Syndrome",
+  "conditions": [
+   "Epilepsies, Myoclonic"
+  ],
+  "interventions": [
+   "Lorcaserin"
+  ],
+  "sponsor": "Eisai Inc.",
+  "sponsor_class": "INDUSTRY",
+  "phases": [
+   "PHASE3"
+  ],
+  "start": "2020-09-23",
+  "why_stopped": "The study was terminated by Sponsor and the decision was not due to any safety or efficacy reasons.",
+  "enrollment": 22,
+  "outcome": "Core Study: Percent Change From Baseline in Convulsive Seizure Frequency Per 28 Days During the Treatment Period",
+  "test": "posted_ci",
+  "p": null,
+  "level": "A",
+  "fda_application_names": [],
+  "label_mentions_condition": false,
+  "later_live_studies": [],
+  "provisional_shortlist": true
+ },
+ {
+  "nct_id": "NCT04607668",
+  "title": "Trilaciclib, a CDK 4/6 Inhibitor, in Patients Receiving FOLFOXIRI/Bevacizumab for Metastatic Colorectal Cancer (mCRC):",
+  "conditions": [
+   "Colorectal Cancer Metastatic",
+   "Myelosuppression-Adult",
+   "Chemotherapeutic Toxicity"
+  ],
+  "interventions": [
+   "Trilaciclib"
+  ],
+  "sponsor": "G1 Therapeutics, Inc.",
+  "sponsor_class": "INDUSTRY",
+  "phases": [
+   "PHASE3"
+  ],
+  "start": "2021-01-06",
+  "why_stopped": "The Sponsor made the decision to terminate the study and complete the final analysis for available data.",
+  "enrollment": 326,
+  "outcome": "Duration of Severe Neutropenia (DSN)",
+  "test": "posted_p",
+  "p": "<0.001",
+  "level": "A",
+  "fda_application_names": [
+   "Trilaciclib"
+  ],
+  "label_mentions_condition": false,
+  "later_live_studies": [],
+  "provisional_shortlist": true
+ },
+ {
+  "nct_id": "NCT04798027",
+  "title": "Study of mRNA Vaccine Formulation Against COVID-19 in Healthy Adults 18 Years of Age and Older",
+  "conditions": [
+   "COVID-19"
+  ],
+  "interventions": [
+   "SARS-CoV-2 mRNA vaccine formulation 1",
+   "SARS-CoV-2 mRNA vaccine formulation 2",
+   "SARS-CoV-2 mRNA vaccine formulation 3"
+  ],
+  "sponsor": "Sanofi Pasteur, a Sanofi Company",
+  "sponsor_class": "INDUSTRY",
+  "phases": [
+   "PHASE1",
+   "PHASE2"
+  ],
+  "start": "2021-03-12",
+  "why_stopped": "Sponsor's decision not to pursue further development of this product given the wide availability of authorized/approved mRNA COVID-19 vaccines",
+  "enrollment": 182,
+  "outcome": "Geometric Mean Titers (GMTs) of Neutralizing Antibodies Against SARS-CoV-2 Recombinant Protein Vaccine at Day 22",
+  "test": null,
+  "p": null,
+  "level": null,
+  "fda_application_names": [],
+  "label_mentions_condition": false,
+  "later_live_studies": [
+   "NCT04816669",
+   "NCT04848584",
+   "NCT04969276",
+   "NCT05289037",
+   "NCT05571735",
+   "NCT05585632",
+   "NCT05960097",
+   "NCT07222384",
+   "NCT07266558",
+   "NCT07863635"
+  ],
+  "provisional_shortlist": false
+ },
+ {
+  "nct_id": "NCT04804033",
+  "title": "A Study to Evaluate the Efficacy and Safety of Oral Zavegepant in Migraine Prevention",
+  "conditions": [
+   "Migraine"
+  ],
+  "interventions": [
+   "BHV-3500 (zavegepant)"
+  ],
+  "sponsor": "Pfizer",
+  "sponsor_class": "INDUSTRY",
+  "phases": [
+   "PHASE2",
+   "PHASE3"
+  ],
+  "start": "2021-03-26",
+  "why_stopped": "Strategic decision to discontinue the study based on adjusted clinical development plan. This decision is not based on any safety concerns.",
+  "enrollment": 1753,
+  "outcome": "Mean Change From Observation Phase (OP) in the Number of Migraine Days Per Month Over Entire DBT Phase (Weeks 1 to 12)",
+  "test": "posted_ci",
+  "p": null,
+  "level": "A",
+  "fda_application_names": [],
+  "label_mentions_condition": false,
+  "later_live_studies": [],
+  "provisional_shortlist": true
+ },
+ {
+  "nct_id": "NCT04815967",
+  "title": "Efficacy and Safety Study of MYOBLOC\u00ae in the Treatment of Adult Upper Limb Spasticity",
+  "conditions": [
+   "Spasticity",
+   "Cerebrovascular Accident",
+   "Multiple Sclerosis",
+   "Traumatic Brain Injury",
+   "Cervical Spinal Cord Injury",
+   "Cerebral Palsy"
+  ],
+  "interventions": [
+   "Phase 2; Low Dose MYOBLOC (10,000 Units)",
+   "Phase 2; High Dose MYOBLOC (20,000 Units)",
+   "Phase 3; MYOBLOC"
+  ],
+  "sponsor": "Solstice Neurosciences, LLC, a subsidiary of MDD US Operations, LLC",
+  "sponsor_class": "INDUSTRY",
+  "phases": [
+   "PHASE2",
+   "PHASE3"
+  ],
+  "start": "2021-11-02",
+  "why_stopped": "Company/sponsor business decision; not due to or related to any safety concerns",
+  "enrollment": 32,
+  "outcome": "The Change From Baseline in Modified Ashworth Scale (MAS) Score for Tone of the Primary Target Muscle Group (PTMG) Selected for Treatment at Week 4 Post-injection.",
+  "test": "welch_t",
+  "p": 0.001287580723569426,
+  "level": "B",
+  "fda_application_names": [],
+  "label_mentions_condition": false,
+  "later_live_studies": [],
+  "provisional_shortlist": true
+ },
+ {
+  "nct_id": "NCT04837040",
+  "title": "A Study to Evaluate the Safety and Efficacy of Paltusotine for the Treatment of Acromegaly",
+  "conditions": [
+   "Acromegaly"
+  ],
+  "interventions": [
+   "Paltusotine"
+  ],
+  "sponsor": "Crinetics Pharmaceuticals Inc.",
+  "sponsor_class": "INDUSTRY",
+  "phases": [
+   "PHASE3"
+  ],
+  "start": "2021-05-12",
+  "why_stopped": "The study was stopped early for business reasons (not due to changes in the benefits or risks of paltusotine).",
+  "enrollment": 58,
+  "outcome": "Percentage of Participants Who Maintain Biochemical Response in IGF-1 (\u22641.0\u00d7 the Upper Limit of Normal [ULN]) at the End of the Randomized Control Phase (EOR)",
+  "test": "posted_p",
+  "p": "<0.0001",
+  "level": "A",
+  "fda_application_names": [
+   "Paltusotine"
+  ],
+  "label_mentions_condition": true,
+  "later_live_studies": [],
+  "provisional_shortlist": false
+ },
+ {
+  "nct_id": "NCT04888585",
+  "title": "Study to Evaluate Adverse Events and Change in Disease Activity in Participants Between 18 to 75 Years of Age Treated With Subcutaneous (SC) Injections of ABBV-154 for Moderately to Severely Active Rheumatoid Arthritis (RA)",
+  "conditions": [
+   "Rheumatoid Arthritis (RA)"
+  ],
+  "interventions": [
+   "ABBV-154"
+  ],
+  "sponsor": "AbbVie",
+  "sponsor_class": "INDUSTRY",
+  "phases": [
+   "PHASE2"
+  ],
+  "start": "2021-06-23",
+  "why_stopped": "Business decision",
+  "enrollment": 473,
+  "outcome": "Achievement of 50% Improvement as Measured by American College of Rheumatology Response Criteria (ACR50) at Week 12",
+  "test": "posted_p",
+  "p": "<0.001",
+  "level": "A",
+  "fda_application_names": [],
+  "label_mentions_condition": false,
+  "later_live_studies": [],
+  "provisional_shortlist": true
+ },
+ {
+  "nct_id": "NCT04984278",
+  "title": "Evaluation of the Effect of Nabiximols Oromucosal Spray on Clinical Measures of Spasticity in Participants With Multiple Sclerosis",
+  "conditions": [
+   "Spasticity With Multiple Sclerosis"
+  ],
+  "interventions": [
+   "Nabiximols"
+  ],
+  "sponsor": "Jazz Pharmaceuticals",
+  "sponsor_class": "INDUSTRY",
+  "phases": [
+   "PHASE3"
+  ],
+  "start": "2021-08-16",
+  "why_stopped": "The study was terminated based on a business decision by the Sponsor.",
+  "enrollment": 56,
+  "outcome": "Change From Baseline in Lower Limb Muscle Tone-6 (LLMT-6)",
+  "test": "posted_ci",
+  "p": null,
+  "level": "A",
+  "fda_application_names": [],
+  "label_mentions_condition": false,
+  "later_live_studies": [],
+  "provisional_shortlist": true
+ },
+ {
+  "nct_id": "NCT04984876",
+  "title": "Efficacy and Safety of QGE031 (Ligelizumab) in Patients With Peanut Allergy",
+  "conditions": [
+   "Allergy, Peanut"
+  ],
+  "interventions": [
+   "ligelizumab"
+  ],
+  "sponsor": "Novartis Pharmaceuticals",
+  "sponsor_class": "INDUSTRY",
+  "phases": [
+   "PHASE3"
+  ],
+  "start": "2021-12-07",
+  "why_stopped": "Study terminated by sponsor",
+  "enrollment": 211,
+  "outcome": "Percentage of Participants Who Tolerated a Single Dose of >= 600 mg (1044 mg Cumulative Tolerated Dose) of Peanut Protein Without Dose-limiting Symptoms at Week 12",
+  "test": "posted_p",
+  "p": "0.002",
+  "level": "A",
+  "fda_application_names": [],
+  "label_mentions_condition": false,
+  "later_live_studies": [],
+  "provisional_shortlist": true
+ },
+ {
+  "nct_id": "NCT05011396",
+  "title": "PH94B Nasal Spray for Anxiety Induced by a Public Speaking Challenge - 2",
+  "conditions": [
+   "Social Anxiety Disorder"
+  ],
+  "interventions": [
+   "PH94B Nasal Spray"
+  ],
+  "sponsor": "VistaGen Therapeutics, Inc.",
+  "sponsor_class": "INDUSTRY",
+  "phases": [
+   "PHASE3"
+  ],
+  "start": "2021-08-30",
+  "why_stopped": "Study stopped by the sponsor for business reasons and not due to any safety concerns with PH94B",
+  "enrollment": 228,
+  "outcome": "Subjective Units of Distress Scale (SUDS)",
+  "test": "posted_p",
+  "p": "0.0153",
+  "level": "A",
+  "fda_application_names": [],
+  "label_mentions_condition": false,
+  "later_live_studies": [
+   "NCT06358651",
+   "NCT06615557",
+   "NCT06809179"
+  ],
+  "provisional_shortlist": false
+ },
+ {
+  "nct_id": "NCT05047185",
+  "title": "Dose-ranging Study of Oral PHA-022121 for Prophylaxis Against Angioedema Attacks in Patients With Hereditary Angioedema Type I or Type II",
+  "conditions": [
+   "Hereditary Angioedema",
+   "Hereditary Angioedema Type I",
+   "Hereditary Angioedema Type II",
+   "Hereditary Angioedema Types I and II",
+   "Hereditary Angioedema Attack",
+   "Hereditary Angioedema With C1 Esterase Inhibitor Deficiency",
+   "Hereditary Angioedema - Type 1",
+   "Hereditary Angioedema - Type 2",
+   "C1 Esterase Inhibitor Deficiency",
+   "C1 Inhibitor Deficiency"
+  ],
+  "interventions": [
+   "Deucrictibant low dose",
+   "Deucrictibant high dose"
+  ],
+  "sponsor": "Pharvaris Netherlands B.V.",
+  "sponsor_class": "INDUSTRY",
+  "phases": [
+   "PHASE2"
+  ],
+  "start": "2022-04-19",
+  "why_stopped": "Sponsor decision. All remaining participants (21 total) were rolled over from Part 2 to study PHA022121-C307 (NCT06679881).",
+  "enrollment": 34,
+  "outcome": "Number of Investigator-confirmed Hereditary Angioedema (HAE) Attacks (Expressed as the Normalized Number of Attacks Per Month [4 Weeks] of Exposure) During the Treatment Period in Part 1",
+  "test": "posted_p",
+  "p": "0.0010",
+  "level": "A",
+  "fda_application_names": [],
+  "label_mentions_condition": false,
+  "later_live_studies": [
+   "NCT05396105"
+  ],
+  "provisional_shortlist": false
+ },
+ {
+  "nct_id": "NCT05116787",
+  "title": "BCX9930 for the Treatment of Paroxysmal Nocturnal Hemoglobinuria (PNH) in Participants Not Receiving Other Complement Inhibitor Therapy",
+  "conditions": [
+   "Paroxysmal Nocturnal Hemoglobinuria (PNH)"
+  ],
+  "interventions": [
+   "BCX9930 monotherapy"
+  ],
+  "sponsor": "BioCryst Pharmaceuticals",
+  "sponsor_class": "INDUSTRY",
+  "phases": [
+   "PHASE2"
+  ],
+  "start": "2021-10-26",
+  "why_stopped": "Sponsor decision",
+  "enrollment": 12,
+  "outcome": "Part 1: Change From Baseline in Hemoglobin at Week 12",
+  "test": "welch_t",
+  "p": 0.0007013987192888534,
+  "level": "B",
+  "fda_application_names": [],
+  "label_mentions_condition": false,
+  "later_live_studies": [],
+  "provisional_shortlist": true
+ },
+ {
+  "nct_id": "NCT05156125",
+  "title": "VTX002 Versus Placebo for the Treatment of Moderately to Severely Active Ulcerative Colitis",
+  "conditions": [
+   "Colitis, Ulcerative"
+  ],
+  "interventions": [
+   "VTX002",
+   "VTX002"
+  ],
+  "sponsor": "Oppilan Pharma Ltd",
+  "sponsor_class": "INDUSTRY",
+  "phases": [
+   "PHASE2"
+  ],
+  "start": "2021-11-30",
+  "why_stopped": "The Induction and Long-Term Extension Periods were completed and analyzed as planned. The Sponsor decided to terminate clinical conduct in the Open-Label Extension Period. The decision to terminate the study was not due to safety concerns.",
+  "enrollment": 213,
+  "outcome": "Clinical Remission at 13 Weeks",
+  "test": "posted_p",
+  "p": "0.0184",
+  "level": "A",
+  "fda_application_names": [],
+  "label_mentions_condition": false,
+  "later_live_studies": [],
+  "provisional_shortlist": true
+ },
+ {
+  "nct_id": "NCT05192382",
+  "title": "A Study to Evaluate the Safety and Efficacy of Paltusotine for the Treatment of Acromegaly (PATHFNDR-2)",
+  "conditions": [
+   "Acromegaly"
+  ],
+  "interventions": [
+   "Paltusotine"
+  ],
+  "sponsor": "Crinetics Pharmaceuticals Inc.",
+  "sponsor_class": "INDUSTRY",
+  "phases": [
+   "PHASE3"
+  ],
+  "start": "2021-12-17",
+  "why_stopped": "The study was stopped early for business reasons (not due to changes in the benefits or risks of paltusotine).",
+  "enrollment": 111,
+  "outcome": "Percentage of Participants With a Biochemical Response in Insulin-like Growth Factor-1 (IGF-1) at the End of the Randomized Control Phase (EOR)",
+  "test": "posted_p",
+  "p": "<0.0001",
+  "level": "A",
+  "fda_application_names": [
+   "Paltusotine"
+  ],
+  "label_mentions_condition": true,
+  "later_live_studies": [],
+  "provisional_shortlist": false
+ },
+ {
+  "nct_id": "NCT05269355",
+  "title": "A Study of Unesbulin in Participants With Advanced Leiomyosarcoma (LMS)",
+  "conditions": [
+   "Leiomyosarcoma"
+  ],
+  "interventions": [
+   "Unesbulin",
+   "Dacarbazine"
+  ],
+  "sponsor": "PTC Therapeutics",
+  "sponsor_class": "INDUSTRY",
+  "phases": [
+   "PHASE2",
+   "PHASE3"
+  ],
+  "start": "2022-05-23",
+  "why_stopped": "Business decision",
+  "enrollment": 359,
+  "outcome": "Progression Free Survival (PFS) Per Independent Central Review Using Response Evaluation Criteria in Solid Tumors (RECIST) V1.1",
+  "test": "posted_p",
+  "p": "0.0017",
+  "level": "A",
+  "fda_application_names": [
+   "Dacarbazine"
+  ],
+  "label_mentions_condition": false,
+  "later_live_studies": [
+   "NCT05432791"
+  ],
+  "provisional_shortlist": false
+ },
+ {
+  "nct_id": "NCT05339087",
+  "title": "Efficacy and Safety of Riociguat in Incipient Pulmonary Vascular Disease as an Indicator for Early PAH",
+  "conditions": [
+   "Pulmonary Vascular Disorder",
+   "Primary Pulmonary Hypertension",
+   "Systemic Sclerosis",
+   "Other Systemic Involvement of Connective Tissue"
+  ],
+  "interventions": [
+   "Riociguat Oral Tablet"
+  ],
+  "sponsor": "Heidelberg University",
+  "sponsor_class": "OTHER",
+  "phases": [
+   "PHASE2"
+  ],
+  "start": "2022-10-24",
+  "why_stopped": "Strategic re-prioritization by the IMP supplier. Decision not safety-related.",
+  "enrollment": 35,
+  "outcome": "Change of Pulmonary Vascular Resistance (PVR)",
+  "test": "posted_p",
+  "p": "0.043",
+  "level": "A",
+  "fda_application_names": [],
+  "label_mentions_condition": false,
+  "later_live_studies": [
+   "NCT06180096"
+  ],
+  "provisional_shortlist": false
+ },
+ {
+  "nct_id": "NCT05623345",
+  "title": "Psoriatic Arthritis Study of Izokibep",
+  "conditions": [
+   "Psoriatic Arthritis"
+  ],
+  "interventions": [
+   "Izokibep"
+  ],
+  "sponsor": "ACELYRIN Inc.",
+  "sponsor_class": "INDUSTRY",
+  "phases": [
+   "PHASE2",
+   "PHASE3"
+  ],
+  "start": "2022-11-21",
+  "why_stopped": "Per our 13Aug24 press release, we announced discontinuation of internal development in this indication. This decision was not due to safety reasons.",
+  "enrollment": 351,
+  "outcome": "Number of Participants Who Achieved 50% Improvement in American College of Rheumatology (ACR50) at Week 16",
+  "test": "posted_p",
+  "p": "<.0001",
+  "level": "A",
+  "fda_application_names": [],
+  "label_mentions_condition": false,
+  "later_live_studies": [],
+  "provisional_shortlist": true
+ },
+ {
+  "nct_id": "NCT05905783",
+  "title": "Hidradenitis Suppurativa Study of Izokibep",
+  "conditions": [
+   "Hidradenitis Suppurativa"
+  ],
+  "interventions": [
+   "Izokibep"
+  ],
+  "sponsor": "ACELYRIN Inc.",
+  "sponsor_class": "INDUSTRY",
+  "phases": [
+   "PHASE3"
+  ],
+  "start": "2023-06-22",
+  "why_stopped": "Per our 13Aug24 press release, we announced discontinuation of internal development in this indication. This decision was not due to safety reasons.",
+  "enrollment": 258,
+  "outcome": "Percentage of Participants Achieving Hidradenitis Suppurativa Clinical Response 75 (HiSCR75) at Week 12",
+  "test": "posted_p",
+  "p": "0.0183",
+  "level": "A",
+  "fda_application_names": [],
+  "label_mentions_condition": false,
+  "later_live_studies": [],
+  "provisional_shortlist": true
+ }
+]

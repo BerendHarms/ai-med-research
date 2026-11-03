@@ -1,0 +1,22 @@
+{
+ "nct_id": "NCT00499681",
+ "per_outcome": [
+  {
+   "outcome_index": 0,
+   "category": "NOT_ASSESSABLE",
+   "reason": "UNSUPPORTED_PARAM"
+  }
+ ],
+ "strict_first": {
+  "category": "NOT_ASSESSABLE",
+  "reason": "UNSUPPORTED_PARAM"
+ },
+ "category": "NOT_ASSESSABLE",
+ "reason": "UNSUPPORTED_PARAM",
+ "outcome_index": null,
+ "efficacy_only": {
+  "category": "NOT_ASSESSABLE",
+  "reason": "UNSUPPORTED_PARAM",
+  "outcome_index": null
+ }
+}

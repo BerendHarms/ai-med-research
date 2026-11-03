@@ -1,0 +1,219 @@
+{
+ "nct_id": "NCT00572156",
+ "title": "rhGH and rhIGF-1 Combination Therapy in Children With Short Stature Associated With IGF-1 Deficiency",
+ "official_title": "Recombinant Human Growth Hormone (rhGH) and Recombinant Human Insulin-like Growth Factor-1 rhIGF-1) Combination Therapy in Children With Short Stature Associated With IGF-1 Deficiency: A Six-year, Randomized, Multi-center, Open-label, Parallel-group, Active Treatment Controlled, Dose Selection Trial",
+ "conditions": [
+  "Insulin-like Growth Factor-1 Deficiency"
+ ],
+ "phases": [
+  "PHASE2"
+ ],
+ "sponsor": {
+  "name": "Ipsen",
+  "class": "INDUSTRY"
+ },
+ "start": "2007-12",
+ "completion": "2012-03",
+ "why_stopped": "The study was prematurely terminated due to strategic reasons.",
+ "enrollment": {
+  "count": 106,
+  "type": "ACTUAL"
+ },
+ "arm_groups": [
+  {
+   "label": "1. rhGH Alone",
+   "type": "ACTIVE_COMPARATOR",
+   "interventionNames": [
+    "Drug: NutropinAq\u00ae (Somatropin [rDNA origin])"
+   ]
+  },
+  {
+   "label": "2. Combination Dose",
+   "type": "EXPERIMENTAL",
+   "interventionNames": [
+    "Drug: Increlex\u00ae (Mecasermin [rDNA origin] injection) + NutropinAq\u00ae (Somatropin [rDNA origin])"
+   ]
+  },
+  {
+   "label": "3. Combination Dose",
+   "type": "EXPERIMENTAL",
+   "interventionNames": [
+    "Drug: Increlex\u00ae (Mecasermin [rDNA origin] injection) + NutropinAq\u00ae (Somatropin [rDNA origin])"
+   ]
+  },
+  {
+   "label": "4. Combination Dose",
+   "type": "EXPERIMENTAL",
+   "interventionNames": [
+    "Drug: Increlex\u00ae (Mecasermin [rDNA origin] injection) + NutropinAq\u00ae (Somatropin [rDNA origin])"
+   ]
+  }
+ ],
+ "interventions": [
+  {
+   "type": "DRUG",
+   "name": "NutropinAq\u00ae (Somatropin [rDNA origin])",
+   "other_names": [
+    "GH"
+   ]
+  },
+  {
+   "type": "DRUG",
+   "name": "Increlex\u00ae (Mecasermin [rDNA origin] injection) + NutropinAq\u00ae (Somatropin [rDNA origin])",
+   "other_names": [
+    "Increlex",
+    "rhIGF-1",
+    "GH"
+   ]
+  },
+  {
+   "type": "DRUG",
+   "name": "Increlex\u00ae (Mecasermin [rDNA origin] injection) + NutropinAq\u00ae (Somatropin [rDNA origin])",
+   "other_names": [
+    "Increlex",
+    "rhIGF-1",
+    "GH"
+   ]
+  },
+  {
+   "type": "DRUG",
+   "name": "Increlex\u00ae (Mecasermin [rDNA origin] injection) + NutropinAq\u00ae (Somatropin [rDNA origin])",
+   "other_names": [
+    "Increlex",
+    "rhIGF-1",
+    "GH"
+   ]
+  }
+ ],
+ "signal": {
+  "outcome_index": 0,
+  "title": "Height Velocity",
+  "time_frame": "First year of treatment",
+  "param_type": "MEAN",
+  "unit": "cm/y",
+  "groups": {
+   "OG000": "rhGH Alone",
+   "OG001": "45 rhGH + 50 rhIGF-1",
+   "OG002": "45 rhGH + 100 rhIGF-1",
+   "OG003": "45 rhGH + 150 rhIGF-1"
+  },
+  "comparisons": [
+   {
+    "level": "B",
+    "groups": [
+     "OG001"
+    ],
+    "controls": [
+     "OG000"
+    ],
+    "significant": false,
+    "direction": 1,
+    "p": 0.06452375979193319,
+    "p_raw": null,
+    "test": "welch_t",
+    "ci": null
+   },
+   {
+    "level": "B",
+    "groups": [
+     "OG002"
+    ],
+    "controls": [
+     "OG000"
+    ],
+    "significant": false,
+    "direction": 1,
+    "p": 0.5005637239681153,
+    "p_raw": null,
+    "test": "welch_t",
+    "ci": null
+   },
+   {
+    "level": "B",
+    "groups": [
+     "OG003"
+    ],
+    "controls": [
+     "OG000"
+    ],
+    "significant": true,
+    "direction": 1,
+    "p": 0.000858806709029107,
+    "p_raw": null,
+    "test": "welch_t",
+    "ci": null
+   }
+  ],
+  "threshold": 0.016666666666666666
+ },
+ "j1_subtype": "EXPLICIT_BUSINESS",
+ "openfda": {
+  "NutropinAq\u00ae (Somatropin [rDNA origin])": {
+   "drugsfda": {
+    "_http_error": 400
+   },
+   "labels": {
+    "_http_error": 400
+   }
+  },
+  "Increlex\u00ae (Mecasermin [rDNA origin] injection) + NutropinAq\u00ae (Somatropin [rDNA origin])": {
+   "drugsfda": {
+    "_http_error": 400
+   },
+   "labels": {
+    "_http_error": 400
+   }
+  },
+  "Increlex": {
+   "drugsfda": [
+    {
+     "application": "BLA021839",
+     "sponsor": "IPSEN INC",
+     "brand": [
+      "INCRELEX"
+     ],
+     "products": [
+      "INCRELEX"
+     ],
+     "first_approval": "20050830"
+    }
+   ],
+   "labels": [
+    {
+     "generic": [
+      "MECASERMIN"
+     ],
+     "brand": [
+      "Increlex"
+     ],
+     "indications": "1 INDICATIONS AND USAGE INCRELEX (mecasermin) injection is indicated for the treatment of growth failure in pediatric patients 2 years of age and older with severe primary IGF-1 deficiency or with growth hormone (GH) gene deletion who have developed neutralizing antibodies to GH. ( 1 ) Limitations of use: INCRELEX is not a substitute to GH for approved GH indications. Severe Primary IGF-1 Deficiency (Primary IGFD) INCRELEX is indicated for the treatment of growth failure in pediatric patients 2 years of age and older with: severe primary IGF-1 deficiency or growth hormone (GH) gene deletion who have developed neutralizing antibodies to GH. Severe Primary IGF-1 deficiency (IGFD) is defined by: height standard deviation score \u2264 \u20133.0 and basal IGF-1 standard deviation score \u2264 \u20133.0 and normal or elevated growth hormone (GH). Limitations of use: INCRELEX is not a substitute to GH for approved GH indications. INCRELEX is not indicated for use in patients with secondary forms of IGF-1 deficiency, such as GH deficiency, malnutrition, hypothyroidism, or chronic treatment with pharmacologic doses of anti-inflammatory corticosteroids."
+    },
+    {
+     "generic": [
+      "MECASERMIN"
+     ],
+     "brand": [
+      "Increlex"
+     ],
+     "indications": "1 INDICATIONS AND USAGE INCRELEX (mecasermin) injection is indicated for the treatment of growth failure in pediatric patients 2 years of age and older with severe primary IGF- 1 deficiency or with growth hormone (GH) gene deletion who have developed neutralizing antibodies to GH. ( 1 ) Limitations of use: INCRELEX is not a substitute to GH for approved GH indications. Severe Primary IGF-1 Deficiency (Primary IGFD) INCRELEX is indicated for the treatment of growth failure in pediatric patients 2 years of age and older with: severe primary IGF-1 deficiency or growth hormone (GH) gene deletion who have developed neutralizing antibodies to GH. Severe Primary IGF-1 deficiency (IGFD) is defined by: height standard deviation score \u2264 \u20133.0 and basal IGF-1 standard deviation score \u2264 \u20133.0 and normal or elevated growth hormone (GH). Limitations of use: INCRELEX is not a substitute to GH for approved GH indications. INCRELEX is not indicated for use in patients with secondary forms of IGF-1 deficiency, such as GH deficiency, malnutrition, hypothyroidism, or chronic treatment with pharmacologic doses of anti-inflammatory corticosteroids."
+    }
+   ]
+  },
+  "rhIGF-1": {
+   "drugsfda": {
+    "_http_error": 404
+   },
+   "labels": {
+    "_http_error": 404
+   }
+  }
+ },
+ "later_studies": {
+  "NutropinAq\u00ae (Somatropin [rDNA origin]) | Insulin-like Growth Factor-1 Deficiency": {
+   "_http_error": 400
+  },
+  "Increlex\u00ae (Mecasermin [rDNA origin] injection) + NutropinAq\u00ae (Somatropin [rDNA origin]) | Insulin-like Growth Factor-1 Deficiency": {
+   "_http_error": 400
+  }
+ }
+}

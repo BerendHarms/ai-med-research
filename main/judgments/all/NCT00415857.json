@@ -1,0 +1,65 @@
+{
+ "nct_id": "NCT00415857",
+ "schema_version": "1.3",
+ "agent": "ADJUDICATOR",
+ "model": "claude-opus-5-5",
+ "j1": {
+  "category": "BUSINESS_FUNDING",
+  "subtype": "EXPLICIT_BUSINESS",
+  "evidence": {
+   "path": "protocolSection.statusModule.whyStopped",
+   "quote": "Vaccine sponsor ceased operations."
+  }
+ },
+ "outcomes": [
+  {
+   "outcome_index": 0,
+   "j2": {
+    "experimental_group_ids": [
+     "OG000",
+     "OG001"
+    ],
+    "control_group_id": null,
+    "pooled_control_group_ids": [],
+    "evidence": [
+     {
+      "path": "resultsSection.outcomeMeasuresModule.outcomeMeasures[0].groups[0].description",
+      "quote": "PR1 peptide administered dose 0.5 mg"
+     },
+     {
+      "path": "resultsSection.outcomeMeasuresModule.outcomeMeasures[0].groups[1].description",
+      "quote": "PR1 peptide administered dose 0.5 mg"
+     }
+    ]
+   },
+   "j3": {
+    "comparison_type": "NO_CONTROL",
+    "evidence": {
+     "path": "resultsSection.outcomeMeasuresModule.outcomeMeasures[0].groups[1].description",
+     "quote": "PR1 peptide administered dose 0.5 mg"
+    }
+   },
+   "j4": {
+    "better": "HIGHER",
+    "favorable_category_index": null,
+    "evidence": {
+     "path": "resultsSection.outcomeMeasuresModule.outcomeMeasures[0].description",
+     "quote": "Molecular Response is defined as a greater than a one-log reduction"
+    }
+   },
+   "j5": {
+    "class_index": null,
+    "evidence": null
+   },
+   "j6": [],
+   "j7": {
+    "outcome_type": "EFFICACY",
+    "evidence": {
+     "path": "resultsSection.outcomeMeasuresModule.outcomeMeasures[0].title",
+     "quote": "Molecular Response Rate"
+    }
+   }
+  }
+ ],
+ "notes": "J2/J3: both arms receive the tested PR1 vaccine, so both are experimental; the arm without interferon is not standard care, so no add-on control. NO_CONTROL (also the conservative choice)."
+}

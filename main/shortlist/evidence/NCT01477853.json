@@ -1,0 +1,2705 @@
+{
+ "nct_id": "NCT01477853",
+ "title": "A Study of the Co-administration of Sitagliptin and Atorvastatin in Inadequately Controlled Type 2 Diabetes Mellitus (MK-0431E-211)",
+ "official_title": "A Phase III Randomized Clinical Trial to Study the Efficacy and Safety of the Co-administration of Sitagliptin and Atorvastatin in Patients With Type 2 Diabetes Mellitus With Inadequate Glycemic Control on Metformin Monotherapy",
+ "conditions": [
+  "Type 2 Diabetes Mellitus"
+ ],
+ "phases": [
+  "PHASE3"
+ ],
+ "sponsor": {
+  "name": "Merck Sharp & Dohme LLC",
+  "class": "INDUSTRY"
+ },
+ "start": "2011-10-24",
+ "completion": "2012-12-04",
+ "why_stopped": "The study was terminated early by the Sponsor for business reasons.",
+ "enrollment": {
+  "count": 166,
+  "type": "ACTUAL"
+ },
+ "arm_groups": [
+  {
+   "label": "Sitagliptin/Sitagliptin + Atorvastatin",
+   "type": "EXPERIMENTAL",
+   "description": "In Phase A, participants received sitagliptin 100 mg plus matching placebo to atorvastatin daily for 16 weeks. Participants continuing to Phase B received sitagliptin 100 mg plus atorvastatin 80 mg plus matching placebo to glimepiride daily for an additional 38 weeks.",
+   "interventionNames": [
+    "Drug: Sitagliptin",
+    "Drug: Atorvastatin",
+    "Other: Placebo to atorvastatin",
+    "Drug: Metformin (open-label)",
+    "Drug: Glimepiride (open-label)",
+    "Drug: Placebo to glimepiride"
+   ]
+  },
+  {
+   "label": "Atorvastatin/Atorvastatin + Glimepiride",
+   "type": "ACTIVE_COMPARATOR",
+   "description": "In Phase A, participants received atorvastatin 80 mg plus matching placebo to sitagliptin daily for 16 weeks. Participants continuing to Phase B received atorvastatin 80 mg plus matching placebo to sitagliptin plus glimepiride daily for an additional 38 weeks.",
+   "interventionNames": [
+    "Drug: Atorvastatin",
+    "Other: Placebo to sitagliptin",
+    "Drug: Metformin (open-label)",
+    "Drug: Glimepiride (double-blind)"
+   ]
+  },
+  {
+   "label": "Sitagliptin + Atorvastatin/Sitagliptin + Atorvastatin",
+   "type": "EXPERIMENTAL",
+   "description": "In Phase A, participants sitagliptin 100 mg plus atorvastatin 80 mg daily for 16 weeks. Participants continuing to Phase B received sitagliptin 100 mg plus atorvastatin 80 mg plus matching placebo to glimepiride daily for an additional 38 weeks.",
+   "interventionNames": [
+    "Drug: Sitagliptin",
+    "Drug: Atorvastatin",
+    "Drug: Metformin (open-label)",
+    "Drug: Glimepiride (open-label)",
+    "Drug: Placebo to glimepiride"
+   ]
+  }
+ ],
+ "interventions": [
+  {
+   "type": "DRUG",
+   "name": "Sitagliptin",
+   "other_names": [
+    "Januvia"
+   ]
+  },
+  {
+   "type": "DRUG",
+   "name": "Atorvastatin",
+   "other_names": [
+    "Lipitor"
+   ]
+  },
+  {
+   "type": "DRUG",
+   "name": "Metformin (open-label)",
+   "other_names": [
+    "Glucophage"
+   ]
+  },
+  {
+   "type": "DRUG",
+   "name": "Glimepiride (open-label)",
+   "other_names": [
+    "Amaryl"
+   ]
+  },
+  {
+   "type": "DRUG",
+   "name": "Glimepiride (double-blind)",
+   "other_names": []
+  }
+ ],
+ "signal": {
+  "outcome_index": 0,
+  "title": "Change From Baseline in Hemoglobin A1C (A1C) at Week 16",
+  "time_frame": "Baseline and Week 16",
+  "param_type": "MEAN",
+  "unit": "Percent",
+  "groups": {
+   "OG000": "Sitagliptin/Sitagliptin + Atorvastatin",
+   "OG001": "Atorvastatin/Atorvastatin + Glimepiride",
+   "OG002": "Sitagliptin + Atorvastatin/Sitagliptin + Atorvastatin"
+  },
+  "comparisons": [
+   {
+    "level": "B",
+    "groups": [
+     "OG000"
+    ],
+    "controls": [
+     "OG001"
+    ],
+    "significant": true,
+    "direction": 1,
+    "p": 0.002881295017028067,
+    "p_raw": null,
+    "test": "welch_t",
+    "ci": null
+   },
+   {
+    "level": "B",
+    "groups": [
+     "OG002"
+    ],
+    "controls": [
+     "OG001"
+    ],
+    "significant": true,
+    "direction": 1,
+    "p": 0.010100650053570614,
+    "p_raw": null,
+    "test": "welch_t",
+    "ci": null
+   }
+  ],
+  "threshold": 0.025
+ },
+ "j1_subtype": "EXPLICIT_BUSINESS",
+ "openfda": {
+  "Sitagliptin": {
+   "drugsfda": [
+    {
+     "application": "NDA216743",
+     "sponsor": "ZYDUS LIFESCIENCES",
+     "brand": [
+      "SITAGLIPTIN AND METFORMIN HYDROCHLORIDE",
+      "ZITUVIMET"
+     ],
+     "products": [
+      "ZITUVIMET",
+      "ZITUVIMET"
+     ],
+     "first_approval": "20231103"
+    },
+    {
+     "application": "NDA216778",
+     "sponsor": "ZYDUS LIFESCIENCES",
+     "brand": [
+      "ZITUVIMET XR",
+      "SITAGLIPTIN AND METFORMIN HYDROCHLORIDE"
+     ],
+     "products": [
+      "ZITUVIMET XR",
+      "ZITUVIMET XR",
+      "ZITUVIMET XR"
+     ],
+     "first_approval": "20240718"
+    },
+    {
+     "application": "NDA021995",
+     "sponsor": "MSD",
+     "brand": [
+      "JANUVIA"
+     ],
+     "products": [
+      "JANUVIA",
+      "JANUVIA",
+      "JANUVIA"
+     ],
+     "first_approval": "20061016"
+    },
+    {
+     "application": "NDA022044",
+     "sponsor": "MSD SUB MERCK",
+     "brand": [
+      "JANUMET"
+     ],
+     "products": [
+      "JANUMET",
+      "JANUMET"
+     ],
+     "first_approval": "20070330"
+    },
+    {
+     "application": "NDA202270",
+     "sponsor": "MSD SUB MERCK",
+     "brand": [
+      "JANUMET XR"
+     ],
+     "products": [
+      "JANUMET XR",
+      "JANUMET XR",
+      "JANUMET XR"
+     ],
+     "first_approval": "20120202"
+    }
+   ],
+   "labels": [
+    {
+     "generic": [
+      "SITAGLIPTIN AND METFORMIN HYDROCHLORIDE"
+     ],
+     "brand": [
+      "ZITUVIMET"
+     ],
+     "indications": "1 INDICATIONS AND USAGE ZITUVIMET is a combination of sitagliptin, a dipeptidyl peptidase-4 (DPP-4) inhibitor, and metformin hydrochloride (HCl), a biguanide, indicated as an adjunct to diet and exercise to improve glycemic control in adults with type 2 diabetes mellitus. ( 1 ) Limitations of Use: ZITUVIMET is not recommended in patients with type 1 diabetes mellitus. ( 1 ) ZITUVIMET has not been studied in patients with a history of pancreatitis. ( 1 ) ZITUVIMET is indicated as an adjunct to diet and exercise to improve glycemic control in adults with type 2 diabetes mellitus. Limitations of Use ZITUVIMET is not recommended in patients with type 1 diabetes mellitus. ZITUVIMET has not been studied in patients with a history of pancreatitis. It is unknown whether patients with a history of pancreatitis are at increased risk for the development of pancreatitis while using ZITUVIMET. [see Warnings and Precautions ( 5.2 )]."
+    },
+    {
+     "generic": [
+      "SITAGLIPTIN"
+     ],
+     "brand": [
+      "JANUVIA"
+     ],
+     "indications": "1 INDICATIONS AND USAGE JANUVIA \u00ae is indicated as an adjunct to diet and exercise to improve glycemic control in adults with type 2 diabetes mellitus. JANUVIA is a dipeptidyl peptidase-4 (DPP-4) inhibitor indicated as an adjunct to diet and exercise to improve glycemic control in adults with type 2 diabetes mellitus. ( 1 ) Limitations of Use: JANUVIA should not be used in patients with type 1 diabetes ( 1 ) JANUVIA has not been studied in patients with a history of pancreatitis. ( 1 , 5.1 ) Limitations of Use JANUVIA should not be used in patients with type 1 diabetes. JANUVIA has not been studied in patients with a history of pancreatitis. It is unknown whether patients with a history of pancreatitis are at increased risk for the development of pancreatitis while using JANUVIA. [See Warnings and Precautions (5.1) .]"
+    },
+    {
+     "generic": [
+      "SITAGLIPTIN"
+     ],
+     "brand": [
+      "JANUVIA"
+     ],
+     "indications": "1 INDICATIONS AND USAGE JANUVIA \u00ae is indicated as an adjunct to diet and exercise to improve glycemic control in adults with type 2 diabetes mellitus. JANUVIA is a dipeptidyl peptidase-4 (DPP-4) inhibitor indicated as an adjunct to diet and exercise to improve glycemic control in adults with type 2 diabetes mellitus. ( 1 ) Limitations of Use: JANUVIA should not be used in patients with type 1 diabetes ( 1 ) JANUVIA has not been studied in patients with a history of pancreatitis. ( 1 , 5.1 ) Limitations of Use JANUVIA should not be used in patients with type 1 diabetes. JANUVIA has not been studied in patients with a history of pancreatitis. It is unknown whether patients with a history of pancreatitis are at increased risk for the development of pancreatitis while using JANUVIA. [See Warnings and Precautions (5.1) .]"
+    }
+   ]
+  },
+  "Januvia": {
+   "drugsfda": [
+    {
+     "application": "NDA021995",
+     "sponsor": "MSD",
+     "brand": [
+      "JANUVIA"
+     ],
+     "products": [
+      "JANUVIA",
+      "JANUVIA",
+      "JANUVIA"
+     ],
+     "first_approval": "20061016"
+    }
+   ],
+   "labels": [
+    {
+     "generic": [
+      "SITAGLIPTIN"
+     ],
+     "brand": [
+      "JANUVIA"
+     ],
+     "indications": "1 INDICATIONS AND USAGE JANUVIA \u00ae is indicated as an adjunct to diet and exercise to improve glycemic control in adults with type 2 diabetes mellitus. JANUVIA is a dipeptidyl peptidase-4 (DPP-4) inhibitor indicated as an adjunct to diet and exercise to improve glycemic control in adults with type 2 diabetes mellitus. ( 1 ) Limitations of Use: JANUVIA should not be used in patients with type 1 diabetes ( 1 ) JANUVIA has not been studied in patients with a history of pancreatitis. ( 1 , 5.1 ) Limitations of Use JANUVIA should not be used in patients with type 1 diabetes. JANUVIA has not been studied in patients with a history of pancreatitis. It is unknown whether patients with a history of pancreatitis are at increased risk for the development of pancreatitis while using JANUVIA. [See Warnings and Precautions (5.1) .]"
+    },
+    {
+     "generic": [
+      "SITAGLIPTIN"
+     ],
+     "brand": [
+      "JANUVIA"
+     ],
+     "indications": "1 INDICATIONS AND USAGE JANUVIA \u00ae is indicated as an adjunct to diet and exercise to improve glycemic control in adults with type 2 diabetes mellitus. JANUVIA is a dipeptidyl peptidase-4 (DPP-4) inhibitor indicated as an adjunct to diet and exercise to improve glycemic control in adults with type 2 diabetes mellitus. ( 1 ) Limitations of Use: JANUVIA should not be used in patients with type 1 diabetes ( 1 ) JANUVIA has not been studied in patients with a history of pancreatitis. ( 1 , 5.1 ) Limitations of Use JANUVIA should not be used in patients with type 1 diabetes. JANUVIA has not been studied in patients with a history of pancreatitis. It is unknown whether patients with a history of pancreatitis are at increased risk for the development of pancreatitis while using JANUVIA. [See Warnings and Precautions (5.1) .]"
+    },
+    {
+     "generic": [
+      "SITAGLIPTIN"
+     ],
+     "brand": [
+      "JANUVIA"
+     ],
+     "indications": "1 INDICATIONS AND USAGE JANUVIA \u00ae is indicated as an adjunct to diet and exercise to improve glycemic control in adults with type 2 diabetes mellitus. JANUVIA is a dipeptidyl peptidase-4 (DPP-4) inhibitor indicated as an adjunct to diet and exercise to improve glycemic control in adults with type 2 diabetes mellitus. ( 1 ) Limitations of Use: \u2022 JANUVIA should not be used in patients with type 1 diabetes ( 1 ) \u2022 JANUVIA has not been studied in patients with a history of pancreatitis. ( 1 , 5.1 ) Limitations of Use JANUVIA should not be used in patients with type 1 diabetes. JANUVIA has not been studied in patients with a history of pancreatitis. It is unknown whether patients with a history of pancreatitis are at increased risk for the development of pancreatitis while using JANUVIA. [See Warnings and Precautions (5.1) .]"
+    }
+   ]
+  },
+  "Atorvastatin": {
+   "drugsfda": [
+    {
+     "application": "ANDA205519",
+     "sponsor": "SCIEGEN PHARMS",
+     "brand": [
+      "ATORVASTATIN CALCIUM"
+     ],
+     "products": [
+      "ATORVASTATIN CALCIUM",
+      "ATORVASTATIN CALCIUM",
+      "ATORVASTATIN CALCIUM",
+      "ATORVASTATIN CALCIUM"
+     ],
+     "first_approval": "20160519"
+    },
+    {
+     "application": "ANDA211933",
+     "sponsor": "MSN",
+     "brand": [
+      "ATORVASTATIN CALCIUM"
+     ],
+     "products": [
+      "ATORVASTATIN CALCIUM",
+      "ATORVASTATIN CALCIUM",
+      "ATORVASTATIN CALCIUM",
+      "ATORVASTATIN CALCIUM"
+     ],
+     "first_approval": "20190208"
+    },
+    {
+     "application": "ANDA217118",
+     "sponsor": "AUROBINDO PHARMA LTD",
+     "brand": [
+      "ATORVASTATIN CALCIUM"
+     ],
+     "products": [
+      "ATORVASTATIN CALCIUM",
+      "ATORVASTATIN CALCIUM",
+      "ATORVASTATIN CALCIUM",
+      "ATORVASTATIN CALCIUM"
+     ],
+     "first_approval": "20240213"
+    },
+    {
+     "application": "NDA021540",
+     "sponsor": "PHARMACIA",
+     "brand": [
+      "AMLODIPINE AND ATORVASTATIN",
+      "CADUET"
+     ],
+     "products": [
+      "CADUET",
+      "CADUET",
+      "CADUET",
+      "CADUET",
+      "CADUET"
+     ],
+     "first_approval": "20040130"
+    },
+    {
+     "application": "ANDA209288",
+     "sponsor": "ALKEM LABS LTD",
+     "brand": [
+      "ATORVASTATIN CALCIUM"
+     ],
+     "products": [
+      "ATORVASTATIN CALCIUM",
+      "ATORVASTATIN CALCIUM",
+      "ATORVASTATIN CALCIUM",
+      "ATORVASTATIN CALCIUM"
+     ],
+     "first_approval": "20181221"
+    }
+   ],
+   "labels": [
+    {
+     "generic": [
+      "ATORVASTATIN CALCIUM"
+     ],
+     "brand": [
+      "Atorvastatin calcium"
+     ],
+     "indications": "1 INDICATIONS AND USAGE Atorvastatin calcium tablets are indicated: To reduce the risk of: Myocardial infarction (MI), stroke, revascularization procedures, and angina in adults with multiple risk factors for coronary heart disease (CHD) but without clinically evident CHD MI and stroke in adults with type 2 diabetes mellitus with multiple risk factors for CHD but without clinically evident CHD Non-fatal MI, fatal and non-fatal stroke, revascularization procedures, hospitalization for congestive heart failure, and angina in adults with clinically evident CHD As an adjunct to diet to reduce low-density lipoprotein cholesterol (LDL-C) in: Adults with primary hyperlipidemia. Adults and pediatric patients aged 10 years and older with heterozygous familial hypercholesterolemia (HeFH). As an adjunct to other LDL-C-lowering therapies, or alone if such treatments are unavailable, to reduce LDL-C in adults and pediatric patients aged 10 years and older with homozygous familial hypercholesterolemia (HoFH). As an adjunct to diet for the treatment of adults with: Primary dysbetalipoproteinemia Hypertriglyceridemia Atorvastatin calcium tablets are an HMG-CoA reductase inhibitor (statin) indicated ( 1 ): To reduce the risk of: Myocardial infarction (MI), stroke, revascularization procedures, and angina in adults with multiple risk factors for coronary heart disease (CHD) but without clinically evident CHD. MI and stroke in adults with type 2 diabetes mellitus with multiple risk factors for "
+    },
+    {
+     "generic": [
+      "ATORVASTATIN CALCIUM"
+     ],
+     "brand": [
+      "Atorvastatin calcium"
+     ],
+     "indications": "1 INDICATIONS AND USAGE Therapy with lipid-altering agents should be only one component of multiple risk factor intervention in individuals at significantly increased risk for atherosclerotic vascular disease due to hypercholesterolemia. Drug therapy is recommended as an adjunct to diet when the response to a diet restricted in saturated fat and cholesterol and other nonpharmacologic measures alone has been inadequate. In patients with CHD or multiple risk factors for CHD, atorvastatin calcium tablets can be started simultaneously with diet. Atorvastatin calcium tablets are an HMG-CoA reductase inhibitor indicated as an adjunct therapy to diet to: Reduce the risk of MI, stroke, revascularization procedures, and angina in adult patients without CHD, but with multiple risk factors ( 1.1 ). Reduce the risk of MI and stroke in adult patients with type 2 diabetes without CHD, but with multiple risk factors ( 1.1 ). Reduce the risk of non-fatal MI, fatal and non-fatal stroke, revascularization procedures, hospitalization for CHF, and angina in adult patients with CHD ( 1.1 ). Reduce elevated total-C, LDL-C, apo B, and TG levels and increase HDL\u00ad-C in adult patients with primary hyperlipidemia (heterozygous familial and nonfamilial) and mixed dyslipidemia ( 1.2 ). Reduce elevated TG in adult patients with hypertriglyceridemia and primary dysbetalipoproteinemia ( 1.2 ). Reduce total-C and LDL-C in patients with homozygous familial hypercholesterolemia (HoFH) ( 1.2 ). Reduce elevated "
+    },
+    {
+     "generic": [
+      "AMLODIPINE AND ATORVASTATIN"
+     ],
+     "brand": [
+      "Amlodipine and Atorvastatin"
+     ],
+     "indications": "1 INDICATIONS AND USAGE Amlodipine and atorvastatin tablets are indicated in patients for whom treatment with both amlodipine and atorvastatin is appropriate. Amlodipine Hypertension Amlodipine is indicated for the treatment of hypertension, to lower blood pressure. Lowering blood pressure reduces the risk of fatal and non-fatal cardiovascular events, primarily strokes and myocardial infarctions. These benefits have been seen in controlled trials of antihypertensive drugs from a wide variety of pharmacologic classes including amlodipine. Control of high blood pressure should be part of comprehensive cardiovascular risk management, including, as appropriate, lipid control, diabetes management, antithrombotic therapy, smoking cessation, exercise, and limited sodium intake. Many patients will require more than one drug to achieve blood pressure goals. For specific advice on goals and management, see published guidelines, such as those of the National High Blood Pressure Education Program\u2019s Joint National Committee on Prevention, Detection, Evaluation, and Treatment of High Blood Pressure (JNC). Numerous antihypertensive drugs, from a variety of pharmacologic classes and with different mechanisms of action, have been shown in randomized controlled trials to reduce cardiovascular morbidity and mortality, and it can be concluded that it is blood pressure reduction, and not some other pharmacologic property of the drugs, that is largely responsible for those benefits. The largest an"
+    }
+   ]
+  },
+  "Lipitor": {
+   "drugsfda": [
+    {
+     "application": "NDA020702",
+     "sponsor": "UPJOHN",
+     "brand": [
+      "LIPITOR"
+     ],
+     "products": [
+      "LIPITOR",
+      "LIPITOR",
+      "LIPITOR",
+      "LIPITOR"
+     ],
+     "first_approval": "19961217"
+    }
+   ],
+   "labels": [
+    {
+     "generic": [
+      "ATORVASTATIN CALCIUM"
+     ],
+     "brand": [
+      "Lipitor"
+     ],
+     "indications": "1 INDICATIONS AND USAGE LIPITOR is indicated: \u2022 To reduce the risk of: o Myocardial infarction (MI), stroke, revascularization procedures, and angina in adults with multiple risk factors for coronary heart disease (CHD) but without clinically evident CHD o MI and stroke in adults with type 2 diabetes mellitus with multiple risk factors for CHD but without clinically evident CHD o Non-fatal MI, fatal and non-fatal stroke, revascularization procedures, hospitalization for congestive heart failure, and angina in adults with clinically evident CHD \u2022 As an adjunct to diet to reduce low-density lipoprotein cholesterol (LDL-C) in: o Adults with primary hyperlipidemia. o Adults and pediatric patients aged 10 years and older with heterozygous familial hypercholesterolemia (HeFH). \u2022 As an adjunct to other LDL-C-lowering therapies, or alone if such treatments are unavailable, to reduce LDL-C in adults and pediatric patients aged 10 years and older with homozygous familial hypercholesterolemia (HoFH). \u2022 As an adjunct to diet for the treatment of adults with: o Primary dysbetalipoproteinemia o Hypertriglyceridemia LIPITOR is an HMG-CoA reductase inhibitor (statin) indicated ( 1 ): \u2022 To reduce the risk of: o Myocardial infarction (MI), stroke, revascularization procedures, and angina in adults with multiple risk factors for coronary heart disease (CHD) but without clinically evident CHD. o MI and stroke in adults with type 2 diabetes mellitus with multiple risk factors for CHD but without "
+    }
+   ]
+  },
+  "Metformin (open-label)": {
+   "drugsfda": {
+    "_http_error": 404
+   },
+   "labels": {
+    "_http_error": 404
+   }
+  },
+  "Glucophage": {
+   "drugsfda": {
+    "_http_error": 404
+   },
+   "labels": {
+    "_http_error": 404
+   }
+  },
+  "Glimepiride (open-label)": {
+   "drugsfda": {
+    "_http_error": 404
+   },
+   "labels": {
+    "_http_error": 404
+   }
+  },
+  "Amaryl": {
+   "drugsfda": {
+    "_http_error": 404
+   },
+   "labels": {
+    "_http_error": 404
+   }
+  },
+  "Glimepiride (double-blind)": {
+   "drugsfda": {
+    "_http_error": 404
+   },
+   "labels": {
+    "_http_error": 404
+   }
+  }
+ },
+ "later_studies": {
+  "Sitagliptin | Type 2 Diabetes Mellitus": [
+   {
+    "nct_id": "NCT02008682",
+    "title": "The Efficacy and Safety of Liraglutide Compared to Sitagliptin, Both in Combination With Metformin in Chinese Subjects With Type 2 Diabetes",
+    "status": "COMPLETED",
+    "start": "2013-12",
+    "phases": [
+     "PHASE4"
+    ],
+    "interventions": [
+     "liraglutide",
+     "sitagliptin"
+    ],
+    "conditions": [
+     "Diabetes",
+     "Diabetes Mellitus, Type 2"
+    ]
+   },
+   {
+    "nct_id": "NCT02476760",
+    "title": "Incretin-based Drugs and Acute Pancreatitis",
+    "status": "COMPLETED",
+    "start": "2014-03",
+    "phases": null,
+    "interventions": [
+     "DPP-4 inhibitors",
+     "GLP-1 analogs",
+     "Insulins",
+     "Biguanides",
+     "Sulfonylureas",
+     "Thiazolidinediones",
+     "Alpha-glucosidase inhibitors",
+     "Meglitinides"
+    ],
+    "conditions": [
+     "Diabetes Mellitus, Type 2"
+    ]
+   },
+   {
+    "nct_id": "NCT02655757",
+    "title": "Effect of Sitagliptin on Progression of Coronary Intermediate Lesion",
+    "status": "COMPLETED",
+    "start": "2015-12",
+    "phases": [
+     "PHASE4"
+    ],
+    "interventions": [
+     "Sitagliptin",
+     "Placebo"
+    ],
+    "conditions": [
+     "Atherosclerosis",
+     "Type 2 Diabetes Mellitus"
+    ]
+   },
+   {
+    "nct_id": "NCT03115112",
+    "title": "Safety and Efficacy of Bexagliflozin Compared to Sitagliptin as Add-on Therapy to Metformin in Type 2 Diabetes Subjects",
+    "status": "COMPLETED",
+    "start": "2017-10-12",
+    "phases": [
+     "PHASE3"
+    ],
+    "interventions": [
+     "Bexagliflozin",
+     "Sitagliptin",
+     "Placebo for sitagliptin",
+     "Placebo for bexagliflozin"
+    ],
+    "conditions": [
+     "Type 2 Diabetes Mellitus"
+    ]
+   },
+   {
+    "nct_id": "NCT01652729",
+    "title": "Comparison Study of the Glycemic Effects, Safety, and Tolerability of Exenatide Once Weekly Suspension to Sitagliptin and Placebo in Subjects With Type 2 Diabetes Mellitus",
+    "status": "COMPLETED",
+    "start": "2013-02",
+    "phases": [
+     "PHASE3"
+    ],
+    "interventions": [
+     "Exenatide once weekly suspension",
+     "Sitagliptin",
+     "Placebo"
+    ],
+    "conditions": [
+     "Diabetes Type 2"
+    ]
+   },
+   {
+    "nct_id": "NCT01590771",
+    "title": "A Study in China Evaluating the Safety and Efficacy of Adding Sitagliptin to Stable Therapy With Sulfonylurea With or Without Metformin in Participants With Type 2 Diabetes Mellitus (T2DM) (MK-0431-253)",
+    "status": "COMPLETED",
+    "start": "2012-07-09",
+    "phases": [
+     "PHASE3"
+    ],
+    "interventions": [
+     "Sitagliptin",
+     "Placebo",
+     "Gliclazide",
+     "Glimepiride",
+     "Metformin"
+    ],
+    "conditions": [
+     "Type 2 Diabetes Mellitus"
+    ]
+   },
+   {
+    "nct_id": "NCT01930188",
+    "title": "Efficacy and Safety of Semaglutide Once-weekly Versus Sitagliptin Once-daily as add-on to Metformin and/or TZD in Subjects With Type 2 Diabetes",
+    "status": "COMPLETED",
+    "start": "2013-12-02",
+    "phases": [
+     "PHASE3"
+    ],
+    "interventions": [
+     "semaglutide",
+     "sitagliptin",
+     "placebo",
+     "placebo"
+    ],
+    "conditions": [
+     "Diabetes",
+     "Diabetes Mellitus, Type 2"
+    ]
+   },
+   {
+    "nct_id": "NCT02324010",
+    "title": "Effects of Sitagliptin on Gastric Emptying, Glycaemia and Blood Pressure in Type 2 Diabetes",
+    "status": "COMPLETED",
+    "start": "2015-07",
+    "phases": [
+     "PHASE2"
+    ],
+    "interventions": [
+     "Sitagliptin",
+     "Placebo"
+    ],
+    "conditions": [
+     "Gastroparesis",
+     "Diabetes Mellitus"
+    ]
+   },
+   {
+    "nct_id": "NCT07374328",
+    "title": "Triple Hypoglycemic Regimens In Patients With Newly Diagnosed Type 2 Diabetes Mellitus",
+    "status": "RECRUITING",
+    "start": "2025-06-01",
+    "phases": [
+     "PHASE1",
+     "PHASE2"
+    ],
+    "interventions": [
+     "Semaglutide (1 Mg Dose)",
+     "Sitagliptin (DPP4 inhibitor)"
+    ],
+    "conditions": [
+     "Type 2 Diabetes"
+    ]
+   },
+   {
+    "nct_id": "NCT01901861",
+    "title": "Effect of the DPP-4 Inhibitor Sitagliptin on Islet Function After Mixed Meal in Patients With Type 2 Diabetes",
+    "status": "COMPLETED",
+    "start": "2013-07",
+    "phases": [
+     "NA"
+    ],
+    "interventions": [
+     "Sitagliptin",
+     "Placebo"
+    ],
+    "conditions": [
+     "Type 2 Diabetes"
+    ]
+   },
+   {
+    "nct_id": "NCT02512523",
+    "title": "Exploratory Study to Compare the Effects of Tenelia\u00ae or Januvia\u00ae on Glucose Variability in add-on to Metformin (CGMS Study)",
+    "status": "COMPLETED",
+    "start": "2015-08-27",
+    "phases": [
+     "PHASE4"
+    ],
+    "interventions": [
+     "Teneligliptin",
+     "Sitagliptin"
+    ],
+    "conditions": [
+     "Type 2 Diabetes Mellitus"
+    ]
+   },
+   {
+    "nct_id": "NCT04323189",
+    "title": "Effects of Sitagliptin in Individuals With Genetically Decreased DPP4",
+    "status": "ACTIVE_NOT_RECRUITING",
+    "start": "2020-08-26",
+    "phases": [
+     "PHASE4"
+    ],
+    "interventions": [
+     "Sitagliptin 100mg",
+     "Placebo Oral Tablet"
+    ],
+    "conditions": [
+     "Genetics Disease",
+     "Type2 Diabetes",
+     "Heart Failure"
+    ]
+   },
+   {
+    "nct_id": "NCT02849080",
+    "title": "Efficacy and Safety of Oral Semaglutide Using a Flexible Dose Adjustment Based on Clinical Evaluation Versus Sitagliptin in Subjects With Type 2 Diabetes Mellitus.",
+    "status": "COMPLETED",
+    "start": "2016-09-20",
+    "phases": [
+     "PHASE3"
+    ],
+    "interventions": [
+     "semaglutide",
+     "sitagliptin"
+    ],
+    "conditions": [
+     "Diabetes",
+     "Diabetes Mellitus, Type 2"
+    ]
+   },
+   {
+    "nct_id": "NCT02318693",
+    "title": "Efficacy of Sitagliptin and Glibenclamide on the Glucose Variability in Japanese Participants With Type 2 Diabetes Mellitus (MK-0431-355)",
+    "status": "COMPLETED",
+    "start": "2015-02-04",
+    "phases": [
+     "PHASE4"
+    ],
+    "interventions": [
+     "Sitagliptin",
+     "Glibenclamide"
+    ],
+    "conditions": [
+     "Type 2 Diabetes Mellitus"
+    ]
+   },
+   {
+    "nct_id": "NCT03790839",
+    "title": "Drug Interaction Study Between Dorzagliatin and Sitagliptin",
+    "status": "COMPLETED",
+    "start": "2019-01-31",
+    "phases": [
+     "PHASE1"
+    ],
+    "interventions": [
+     "Sitagliptin",
+     "Dorzagliatin"
+    ],
+    "conditions": [
+     "Patients"
+    ]
+   },
+   {
+    "nct_id": "NCT06659744",
+    "title": "Emulation of the SUSTAIN6 Diabetes Trial Using Healthcare Claims",
+    "status": "COMPLETED",
+    "start": "2024-10-24",
+    "phases": null,
+    "interventions": [
+     "New use of semaglutide injection",
+     "New initiation of sitagliptin"
+    ],
+    "conditions": [
+     "Diabetes Mellitus, Type 2"
+    ]
+   },
+   {
+    "nct_id": "NCT02653209",
+    "title": "TriMaster: Study of a DPP4 Inhibitor, SGLT2 Inhibitor and Thiazolidinedione as Third Line Therapy in Patients With Type 2 Diabetes.",
+    "status": "COMPLETED",
+    "start": "2016-11-01",
+    "phases": [
+     "PHASE4"
+    ],
+    "interventions": [
+     "Sitagliptin - DPP4i",
+     "Canagliflozin - SGLT2i",
+     "Pioglitazone - TZD"
+    ],
+    "conditions": [
+     "Type 2 Diabetes"
+    ]
+   },
+   {
+    "nct_id": "NCT05367063",
+    "title": "Canagliflozin and Myocardial Fibrosis",
+    "status": "COMPLETED",
+    "start": "2022-01-05",
+    "phases": [
+     "PHASE4"
+    ],
+    "interventions": [
+     "Canagliflozin 100mg or Sitagliptin 100mg"
+    ],
+    "conditions": [
+     "Type 2 Diabetes",
+     "Cardiovascular Risk"
+    ]
+   },
+   {
+    "nct_id": "NCT04017221",
+    "title": "Safety of Sodium-glucose Cotransporter 2 (SGLT2) Inhibitors Among Patients With Type 2 Diabetes",
+    "status": "COMPLETED",
+    "start": "2018-10-01",
+    "phases": null,
+    "interventions": [
+     "Sodium-glucose cotransporter 2 (SGLT2) inhibitors",
+     "Dipeptidyl peptidase-4 (DPP-4) inhibitors",
+     "Other treatment combinations"
+    ],
+    "conditions": [
+     "Diabetes Mellitus, Type 2",
+     "Urosepsis",
+     "Diabetic Ketoacidosis",
+     "Lower Extremity Amputation"
+    ]
+   },
+   {
+    "nct_id": "NCT07531108",
+    "title": "Effects of Empagliflozin-Metformin, Sitagliptin-Metformin, and Metformin on Adipokines in Type 2 Diabetes",
+    "status": "COMPLETED",
+    "start": "2024-11-15",
+    "phases": [
+     "PHASE4"
+    ],
+    "interventions": [
+     "Empagliflozin-Metformin",
+     "Sitagliptin-Metformin",
+     "Metformin"
+    ],
+    "conditions": [
+     "Diabetes Mellitus, Type 2"
+    ]
+   },
+   {
+    "nct_id": "NCT01744236",
+    "title": "SAFEGUARD: Pleiotropic Effects of Incretin Based Therapies",
+    "status": "COMPLETED",
+    "start": "2013-04",
+    "phases": [
+     "PHASE4"
+    ],
+    "interventions": [
+     "Liraglutide",
+     "Sitagliptin",
+     "Exenatide",
+     "Liraglutide placebo",
+     "Sitagliptin placebo",
+     "Exenatide placebo",
+     "L-NMMA"
+    ],
+    "conditions": [
+     "Type 2 Diabetes"
+    ]
+   },
+   {
+    "nct_id": "NCT04304261",
+    "title": "Effects of SGLT2i on the Cognitive Function in T2DM Patient (ESCDP)",
+    "status": "COMPLETED",
+    "start": "2021-07-01",
+    "phases": [
+     "PHASE3"
+    ],
+    "interventions": [
+     "Canagliflozin",
+     "Sitagliptin"
+    ],
+    "conditions": [
+     "Diabetes Mellitus, Type 2",
+     "Cognitive Functions Confusion"
+    ]
+   },
+   {
+    "nct_id": "NCT03492580",
+    "title": "A Study for Comparison of Canagliflozin Versus Alternative Antihyperglycemic Treatments on Risk of Heart Failure Hospitalization and Amputation for Participants With Type 2 Diabetes Mellitus and the Subpopulation With Established Cardiovascular Disease",
+    "status": "COMPLETED",
+    "start": "2018-02-22",
+    "phases": null,
+    "interventions": [
+     "Canagliflozin",
+     "Empagliflozin",
+     "Dapagliflozin",
+     "Dipeptidyl Peptidase-4 (DPP-4) Inhibitors",
+     "Glucagon-like Peptide-1 (GLP-1) Agonist",
+     "Anti-hyperglycemic Agents (AHA)",
+     "Thiazolidinediones (TZD)",
+     "Sulfonylureas (SU)",
+     "Insulin"
+    ],
+    "conditions": [
+     "Diabetes Mellitus, Type 2",
+     "Cardiovascular Diseases"
+    ]
+   },
+   {
+    "nct_id": "NCT02689362",
+    "title": "Evogliptin in Type 2 Diabetes Mellitus (EVOLUTION: EVOgLiptina no Diabetes Mellitus TIpO 2)",
+    "status": "COMPLETED",
+    "start": "2017-08-08",
+    "phases": [
+     "PHASE2"
+    ],
+    "interventions": [
+     "Evogliptin",
+     "Sitagliptin",
+     "Placebo Evogliptin",
+     "Placebo Sitagliptin"
+    ],
+    "conditions": [
+     "Diabetes Mellitus, Type 2"
+    ]
+   },
+   {
+    "nct_id": "NCT01475461",
+    "title": "Phase 2 Study To Evaluate Safety And Efficacy Of Investigational Drug - PF04937319 In Patients With Type 2 Diabetes",
+    "status": "COMPLETED",
+    "start": "2011-11",
+    "phases": [
+     "PHASE2"
+    ],
+    "interventions": [
+     "Placebo",
+     "PF-04937319 - 3mg",
+     "PF-04937319 - 20mg",
+     "PF-04937319 - 50mg",
+     "PF-04937319 - 100mg",
+     "Sitagliptin - 100mg"
+    ],
+    "conditions": [
+     "Type 2 Diabetes Mellitus"
+    ]
+   },
+   {
+    "nct_id": "NCT01841697",
+    "title": "Study to Evaluate the Safety and Efficacy of the Addition of Omarigliptin (MK-3102) Compared With the Addition of Sitagliptin in Participants With Type 2 Diabetes Mellitus With Inadequate Glycemic Control on Metformin (MK-3102-026)",
+    "status": "COMPLETED",
+    "start": "2013-06-13",
+    "phases": [
+     "PHASE3"
+    ],
+    "interventions": [
+     "Omarigliptin",
+     "Sitagliptin",
+     "Placebo to omarigliptin",
+     "Placebo to Sitagliptin",
+     "Open-label Metformin",
+     "Open-label Glimepiride"
+    ],
+    "conditions": [
+     "Type 2 Diabetes"
+    ]
+   },
+   {
+    "nct_id": "NCT05359341",
+    "title": "Which is Better to Start With DPP-4 Inhibitors or SGLT-2 Inhibitors in Egyptian Diabetic Patients?",
+    "status": "COMPLETED",
+    "start": "2020-09-20",
+    "phases": [
+     "NA"
+    ],
+    "interventions": [
+     "Sitagliptin 50 mg",
+     "Empagliflozin 12.5 MG",
+     "Sitagliptin 50 mg + Empagliflozin 12.5 MG",
+     "Empagliflozin 12.5 MG + Sitagliptin 50 mg"
+    ],
+    "conditions": [
+     "Diabete Type 2"
+    ]
+   },
+   {
+    "nct_id": "NCT02567994",
+    "title": "Tenelia Triple Combination Study",
+    "status": "COMPLETED",
+    "start": "2015-04",
+    "phases": [
+     "PHASE3"
+    ],
+    "interventions": [
+     "Teneligliptin"
+    ],
+    "conditions": [
+     "Type 2 Diabetes Mellitus"
+    ]
+   },
+   {
+    "nct_id": "NCT02406443",
+    "title": "The INDORSE Study: Inhibition of Dipeptidyl Peptidase IV: Outcomes on Renal Sodium Excretion",
+    "status": "COMPLETED",
+    "start": "2015-03",
+    "phases": [
+     "PHASE4"
+    ],
+    "interventions": [
+     "Sitaglitpin",
+     "Placebo"
+    ],
+    "conditions": [
+     "Type 2 Diabetes"
+    ]
+   }
+  ],
+  "Atorvastatin | Type 2 Diabetes Mellitus": [
+   {
+    "nct_id": "NCT05806723",
+    "title": "Effects of High Intensity Statin Therapy on Steroid Hormones and Vitamin D in Type 2 Diabetic Men",
+    "status": "COMPLETED",
+    "start": "2021-03-01",
+    "phases": [
+     "PHASE4"
+    ],
+    "interventions": [
+     "Atorvastatin 40 Mg Oral Tablet"
+    ],
+    "conditions": [
+     "Diabetes Mellitus, Type 2",
+     "Dyslipidemia Associated With Type II Diabetes Mellitus",
+     "Statin Adverse Reaction",
+     "Hypogonadism, Male",
+     "Adrenal Insufficiency",
+     "Vitamin D Deficiency"
+    ]
+   },
+   {
+    "nct_id": "NCT02518503",
+    "title": "High Potency Statins and the Risk of Diabetes",
+    "status": "COMPLETED",
+    "start": "2012-07",
+    "phases": null,
+    "interventions": [
+     "Rosuvastatin (\u226510 mg)",
+     "Atorvastatin (\u226520 mg)",
+     "Simvastatin (\u226540 mg)",
+     "Fluvastatin",
+     "Pravastatin",
+     "Lovastatin",
+     "Rosuvastatin (<10mg)",
+     "Atorvastatin (<20mg)",
+     "Simvastatin (<40 mg)"
+    ],
+    "conditions": [
+     "Diabetes Mellitus, Type 2",
+     "Cardiovascular Disease"
+    ]
+   },
+   {
+    "nct_id": "NCT02125682",
+    "title": "The HDL Particle Protection Study",
+    "status": "COMPLETED",
+    "start": "2012-01",
+    "phases": [
+     "PHASE4"
+    ],
+    "interventions": [
+     "atovastatin 10 mg/day",
+     "Atorvastatin 80 mg/day"
+    ],
+    "conditions": [
+     "Dyslipidemia in Patients With Diabetes Mellitus"
+    ]
+   },
+   {
+    "nct_id": "NCT05306990",
+    "title": "Statins in Patients With Type 2 Diabetes Mellitus and Previous History of Acute Coronary Syndrome",
+    "status": "COMPLETED",
+    "start": "2017-04-20",
+    "phases": [
+     "NA"
+    ],
+    "interventions": [
+     "Atorvastatin 40 Mg Oral Tablet",
+     "Rosuvastatin 20 Mg Oral Tablet"
+    ],
+    "conditions": [
+     "Hydroxymethylglutaryl-CoA Reductase Inhibitors",
+     "Diabetes Mellitus"
+    ]
+   },
+   {
+    "nct_id": "NCT07359105",
+    "title": "Moderate-intensity Statin vs. Individualized LDL-C Target-based Therapy in Older Adults With Type 2 Diabetes (iTARGET-Elderly Study)",
+    "status": "RECRUITING",
+    "start": "2026-03-09",
+    "phases": [
+     "NA"
+    ],
+    "interventions": [
+     "Moderate-intensity statin monotherapy",
+     "Ezetimibe or ezetimibe-statin combination therapy"
+    ],
+    "conditions": [
+     "Dyslipidemia Associated With Type II Diabetes Mellitus"
+    ]
+   },
+   {
+    "nct_id": "NCT05730634",
+    "title": "The Effect of Statin Treatment on Arterial Wall Inflammation as Assessed With 68Ga-DOTATATE PET-CT",
+    "status": "COMPLETED",
+    "start": "2019-06-01",
+    "phases": [
+     "NA"
+    ],
+    "interventions": [
+     "Atorvastatin 40 Mg Oral Tablet"
+    ],
+    "conditions": [
+     "Diabetes Mellitus, Type 2",
+     "Vascular Inflammation"
+    ]
+   },
+   {
+    "nct_id": "NCT06948747",
+    "title": "A Study to Investigate the Effect of AZD5004 on Rosuvastatin, Atorvastatin, Simvastatin, Repaglinide and the Effect of Erythromycin on AZD5004 in Healthy Participants",
+    "status": "COMPLETED",
+    "start": "2025-05-06",
+    "phases": [
+     "PHASE1"
+    ],
+    "interventions": [
+     "AZD5004",
+     "Rosuvastatin",
+     "Erythromycin",
+     "Atorvastatin",
+     "Simvastatin",
+     "Repaglinide"
+    ],
+    "conditions": [
+     "Healthy Participants"
+    ]
+   },
+   {
+    "nct_id": "NCT03018444",
+    "title": "The Effect of HMG-CoA Reductase Inhibition on Postprandial GLP-1 Secretion",
+    "status": "COMPLETED",
+    "start": "2016-10",
+    "phases": [
+     "NA"
+    ],
+    "interventions": [
+     "Atorvastatin",
+     "Placebo"
+    ],
+    "conditions": [
+     "Diabetes Mellitus, Type 2",
+     "Hydroxymethylglutaryl-CoA Reductase Inhibitors"
+    ]
+   },
+   {
+    "nct_id": "NCT02586155",
+    "title": "Effect of RVX000222 on Time to Major Adverse Cardiovascular Events in High-Risk T2DM Subjects With CAD",
+    "status": "COMPLETED",
+    "start": "2015-11",
+    "phases": [
+     "PHASE3"
+    ],
+    "interventions": [
+     "Apabetalone",
+     "Placebo",
+     "Atorvastatin",
+     "Rosuvastatin"
+    ],
+    "conditions": [
+     "Diabetes Mellitus, Type 2",
+     "Coronary Artery Disease"
+    ]
+   },
+   {
+    "nct_id": "NCT02437084",
+    "title": "Relationship Between Insulin Resistance and Statin Induced Type 2 Diabetes, and Integrative Personal Omics Profiling",
+    "status": "COMPLETED",
+    "start": "2015-05",
+    "phases": [
+     "PHASE4"
+    ],
+    "interventions": [
+     "Atorvastatin"
+    ],
+    "conditions": [
+     "Hyperlipidemia",
+     "Insulin Resistance",
+     "Type 2 Diabetes"
+    ]
+   },
+   {
+    "nct_id": "NCT04369664",
+    "title": "CHOlesterol Lowering and Residual Risk in Type 2 Diabetes",
+    "status": "COMPLETED",
+    "start": "2020-08-12",
+    "phases": [
+     "PHASE4"
+    ],
+    "interventions": [
+     "Statin",
+     "PCSK9 inhibitor",
+     "Ezetimibe 10mg"
+    ],
+    "conditions": [
+     "Type 2 Diabetes"
+    ]
+   },
+   {
+    "nct_id": "NCT01588795",
+    "title": "Renal Denervation in Diabetic Nephropathy",
+    "status": "COMPLETED",
+    "start": "2012-04",
+    "phases": [
+     "PHASE4"
+    ],
+    "interventions": [
+     "Percutaneous renal denervation and TMNS",
+     "Standardized antiproteinuric medication regimen includes an angiotensin receptor blocker , a diuretic , 25OH vitamin D3 and a statin"
+    ],
+    "conditions": [
+     "Diabetic Nephropathy",
+     "Persistent Proteinuria With Type II Diabetes"
+    ]
+   },
+   {
+    "nct_id": "NCT01544309",
+    "title": "LIpid Lowering With Highly Potent Statins in Hyperlipidaemia With Type 2 Diabetes patiENts",
+    "status": "COMPLETED",
+    "start": "2012-03",
+    "phases": [
+     "NA"
+    ],
+    "interventions": [
+     "Atorvastatin",
+     "Rosuvastatin"
+    ],
+    "conditions": [
+     "Hypercholesterolemia With Concomitant Type 2 Diabetes"
+    ]
+   },
+   {
+    "nct_id": "NCT03784703",
+    "title": "Type 2 Diabetic Patients Maintained on Statin Therapy",
+    "status": "COMPLETED",
+    "start": "2018-01-01",
+    "phases": [
+     "PHASE4"
+    ],
+    "interventions": [
+     "Atorvastatin 40 Mg Oral Tablet",
+     "Rosuvastatin 10 Mg Oral Tablet"
+    ],
+    "conditions": [
+     "Dyslipidemia Associated With Type II Diabetes Mellitus"
+    ]
+   },
+   {
+    "nct_id": "NCT02947620",
+    "title": "Metformin/Atorvastatin Combination Therapy in Subjects With Type II Diabetes and Dyslipidemia (Phase 3)",
+    "status": "COMPLETED",
+    "start": "2015-08",
+    "phases": [
+     "PHASE3"
+    ],
+    "interventions": [
+     "Metformin/Atorvastatin 1500mg/40mg, QD",
+     "Metformin 1500mg, QD",
+     "Atorvastatin 40mg, QD"
+    ],
+    "conditions": [
+     "Type II Diabetes",
+     "Dyslipidemia"
+    ]
+   },
+   {
+    "nct_id": "NCT01673178",
+    "title": "Multiple Dose Study Of PF-05231023 In Adult Subjects Who Have Poor Lipid Control With And Without Type 2 Diabetes Mellitus",
+    "status": "COMPLETED",
+    "start": "2012-10",
+    "phases": [
+     "PHASE1"
+    ],
+    "interventions": [
+     "Placebo",
+     "25 mg PF-05231023",
+     "50 mg PF-05231023",
+     "100 mg PF-05231023",
+     "150 mg PF-05231023"
+    ],
+    "conditions": [
+     "Diabetes Melliuts, Type 2"
+    ]
+   },
+   {
+    "nct_id": "NCT02842359",
+    "title": "Evaluation of the Fixed-dose Combination of Irbesartan/Atorvastatin in Type 2 Diabetic Patients Diagnosed With Hyperlipidemia and Hypertension",
+    "status": "COMPLETED",
+    "start": "2016-08-23",
+    "phases": [
+     "PHASE4"
+    ],
+    "interventions": [
+     "Irbesartan/atorvastatin fixed dose combination",
+     "Irbesartan SR47436",
+     "Atorvastatin"
+    ],
+    "conditions": [
+     "Type 2 Diabetes Mellitus"
+    ]
+   },
+   {
+    "nct_id": "NCT06723691",
+    "title": "Influence of HRS9531 on Gastric Emptying and Pharmacokinetics of Metformin, Atorvastatin, Warfarin, and Digoxin in Healthy Subjects",
+    "status": "COMPLETED",
+    "start": "2024-12-18",
+    "phases": [
+     "PHASE1"
+    ],
+    "interventions": [
+     "Acetaminophen",
+     "Metformin",
+     "Warfarin",
+     "Atorvastatin",
+     "Digoxin",
+     "HRS9531"
+    ],
+    "conditions": [
+     "Type 2 Diabetes"
+    ]
+   },
+   {
+    "nct_id": "NCT07907965",
+    "title": "A Study on the Safety and Clinical Efficacy of Guominkang in the Treatment of Diabetic Kidney Disease",
+    "status": "ACTIVE_NOT_RECRUITING",
+    "start": "2025-10-20",
+    "phases": [
+     "PHASE2"
+    ],
+    "interventions": [
+     "Guominkang Granules",
+     "Standard Antihypertensive, Antidiabetic, and Lipid-Lowering Regimen"
+    ],
+    "conditions": [
+     "Diabetic Kidney Disease (DKD)",
+     "Type 2 Diabetes",
+     "Albuminuria"
+    ]
+   },
+   {
+    "nct_id": "NCT07534592",
+    "title": "A Study to Investigate the Effect of Elecoglipron on Rosuvastatin and Atorvastatin in Healthy Participants",
+    "status": "ACTIVE_NOT_RECRUITING",
+    "start": "2026-04-16",
+    "phases": [
+     "PHASE1"
+    ],
+    "interventions": [
+     "Elecoglipron",
+     "Atorvastatin",
+     "Rosuvastatin"
+    ],
+    "conditions": [
+     "Healthy Participants"
+    ]
+   },
+   {
+    "nct_id": "NCT05365438",
+    "title": "Atmeg (Atorvastatin and Omega-3 Combination) and Carotid Atherosclerosis in Patients With Type 2 Diabetes and Combined Dyslipidemia",
+    "status": "RECRUITING",
+    "start": "2022-10-01",
+    "phases": [
+     "PHASE4"
+    ],
+    "interventions": [
+     "Omega 3-Atorvastatin",
+     "Omega 3-Atorvastatin",
+     "Atorvastatin-Ezetimibe"
+    ],
+    "conditions": [
+     "Dyslipidemias",
+     "Atherosclerosis",
+     "Diabetes Mellitus, Type 2"
+    ]
+   },
+   {
+    "nct_id": "NCT00522158",
+    "title": "Effects of Achieving Very Low LDL-Cholesterol After Treatment With Statins on Steroidogenesis and Cognition",
+    "status": "COMPLETED",
+    "start": null,
+    "phases": [
+     "PHASE4"
+    ],
+    "interventions": [
+     "simvastatin",
+     "atorvastatin"
+    ],
+    "conditions": [
+     "Type 2 Diabetes Mellitus",
+     "Cardiovascular Disease",
+     "LDL Cholesterol",
+     "Cognition"
+    ]
+   },
+   {
+    "nct_id": "NCT05327595",
+    "title": "A Study of LY3549492 in Participants With Type 2 Diabetes Mellitus (T2DM)",
+    "status": "COMPLETED",
+    "start": "2022-05-09",
+    "phases": [
+     "PHASE1"
+    ],
+    "interventions": [
+     "LY3549492",
+     "Placebo",
+     "Atorvastatin",
+     "Midazolam"
+    ],
+    "conditions": [
+     "Diabetes Mellitus, Type 2"
+    ]
+   },
+   {
+    "nct_id": "NCT06293742",
+    "title": "ECC5004 DDI Study With Atorvastatin, Rosuvastatin, Digoxin and Midazolam in Healthy Participants",
+    "status": "COMPLETED",
+    "start": "2024-02-08",
+    "phases": [
+     "PHASE1"
+    ],
+    "interventions": [
+     "ECC5004",
+     "Midazolam",
+     "Rosuvastatin",
+     "Digoxin",
+     "Atorvastatin"
+    ],
+    "conditions": [
+     "Type 2 Diabetes Mellitus"
+    ]
+   },
+   {
+    "nct_id": "NCT01495013",
+    "title": "A Comparison of Atorvastatin and Glimepiride Fixed Dose Combination and Atorvastatin and Glimepiride Loose Combination in the Treatment of Patients With Type 2 Diabetes Mellitus",
+    "status": "COMPLETED",
+    "start": "2011-12",
+    "phases": [
+     "PHASE3"
+    ],
+    "interventions": [
+     "1mg Glimepiride/10mg Atorvastatin FDC",
+     "2mg Glimepiride/10mg Atorvastatin FDC",
+     "3mg Glimepiride/10mg Atorvastatin FDC",
+     "4mg Glimepiride/10mg Atorvastatin FDC",
+     "1mg Glimepiride/20mg Atorvastatin FDC",
+     "2mg Glimepiride/20mg Atorvastatin FDC",
+     "3mg Glimepiride/20mg Atorvastatin FDC",
+     "4mg Glimepiride/20mg Atorvastatin FDC",
+     "1mg Glimepiride",
+     "2mg Glimepiride",
+     "3mg Glimepiride",
+     "4mg Glimepiride",
+     "10mg Atorvastatin",
+     "20mg Atorvastatin"
+    ],
+    "conditions": [
+     "Diabetes Mellitus, Type 2"
+    ]
+   }
+  ],
+  "Metformin (open-label) | Type 2 Diabetes Mellitus": [
+   {
+    "nct_id": "NCT02280486",
+    "title": "Efficacy and Safety of Saxagliptin VS. Glimepiride in Chinese T2DM Patients Controlled Inadequately With Metformin",
+    "status": "COMPLETED",
+    "start": "2015-01",
+    "phases": [
+     "PHASE4"
+    ],
+    "interventions": [
+     "Saxagliptin",
+     "Glimepiride"
+    ],
+    "conditions": [
+     "Type 2 Diabetes"
+    ]
+   },
+   {
+    "nct_id": "NCT01476475",
+    "title": "Efficacy and Safety of Insulin Glargine/Lixisenatide Fixed Combination Versus Insulin Glargine Alone on Top of Metformin in Type 2 Diabetic Patients",
+    "status": "COMPLETED",
+    "start": "2011-11",
+    "phases": [
+     "PHASE2"
+    ],
+    "interventions": [
+     "Insulin glargine /lixisenatide Fixed Ratio Combination",
+     "Insulin glargine",
+     "Metformin (Background drug)"
+    ],
+    "conditions": [
+     "Type 2 Diabetes Mellitus"
+    ]
+   },
+   {
+    "nct_id": "NCT02039245",
+    "title": "Multiple Dose Pharmacokinetics of Canagliflozin/Metformin 150/1,000 mg Fixed Dose Combination",
+    "status": "COMPLETED",
+    "start": "2014-01",
+    "phases": [
+     "PHASE1"
+    ],
+    "interventions": [
+     "CANA/MET XR FDC"
+    ],
+    "conditions": [
+     "Healthy Volunteers"
+    ]
+   },
+   {
+    "nct_id": "NCT02941367",
+    "title": "Safety Assessment of Lyxumia (Lixisenatide) and Sulfonylurea as Add-on Treatment to Basal Insulin in Uncontrolled Patients With Type 2 Diabetes Mellitus Who Elect to Fast During Ramadan",
+    "status": "COMPLETED",
+    "start": "2017-02-23",
+    "phases": [
+     "PHASE4"
+    ],
+    "interventions": [
+     "Lixisenatide (AVE0010)",
+     "Sulfonylurea",
+     "metformin",
+     "basal insulin"
+    ],
+    "conditions": [
+     "Diabetes Mellitus, Type 2"
+    ]
+   },
+   {
+    "nct_id": "NCT01664624",
+    "title": "Roflumilast Plus Alogliptin Proof-of-Mechanism Study in Type2 Diabetes",
+    "status": "COMPLETED",
+    "start": "2012-07",
+    "phases": [
+     "PHASE1"
+    ],
+    "interventions": [
+     "Roflumilast",
+     "Alogliptin",
+     "Exenatide",
+     "Placebo to roflumilast",
+     "Placebo to alogliptin"
+    ],
+    "conditions": [
+     "Type 2 Diabetes"
+    ]
+   },
+   {
+    "nct_id": "NCT07064486",
+    "title": "A Study of BGM0504 in Participants With Type 2 Diabetes in Indonesia",
+    "status": "ACTIVE_NOT_RECRUITING",
+    "start": "2025-07-04",
+    "phases": [
+     "PHASE3"
+    ],
+    "interventions": [
+     "BGM0504",
+     "BGM0504",
+     "Semaglutide"
+    ],
+    "conditions": [
+     "Type 2 Diabetes (T2DM)"
+    ]
+   },
+   {
+    "nct_id": "NCT01590771",
+    "title": "A Study in China Evaluating the Safety and Efficacy of Adding Sitagliptin to Stable Therapy With Sulfonylurea With or Without Metformin in Participants With Type 2 Diabetes Mellitus (T2DM) (MK-0431-253)",
+    "status": "COMPLETED",
+    "start": "2012-07-09",
+    "phases": [
+     "PHASE3"
+    ],
+    "interventions": [
+     "Sitagliptin",
+     "Placebo",
+     "Gliclazide",
+     "Glimepiride",
+     "Metformin"
+    ],
+    "conditions": [
+     "Type 2 Diabetes Mellitus"
+    ]
+   },
+   {
+    "nct_id": "NCT07213895",
+    "title": "Bioequivalence Study to Compare Empagliflozin/Linagliptin/Metformin HCL 25mg/5mg/1000mg Extended-Release Tablets Versus Trijardy\u00ae XR Extended Release Film Coated Tablets",
+    "status": "COMPLETED",
+    "start": "2025-05-21",
+    "phases": [
+     "PHASE1"
+    ],
+    "interventions": [
+     "Empagliflozin/Linagliptin/Metformin HCL",
+     "Trijardy\u00ae XR Extended release film coated tablets"
+    ],
+    "conditions": [
+     "Type 2 Diabetes Mellitus (T2DM)"
+    ]
+   },
+   {
+    "nct_id": "NCT07057271",
+    "title": "A Study of CJC-1134-PC Injection in Patients With Type 2 Diabetes With Inadequately Controlled Blood Glucose Level After Metformin Monotherapy or Metformin in Combination With Insulin Secretagogues",
+    "status": "COMPLETED",
+    "start": "2021-05-27",
+    "phases": [
+     "PHASE3"
+    ],
+    "interventions": [
+     "CJC-1134-PC Injection",
+     "Placebo"
+    ],
+    "conditions": [
+     "Type 2 Diabetes Mellitus - Poor Control"
+    ]
+   },
+   {
+    "nct_id": "NCT06483243",
+    "title": "Clinical Trial to Compare and Evaluate the Safety and Pharmacokinetic of CKD-501, D745, and D150 for Healthy Subjects in Fed State.",
+    "status": "COMPLETED",
+    "start": "2024-04-04",
+    "phases": [
+     "PHASE1"
+    ],
+    "interventions": [
+     "Test: CKD-383, Reference1: Duvie Tab. 0.5mg, Reference2: Jardiance tablets 25 mg, Reference3: GLUCOPHAGE XR TAB. 1000MG"
+    ],
+    "conditions": [
+     "Type 2 Diabetes Mellitus"
+    ]
+   },
+   {
+    "nct_id": "NCT02058160",
+    "title": "Efficacy and Safety of the Insulin Glargine/Lixisenatide Fixed Ratio Combination Versus Insulin Glargine in Patients With Type 2 Diabetes",
+    "status": "COMPLETED",
+    "start": "2014-01",
+    "phases": [
+     "PHASE3"
+    ],
+    "interventions": [
+     "Insulin glargine/lixisenatide (HOE901/AVE0010)",
+     "Insulin glargine (HOE901)",
+     "Metformin (Background Drug)"
+    ],
+    "conditions": [
+     "Type 2 Diabetes"
+    ]
+   },
+   {
+    "nct_id": "NCT07866066",
+    "title": "Maridebart Cafraglutide Versus Semaglutide in Participants With Type 2 Diabetes",
+    "status": "NOT_YET_RECRUITING",
+    "start": "2026-11-02",
+    "phases": [
+     "PHASE3"
+    ],
+    "interventions": [
+     "Maridebart cafraglutide",
+     "Semaglutide"
+    ],
+    "conditions": [
+     "Diabetes Mellitus, Type 2"
+    ]
+   },
+   {
+    "nct_id": "NCT06257966",
+    "title": "A Phase 3 Study to Evaluate the Efficacy of JY09 Compared With Dulaglutide in Combination Therapy Diabetes Mellitus Type 2 Patients With Metformin",
+    "status": "ACTIVE_NOT_RECRUITING",
+    "start": "2024-07-17",
+    "phases": [
+     "PHASE3"
+    ],
+    "interventions": [
+     "Exendin-4 Fc fusion protein injection(1.2mg\uff09",
+     "Exendin-4 Fc fusion protein injection\uff082.4mg\uff09",
+     "Dulaglutide",
+     "Metformin"
+    ],
+    "conditions": [
+     "Type2 Diabetes Mellitus"
+    ]
+   },
+   {
+    "nct_id": "NCT07093476",
+    "title": "Efficacy and Safety of Add-On Therapy With Empagliflozin in Patients With Type 2 Diabetes on a Background of Alogliptin and Metformin",
+    "status": "RECRUITING",
+    "start": "2025-07-18",
+    "phases": [
+     "PHASE3"
+    ],
+    "interventions": [
+     "Metformin",
+     "Alogliptin",
+     "empagliflozin"
+    ],
+    "conditions": [
+     "T2DM",
+     "Diabete Type 2",
+     "DM"
+    ]
+   },
+   {
+    "nct_id": "NCT01699932",
+    "title": "Efficacy and Safety of the Fixed Dose Combination of Glimepiride+Metformin in Type 2 Diabetic Patients Inadequately Controlled",
+    "status": "COMPLETED",
+    "start": "2012-09",
+    "phases": [
+     "PHASE3"
+    ],
+    "interventions": [
+     "Glimepiride+metformin (Amaryl M\u00ae) - HOE4900"
+    ],
+    "conditions": [
+     "Type 2 Diabetes Mellitus"
+    ]
+   },
+   {
+    "nct_id": "NCT07653477",
+    "title": "Phase III Study of UBT251 Injection in Patients With Type 2 Diabetes With Inadequate Glycemic Control on Metformin \u00b1 Sulfonylurea/SGLT2 Inhibitor Therapy (UNIGUIDE-2)",
+    "status": "RECRUITING",
+    "start": "2026-09-07",
+    "phases": [
+     "PHASE3"
+    ],
+    "interventions": [
+     "UBT251 Injection 2.0 mg group",
+     "UBT251 Injection 4.0 mg group",
+     "UBT251 Injection 6.0 mg group",
+     "Semaglutide Injection"
+    ],
+    "conditions": [
+     "Type 2 Diabetes"
+    ]
+   },
+   {
+    "nct_id": "NCT05680129",
+    "title": "A Phase 3 Study to Evaluate the Efficacy of XW003 Compared With Dulaglutide in Participants With T2DM",
+    "status": "COMPLETED",
+    "start": "2023-01-10",
+    "phases": [
+     "PHASE3"
+    ],
+    "interventions": [
+     "Ecnoglutide high dosage",
+     "Ecnoglutide low dosage",
+     "Dulaglutide",
+     "Metformin"
+    ],
+    "conditions": [
+     "T2DM",
+     "Type 2 Diabetes Mellitus"
+    ]
+   },
+   {
+    "nct_id": "NCT02022254",
+    "title": "Influence of Semaglutide on Pharmacokinetics and Pharmacodynamics of Warfarin and Pharmacokinetics of Metformin in Healthy Subjects",
+    "status": "COMPLETED",
+    "start": "2013-12-17",
+    "phases": [
+     "PHASE1"
+    ],
+    "interventions": [
+     "semaglutide",
+     "placebo",
+     "metformin",
+     "warfarin"
+    ],
+    "conditions": [
+     "Diabetes",
+     "Diabetes Mellitus, Type 2",
+     "Healthy"
+    ]
+   },
+   {
+    "nct_id": "NCT04537923",
+    "title": "A Study of Tirzepatide (LY3298176) Versus Insulin Lispro (U100) in Participants With Type 2 Diabetes Inadequately Controlled on Insulin Glargine (U100) With or Without Metformin",
+    "status": "COMPLETED",
+    "start": "2020-10-19",
+    "phases": [
+     "PHASE3"
+    ],
+    "interventions": [
+     "Tirzepatide",
+     "Insulin Lispro (U100)"
+    ],
+    "conditions": [
+     "Type 2 Diabetes"
+    ]
+   },
+   {
+    "nct_id": "NCT03798054",
+    "title": "Evaluation of Insulin Glargine/Lixisenatide Fixed Ratio Combination in Patients With Type 2 Diabetes Insufficiently Controlled With Oral Antidiabetic Drug(s)",
+    "status": "COMPLETED",
+    "start": "2019-02-15",
+    "phases": [
+     "PHASE3"
+    ],
+    "interventions": [
+     "Insulin glargine/Lixisenatide (HOE901/AVE0010)",
+     "Insulin glargine (HOE901)",
+     "Lixisenatide (AVE0010)",
+     "Metformin",
+     "SGLT2 inhibitor"
+    ],
+    "conditions": [
+     "Type 2 Diabetes Mellitus"
+    ]
+   },
+   {
+    "nct_id": "NCT07519265",
+    "title": "Bioequivalence Study of Chiglitazar/Metformin Extended-Release Tablets",
+    "status": "COMPLETED",
+    "start": "2026-07-09",
+    "phases": [
+     "NA"
+    ],
+    "interventions": [
+     "Chiglitazar/Metformin extended-release fixed-dose combination tablet, dose 1",
+     "Chiglitazar tablet, dose 1",
+     "Metformin extended-release tablet, dose 1",
+     "Chiglitazar/Metformin extended-release fixed-dose combination tablet, dose 2",
+     "Chiglitazar tablet, dose 2",
+     "Metformin extended-release tablet, dose 2"
+    ],
+    "conditions": [
+     "T2DM (Type 2 Diabetes Mellitus)"
+    ]
+   },
+   {
+    "nct_id": "NCT07872358",
+    "title": "Bioequivalence Study to Compare Empagliflozin/Linagliptin/Metformin HCl25 mg/5 mg/1000 mg Extended Release Tablet Versus Trijardy\u00ae XR 25 mg/5 mg/1000 mg Extended- Release Tablets",
+    "status": "COMPLETED",
+    "start": "2026-06-07",
+    "phases": [
+     "PHASE1"
+    ],
+    "interventions": [
+     "Empagliflozin/Linagliptin/Metformin HCl Extended Release Tablet",
+     "Trijardy\u00ae XR Tablets"
+    ],
+    "conditions": [
+     "Type 2 Diabetes Mellitus (T2DM)",
+     "Cardiovascular Diseases"
+    ]
+   },
+   {
+    "nct_id": "NCT01768559",
+    "title": "Efficacy and Safety of Lixisenatide Versus Insulin Glulisine on Top of Insulin Glargine With or Without Metformin in Type 2 Diabetic Patients",
+    "status": "COMPLETED",
+    "start": "2013-01",
+    "phases": [
+     "PHASE3"
+    ],
+    "interventions": [
+     "Lixisenatide (AVE0010)",
+     "Insulin glulisine QD",
+     "Insulin glulisine TID",
+     "Insulin Glargine (Mandatory background drug)",
+     "Metformin (Background drug)"
+    ],
+    "conditions": [
+     "Type 2 Diabetes"
+    ]
+   },
+   {
+    "nct_id": "NCT01747083",
+    "title": "Food-Effect Bioavailability Study of FDC(Gemigliptin/Metformin HCl Sustained Release) 50/1000mg(25/500mg x 2tablets)",
+    "status": "COMPLETED",
+    "start": "2013-01",
+    "phases": [
+     "PHASE1"
+    ],
+    "interventions": [
+     "FDC(gemigliptin/metformin HCl sustained release 50/1000mg(25/500mg x 2tablets))"
+    ],
+    "conditions": [
+     "Type 2 Diabetes"
+    ]
+   },
+   {
+    "nct_id": "NCT01513590",
+    "title": "A Trial Comparing Efficacy and Safety of Insulin Degludec/Insulin Aspart and BIAsp 30 in Insulin na\u00efve Subjects With Type 2 Diabetes",
+    "status": "COMPLETED",
+    "start": "2012-01-16",
+    "phases": [
+     "PHASE3"
+    ],
+    "interventions": [
+     "insulin degludec/insulin aspart"
+    ],
+    "conditions": [
+     "Diabetes",
+     "Diabetes Mellitus, Type 2"
+    ]
+   },
+   {
+    "nct_id": "NCT01841697",
+    "title": "Study to Evaluate the Safety and Efficacy of the Addition of Omarigliptin (MK-3102) Compared With the Addition of Sitagliptin in Participants With Type 2 Diabetes Mellitus With Inadequate Glycemic Control on Metformin (MK-3102-026)",
+    "status": "COMPLETED",
+    "start": "2013-06-13",
+    "phases": [
+     "PHASE3"
+    ],
+    "interventions": [
+     "Omarigliptin",
+     "Sitagliptin",
+     "Placebo to omarigliptin",
+     "Placebo to Sitagliptin",
+     "Open-label Metformin",
+     "Open-label Glimepiride"
+    ],
+    "conditions": [
+     "Type 2 Diabetes"
+    ]
+   },
+   {
+    "nct_id": "NCT06863532",
+    "title": "Efficacy and Safety Comparison of Cofrogliptin Add-on Versus Metformin Dose-escalation in Type 2 Diabetes Patients Inadequately Controlled With SGLT-2 Inhibitors Plus Low-Dose Metformin:A Multicenter, Open-Label Trial",
+    "status": "RECRUITING",
+    "start": "2025-03-30",
+    "phases": [
+     "NA"
+    ],
+    "interventions": [
+     "Cofrogliptin+SGLT2i+Metformin",
+     "Metformin dose escalation"
+    ],
+    "conditions": [
+     "Type 2 Diabetes"
+    ]
+   },
+   {
+    "nct_id": "NCT04090580",
+    "title": "Impact on Glycemic Variability in Newly Onset T2DM Patients Initiating Dapagliflozin Plus Metformin Versus Metformin Alone",
+    "status": "COMPLETED",
+    "start": "2019-10-27",
+    "phases": [
+     "PHASE3"
+    ],
+    "interventions": [
+     "Continuous glucose monitoring"
+    ],
+    "conditions": [
+     "Type 2 Diabetes"
+    ]
+   }
+  ],
+  "Glimepiride (open-label) | Type 2 Diabetes Mellitus": [
+   {
+    "nct_id": "NCT02280486",
+    "title": "Efficacy and Safety of Saxagliptin VS. Glimepiride in Chinese T2DM Patients Controlled Inadequately With Metformin",
+    "status": "COMPLETED",
+    "start": "2015-01",
+    "phases": [
+     "PHASE4"
+    ],
+    "interventions": [
+     "Saxagliptin",
+     "Glimepiride"
+    ],
+    "conditions": [
+     "Type 2 Diabetes"
+    ]
+   },
+   {
+    "nct_id": "NCT01590771",
+    "title": "A Study in China Evaluating the Safety and Efficacy of Adding Sitagliptin to Stable Therapy With Sulfonylurea With or Without Metformin in Participants With Type 2 Diabetes Mellitus (T2DM) (MK-0431-253)",
+    "status": "COMPLETED",
+    "start": "2012-07-09",
+    "phases": [
+     "PHASE3"
+    ],
+    "interventions": [
+     "Sitagliptin",
+     "Placebo",
+     "Gliclazide",
+     "Glimepiride",
+     "Metformin"
+    ],
+    "conditions": [
+     "Type 2 Diabetes Mellitus"
+    ]
+   },
+   {
+    "nct_id": "NCT01699932",
+    "title": "Efficacy and Safety of the Fixed Dose Combination of Glimepiride+Metformin in Type 2 Diabetic Patients Inadequately Controlled",
+    "status": "COMPLETED",
+    "start": "2012-09",
+    "phases": [
+     "PHASE3"
+    ],
+    "interventions": [
+     "Glimepiride+metformin (Amaryl M\u00ae) - HOE4900"
+    ],
+    "conditions": [
+     "Type 2 Diabetes Mellitus"
+    ]
+   },
+   {
+    "nct_id": "NCT01841697",
+    "title": "Study to Evaluate the Safety and Efficacy of the Addition of Omarigliptin (MK-3102) Compared With the Addition of Sitagliptin in Participants With Type 2 Diabetes Mellitus With Inadequate Glycemic Control on Metformin (MK-3102-026)",
+    "status": "COMPLETED",
+    "start": "2013-06-13",
+    "phases": [
+     "PHASE3"
+    ],
+    "interventions": [
+     "Omarigliptin",
+     "Sitagliptin",
+     "Placebo to omarigliptin",
+     "Placebo to Sitagliptin",
+     "Open-label Metformin",
+     "Open-label Glimepiride"
+    ],
+    "conditions": [
+     "Type 2 Diabetes"
+    ]
+   },
+   {
+    "nct_id": "NCT01717313",
+    "title": "A Study to Assess the Safety and Efficacy of Omarigliptin (MK-3102) in Participants With Type 2 Diabetes Mellitus (T2DM) and Inadequate Glycemic Control (MK-3102-011)",
+    "status": "COMPLETED",
+    "start": "2012-12-05",
+    "phases": [
+     "PHASE3"
+    ],
+    "interventions": [
+     "Omarigliptin",
+     "Placebo to Omarigliptin",
+     "Metformin",
+     "Placebo to metformin",
+     "Glimepiride"
+    ],
+    "conditions": [
+     "Type 2 Diabetes Mellitus"
+    ]
+   },
+   {
+    "nct_id": "NCT01459809",
+    "title": "Efficacy and Safety Comparison of Metformin/Glimepiride Combination Versus Each Compound Alone in New Diagnosed Type 2 Diabetes Patients",
+    "status": "COMPLETED",
+    "start": "2012-02",
+    "phases": [
+     "PHASE3"
+    ],
+    "interventions": [
+     "GLIMEPIRIDE",
+     "METFORMIN"
+    ],
+    "conditions": [
+     "Diabetes Mellitus, Type 2"
+    ]
+   },
+   {
+    "nct_id": "NCT01958671",
+    "title": "A Study of the Efficacy and Safety of Ertugliflozin Monotherapy in the Treatment of Participants With Type 2 Diabetes Mellitus and Inadequate Glycemic Control Despite Diet and Exercise (MK-8835-003, VERTIS MONO)",
+    "status": "COMPLETED",
+    "start": "2013-10-09",
+    "phases": [
+     "PHASE3"
+    ],
+    "interventions": [
+     "Ertugliflozin 5 mg",
+     "Ertugliflozin 10 mg",
+     "Placebo to Ertugliflozin",
+     "Metformin",
+     "Placebo to Metformin",
+     "Glimepiride"
+    ],
+    "conditions": [
+     "Type 2 Diabetes Mellitus"
+    ]
+   },
+   {
+    "nct_id": "NCT04237493",
+    "title": "Dosage Reduction and Acute Glycemic Complications in People With Type 2 Diabetes Who Fast During Ramadan",
+    "status": "COMPLETED",
+    "start": "2017-02-14",
+    "phases": [
+     "PHASE4"
+    ],
+    "interventions": [
+     "Metformin and Glimepiride (Low Dosage)",
+     "Metformin and Vildagliptin (Low Dosage)",
+     "Metformin and Insulin Glargine U100 (Low Dosage)",
+     "Metformin, Insulin Glargine U100, and Human Regular Insulin (Low Dosage)",
+     "Metformin and Glimepiride (Regular Dosage)",
+     "Metformin and Vildagliptin (Regular Dosage)",
+     "Metformin and Insulin Glargine U100 (Regular Dosage)",
+     "Metformin, Insulin Glargine U100, and Human Regular Insulin (Regular Dosage)"
+    ],
+    "conditions": [
+     "Diabetes Mellitus, Type 2"
+    ]
+   },
+   {
+    "nct_id": "NCT01649466",
+    "title": "Safety and Efficacy of Vildagliptin Versus NPH Insulin add-on to Glimepiride in Type 2 Diabetes Mellitus Patients.",
+    "status": "COMPLETED",
+    "start": "2012-08",
+    "phases": [
+     "PHASE4"
+    ],
+    "interventions": [
+     "LAF237",
+     "Protaphane"
+    ],
+    "conditions": [
+     "Type 2 Diabetes Mellitus"
+    ]
+   },
+   {
+    "nct_id": "NCT01697592",
+    "title": "Omarigliptin (MK-3102) Clinical Trial - Add-on to Oral Antihyperglycemic Agent Study in Japanese Participants With Type 2 Diabetes Mellitus (MK-3102-015)",
+    "status": "COMPLETED",
+    "start": "2012-10-24",
+    "phases": [
+     "PHASE3"
+    ],
+    "interventions": [
+     "Omarigliptin",
+     "Matching placebo to omarigliptin"
+    ],
+    "conditions": [
+     "Type 2 Diabetes Mellitus"
+    ]
+   },
+   {
+    "nct_id": "NCT02312063",
+    "title": "Dietary Impacts on Glucose-lowering Effects of Sitagliptin in Type 2 Diabetes",
+    "status": "COMPLETED",
+    "start": "2015-02",
+    "phases": [
+     "PHASE4"
+    ],
+    "interventions": [
+     "Sitagliptin",
+     "Glimepiride"
+    ],
+    "conditions": [
+     "Diabetes Mellitus, Type 2"
+    ]
+   },
+   {
+    "nct_id": "NCT02973477",
+    "title": "Dapagliflozin and Measures of Cardiovascular Autonomic Function in Patients With Type 2 Diabetes (T2D)",
+    "status": "COMPLETED",
+    "start": "2017-01-12",
+    "phases": [
+     "PHASE4"
+    ],
+    "interventions": [
+     "Dapagliflozin",
+     "Glimepiride"
+    ],
+    "conditions": [
+     "Type2 Diabetes",
+     "Cardiovascular Diseases"
+    ]
+   },
+   {
+    "nct_id": "NCT07365358",
+    "title": "Evaluate the Efficacy and Safety of Empagliflozin or Glimepiride Combination Therapy in Type 2 Diabetes Mellitus Patients",
+    "status": "NOT_YET_RECRUITING",
+    "start": "2026-03",
+    "phases": [
+     "PHASE4"
+    ],
+    "interventions": [
+     "empagliflozin 10mg",
+     "Glimepiride 1mg"
+    ],
+    "conditions": [
+     "Diabete Type 2"
+    ]
+   },
+   {
+    "nct_id": "NCT01704261",
+    "title": "Addition of Omarigliptin (MK-3102) to Participants With Type 2 Diabetes Mellitus Who Have Inadequate Glycemic Control on Combination Therapy With Glimepiride and Metformin (MK-3102-022)",
+    "status": "COMPLETED",
+    "start": "2012-10-18",
+    "phases": [
+     "PHASE3"
+    ],
+    "interventions": [
+     "Omarigliptin",
+     "Matching placebo to Omarigliptin",
+     "Glimepiride",
+     "Metformin"
+    ],
+    "conditions": [
+     "Type 2 Diabetes Mellitus"
+    ]
+   },
+   {
+    "nct_id": "NCT01682759",
+    "title": "A Study of the Safety and Efficacy of Omarigliptin (MK-3102) Compared With Glimepiride in Participants With Type 2 Diabetes Mellitus With Inadequate Glycemic Control on Metformin (MK-3102-016)",
+    "status": "COMPLETED",
+    "start": "2012-09-10",
+    "phases": [
+     "PHASE3"
+    ],
+    "interventions": [
+     "Omarigliptin",
+     "Placebo to Omarigliptin",
+     "Glimepiride",
+     "Glimepiride Placebo",
+     "Metformin",
+     "Insulin Glargine"
+    ],
+    "conditions": [
+     "Type 2 Diabetes Mellitus"
+    ]
+   },
+   {
+    "nct_id": "NCT02630706",
+    "title": "A Study to Evaluate the Efficacy and Safety of Ertugliflozin in Asian Participants With Type 2 Diabetes and Inadequate Glycemic Control on Metformin Monotherapy (MK-8835-012)",
+    "status": "COMPLETED",
+    "start": "2015-12-16",
+    "phases": [
+     "PHASE3"
+    ],
+    "interventions": [
+     "Ertugliflozin 5 mg",
+     "Ertugliflozin 15 mg",
+     "Placebo matching ertugliflozin",
+     "Metformin",
+     "Glimepiride"
+    ],
+    "conditions": [
+     "Type 2 Diabetes Mellitus"
+    ]
+   },
+   {
+    "nct_id": "NCT01755156",
+    "title": "A Study to Evaluate the Safety, Tolerability, and Efficacy of the Addition of Omarigliptin (MK-3102) to Participants With Type 2 Diabetes Mellitus Who Have Inadequate Glycemic Control on Metformin Therapy (MK-3102-024)",
+    "status": "COMPLETED",
+    "start": "2013-01-11",
+    "phases": [
+     "PHASE3"
+    ],
+    "interventions": [
+     "Omarigliptin",
+     "Matching placebo to omarigliptin",
+     "Glimepiride",
+     "Matching placebo to glimepiride",
+     "Insulin glargine",
+     "Metformin"
+    ],
+    "conditions": [
+     "Type 2 Diabetes Mellitus"
+    ]
+   },
+   {
+    "nct_id": "NCT02036515",
+    "title": "Safety and Efficacy of Ertugliflozin in the Treatment of Participants With Type 2 Diabetes Mellitus Who Have Inadequate Glycemic Control on Metformin and Sitagliptin (MK-8835-006; VERTIS SITA2)",
+    "status": "COMPLETED",
+    "start": "2014-03-12",
+    "phases": [
+     "PHASE3"
+    ],
+    "interventions": [
+     "Ertugliflozin 5 mg",
+     "Ertugliflozin 15 mg",
+     "Placebo for ertugliflozin 5 mg",
+     "Metformin",
+     "Sitagliptin",
+     "Glimepiride",
+     "Insulin",
+     "Placebo for ertugliflozin 10 mg"
+    ],
+    "conditions": [
+     "Type 2 Diabetes Mellitus"
+    ]
+   },
+   {
+    "nct_id": "NCT07907965",
+    "title": "A Study on the Safety and Clinical Efficacy of Guominkang in the Treatment of Diabetic Kidney Disease",
+    "status": "ACTIVE_NOT_RECRUITING",
+    "start": "2025-10-20",
+    "phases": [
+     "PHASE2"
+    ],
+    "interventions": [
+     "Guominkang Granules",
+     "Standard Antihypertensive, Antidiabetic, and Lipid-Lowering Regimen"
+    ],
+    "conditions": [
+     "Diabetic Kidney Disease (DKD)",
+     "Type 2 Diabetes",
+     "Albuminuria"
+    ]
+   },
+   {
+    "nct_id": "NCT01890629",
+    "title": "Effects of Gemigliptin Versus Sitagliptin or Glimepiride With Metformin on Glucose Variability(MAGE, Glucose SD) Patients With Type 2 DM(STABLE Study)",
+    "status": "COMPLETED",
+    "start": "2013-05",
+    "phases": [
+     "PHASE4"
+    ],
+    "interventions": [
+     "Gemigliptin + Metformin / Sitagliptin + Metformin / Glimepiride + Metformin"
+    ],
+    "conditions": [
+     "Type 2 Diabetes Mellitus"
+    ]
+   },
+   {
+    "nct_id": "NCT01999218",
+    "title": "Ertugliflozin vs. Glimepiride in Type 2 Diabetes Mellitus (T2DM) Participants on Metformin (MK-8835-002)",
+    "status": "COMPLETED",
+    "start": "2013-12-16",
+    "phases": [
+     "PHASE3"
+    ],
+    "interventions": [
+     "Ertugliflozin 5 mg",
+     "Ertugliflozin 10 mg",
+     "Glimerpiride",
+     "Placebo to Ertugliflozin",
+     "Placebo to Glimepiride",
+     "Metformin",
+     "Sitagliptin"
+    ],
+    "conditions": [
+     "Type 2 Diabetes Mellitus"
+    ]
+   },
+   {
+    "nct_id": "NCT02099110",
+    "title": "Ertugliflozin and Sitagliptin Co-administration Factorial Study (VERTIS FACTORAL, MK-8835-005)",
+    "status": "COMPLETED",
+    "start": "2014-04-22",
+    "phases": [
+     "PHASE3"
+    ],
+    "interventions": [
+     "Matching Placebo to Ertugliflozin 5 mg",
+     "Matching Placebo to Ertugliflozin 10 mg",
+     "Matching Placebo to sitagliptin 100 mg",
+     "Ertugliflozin 5 mg",
+     "Ertugliflozin 10 mg",
+     "Sitagliptin 100 mg",
+     "Metformin >= 1500 mg/day",
+     "Insulin Glargine Rescue Medication",
+     "Glimepiride Rescue Medication"
+    ],
+    "conditions": [
+     "Type 2 Diabetes Mellitus"
+    ]
+   },
+   {
+    "nct_id": "NCT01709305",
+    "title": "A Study of the Safety and Efficacy of Glimepiride, Gliclazide, Repaglinide or Acarbose When Added to Sitagliptin + Metformin Combination Therapy in Chinese Participants With Diabetes (MK-0431-313)",
+    "status": "COMPLETED",
+    "start": "2012-11-08",
+    "phases": [
+     "PHASE4"
+    ],
+    "interventions": [
+     "Metformin",
+     "Sitagliptin",
+     "Acarbose",
+     "Repaglinide",
+     "Glimepiride",
+     "Gliclazide"
+    ],
+    "conditions": [
+     "Type 2 Diabetes Mellitus"
+    ]
+   },
+   {
+    "nct_id": "NCT02226003",
+    "title": "Efficacy and Safety of Ertugliflozin (MK-8835/PF-04971729) With Sitagliptin in the Treatment of Participants With Type 2 Diabetes Mellitus (T2DM) With Inadequate Glycemic Control on Diet and Exercise (MK-8835-017)",
+    "status": "COMPLETED",
+    "start": "2014-09-23",
+    "phases": [
+     "PHASE3"
+    ],
+    "interventions": [
+     "Ertugliflozin",
+     "Sitagliptin",
+     "Placebo to Ertugliflozin",
+     "Placebo to Sitagliptin",
+     "Glimepiride"
+    ],
+    "conditions": [
+     "Type 2 Diabetes Mellitus"
+    ]
+   },
+   {
+    "nct_id": "NCT02033889",
+    "title": "A Study To Evaluate The Efficacy And Safety Of Ertugliflozin In Participants With Type 2 Diabetes Mellitus And Inadequate Glycemic Control On Metformin Monotherapy (MK-8835-007).",
+    "status": "COMPLETED",
+    "start": "2013-12-13",
+    "phases": [
+     "PHASE3"
+    ],
+    "interventions": [
+     "Ertugliflozin 5 mg",
+     "Ertugliflozin 15 mg",
+     "Placebo to Ertugliflozin",
+     "Glimepiride",
+     "Placebo to Glimepiride",
+     "Basal Insulin",
+     "Metformin"
+    ],
+    "conditions": [
+     "Type 2 Diabetes Mellitus"
+    ]
+   }
+  ],
+  "Glimepiride (double-blind) | Type 2 Diabetes Mellitus": [
+   {
+    "nct_id": "NCT03332771",
+    "title": "Efficacy and Safety of Sotagliflozin Versus Glimepiride and Placebo in Participants With Type 2 Diabetes Mellitus That Are Taking Metformin Monotherapy",
+    "status": "COMPLETED",
+    "start": "2017-12-01",
+    "phases": [
+     "PHASE3"
+    ],
+    "interventions": [
+     "Sotagliflozin (SAR439954)",
+     "Glimepiride",
+     "Metformin",
+     "Placebo",
+     "Placebo"
+    ],
+    "conditions": [
+     "Type 2 Diabetes Mellitus"
+    ]
+   },
+   {
+    "nct_id": "NCT01590771",
+    "title": "A Study in China Evaluating the Safety and Efficacy of Adding Sitagliptin to Stable Therapy With Sulfonylurea With or Without Metformin in Participants With Type 2 Diabetes Mellitus (T2DM) (MK-0431-253)",
+    "status": "COMPLETED",
+    "start": "2012-07-09",
+    "phases": [
+     "PHASE3"
+    ],
+    "interventions": [
+     "Sitagliptin",
+     "Placebo",
+     "Gliclazide",
+     "Glimepiride",
+     "Metformin"
+    ],
+    "conditions": [
+     "Type 2 Diabetes Mellitus"
+    ]
+   },
+   {
+    "nct_id": "NCT02419612",
+    "title": "A 52-week International, Multicenter Trial With a Long -Term Extension to Evaluate Saxagliptin With Dapagliflozin in Combination With Metformin Compared to Glimepiride in Combination With Metformin in Type 2 Diabetes Who Have Inadequate Glycemic Control on Metformin Alone",
+    "status": "COMPLETED",
+    "start": "2015-08-14",
+    "phases": [
+     "PHASE3"
+    ],
+    "interventions": [
+     "Saxagliptin",
+     "Dapagliflozin",
+     "Glimepiride",
+     "Placebo"
+    ],
+    "conditions": [
+     "Diabetes"
+    ]
+   },
+   {
+    "nct_id": "NCT01841697",
+    "title": "Study to Evaluate the Safety and Efficacy of the Addition of Omarigliptin (MK-3102) Compared With the Addition of Sitagliptin in Participants With Type 2 Diabetes Mellitus With Inadequate Glycemic Control on Metformin (MK-3102-026)",
+    "status": "COMPLETED",
+    "start": "2013-06-13",
+    "phases": [
+     "PHASE3"
+    ],
+    "interventions": [
+     "Omarigliptin",
+     "Sitagliptin",
+     "Placebo to omarigliptin",
+     "Placebo to Sitagliptin",
+     "Open-label Metformin",
+     "Open-label Glimepiride"
+    ],
+    "conditions": [
+     "Type 2 Diabetes"
+    ]
+   },
+   {
+    "nct_id": "NCT01494987",
+    "title": "Ranolazine When Added to Glimepiride in Subjects With Type 2 Diabetes Mellitus",
+    "status": "COMPLETED",
+    "start": "2012-01",
+    "phases": [
+     "PHASE3"
+    ],
+    "interventions": [
+     "Ranolazine",
+     "Placebo",
+     "Glimepiride",
+     "Diet",
+     "Exercise"
+    ],
+    "conditions": [
+     "Type 2 Diabetes Mellitus"
+    ]
+   },
+   {
+    "nct_id": "NCT01958671",
+    "title": "A Study of the Efficacy and Safety of Ertugliflozin Monotherapy in the Treatment of Participants With Type 2 Diabetes Mellitus and Inadequate Glycemic Control Despite Diet and Exercise (MK-8835-003, VERTIS MONO)",
+    "status": "COMPLETED",
+    "start": "2013-10-09",
+    "phases": [
+     "PHASE3"
+    ],
+    "interventions": [
+     "Ertugliflozin 5 mg",
+     "Ertugliflozin 10 mg",
+     "Placebo to Ertugliflozin",
+     "Metformin",
+     "Placebo to Metformin",
+     "Glimepiride"
+    ],
+    "conditions": [
+     "Type 2 Diabetes Mellitus"
+    ]
+   },
+   {
+    "nct_id": "NCT01699737",
+    "title": "Safety and Efficacy Study of JTT-851 in Patients With Type 2 Diabetes Mellitus",
+    "status": "COMPLETED",
+    "start": "2012-09",
+    "phases": [
+     "PHASE2"
+    ],
+    "interventions": [
+     "JTT-851",
+     "Glimepiride",
+     "Placebo for Active",
+     "Placebo for comparator"
+    ],
+    "conditions": [
+     "Type 2 Diabetes Mellitus"
+    ]
+   },
+   {
+    "nct_id": "NCT07288749",
+    "title": "Efficacy Evaluation of Glimepiride in Patients With Type 2 Diabetes Mellitus and Chronic Heart Failure With Reduced Ejection Fraction.",
+    "status": "NOT_YET_RECRUITING",
+    "start": "2026-01-01",
+    "phases": [
+     "PHASE3"
+    ],
+    "interventions": [
+     "Glimepiride (oral)",
+     "Placebo"
+    ],
+    "conditions": [
+     "Type 2 Diabetes Mellitus (T2DM)",
+     "Chronic Heart Failure (CHF)"
+    ]
+   },
+   {
+    "nct_id": "NCT01703286",
+    "title": "Trial to Assess the Influence of 4 Weeks' Treatment With Linagliptin as Compared to Glimepiride and Placebo on Endothelial Function in Patients With Type 2 Diabetes Using FMD (Flow-Mediated Vasodilation)",
+    "status": "COMPLETED",
+    "start": "2012-10",
+    "phases": [
+     "PHASE1"
+    ],
+    "interventions": [
+     "Placebo",
+     "Linagliptin",
+     "Placebo",
+     "Placebo",
+     "Placebo",
+     "Glimepiride"
+    ],
+    "conditions": [
+     "Diabetes Mellitus, Type 2"
+    ]
+   },
+   {
+    "nct_id": "NCT02106104",
+    "title": "Renal Effects of DPP-4 Inhibitor Linagliptin in Type 2 Diabetes",
+    "status": "COMPLETED",
+    "start": "2014-03",
+    "phases": [
+     "PHASE4"
+    ],
+    "interventions": [
+     "Linagliptin 5 mg QD (N=24)",
+     "Glimepiride 1 mg QD (N=24)"
+    ],
+    "conditions": [
+     "Type 2 Diabetes"
+    ]
+   },
+   {
+    "nct_id": "NCT01610934",
+    "title": "The Effects of GLP-1 in Maturity-Onset Diabetes of The Young (MODY)",
+    "status": "COMPLETED",
+    "start": "2012-08",
+    "phases": [
+     "PHASE2",
+     "PHASE3"
+    ],
+    "interventions": [
+     "liraglutide",
+     "Glimepiride"
+    ],
+    "conditions": [
+     "Maturity-onset Diabetes of the Young"
+    ]
+   },
+   {
+    "nct_id": "NCT01697592",
+    "title": "Omarigliptin (MK-3102) Clinical Trial - Add-on to Oral Antihyperglycemic Agent Study in Japanese Participants With Type 2 Diabetes Mellitus (MK-3102-015)",
+    "status": "COMPLETED",
+    "start": "2012-10-24",
+    "phases": [
+     "PHASE3"
+    ],
+    "interventions": [
+     "Omarigliptin",
+     "Matching placebo to omarigliptin"
+    ],
+    "conditions": [
+     "Type 2 Diabetes Mellitus"
+    ]
+   },
+   {
+    "nct_id": "NCT01704261",
+    "title": "Addition of Omarigliptin (MK-3102) to Participants With Type 2 Diabetes Mellitus Who Have Inadequate Glycemic Control on Combination Therapy With Glimepiride and Metformin (MK-3102-022)",
+    "status": "COMPLETED",
+    "start": "2012-10-18",
+    "phases": [
+     "PHASE3"
+    ],
+    "interventions": [
+     "Omarigliptin",
+     "Matching placebo to Omarigliptin",
+     "Glimepiride",
+     "Metformin"
+    ],
+    "conditions": [
+     "Type 2 Diabetes Mellitus"
+    ]
+   },
+   {
+    "nct_id": "NCT01682759",
+    "title": "A Study of the Safety and Efficacy of Omarigliptin (MK-3102) Compared With Glimepiride in Participants With Type 2 Diabetes Mellitus With Inadequate Glycemic Control on Metformin (MK-3102-016)",
+    "status": "COMPLETED",
+    "start": "2012-09-10",
+    "phases": [
+     "PHASE3"
+    ],
+    "interventions": [
+     "Omarigliptin",
+     "Placebo to Omarigliptin",
+     "Glimepiride",
+     "Glimepiride Placebo",
+     "Metformin",
+     "Insulin Glargine"
+    ],
+    "conditions": [
+     "Type 2 Diabetes Mellitus"
+    ]
+   },
+   {
+    "nct_id": "NCT02630706",
+    "title": "A Study to Evaluate the Efficacy and Safety of Ertugliflozin in Asian Participants With Type 2 Diabetes and Inadequate Glycemic Control on Metformin Monotherapy (MK-8835-012)",
+    "status": "COMPLETED",
+    "start": "2015-12-16",
+    "phases": [
+     "PHASE3"
+    ],
+    "interventions": [
+     "Ertugliflozin 5 mg",
+     "Ertugliflozin 15 mg",
+     "Placebo matching ertugliflozin",
+     "Metformin",
+     "Glimepiride"
+    ],
+    "conditions": [
+     "Type 2 Diabetes Mellitus"
+    ]
+   },
+   {
+    "nct_id": "NCT01755156",
+    "title": "A Study to Evaluate the Safety, Tolerability, and Efficacy of the Addition of Omarigliptin (MK-3102) to Participants With Type 2 Diabetes Mellitus Who Have Inadequate Glycemic Control on Metformin Therapy (MK-3102-024)",
+    "status": "COMPLETED",
+    "start": "2013-01-11",
+    "phases": [
+     "PHASE3"
+    ],
+    "interventions": [
+     "Omarigliptin",
+     "Matching placebo to omarigliptin",
+     "Glimepiride",
+     "Matching placebo to glimepiride",
+     "Insulin glargine",
+     "Metformin"
+    ],
+    "conditions": [
+     "Type 2 Diabetes Mellitus"
+    ]
+   },
+   {
+    "nct_id": "NCT02036515",
+    "title": "Safety and Efficacy of Ertugliflozin in the Treatment of Participants With Type 2 Diabetes Mellitus Who Have Inadequate Glycemic Control on Metformin and Sitagliptin (MK-8835-006; VERTIS SITA2)",
+    "status": "COMPLETED",
+    "start": "2014-03-12",
+    "phases": [
+     "PHASE3"
+    ],
+    "interventions": [
+     "Ertugliflozin 5 mg",
+     "Ertugliflozin 15 mg",
+     "Placebo for ertugliflozin 5 mg",
+     "Metformin",
+     "Sitagliptin",
+     "Glimepiride",
+     "Insulin",
+     "Placebo for ertugliflozin 10 mg"
+    ],
+    "conditions": [
+     "Type 2 Diabetes Mellitus"
+    ]
+   }
+  ]
+ }
+}

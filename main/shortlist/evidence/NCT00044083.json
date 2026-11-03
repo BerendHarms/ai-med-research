@@ -1,0 +1,171 @@
+{
+ "nct_id": "NCT00044083",
+ "title": "Clinical Trial of Tolcapone for Cognition in Schizophrenia",
+ "official_title": "Randomized, Double-Blinded, Placebo Controlled Study of the Effects of Tolcapone and Entacapone on Cognitive Function in Patients With Schizophrenia and Normal Controls Based on COMT Genotype",
+ "conditions": [
+  "Schizophrenia"
+ ],
+ "phases": [
+  "PHASE2"
+ ],
+ "sponsor": {
+  "name": "National Institute of Mental Health (NIMH)",
+  "class": "NIH"
+ },
+ "start": "2002-08",
+ "completion": "2015-12",
+ "why_stopped": "Scientific Director request to use resources for other studies",
+ "enrollment": {
+  "count": 210,
+  "type": "ACTUAL"
+ },
+ "arm_groups": [
+  {
+   "label": "Placebo Arm",
+   "type": "PLACEBO_COMPARATOR",
+   "description": "Placebo one week",
+   "interventionNames": [
+    "Other: Placebo"
+   ]
+  },
+  {
+   "label": "Tolcapone Arm",
+   "type": "ACTIVE_COMPARATOR",
+   "description": "Tolcapone one week",
+   "interventionNames": [
+    "Drug: Tolcapone"
+   ]
+  }
+ ],
+ "interventions": [
+  {
+   "type": "DRUG",
+   "name": "Tolcapone",
+   "other_names": [
+    "Tasmar"
+   ]
+  }
+ ],
+ "signal": {
+  "outcome_index": 0,
+  "title": "N-Back Task Performance",
+  "time_frame": "At end of treatment period (at 7th day for first intervention and at 21st day for second intervention)",
+  "param_type": "MEAN",
+  "unit": "% of Correct Trials",
+  "groups": {
+   "OG000": "Healthy Volunteer on Placebo",
+   "OG001": "Healthy Volunteer Tolcapone",
+   "OG002": "Patient on Placebo",
+   "OG003": "Patients on Tolcapone"
+  },
+  "comparisons": [
+   {
+    "level": "A",
+    "groups": [
+     "OG003"
+    ],
+    "controls": [
+     "OG002"
+    ],
+    "significant": true,
+    "direction": 1,
+    "p": null,
+    "p_raw": "0.0034",
+    "test": "posted_p",
+    "ci": null
+   }
+  ],
+  "threshold": 0.05
+ },
+ "j1_subtype": "EXPLICIT_BUSINESS",
+ "openfda": {
+  "Tolcapone": {
+   "drugsfda": [
+    {
+     "application": "NDA020697",
+     "sponsor": "BAUSCH",
+     "brand": [
+      "TASMAR",
+      "TOLCAPONE"
+     ],
+     "products": [
+      "TASMAR",
+      "TASMAR"
+     ],
+     "first_approval": "19980129"
+    },
+    {
+     "application": "ANDA208937",
+     "sponsor": "INGENUS PHARMS LLC",
+     "brand": [
+      "TOLCAPONE"
+     ],
+     "products": [
+      "TOLCAPONE"
+     ],
+     "first_approval": "20180807"
+    }
+   ],
+   "labels": [
+    {
+     "generic": [
+      "TOLCAPONE"
+     ],
+     "brand": [
+      "Tasmar"
+     ],
+     "indications": "INDICATIONS: TASMAR is indicated as an adjunct to levodopa and carbidopa for the treatment of the signs and symptoms of idiopathic Parkinson's disease. Because of the risk of potentially fatal, acute fulminant liver failure, TASMAR (tolcapone) should ordinarily be used in patients with Parkinson's disease on l-dopa/carbidopa who are experiencing symptom fluctuations and are not responding satisfactorily to or are not appropriate candidates for other adjunctive therapies. Because of the risk of liver injury and because TASMAR, when it is effective, provides an observable symptomatic benefit, the patient who fails to show substantial clinical benefit within 3 weeks of initiation of treatment, should be withdrawn from TASMAR. The effectiveness of TASMAR was demonstrated in randomized controlled trials in patients receiving concomitant levodopa therapy with carbidopa or another aromatic amino acid decarboxylase inhibitor who experienced end of dose wearing-off phenomena as well as in patients who did not experience such phenomena (see CLINICAL PHARMACOLOGY: Clinical Studies )."
+    },
+    {
+     "generic": [
+      "TOLCAPONE"
+     ],
+     "brand": [
+      "TOLCAPONE"
+     ],
+     "indications": "INDICATIONS AND USAGE Tolcapone tablets, USP is indicated as an adjunct to levodopa and carbidopa for the treatment of the signs and symptoms of idiopathic Parkinson's disease. Because of the risk of potentially fatal, acute fulminant liver failure, tolcapone tablets, USP should ordinarily be used in patients with Parkinson's disease on l-dopa/carbidopa who are experiencing symptom fluctuations and are not responding satisfactorily to or are not appropriate candidates for other adjunctive therapies. Because of the risk of liver injury and because tolcapone tablets, USP, when it is effective, provides an observable symptomatic benefit, the patient who fails to show substantial clinical benefit within 3 weeks of initiation of treatment, should be withdrawn from tolcapone tablets, USP. The effectiveness of tolcapone tablets, USP was demonstrated in randomized controlled trials in patients receiving concomitant levodopa therapy with carbidopa or another aromatic amino acid decarboxylase inhibitor who experienced end of dose wearing-off phenomena as well as in patients who did not experience such phenomena (see CLINICAL PHARMACOLOGY : Clinical Studies )."
+    },
+    {
+     "generic": [
+      "TOLCAPONE"
+     ],
+     "brand": [
+      "Tolcapone"
+     ],
+     "indications": "INDICATIONS: Tolcapone tablets is indicated as an adjunct to levodopa and carbidopa for the treatment of the signs and symptoms of idiopathic Parkinson's disease. Because of the risk of potentially fatal, acute fulminant liver failure, Tolcapone tablets should ordinarily be used in patients with Parkinson's disease on l-dopa/carbidopa who are experiencing symptom fluctuations and are not responding satisfactorily to or are not appropriate candidates for other adjunctive therapies. Because of the risk of liver injury and because Tolcapone tablets, when it is effective, provides an observable symptomatic benefit, the patient who fails to show substantial clinical benefit within 3 weeks of initiation of treatment, should be withdrawn from Tolcapone tablets. The effectiveness of Tolcapone tablets was demonstrated in randomized controlled trials in patients receiving concomitant levodopa therapy with carbidopa or another aromatic amino acid decarboxylase inhibitor who experienced end of dose wearing-off phenomena as well as in patients who did not experience such phenomena (see CLINICAL PHARMACOLOGY: Clinical Studies )."
+    }
+   ]
+  },
+  "Tasmar": {
+   "drugsfda": [
+    {
+     "application": "NDA020697",
+     "sponsor": "BAUSCH",
+     "brand": [
+      "TASMAR",
+      "TOLCAPONE"
+     ],
+     "products": [
+      "TASMAR",
+      "TASMAR"
+     ],
+     "first_approval": "19980129"
+    }
+   ],
+   "labels": [
+    {
+     "generic": [
+      "TOLCAPONE"
+     ],
+     "brand": [
+      "Tasmar"
+     ],
+     "indications": "INDICATIONS: TASMAR is indicated as an adjunct to levodopa and carbidopa for the treatment of the signs and symptoms of idiopathic Parkinson's disease. Because of the risk of potentially fatal, acute fulminant liver failure, TASMAR (tolcapone) should ordinarily be used in patients with Parkinson's disease on l-dopa/carbidopa who are experiencing symptom fluctuations and are not responding satisfactorily to or are not appropriate candidates for other adjunctive therapies. Because of the risk of liver injury and because TASMAR, when it is effective, provides an observable symptomatic benefit, the patient who fails to show substantial clinical benefit within 3 weeks of initiation of treatment, should be withdrawn from TASMAR. The effectiveness of TASMAR was demonstrated in randomized controlled trials in patients receiving concomitant levodopa therapy with carbidopa or another aromatic amino acid decarboxylase inhibitor who experienced end of dose wearing-off phenomena as well as in patients who did not experience such phenomena (see CLINICAL PHARMACOLOGY: Clinical Studies )."
+    }
+   ]
+  }
+ },
+ "later_studies": {
+  "Tolcapone | Schizophrenia": []
+ }
+}

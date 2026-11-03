@@ -1,0 +1,490 @@
+{
+ "main": {
+  "PRIMARY": {
+   "n": 444,
+   "assessable": 242,
+   "positive": 40,
+   "categories": {
+    "NOT_ASSESSABLE": 196,
+    "NEGATIVE": 192,
+    "POSITIVE": 40,
+    "HARMFUL": 9,
+    "NI_OR_EQUIVALENCE": 6,
+    "CONFLICTING": 1
+   },
+   "positive_share_assessable": 0.1652892561983471,
+   "wilson95": [
+    0.1237944287285477,
+    0.2172443009588008
+   ],
+   "positive_share_all": 0.09009009009009009
+  },
+  "COMPARATOR": {
+   "n": 444,
+   "assessable": 183,
+   "positive": 12,
+   "categories": {
+    "NOT_ASSESSABLE": 257,
+    "NEGATIVE": 167,
+    "HARMFUL": 4,
+    "NI_OR_EQUIVALENCE": 4,
+    "POSITIVE": 12
+   },
+   "positive_share_assessable": 0.06557377049180328,
+   "wilson95": [
+    0.03790547574690036,
+    0.11110566448088335
+   ],
+   "positive_share_all": 0.02702702702702703
+  },
+  "H2": {
+   "primary": [
+    40,
+    242
+   ],
+   "comparator": [
+    12,
+    183
+   ],
+   "difference": 0.09971548570654383,
+   "ci95": [
+    0.03811212478377237,
+    0.15857855740817667
+   ],
+   "fisher_p": 0.0016752200488411087,
+   "verdict": "hidden cures"
+  }
+ },
+ "not_assessable_reasons": {
+  "PRIMARY": {
+   "UNSUPPORTED_PARAM": 125,
+   "NO_CONTROL": 53,
+   "NO_RESULTS_DATA": 4,
+   "NO_DISPERSION": 11,
+   "NI_OR_EQUIVALENCE": 6,
+   "NO_DENOMINATOR": 2,
+   "DIRECTION_UNCLEAR": 1
+  },
+  "COMPARATOR": {
+   "UNSUPPORTED_PARAM": 186,
+   "NO_DISPERSION": 12,
+   "NO_CONTROL": 48,
+   "NO_DENOMINATOR": 1,
+   "NO_RESULTS_DATA": 5,
+   "NI_OR_EQUIVALENCE": 4,
+   "DATA_INCONSISTENT": 4,
+   "DIRECTION_UNCLEAR": 1
+  }
+ },
+ "secondary_logistic": {
+  "intercept": {
+   "coef": -5.195889811023685,
+   "se": 0.6027716784382272,
+   "or": 0.00553928520440093,
+   "or_ci95": [
+    0.0016997049672404518,
+    0.018052356830792465
+   ],
+   "p": 0.0
+  },
+  "group_primary": {
+   "coef": 0.3920439912566235,
+   "se": 0.3923275133938256,
+   "or": 1.480002817153969,
+   "or_ci95": [
+    0.6859820586707582,
+    3.1930985819484614
+   ],
+   "p": 0.317660362734439
+  },
+  "phase3": {
+   "coef": 0.5010001518112984,
+   "se": 0.3499421574698459,
+   "or": 1.6503710671512748,
+   "or_ci95": [
+    0.8312091147358877,
+    3.2768224156871604
+   ],
+   "p": 0.15223954335452738
+  },
+  "industry": {
+   "coef": 0.26071910319459135,
+   "se": 0.43531212976402717,
+   "or": 1.29786304864202,
+   "or_ci95": [
+    0.55295591896576,
+    3.0462618000019317
+   ],
+   "p": 0.5492232273865973
+  },
+  "log_enrollment": {
+   "coef": 0.5491827548084155,
+   "se": 0.12465516594539638,
+   "or": 1.731837103826021,
+   "or_ci95": [
+    1.3564393196207651,
+    2.211127111109575
+   ],
+   "p": 1.054838357861243e-05
+  }
+ },
+ "sensitivity": {
+  "S1_industry_only": {
+   "PRIMARY": {
+    "n": 337,
+    "assessable": 194,
+    "positive": 36,
+    "categories": {
+     "NEGATIVE": 149,
+     "NOT_ASSESSABLE": 138,
+     "POSITIVE": 36,
+     "HARMFUL": 8,
+     "NI_OR_EQUIVALENCE": 5,
+     "CONFLICTING": 1
+    },
+    "positive_share_assessable": 0.18556701030927836,
+    "wilson95": [
+     0.13715826861716202,
+     0.24618635122528498
+    ],
+    "positive_share_all": 0.10682492581602374
+   },
+   "COMPARATOR": {
+    "n": 154,
+    "assessable": 78,
+    "positive": 7,
+    "categories": {
+     "NEGATIVE": 70,
+     "NOT_ASSESSABLE": 72,
+     "NI_OR_EQUIVALENCE": 4,
+     "HARMFUL": 1,
+     "POSITIVE": 7
+    },
+    "positive_share_assessable": 0.08974358974358974,
+    "wilson95": [
+     0.04415300851677373,
+     0.17384724560605236
+    ],
+    "positive_share_all": 0.045454545454545456
+   },
+   "H2": {
+    "primary": [
+     36,
+     194
+    ],
+    "comparator": [
+     7,
+     78
+    ],
+    "difference": 0.09582342056568861,
+    "ci95": [
+     -0.0012169380571317445,
+     0.17167330909355621
+    ],
+    "fisher_p": 0.06506365141564795,
+    "verdict": "no evidence of a difference"
+   }
+  },
+  "S2_explicit_business_only": {
+   "PRIMARY": {
+    "n": 216,
+    "assessable": 113,
+    "positive": 20,
+    "categories": {
+     "NEGATIVE": 87,
+     "NOT_ASSESSABLE": 100,
+     "POSITIVE": 20,
+     "HARMFUL": 6,
+     "NI_OR_EQUIVALENCE": 3
+    },
+    "positive_share_assessable": 0.17699115044247787,
+    "wilson95": [
+     0.11759735860694603,
+     0.25762440996043884
+    ],
+    "positive_share_all": 0.09259259259259259
+   },
+   "COMPARATOR": {
+    "n": 444,
+    "assessable": 183,
+    "positive": 12,
+    "categories": {
+     "NOT_ASSESSABLE": 257,
+     "NEGATIVE": 167,
+     "HARMFUL": 4,
+     "NI_OR_EQUIVALENCE": 4,
+     "POSITIVE": 12
+    },
+    "positive_share_assessable": 0.06557377049180328,
+    "wilson95": [
+     0.03790547574690036,
+     0.11110566448088335
+    ],
+    "positive_share_all": 0.02702702702702703
+   },
+   "H2": {
+    "primary": [
+     20,
+     113
+    ],
+    "comparator": [
+     12,
+     183
+    ],
+    "difference": 0.11141737995067459,
+    "ci95": [
+     0.03657904833621839,
+     0.19666558858042626
+    ],
+    "fisher_p": 0.003646214231629612,
+    "verdict": "hidden cures"
+   }
+  },
+  "S3_level_a_only": {
+   "PRIMARY": {
+    "n": 444,
+    "assessable": 106,
+    "positive": 29,
+    "categories": {
+     "NOT_ASSESSABLE": 332,
+     "NEGATIVE": 73,
+     "POSITIVE": 29,
+     "HARMFUL": 4,
+     "NI_OR_EQUIVALENCE": 6
+    },
+    "positive_share_assessable": 0.27358490566037735,
+    "wilson95": [
+     0.19775928868996975,
+     0.365247243494244
+    ],
+    "positive_share_all": 0.06531531531531531
+   },
+   "COMPARATOR": {
+    "n": 444,
+    "assessable": 56,
+    "positive": 9,
+    "categories": {
+     "NOT_ASSESSABLE": 384,
+     "NEGATIVE": 44,
+     "HARMFUL": 3,
+     "NI_OR_EQUIVALENCE": 4,
+     "POSITIVE": 9
+    },
+    "positive_share_assessable": 0.16071428571428573,
+    "wilson95": [
+     0.08692667607595139,
+     0.2780620666974952
+    ],
+    "positive_share_all": 0.02027027027027027
+   },
+   "H2": {
+    "primary": [
+     29,
+     106
+    ],
+    "comparator": [
+     9,
+     56
+    ],
+    "difference": 0.11287061994609163,
+    "ci95": [
+     -0.026843466282270717,
+     0.23054217773857225
+    ],
+    "fisher_p": 0.12200858807819456,
+    "verdict": "no evidence of a difference"
+   }
+  },
+  "S4_strict_first_listed": {
+   "PRIMARY": {
+    "n": 444,
+    "assessable": 227,
+    "positive": 39,
+    "categories": {
+     "NOT_ASSESSABLE": 211,
+     "NEGATIVE": 179,
+     "POSITIVE": 39,
+     "HARMFUL": 8,
+     "NI_OR_EQUIVALENCE": 6,
+     "CONFLICTING": 1
+    },
+    "positive_share_assessable": 0.17180616740088106,
+    "wilson95": [
+     0.12830164651489245,
+     0.22623370965032913
+    ],
+    "positive_share_all": 0.08783783783783784
+   },
+   "COMPARATOR": {
+    "n": 444,
+    "assessable": 177,
+    "positive": 12,
+    "categories": {
+     "NOT_ASSESSABLE": 263,
+     "NEGATIVE": 162,
+     "NI_OR_EQUIVALENCE": 4,
+     "POSITIVE": 12,
+     "HARMFUL": 3
+    },
+    "positive_share_assessable": 0.06779661016949153,
+    "wilson95": [
+     0.03920456393782556,
+     0.11475050257321806
+    ],
+    "positive_share_all": 0.02702702702702703
+   },
+   "H2": {
+    "primary": [
+     39,
+     227
+    ],
+    "comparator": [
+     12,
+     177
+    ],
+    "difference": 0.10400955723138954,
+    "ci95": [
+     0.039999313134212816,
+     0.16549014329747366
+    ],
+    "fisher_p": 0.002271713759925727,
+    "verdict": "hidden cures"
+   }
+  },
+  "S7_without_pilot_trials": {
+   "PRIMARY": {
+    "n": 436,
+    "assessable": 239,
+    "positive": 39,
+    "categories": {
+     "NOT_ASSESSABLE": 191,
+     "NEGATIVE": 190,
+     "POSITIVE": 39,
+     "HARMFUL": 9,
+     "NI_OR_EQUIVALENCE": 6,
+     "CONFLICTING": 1
+    },
+    "positive_share_assessable": 0.16317991631799164,
+    "wilson95": [
+     0.12172681053020329,
+     0.21528919661346607
+    ],
+    "positive_share_all": 0.08944954128440367
+   },
+   "COMPARATOR": {
+    "n": 440,
+    "assessable": 181,
+    "positive": 12,
+    "categories": {
+     "NOT_ASSESSABLE": 255,
+     "NEGATIVE": 165,
+     "HARMFUL": 4,
+     "NI_OR_EQUIVALENCE": 4,
+     "POSITIVE": 12
+    },
+    "positive_share_assessable": 0.06629834254143646,
+    "wilson95": [
+     0.038328830686219825,
+     0.1122946225061822
+    ],
+    "positive_share_all": 0.02727272727272727
+   },
+   "H2": {
+    "primary": [
+     39,
+     239
+    ],
+    "comparator": [
+     12,
+     181
+    ],
+    "difference": 0.09688157377655518,
+    "ci95": [
+     0.03496212812295745,
+     0.1560226820374884
+    ],
+    "fisher_p": 0.0024753060065344935,
+    "verdict": "hidden cures"
+   }
+  },
+  "S8_efficacy_only": {
+   "PRIMARY": {
+    "n": 444,
+    "assessable": 219,
+    "positive": 39,
+    "categories": {
+     "NOT_ASSESSABLE": 217,
+     "NEGATIVE": 174,
+     "POSITIVE": 39,
+     "HARMFUL": 5,
+     "NI_OR_EQUIVALENCE": 6,
+     "NEEDS_JUDGMENT": 2,
+     "CONFLICTING": 1
+    },
+    "positive_share_assessable": 0.1780821917808219,
+    "wilson95": [
+     0.13309465802624576,
+     0.23416850410619466
+    ],
+    "positive_share_all": 0.08783783783783784
+   },
+   "COMPARATOR": {
+    "n": 444,
+    "assessable": 169,
+    "positive": 11,
+    "categories": {
+     "NOT_ASSESSABLE": 271,
+     "NEGATIVE": 154,
+     "HARMFUL": 4,
+     "NI_OR_EQUIVALENCE": 4,
+     "POSITIVE": 11
+    },
+    "positive_share_assessable": 0.0650887573964497,
+    "wilson95": [
+     0.03672990367085314,
+     0.11277970471252713
+    ],
+    "positive_share_all": 0.024774774774774775
+   },
+   "H2": {
+    "primary": [
+     39,
+     219
+    ],
+    "comparator": [
+     11,
+     169
+    ],
+    "difference": 0.1129934343843722,
+    "ci95": [
+     0.047431977344248394,
+     0.17584165643471378
+    ],
+    "fisher_p": 0.0011586469649138024,
+    "verdict": "hidden cures"
+   }
+  }
+ },
+ "s8_not_assessable_reasons": {
+  "PRIMARY": {
+   "UNSUPPORTED_PARAM": 119,
+   "NO_EFFICACY_OUTCOME": 36,
+   "NO_ASSESSABLE_EFFICACY_OUTCOME": 36,
+   "NO_RESULTS_DATA": 4,
+   "NO_CONTROL": 14,
+   "NO_DISPERSION": 8,
+   "NI_OR_EQUIVALENCE": 6,
+   "NEEDS_JUDGMENT": 2
+  },
+  "COMPARATOR": {
+   "UNSUPPORTED_PARAM": 185,
+   "NO_ASSESSABLE_EFFICACY_OUTCOME": 29,
+   "NO_CONTROL": 23,
+   "NO_EFFICACY_OUTCOME": 21,
+   "NO_RESULTS_DATA": 5,
+   "NO_DISPERSION": 8,
+   "NI_OR_EQUIVALENCE": 4
+  }
+ },
+ "ni_or_equivalence": 10
+}

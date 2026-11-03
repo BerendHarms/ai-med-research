@@ -1,0 +1,375 @@
+{
+ "nct_id": "NCT04564339",
+ "title": "Study of Ravulizumab in Proliferative Lupus Nephritis (LN) or Immunoglobulin A Nephropathy (IgAN)",
+ "official_title": "A Phase 2, Double-Blind, Randomized, Placebo-Controlled Study to Evaluate the Efficacy and Safety of Ravulizumab in Adult Participants With Proliferative Lupus Nephritis (LN) or Immunoglobulin A Nephropathy (IgAN)",
+ "conditions": [
+  "Lupus Nephritis",
+  "Immunoglobulin A Nephropathy"
+ ],
+ "phases": [
+  "PHASE2"
+ ],
+ "sponsor": {
+  "name": "Alexion Pharmaceuticals, Inc.",
+  "class": "INDUSTRY"
+ },
+ "start": "2021-01-19",
+ "completion": "2025-08-18",
+ "why_stopped": "Sponsor Decision.",
+ "enrollment": {
+  "count": 123,
+  "type": "ACTUAL"
+ },
+ "arm_groups": [
+  {
+   "label": "Ravulizumab: LN Cohort",
+   "type": "EXPERIMENTAL",
+   "description": "Eligible participants will receive ravulizumab IV infusion in combination with background therapy during both the Initial Evaluation Period (26 weeks) and Extension Period (24 weeks). During the Follow-up Period (36 weeks) participants will receive background therapy according to the standard of care.",
+   "interventionNames": [
+    "Drug: Ravulizumab",
+    "Other: Background Therapy"
+   ]
+  },
+  {
+   "label": "Placebo: LN Cohort",
+   "type": "PLACEBO_COMPARATOR",
+   "description": "Eligible participants will receive placebo IV infusion in combination with background therapy during both the Initial Evaluation Period (26 weeks) and Extension Period (24 weeks). During the Follow-up Period (36 weeks) participants will receive background therapy according to the standard of care.",
+   "interventionNames": [
+    "Drug: Placebo",
+    "Other: Background Therapy"
+   ]
+  },
+  {
+   "label": "Ravulizumab: IgAN Cohort",
+   "type": "EXPERIMENTAL",
+   "description": "Eligible participants will receive ravulizumab IV infusion in combination with background therapy during both the Initial Evaluation Period (26 weeks) and Extension Period (24 weeks). During the Follow-up Period (36 weeks) participants will receive background therapy according to the standard of care.",
+   "interventionNames": [
+    "Drug: Ravulizumab",
+    "Other: Background Therapy"
+   ]
+  },
+  {
+   "label": "Placebo: IgAN Cohort",
+   "type": "PLACEBO_COMPARATOR",
+   "description": "Eligible participants will receive placebo IV infusion in combination with background therapy during the Initial Evaluation Period (26 weeks) and will switch to ravulizumab for the Extension Period (24 weeks). During the Follow-up Period (36 weeks) participants will receive background therapy according to the standard of care.",
+   "interventionNames": [
+    "Drug: Ravulizumab",
+    "Drug: Placebo",
+    "Other: Background Therapy"
+   ]
+  }
+ ],
+ "interventions": [
+  {
+   "type": "DRUG",
+   "name": "Ravulizumab",
+   "other_names": [
+    "Ultomiris"
+   ]
+  },
+  {
+   "type": "OTHER",
+   "name": "Background Therapy",
+   "other_names": []
+  }
+ ],
+ "signal": {
+  "outcome_index": 0,
+  "title": "IgAN Cohort: Percentage Change From Baseline in Proteinuria at Week 26 Measured by Absolute Protein (Based on 24-hour Urine Collections)",
+  "time_frame": "Baseline, Week 26",
+  "param_type": "GEOMETRIC_LEAST_SQUARES_MEAN",
+  "unit": "percentage change",
+  "groups": {
+   "OG000": "IgAN Cohort: Ravulizumab",
+   "OG001": "IgAN Cohort: Placebo"
+  },
+  "comparisons": [
+   {
+    "level": "A",
+    "groups": [
+     "OG000"
+    ],
+    "controls": [
+     "OG001"
+    ],
+    "significant": true,
+    "direction": 1,
+    "p": null,
+    "p_raw": "0.0053",
+    "test": "posted_p",
+    "ci": null
+   }
+  ],
+  "threshold": 0.05
+ },
+ "j1_subtype": "UNSPECIFIED_SPONSOR_DECISION",
+ "openfda": {
+  "Ravulizumab": {
+   "drugsfda": [
+    {
+     "application": "BLA761108",
+     "sponsor": "ALEXION PHARM",
+     "brand": [
+      "ULTOMIRIS"
+     ],
+     "products": [
+      "ULTOMIRIS"
+     ],
+     "first_approval": "20181221"
+    }
+   ],
+   "labels": [
+    {
+     "generic": [
+      "RAVULIZUMAB"
+     ],
+     "brand": [
+      "Ultomiris"
+     ],
+     "indications": "1 INDICATIONS AND USAGE ULTOMIRIS is a complement inhibitor indicated for: the treatment of adult and pediatric patients one month of age and older with paroxysmal nocturnal hemoglobinuria (PNH). ( 1.1 ) the treatment of adult and pediatric patients one month of age and older with atypical hemolytic uremic syndrome (aHUS) to inhibit complement-mediated thrombotic microangiopathy (TMA). ( 1.2 ) Limitations of Use: ULTOMIRIS is not indicated for the treatment of patients with Shiga toxin E. coli related hemolytic uremic syndrome (STEC-HUS). the treatment of adult patients with generalized myasthenia gravis (gMG) who are anti-acetylcholine receptor (AChR) antibody-positive. ( 1.3 ) the treatment of adult patients with neuromyelitis optica spectrum disorder (NMOSD) who are anti-aquaporin-4 (AQP4) antibody-positive. ( 1.4 ) 1.1 Paroxysmal Nocturnal Hemoglobinuria ULTOMIRIS is indicated for the treatment of adult and pediatric patients one month of age and older with paroxysmal nocturnal hemoglobinuria (PNH). 1.2 Atypical Hemolytic Uremic Syndrome ULTOMIRIS is indicated for the treatment of adult and pediatric patients one month of age and older with atypical hemolytic uremic syndrome (aHUS) to inhibit complement-mediated thrombotic microangiopathy (TMA). Limitations of Use: ULTOMIRIS is not indicated for the treatment of patients with Shiga toxin E. coli related hemolytic uremic syndrome (STEC-HUS). 1.3 Generalized Myasthenia Gravis ULTOMIRIS is indicated for the treatment of adul"
+    }
+   ]
+  },
+  "Ultomiris": {
+   "drugsfda": [
+    {
+     "application": "BLA761108",
+     "sponsor": "ALEXION PHARM",
+     "brand": [
+      "ULTOMIRIS"
+     ],
+     "products": [
+      "ULTOMIRIS"
+     ],
+     "first_approval": "20181221"
+    }
+   ],
+   "labels": [
+    {
+     "generic": [
+      "RAVULIZUMAB"
+     ],
+     "brand": [
+      "Ultomiris"
+     ],
+     "indications": "1 INDICATIONS AND USAGE ULTOMIRIS is a complement inhibitor indicated for: the treatment of adult and pediatric patients one month of age and older with paroxysmal nocturnal hemoglobinuria (PNH). ( 1.1 ) the treatment of adult and pediatric patients one month of age and older with atypical hemolytic uremic syndrome (aHUS) to inhibit complement-mediated thrombotic microangiopathy (TMA). ( 1.2 ) Limitations of Use: ULTOMIRIS is not indicated for the treatment of patients with Shiga toxin E. coli related hemolytic uremic syndrome (STEC-HUS). the treatment of adult patients with generalized myasthenia gravis (gMG) who are anti-acetylcholine receptor (AChR) antibody-positive. ( 1.3 ) the treatment of adult patients with neuromyelitis optica spectrum disorder (NMOSD) who are anti-aquaporin-4 (AQP4) antibody-positive. ( 1.4 ) 1.1 Paroxysmal Nocturnal Hemoglobinuria ULTOMIRIS is indicated for the treatment of adult and pediatric patients one month of age and older with paroxysmal nocturnal hemoglobinuria (PNH). 1.2 Atypical Hemolytic Uremic Syndrome ULTOMIRIS is indicated for the treatment of adult and pediatric patients one month of age and older with atypical hemolytic uremic syndrome (aHUS) to inhibit complement-mediated thrombotic microangiopathy (TMA). Limitations of Use: ULTOMIRIS is not indicated for the treatment of patients with Shiga toxin E. coli related hemolytic uremic syndrome (STEC-HUS). 1.3 Generalized Myasthenia Gravis ULTOMIRIS is indicated for the treatment of adul"
+    }
+   ]
+  },
+  "Background Therapy": {
+   "drugsfda": {
+    "_http_error": 404
+   },
+   "labels": {
+    "_http_error": 404
+   }
+  }
+ },
+ "later_studies": {
+  "Ravulizumab | Lupus Nephritis": [],
+  "Ravulizumab | Immunoglobulin A Nephropathy": [
+   {
+    "nct_id": "NCT06291376",
+    "title": "Study of Ravulizumab in Immunoglobulin A Nephropathy (IgAN)",
+    "status": "ACTIVE_NOT_RECRUITING",
+    "start": "2024-03-29",
+    "phases": [
+     "PHASE3"
+    ],
+    "interventions": [
+     "Ravulizumab",
+     "Placebo"
+    ],
+    "conditions": [
+     "Immunoglobulin A Nephropathy",
+     "IgAN"
+    ]
+   },
+   {
+    "nct_id": "NCT07024563",
+    "title": "Study of Ravulizumab in Pediatric Participants With Primary IgAN",
+    "status": "RECRUITING",
+    "start": "2025-06-14",
+    "phases": [
+     "PHASE3"
+    ],
+    "interventions": [
+     "Ravulizumab"
+    ],
+    "conditions": [
+     "IgAN",
+     "IgAVN",
+     "Immunoglobulin A Nephropathy",
+     "Immunoglobulin A Vasculitis Associated Nephritis",
+     "Henoch-schonlein Purpura Nephritis",
+     "IgA Vasculitis"
+    ]
+   }
+  ],
+  "Background Therapy | Lupus Nephritis": [
+   {
+    "nct_id": "NCT07340463",
+    "title": "The Efficacy and Safety of Biologics (Belimumab/ Telitacicept) Induction Therapy in Proliferative Lupus Nephritis Patients for 6 Months Compared With Mycophenolate Mofetil Treatment",
+    "status": "RECRUITING",
+    "start": "2025-12-08",
+    "phases": [
+     "PHASE2"
+    ],
+    "interventions": [
+     "Glucocorticoids",
+     "belimumab",
+     "Telitacicept",
+     "Mycophenolate mofetil (MMF)"
+    ],
+    "conditions": [
+     "Systemic Lupus Erythematosus (SLE)",
+     "Lupus Nephritis (LN)"
+    ]
+   },
+   {
+    "nct_id": "NCT07201129",
+    "title": "A Research Trial to Assess if Cenerimod is Efficacious and Safe to Treat Active Lupus Nephritis on Top of Regular Treatment",
+    "status": "RECRUITING",
+    "start": "2026-02-09",
+    "phases": [
+     "PHASE3"
+    ],
+    "interventions": [
+     "Cenerimod",
+     "Placebo"
+    ],
+    "conditions": [
+     "Nephritis, Lupus",
+     "Lupus Erythematosus, Systemic"
+    ]
+   },
+   {
+    "nct_id": "NCT07719140",
+    "title": "Childhood-onset Lupus Nephritis Initial Glucocorticoid-dose Harmonization Trial (LIGHT Trial)",
+    "status": "RECRUITING",
+    "start": "2026-07",
+    "phases": [
+     "PHASE4"
+    ],
+    "interventions": [
+     "High-dose prednisone",
+     "Low-dose prednisone"
+    ],
+    "conditions": [
+     "Childhood-onset Systemic Lupus Erythematosus",
+     "Lupus Nephritis (LN)"
+    ]
+   },
+   {
+    "nct_id": "NCT06406205",
+    "title": "A Study of QLG1074 Combined With Background Therapy in Subjects With Active Lupus Nephritis",
+    "status": "RECRUITING",
+    "start": "2023-12-25",
+    "phases": [
+     "PHASE3"
+    ],
+    "interventions": [
+     "Voclosporin\uff08QL1074\uff09",
+     "Placebo"
+    ],
+    "conditions": [
+     "Lupus Nephritis"
+    ]
+   },
+   {
+    "nct_id": "NCT06308978",
+    "title": "A Phase 1 Study of FT819 in B-cell Mediated Autoimmune Disease",
+    "status": "RECRUITING",
+    "start": "2024-03-28",
+    "phases": [
+     "PHASE1"
+    ],
+    "interventions": [
+     "FT819",
+     "Fludarabine",
+     "Cyclophosphamide",
+     "Bendamustine"
+    ],
+    "conditions": [
+     "Antineutrophilic Cytoplasmic Antibody (ANCA)- Associated Vasculitis (AAV)",
+     "Idiopathic Inflammatory Myositis (IIM)",
+     "Systemic Sclerosis (SSc)",
+     "Systemic Lupus Erythematosus (SLE)",
+     "Lupus Nephritis"
+    ]
+   }
+  ],
+  "Background Therapy | Immunoglobulin A Nephropathy": [
+   {
+    "nct_id": "NCT06963827",
+    "title": "A Study of Mezagitamab in Adults With Kidney Condition Called IgA Nephropathy",
+    "status": "RECRUITING",
+    "start": "2025-07-15",
+    "phases": [
+     "PHASE3"
+    ],
+    "interventions": [
+     "Mezagitamab",
+     "Placebo"
+    ],
+    "conditions": [
+     "Kidney Disease"
+    ]
+   },
+   {
+    "nct_id": "NCT05174221",
+    "title": "A Study of Mezagitamab in Adults With Primary Immunoglobulin A Nephropathy Receiving Stable Background Therapy",
+    "status": "COMPLETED",
+    "start": "2022-08-16",
+    "phases": [
+     "PHASE1"
+    ],
+    "interventions": [
+     "Mezagitamab"
+    ],
+    "conditions": [
+     "Kidney Disease",
+     "Glomerulonephritis"
+    ]
+   },
+   {
+    "nct_id": "NCT06819826",
+    "title": "A Study of SC0062 Capsule for the Treatment of IgA Nephropathy with Proteinuria",
+    "status": "RECRUITING",
+    "start": "2025-02-14",
+    "phases": [
+     "PHASE3"
+    ],
+    "interventions": [
+     "SC0062 strength 10mg",
+     "Placebo matched to SC0062"
+    ],
+    "conditions": [
+     "IgA Nephropathy (IgAN)"
+    ]
+   },
+   {
+    "nct_id": "NCT06308978",
+    "title": "A Phase 1 Study of FT819 in B-cell Mediated Autoimmune Disease",
+    "status": "RECRUITING",
+    "start": "2024-03-28",
+    "phases": [
+     "PHASE1"
+    ],
+    "interventions": [
+     "FT819",
+     "Fludarabine",
+     "Cyclophosphamide",
+     "Bendamustine"
+    ],
+    "conditions": [
+     "Antineutrophilic Cytoplasmic Antibody (ANCA)- Associated Vasculitis (AAV)",
+     "Idiopathic Inflammatory Myositis (IIM)",
+     "Systemic Sclerosis (SSc)",
+     "Systemic Lupus Erythematosus (SLE)",
+     "Lupus Nephritis"
+    ]
+   }
+  ]
+ }
+}

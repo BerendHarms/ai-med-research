@@ -1,0 +1,210 @@
+{
+ "nct_id": "NCT05269355",
+ "title": "A Study of Unesbulin in Participants With Advanced Leiomyosarcoma (LMS)",
+ "official_title": "A Phase 2/3 Study to Evaluate the Efficacy and Safety of Unesbulin in Unresectable or Metastatic, Relapsed or Refractory Leiomyosarcoma",
+ "conditions": [
+  "Leiomyosarcoma"
+ ],
+ "phases": [
+  "PHASE2",
+  "PHASE3"
+ ],
+ "sponsor": {
+  "name": "PTC Therapeutics",
+  "class": "INDUSTRY"
+ },
+ "start": "2022-05-23",
+ "completion": "2024-07-17",
+ "why_stopped": "Business decision",
+ "enrollment": {
+  "count": 359,
+  "type": "ACTUAL"
+ },
+ "arm_groups": [
+  {
+   "label": "Unesbulin and Dacarbazine",
+   "type": "EXPERIMENTAL",
+   "description": "Participants will receive unesbulin 300 milligrams (mg) tablets administered orally twice weekly in each 3-week treatment cycle in combination with dacarbazine 1000 mg/meter squared (m\\^2) intravenously (IV) once every 21 days. Treatment will continue for each participant until evidence of unacceptable toxicity, disease progression, or treatment discontinuation for another reason.",
+   "interventionNames": [
+    "Drug: Unesbulin",
+    "Drug: Dacarbazine"
+   ]
+  },
+  {
+   "label": "Placebo and Dacarbazine",
+   "type": "PLACEBO_COMPARATOR",
+   "description": "Participants will receive placebo matching to unesbulin tablets administered orally twice weekly in each 3-week treatment cycle in combination with dacarbazine 1000 mg/m\\^2 IV once every 21 days. Treatment will continue for each participant until evidence of unacceptable toxicity, disease progression, or treatment discontinuation for another reason.",
+   "interventionNames": [
+    "Drug: Dacarbazine",
+    "Other: Placebo"
+   ]
+  }
+ ],
+ "interventions": [
+  {
+   "type": "DRUG",
+   "name": "Unesbulin",
+   "other_names": [
+    "PTC596"
+   ]
+  },
+  {
+   "type": "DRUG",
+   "name": "Dacarbazine",
+   "other_names": [
+    "DTIC"
+   ]
+  }
+ ],
+ "signal": {
+  "outcome_index": 0,
+  "title": "Progression Free Survival (PFS) Per Independent Central Review Using Response Evaluation Criteria in Solid Tumors (RECIST) V1.1",
+  "time_frame": "Up to approximately 2 years",
+  "param_type": "MEDIAN",
+  "unit": "months",
+  "groups": {
+   "OG000": "Unesbulin and Dacarbazine",
+   "OG001": "Placebo and Dacarbazine"
+  },
+  "comparisons": [
+   {
+    "level": "A",
+    "groups": [
+     "OG000"
+    ],
+    "controls": [
+     "OG001"
+    ],
+    "significant": true,
+    "direction": 1,
+    "p": null,
+    "p_raw": "0.0017",
+    "test": "posted_p",
+    "ci": null
+   }
+  ],
+  "threshold": 0.05
+ },
+ "j1_subtype": "EXPLICIT_BUSINESS",
+ "openfda": {
+  "Unesbulin": {
+   "drugsfda": {
+    "_http_error": 404
+   },
+   "labels": {
+    "_http_error": 404
+   }
+  },
+  "Dacarbazine": {
+   "drugsfda": [
+    {
+     "application": "ANDA075371",
+     "sponsor": "FRESENIUS KABI USA",
+     "brand": [
+      "DACARBAZINE"
+     ],
+     "products": [
+      "DACARBAZINE",
+      "DACARBAZINE"
+     ],
+     "first_approval": "19990827"
+    },
+    {
+     "application": "ANDA075812",
+     "sponsor": "HIKMA",
+     "brand": [
+      "DACARBAZINE"
+     ],
+     "products": [
+      "DACARBAZINE",
+      "DACARBAZINE"
+     ],
+     "first_approval": "20010615"
+    },
+    {
+     "application": "ANDA075259",
+     "sponsor": "MEITHEAL",
+     "brand": [
+      "DACARBAZINE"
+     ],
+     "products": [
+      "DACARBAZINE",
+      "DACARBAZINE"
+     ],
+     "first_approval": "19980827"
+    }
+   ],
+   "labels": [
+    {
+     "generic": [
+      "DACARBAZINE"
+     ],
+     "brand": [
+      "Dacarbazine"
+     ],
+     "indications": "INDICATIONS AND USAGE Dacarbazine for Injection, USP is indicated in the treatment of metastatic malignant melanoma. In addition, dacarbazine is also indicated for Hodgkin's disease as a second-line therapy when used in combination with other effective agents."
+    },
+    {
+     "generic": [
+      "DACARBAZINE"
+     ],
+     "brand": [
+      "Dacarbazine"
+     ],
+     "indications": "INDICATIONS AND USAGE Dacarbazine for Injection is indicated in the treatment of metastatic malignant melanoma. In addition, Dacarbazine for Injection is also indicated for Hodgkin's disease as a secondary-line therapy when used in combination with other effective agents."
+    },
+    {
+     "generic": [
+      "DACARBAZINE"
+     ],
+     "brand": [
+      "Dacarbazine"
+     ],
+     "indications": "INDICATIONS AND USAGE Dacarbazine for Injection is indicated in the treatment of metastatic malignant melanoma. In addition, Dacarbazine for Injection is also indicated for Hodgkin\u2019s disease as a second-line therapy when used in combination with other effective agents."
+    }
+   ]
+  },
+  "DTIC": {
+   "drugsfda": {
+    "_http_error": 404
+   },
+   "labels": {
+    "_http_error": 404
+   }
+  }
+ },
+ "later_studies": {
+  "Unesbulin | Leiomyosarcoma": [],
+  "Dacarbazine | Leiomyosarcoma": [
+   {
+    "nct_id": "NCT05432791",
+    "title": "Testing Olaparib and Temozolomide Versus the Usual Treatment for Uterine Leiomyosarcoma After Chemotherapy Has Stopped Working",
+    "status": "ACTIVE_NOT_RECRUITING",
+    "start": "2023-03-30",
+    "phases": [
+     "PHASE2",
+     "PHASE3"
+    ],
+    "interventions": [
+     "Biospecimen Collection",
+     "Bone Scan",
+     "Computed Tomography",
+     "Magnetic Resonance Imaging",
+     "Multigated Acquisition Scan",
+     "Olaparib",
+     "Pazopanib",
+     "Temozolomide",
+     "Trabectedin",
+     "Transthoracic Echocardiography Test"
+    ],
+    "conditions": [
+     "Locally Advanced Uterine Corpus Leiomyosarcoma",
+     "Metastatic Uterine Corpus Leiomyosarcoma",
+     "Stage III Uterine Corpus Leiomyosarcoma AJCC v8",
+     "Stage IV Uterine Corpus Leiomyosarcoma AJCC v8",
+     "Unresectable Uterine Corpus Leiomyosarcoma"
+    ]
+   }
+  ]
+ }
+}

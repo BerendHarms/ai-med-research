@@ -1,0 +1,83 @@
+{
+ "nct_id": "NCT01676311",
+ "schema_version": "1.3",
+ "agent": "ADJUDICATOR",
+ "model": "claude-opus-5-5",
+ "j1": {
+  "category": "ENROLLMENT",
+  "subtype": null,
+  "evidence": {
+   "path": "protocolSection.statusModule.whyStopped",
+   "quote": "Insufficient accrual rate"
+  }
+ },
+ "outcomes": [
+  {
+   "outcome_index": 0,
+   "j2": {
+    "experimental_group_ids": [
+     "OG000"
+    ],
+    "control_group_id": "OG001",
+    "pooled_control_group_ids": [],
+    "evidence": [
+     {
+      "path": "resultsSection.outcomeMeasuresModule.outcomeMeasures[0].groups[0].description",
+      "quote": "for a total of 12 weeks on [INTERVENTION_1]."
+     },
+     {
+      "path": "resultsSection.outcomeMeasuresModule.outcomeMeasures[0].groups[1].description",
+      "quote": "Placebo will be administered to patients at the same frequency/intervals"
+     }
+    ]
+   },
+   "j3": {
+    "comparison_type": "SUPERIORITY",
+    "evidence": {
+     "path": "resultsSection.outcomeMeasuresModule.outcomeMeasures[0].analyses[0].nonInferiorityType",
+     "quote": "SUPERIORITY"
+    }
+   },
+   "j4": {
+    "better": "HIGHER",
+    "favorable_category_index": null,
+    "evidence": {
+     "path": "resultsSection.outcomeMeasuresModule.outcomeMeasures[0].description",
+     "quote": "High scores are indicative of greater memory and learning"
+    }
+   },
+   "j5": {
+    "class_index": 4,
+    "evidence": {
+     "path": "resultsSection.outcomeMeasuresModule.outcomeMeasures[0].classes[4].title",
+     "quote": "CVLT-II-TL - Week 52"
+    }
+   },
+   "j6": [
+    {
+     "analysis_index": 0,
+     "one_sided": false,
+     "evidence": null
+    },
+    {
+     "analysis_index": 1,
+     "one_sided": false,
+     "evidence": null
+    },
+    {
+     "analysis_index": 2,
+     "one_sided": false,
+     "evidence": null
+    }
+   ],
+   "j7": {
+    "outcome_type": "EFFICACY",
+    "evidence": {
+     "path": "resultsSection.outcomeMeasuresModule.outcomeMeasures[0].title",
+     "quote": "California Verbal Learning Test- 2nd Edition (CVLT-II): Learning and Memory"
+    }
+   }
+  }
+ ],
+ "notes": "A's file did not match this extract; only outcome 0 judged. J5: Week 52 is the latest time point for all three CVLT indices (classes 4, 9, 14); chose the first-listed index (TL), class 4."
+}

@@ -1,0 +1,2610 @@
+{
+ "nct_id": "NCT01351753",
+ "title": "Drug Therapy Induced Weight Loss to Improve Blood Vessel Function in Subjects With Obesity",
+ "official_title": "Does Reversal of Visceral Obesity by Drug Therapy Improve Vascular Function?",
+ "conditions": [
+  "Obesity",
+  "Metabolic Syndrome X"
+ ],
+ "phases": [
+  "PHASE2"
+ ],
+ "sponsor": {
+  "name": "University of Iowa",
+  "class": "OTHER"
+ },
+ "start": "2011-03",
+ "completion": "2014-01-09",
+ "why_stopped": "Lack of funding",
+ "enrollment": {
+  "count": 128,
+  "type": "ACTUAL"
+ },
+ "arm_groups": [
+  {
+   "label": "Metformin",
+   "type": "ACTIVE_COMPARATOR",
+   "interventionNames": [
+    "Drug: Metformin"
+   ]
+  },
+  {
+   "label": "Metformin + Orlistat",
+   "type": "EXPERIMENTAL",
+   "interventionNames": [
+    "Drug: Metformin",
+    "Drug: Orlistat"
+   ]
+  },
+  {
+   "label": "Metformin + Topiramate",
+   "type": "EXPERIMENTAL",
+   "interventionNames": [
+    "Drug: Metformin",
+    "Drug: Topiramate"
+   ]
+  },
+  {
+   "label": "Topiramate",
+   "type": "EXPERIMENTAL",
+   "interventionNames": [
+    "Drug: Topiramate"
+   ]
+  },
+  {
+   "label": "Metformin + Topiramate + Orlistat",
+   "type": "EXPERIMENTAL",
+   "interventionNames": [
+    "Drug: Metformin",
+    "Drug: Orlistat",
+    "Drug: Topiramate"
+   ]
+  },
+  {
+   "label": "Placebo",
+   "type": "PLACEBO_COMPARATOR",
+   "interventionNames": [
+    "Drug: Placebo"
+   ]
+  }
+ ],
+ "interventions": [
+  {
+   "type": "DRUG",
+   "name": "Metformin",
+   "other_names": []
+  },
+  {
+   "type": "DRUG",
+   "name": "Orlistat",
+   "other_names": []
+  },
+  {
+   "type": "DRUG",
+   "name": "Topiramate",
+   "other_names": []
+  }
+ ],
+ "signal": {
+  "outcome_index": 0,
+  "title": "Weight (Percent Change From Baseline)",
+  "time_frame": "Baseline and 6 months",
+  "param_type": "MEAN",
+  "unit": "percentage of weight change",
+  "groups": {
+   "OG000": "Metformin",
+   "OG001": "Metformin + Orlistat",
+   "OG002": "Metformin + Topiramate",
+   "OG003": "Topiramate",
+   "OG004": "Metformin + Topiramate + Orlistat",
+   "OG005": "Placebo"
+  },
+  "comparisons": [
+   {
+    "level": "B",
+    "groups": [
+     "OG000"
+    ],
+    "controls": [
+     "OG005"
+    ],
+    "significant": false,
+    "direction": 1,
+    "p": 0.12825467465630824,
+    "p_raw": null,
+    "test": "welch_t",
+    "ci": null
+   },
+   {
+    "level": "B",
+    "groups": [
+     "OG001"
+    ],
+    "controls": [
+     "OG005"
+    ],
+    "significant": false,
+    "direction": 1,
+    "p": 0.1654175074421611,
+    "p_raw": null,
+    "test": "welch_t",
+    "ci": null
+   },
+   {
+    "level": "B",
+    "groups": [
+     "OG002"
+    ],
+    "controls": [
+     "OG005"
+    ],
+    "significant": true,
+    "direction": 1,
+    "p": 0.008435470816040206,
+    "p_raw": null,
+    "test": "welch_t",
+    "ci": null
+   },
+   {
+    "level": "B",
+    "groups": [
+     "OG003"
+    ],
+    "controls": [
+     "OG005"
+    ],
+    "significant": false,
+    "direction": 1,
+    "p": 0.04593810785128364,
+    "p_raw": null,
+    "test": "welch_t",
+    "ci": null
+   },
+   {
+    "level": "B",
+    "groups": [
+     "OG004"
+    ],
+    "controls": [
+     "OG005"
+    ],
+    "significant": true,
+    "direction": 1,
+    "p": 0.0006799962269246845,
+    "p_raw": null,
+    "test": "welch_t",
+    "ci": null
+   }
+  ],
+  "threshold": 0.01
+ },
+ "j1_subtype": "FUNDING",
+ "openfda": {
+  "Metformin": {
+   "drugsfda": [
+    {
+     "application": "ANDA215008",
+     "sponsor": "ANNORA PHARMA",
+     "brand": [
+      "METFORMIN HYDROCHLORIDE"
+     ],
+     "products": [
+      "METFORMIN HYDROCHLORIDE"
+     ],
+     "first_approval": "20250313"
+    },
+    {
+     "application": "ANDA079118",
+     "sponsor": "AUROBINDO PHARMA LTD",
+     "brand": [
+      "METFORMIN HYDROCHLORIDE"
+     ],
+     "products": [
+      "METFORMIN HYDROCHLORIDE",
+      "METFORMIN HYDROCHLORIDE"
+     ],
+     "first_approval": "20120720"
+    },
+    {
+     "application": "ANDA212681",
+     "sponsor": "PRINSTON INC",
+     "brand": [
+      "METFORMIN HYDROCHLORIDE"
+     ],
+     "products": [
+      "METFORMIN HYDROCHLORIDE",
+      "METFORMIN HYDROCHLORIDE"
+     ],
+     "first_approval": "20220609"
+    },
+    {
+     "application": "ANDA211309",
+     "sponsor": "SAPTALIS PHARMS",
+     "brand": [
+      "METFORMIN HYDROCHLORIDE ORAL SOLUTION"
+     ],
+     "products": [
+      "METFORMIN HYDROCHLORIDE"
+     ],
+     "first_approval": "20200303"
+    },
+    {
+     "application": "ANDA214629",
+     "sponsor": "SCIEGEN PHARMS",
+     "brand": [
+      "METFORMIN HYDROCHLORIDE"
+     ],
+     "products": [
+      "METFORMIN HYDROCHLORIDE",
+      "METFORMIN HYDROCHLORIDE"
+     ],
+     "first_approval": "20220222"
+    }
+   ],
+   "labels": [
+    {
+     "generic": [
+      "SITAGLIPTIN AND METFORMIN HYDROCHLORIDE"
+     ],
+     "brand": [
+      "ZITUVIMET"
+     ],
+     "indications": "1 INDICATIONS AND USAGE ZITUVIMET is a combination of sitagliptin, a dipeptidyl peptidase-4 (DPP-4) inhibitor, and metformin hydrochloride (HCl), a biguanide, indicated as an adjunct to diet and exercise to improve glycemic control in adults with type 2 diabetes mellitus. ( 1 ) Limitations of Use: ZITUVIMET is not recommended in patients with type 1 diabetes mellitus. ( 1 ) ZITUVIMET has not been studied in patients with a history of pancreatitis. ( 1 ) ZITUVIMET is indicated as an adjunct to diet and exercise to improve glycemic control in adults with type 2 diabetes mellitus. Limitations of Use ZITUVIMET is not recommended in patients with type 1 diabetes mellitus. ZITUVIMET has not been studied in patients with a history of pancreatitis. It is unknown whether patients with a history of pancreatitis are at increased risk for the development of pancreatitis while using ZITUVIMET. [see Warnings and Precautions ( 5.2 )]."
+    },
+    {
+     "generic": [
+      "METFORMIN HYDROCHLORIDE"
+     ],
+     "brand": [
+      "Metformin Hydrochloride"
+     ],
+     "indications": "1 INDICATIONS & USAGE Metformin hydrochloride tablets are indicated as an adjunct to diet and exercise to improve glycemic control in adults and pediatric patients 10 years of age and older with type 2 diabetes mellitus. Metformin hydrochloride tablets are biguanide indicated as an adjunct to diet and exercise to improve glycemic control in adults and pediatric patients 10 years of age and older with type 2 diabetes mellitus. ( 1 )"
+    },
+    {
+     "generic": [
+      "METFORMIN HYDROCHLORIDE"
+     ],
+     "brand": [
+      "Metformin Hydrochloride"
+     ],
+     "indications": "1 INDICATIONS AND USAGE Metformin hydrochloride tablets, USP are indicated as an adjunct to diet and exercise to improve glycemic control in adults and pediatric patients 10 years of age and older with type 2 diabetes mellitus. Metformin hydrochloride tablets, USP are a biguanide indicated as an adjunct to diet and exercise to improve glycemic control in adults and pediatric patients 10 years of age and older with type 2 diabetes mellitus. ( 1 )"
+    }
+   ]
+  },
+  "Orlistat": {
+   "drugsfda": [
+    {
+     "application": "NDA021887",
+     "sponsor": "HALEON US HOLDINGS",
+     "brand": [
+      "ALLI"
+     ],
+     "products": [
+      "ALLI"
+     ],
+     "first_approval": "20070207"
+    },
+    {
+     "application": "NDA020766",
+     "sponsor": "CHEPLAPHARM",
+     "brand": [
+      "XENICAL",
+      "ORLISTAT"
+     ],
+     "products": [
+      "XENICAL"
+     ],
+     "first_approval": "19990423"
+    }
+   ],
+   "labels": [
+    {
+     "generic": [
+      "ORLISTAT"
+     ],
+     "brand": [
+      "ALLI"
+     ],
+     "indications": "Use for weight loss in overweight adults, 18 years and older, when used along with a reduced-calorie and low-fat diet"
+    },
+    {
+     "generic": [
+      "ORLISTAT"
+     ],
+     "brand": [
+      "Xenical"
+     ],
+     "indications": "1 INDICATIONS AND USAGE XENICAL is indicated for obesity management including weight loss and weight maintenance when used in conjunction with a reduced-calorie diet. XENICAL is also indicated to reduce the risk for weight regain after prior weight loss. XENICAL is indicated for obese patients with an initial body mass index (BMI) \u226530 kg/m 2 or \u226527 kg/m 2 in the presence of other risk factors (e.g., hypertension, diabetes, dyslipidemia). Table 1 illustrates body mass index (BMI) according to a variety of weights and heights. The BMI is calculated by dividing weight in kilograms by height in meters squared. For example, a person who weighs 180 lbs and is 5 ' 5 \" would have a BMI of 30. Table 1 Body Mass Index (BMI), kg/m 2 Conversion Factors: Weight in lbs \u00f7 2.2 = weight in kilograms (kg) Height in inches \u00d7 0.0254 = height in meters (m) 1 foot = 12 inches XENICAL is a reversible inhibitor of gastrointestinal lipases indicated for obesity management including weight loss and weight maintenance when used in conjunction with a reduced-calorie diet. ( 1 ) XENICAL is also indicated to reduce the risk for weight regain after prior weight loss. ( 1 ) Table 1"
+    },
+    {
+     "generic": [
+      "ORLISTAT"
+     ],
+     "brand": [
+      "ALLI"
+     ],
+     "indications": "Use for weight loss in overweight adults, 18 years and older, when used along with a reduced-calorie and low-fat diet"
+    }
+   ]
+  },
+  "Topiramate": {
+   "drugsfda": [
+    {
+     "application": "ANDA216683",
+     "sponsor": "RUBICON RESEARCH",
+     "brand": [
+      "TOPIRAMATE"
+     ],
+     "products": [
+      "TOPIRAMATE",
+      "TOPIRAMATE",
+      "TOPIRAMATE"
+     ],
+     "first_approval": "20250527"
+    },
+    {
+     "application": "ANDA206210",
+     "sponsor": "ACTAVIS LABS FL",
+     "brand": [
+      "TOPIRAMATE"
+     ],
+     "products": [
+      "TOPIRAMATE",
+      "TOPIRAMATE",
+      "TOPIRAMATE",
+      "TOPIRAMATE"
+     ],
+     "first_approval": "20230310"
+    },
+    {
+     "application": "ANDA208175",
+     "sponsor": "DR REDDYS LABS SA",
+     "brand": [
+      "PHENTERMINE AND TOPIRAMATE EXTENDED-RELEASE"
+     ],
+     "products": [
+      "PHENTERMINE HYDROCHLORIDE AND TOPIRAMATE",
+      "PHENTERMINE HYDROCHLORIDE AND TOPIRAMATE",
+      "PHENTERMINE HYDROCHLORIDE AND TOPIRAMATE",
+      "PHENTERMINE HYDROCHLORIDE AND TOPIRAMATE"
+     ],
+     "first_approval": "20250612"
+    },
+    {
+     "application": "ANDA077627",
+     "sponsor": "GLENMARK PHARMS LTD",
+     "brand": [
+      "TOPIRAMATE"
+     ],
+     "products": [
+      "TOPIRAMATE",
+      "TOPIRAMATE",
+      "TOPIRAMATE",
+      "TOPIRAMATE"
+     ],
+     "first_approval": "20090327"
+    },
+    {
+     "application": "ANDA215449",
+     "sponsor": "AUROBINDO PHARMA LTD",
+     "brand": [
+      "TOPIRAMATE"
+     ],
+     "products": [
+      "TOPIRAMATE",
+      "TOPIRAMATE"
+     ],
+     "first_approval": "20230927"
+    }
+   ],
+   "labels": [
+    {
+     "generic": [
+      "TOPIRAMATE"
+     ],
+     "brand": [
+      "Topiramate"
+     ],
+     "indications": "1 INDICATIONS AND USAGE Topiramate is indicated for: Epilepsy: initial monotherapy for the treatment of partial-onset or primary generalized tonic-clonic seizures in patients 2 years of age and older (1.1); adjunctive therapy for the treatment of partial-onset seizures, primary generalized tonic-clonic seizures, or seizures associated with Lennox- Gastaut syndrome in patients 2 years of age and older (1.2) Preventive treatment of migraine in patients 12 years of age and older (1.3) 1.1 Monotherapy Epilepsy Topiramate tablets are indicated as initial monotherapy for the treatment of partial-onset or primary generalized tonic-clonic seizures in patients 2 years of age and older. 1.2 Adjunctive Therapy Epilepsy Topiramate tablets are indicated as adjunctive therapy for the treatment of partial-onset seizures, primary generalized tonic-clonic seizures, and seizures associated with Lennox-Gastaut syndrome in patients 2 years of age and older. 1.3 Migraine Topiramate tablets are indicated for the preventive treatment of migraine in patients 12 years of age and older."
+    },
+    {
+     "generic": [
+      "TOPIRAMATE"
+     ],
+     "brand": [
+      "topiramate"
+     ],
+     "indications": "1 INDICATIONS AND USAGE Topiramate tablets are indicated for: Epilepsy: initial monotherapy for the treatment of partial-onset or primary generalized tonic-clonic seizures in patients 2 years of age and older (1.1); adjunctive therapy for the treatment of partial-onset seizures, primary generalized tonic-clonic seizures, or seizures associated with Lennox-Gastaut syndrome in patients 2 years of age and older ( 1.2 ) Preventive treatment of migraine in patients 12 years of age and older ( 1.3 ) 1.1 Monotherapy Epilepsy Topiramate tablets are indicated as initial monotherapy for the treatment of partial-onset or primary generalized tonic-clonic seizures in patients 2 years of age and older. 1.2 Adjunctive Therapy Epilepsy Topiramate tablets are indicated as adjunctive therapy for the treatment of partial-onset seizures, primary generalized tonic-clonic seizures, and seizures associated with Lennox-Gastaut syndrome in patients 2 years of age and older. 1.3 Migraine Topiramate tablets are indicated for the preventive treatment of migraine in patients 12 years of age and older."
+    },
+    {
+     "generic": [
+      "TOPIRAMATE"
+     ],
+     "brand": [
+      "TOPIRAMATE"
+     ],
+     "indications": "1 INDICATIONS AND USAGE Topiramate oral solution is indicated for: \u2022 Epilepsy: Initial monotherapy for the treatment of partial-onset or primary generalized tonic-clonic seizures in patients 2 years of age and older ( 1.1 ); adjunctive therapy for the treatment of partial-onset seizures, primary generalized tonic-clonic seizures, or seizures associated with Lennox- Gastaut syndrome in patients 2 years of age and older ( 1.2 ). \u2022 Preventive treatment of migraine in patients 12 years of age and older ( 1.3 ). 1.1 Monotherapy Epilepsy Topiramate oral solution is indicated as initial monotherapy for the treatment of partial-onset or primary generalized tonic-clonic seizures in patients 2 years of age and older. 1.2 Adjunctive Therapy Epilepsy Topiramate oral solution is indicated as adjunctive therapy for the treatment of partial-onset seizures, primary generalized tonic-clonic seizures, and seizures associated with Lennox-Gastaut syndrome in patients 2 years of age and older. 1.3 Migraine Topiramate oral solution is indicated for the preventive treatment of migraine in patients 12 years of age and older."
+    }
+   ]
+  }
+ },
+ "later_studies": {
+  "Metformin | Obesity": [
+   {
+    "nct_id": "NCT03898037",
+    "title": "Effect of Lifestyle and/or Metformin Intervention on Pregnancy Outcome, A Pilot Randomized Controlled Trial",
+    "status": "COMPLETED",
+    "start": "2019-06-13",
+    "phases": [
+     "NA"
+    ],
+    "interventions": [
+     "weight loss intervention",
+     "metformin intervention"
+    ],
+    "conditions": [
+     "Infertility, Female",
+     "Obesity",
+     "Insulin Resistance"
+    ]
+   },
+   {
+    "nct_id": "NCT05053841",
+    "title": "Implication of Metformin Plus Aromatase Inhibitor in Obese Postmenopausal Breast Cancer Women",
+    "status": "COMPLETED",
+    "start": "2014-02",
+    "phases": [
+     "PHASE2"
+    ],
+    "interventions": [
+     "Metformin"
+    ],
+    "conditions": [
+     "Metformin",
+     "Breast Cancer"
+    ]
+   },
+   {
+    "nct_id": "NCT03041129",
+    "title": "Post-Prandial Liver Glucose Metabolism in PCOS",
+    "status": "COMPLETED",
+    "start": "2017-04-14",
+    "phases": null,
+    "interventions": [
+     "oral glucose tolerance test",
+     "MRI of liver"
+    ],
+    "conditions": [
+     "Polycystic Ovarian Syndrome",
+     "Obesity",
+     "Hepatic Steatosis"
+    ]
+   },
+   {
+    "nct_id": "NCT07362030",
+    "title": "Drug-durg Interaction of RAY1225 With Warfarin, Atorvastatin, Metformin and Digoxin",
+    "status": "ACTIVE_NOT_RECRUITING",
+    "start": "2025-04-14",
+    "phases": [
+     "PHASE1"
+    ],
+    "interventions": [
+     "RAY1225",
+     "atorvastatin calcium tablet",
+     "Metformin Tablets",
+     "Warfarin Sodium Tablets",
+     "Digoxin Tablets"
+    ],
+    "conditions": [
+     "Obesity"
+    ]
+   },
+   {
+    "nct_id": "NCT01384279",
+    "title": "The Therapeutic Effects of Topiramate and Metformin on Second Generation Antipsychotics-induced Obesity",
+    "status": "COMPLETED",
+    "start": "2011-05",
+    "phases": [
+     "NA"
+    ],
+    "interventions": [
+     "metformin, topiramate"
+    ],
+    "conditions": [
+     "Obesity"
+    ]
+   },
+   {
+    "nct_id": "NCT01725126",
+    "title": "To Investigate the Safety, Tolerability and Pharmacodynamics of GSK2890457 in Healthy Volunteers and Subjects With Type 2 Diabetes",
+    "status": "COMPLETED",
+    "start": "2013-02-10",
+    "phases": [
+     "PHASE2"
+    ],
+    "interventions": [
+     "GSK2890457",
+     "Metformin",
+     "Placebo",
+     "Liraglutide"
+    ],
+    "conditions": [
+     "Obesity"
+    ]
+   },
+   {
+    "nct_id": "NCT02183935",
+    "title": "Treatment of Morbidly Obese Adolescent With a Duodena-jejunal Liner",
+    "status": "COMPLETED",
+    "start": "2014-07",
+    "phases": [
+     "PHASE3"
+    ],
+    "interventions": [
+     "Duodena-jejunal liner"
+    ],
+    "conditions": [
+     "Obesity",
+     "Diabetes",
+     "Metabolic Syndrome"
+    ]
+   },
+   {
+    "nct_id": "NCT03297879",
+    "title": "Comparison of Exenatide and Metformin Monotherapy in Overweight/Obese Patients With Newly Diagnosed Type 2 Diabetes",
+    "status": "COMPLETED",
+    "start": "2013-01-01",
+    "phases": [
+     "PHASE4"
+    ],
+    "interventions": [
+     "Exenatide or metformin hydrochloride"
+    ],
+    "conditions": [
+     "Type2 Diabetes"
+    ]
+   },
+   {
+    "nct_id": "NCT07785934",
+    "title": "Phase I Drug-Drug Interaction Study of UBT251 Injection in Participants With Overweight or Obesity",
+    "status": "RECRUITING",
+    "start": "2026-05-27",
+    "phases": [
+     "PHASE1"
+    ],
+    "interventions": [
+     "UBT251",
+     "Metformin hydrochloride",
+     "Warfarin Sodium",
+     "Atorvastatin calcium",
+     "Digoxin"
+    ],
+    "conditions": [
+     "Drug Drug Interaction (DDI)",
+     "Pharmacokinetics and Pharmacodynamics"
+    ]
+   },
+   {
+    "nct_id": "NCT01622257",
+    "title": "Cavitation Ultrasound in Treatment of Patients With PCOS",
+    "status": "COMPLETED",
+    "start": "2011-06",
+    "phases": [
+     "PHASE2"
+    ],
+    "interventions": [
+     "Cavitation US",
+     "Metformin",
+     "Cavitation US + Metformin"
+    ],
+    "conditions": [
+     "PCOS"
+    ]
+   },
+   {
+    "nct_id": "NCT06860841",
+    "title": "Effects of D-Chiro-Inositol Combined with Metformin on Insulin Resistance in People with Overweight or Obesity and T2DM",
+    "status": "ACTIVE_NOT_RECRUITING",
+    "start": "2025-01-10",
+    "phases": [
+     "PHASE4"
+    ],
+    "interventions": [
+     "D-Chiro-Inositol Combined with Metformin",
+     "Placebo in combination with metformin"
+    ],
+    "conditions": [
+     "Type 2 Diabetes",
+     "Overweight and Obese Adults"
+    ]
+   },
+   {
+    "nct_id": "NCT01697566",
+    "title": "An Endometrial Cancer Chemoprevention Study of Metformin",
+    "status": "COMPLETED",
+    "start": "2013-05-30",
+    "phases": [
+     "PHASE3"
+    ],
+    "interventions": [
+     "Metformin",
+     "Placebo",
+     "Endometrial Biopsy",
+     "Lifestyle Intervention",
+     "Questionnaires"
+    ],
+    "conditions": [
+     "Gynecology"
+    ]
+   },
+   {
+    "nct_id": "NCT02033876",
+    "title": "Ursodiol on Insulin Sensitivity, Gastric Emptying and Body Weight With Type 2 Diabetes on Metformin",
+    "status": "COMPLETED",
+    "start": "2013-10",
+    "phases": [
+     "PHASE2"
+    ],
+    "interventions": [
+     "Ursodiol"
+    ],
+    "conditions": [
+     "Type 2 Diabetes Mellitus"
+    ]
+   },
+   {
+    "nct_id": "NCT07866066",
+    "title": "Maridebart Cafraglutide Versus Semaglutide in Participants With Type 2 Diabetes",
+    "status": "NOT_YET_RECRUITING",
+    "start": "2026-11-02",
+    "phases": [
+     "PHASE3"
+    ],
+    "interventions": [
+     "Maridebart cafraglutide",
+     "Semaglutide"
+    ],
+    "conditions": [
+     "Diabetes Mellitus, Type 2"
+    ]
+   },
+   {
+    "nct_id": "NCT07139405",
+    "title": "TriGlytza\u00ae-01 Versus Metformin in Overweight and Obese Adults With Type 2 Diabetes and Inadequate Glycaemic Control Despite Metformin Therapy",
+    "status": "NOT_YET_RECRUITING",
+    "start": "2026-09-01",
+    "phases": [
+     "PHASE2"
+    ],
+    "interventions": [
+     "Metformin XR",
+     "Celecoxib",
+     "Valsartan"
+    ],
+    "conditions": [
+     "Type 2 Diabetes (T2DM)"
+    ]
+   },
+   {
+    "nct_id": "NCT07734558",
+    "title": "Evaluation of Neuregulin-4 (NRG4) Levels in Obese and Non-Obese Patients With Type 2 Diabetes Mellitus",
+    "status": "NOT_YET_RECRUITING",
+    "start": "2026-06",
+    "phases": null,
+    "interventions": [],
+    "conditions": [
+     "Type 2 Diabetes Mellitus (T2DM)",
+     "Obesity Type 2 Diabetes Mellitus",
+     "Insulin Resistance"
+    ]
+   },
+   {
+    "nct_id": "NCT07550816",
+    "title": "Drug-drug Interaction Study of ZT002 Injection in Overweight and Obese Participants",
+    "status": "ACTIVE_NOT_RECRUITING",
+    "start": "2026-05-27",
+    "phases": [
+     "PHASE1"
+    ],
+    "interventions": [
+     "ZT002 injection, metformin, warfarin",
+     "ZT002 injection, rosuvastatin, digoxin"
+    ],
+    "conditions": [
+     "Overweight,Obesity"
+    ]
+   },
+   {
+    "nct_id": "NCT06896981",
+    "title": "Semaglutide in Women With Polycystic Ovary Syndrome and Obesity",
+    "status": "COMPLETED",
+    "start": "2025-01-01",
+    "phases": [
+     "PHASE2",
+     "PHASE3"
+    ],
+    "interventions": [
+     "Metformin with Semaglutide"
+    ],
+    "conditions": [
+     "Polycystic Ovary Syndrome (PCOS) Women",
+     "Obesity"
+    ]
+   },
+   {
+    "nct_id": "NCT07531108",
+    "title": "Effects of Empagliflozin-Metformin, Sitagliptin-Metformin, and Metformin on Adipokines in Type 2 Diabetes",
+    "status": "COMPLETED",
+    "start": "2024-11-15",
+    "phases": [
+     "PHASE4"
+    ],
+    "interventions": [
+     "Empagliflozin-Metformin",
+     "Sitagliptin-Metformin",
+     "Metformin"
+    ],
+    "conditions": [
+     "Diabetes Mellitus, Type 2"
+    ]
+   },
+   {
+    "nct_id": "NCT05400863",
+    "title": "Effect of NNS on Metformin/GDF15, Pilot",
+    "status": "COMPLETED",
+    "start": "2022-04-21",
+    "phases": [
+     "NA"
+    ],
+    "interventions": [
+     "avoid sugary and NNS drinks plus start Metformin",
+     "avoid sugary drinks (allowed water and drinks sweetened with NNS) plus start Metformin"
+    ],
+    "conditions": [
+     "Obesity, Adolescent",
+     "Pre Diabetes"
+    ]
+   },
+   {
+    "nct_id": "NCT02910817",
+    "title": "Impact of Metformin on In Vitro Fertilization Outcomes in Overweight and Obese PCOS Women",
+    "status": "COMPLETED",
+    "start": "2015-01",
+    "phases": [
+     "NA"
+    ],
+    "interventions": [
+     "Metformin",
+     "Placebo"
+    ],
+    "conditions": [
+     "Polycystic Ovary Syndrome"
+    ]
+   },
+   {
+    "nct_id": "NCT02597101",
+    "title": "Anti-Inflammatory Small Drug Adjunctive Therapy for Type 2 Diabetes",
+    "status": "COMPLETED",
+    "start": "2015-11",
+    "phases": [
+     "PHASE2"
+    ],
+    "interventions": [
+     "Metformin",
+     "saxagliptin",
+     "AZD9668",
+     "placebo"
+    ],
+    "conditions": [
+     "Type 2 Diabetes Mellitus",
+     "Insulin Resistance"
+    ]
+   },
+   {
+    "nct_id": "NCT02338193",
+    "title": "Dapagliflozin and Metformin,Alone and in Combination, in Overweight/Obese Prior GDM Women",
+    "status": "COMPLETED",
+    "start": "2015-09-22",
+    "phases": [
+     "PHASE3"
+    ],
+    "interventions": [
+     "DAPA/MET XR",
+     "DAPA",
+     "MET XR"
+    ],
+    "conditions": [
+     "Diabetes Prevention in Women After GDM Who Are at High-risk"
+    ]
+   },
+   {
+    "nct_id": "NCT04194424",
+    "title": "A Multidisciplinary Weight Loss Program at AUB-MC",
+    "status": "ACTIVE_NOT_RECRUITING",
+    "start": "2023-08-15",
+    "phases": [
+     "NA"
+    ],
+    "interventions": [
+     "Multidisciplinary weight loss program",
+     "Standard Care",
+     "Metformin Hcl 850Mg Tab"
+    ],
+    "conditions": [
+     "Obesity",
+     "Weight Loss"
+    ]
+   },
+   {
+    "nct_id": "NCT01487993",
+    "title": "Metformin in Obese Children and Adolescents",
+    "status": "COMPLETED",
+    "start": "2011-08",
+    "phases": [
+     "PHASE3"
+    ],
+    "interventions": [
+     "Metformin",
+     "Lifestyle intervention"
+    ],
+    "conditions": [
+     "Obesity",
+     "Insulin Resistance"
+    ]
+   },
+   {
+    "nct_id": "NCT04829903",
+    "title": "Dulaglutide Versus Liraglutide in Obese Type 2 Diabetic Adolescents Using Metformin",
+    "status": "COMPLETED",
+    "start": "2020-01-02",
+    "phases": [
+     "NA"
+    ],
+    "interventions": [
+     "Dulaglutide",
+     "Liraglutide"
+    ],
+    "conditions": [
+     "Type 2 Diabetes Treated With Insulin",
+     "Obesity",
+     "Adolescent Obesity"
+    ]
+   },
+   {
+    "nct_id": "NCT02037672",
+    "title": "PDE-4 Inhibitor Roflumilast and Polycystic Ovary Syndrome",
+    "status": "COMPLETED",
+    "start": "2013-09",
+    "phases": [
+     "PHASE4"
+    ],
+    "interventions": [
+     "metformin",
+     "metformin and roflumilast"
+    ],
+    "conditions": [
+     "PCOS",
+     "Obesity"
+    ]
+   },
+   {
+    "nct_id": "NCT05572749",
+    "title": "Clinical Trial of Crocus Kozanis Administration in Obese Children and Adolescents",
+    "status": "COMPLETED",
+    "start": "2021-05-01",
+    "phases": [
+     "NA"
+    ],
+    "interventions": [
+     "Crocus Kozanis",
+     "Placebo of Crocus Kozanis",
+     "Metformin"
+    ],
+    "conditions": [
+     "PreDiabetes",
+     "Obesity",
+     "Dyslipidemias"
+    ]
+   },
+   {
+    "nct_id": "NCT06742710",
+    "title": "Liraglutide Treatment in Obese Infertile PCOS Women",
+    "status": "RECRUITING",
+    "start": "2025-05-22",
+    "phases": [
+     "PHASE4"
+    ],
+    "interventions": [
+     "Liraglutide and metformin",
+     "Metformin"
+    ],
+    "conditions": [
+     "PCOS",
+     "Obesity",
+     "Infertility"
+    ]
+   },
+   {
+    "nct_id": "NCT07331389",
+    "title": "A Drug-Drug Interaction Study of HDM1002 and Metformin, Empagliflozin, Midazolam, Valsartan, and Warfarin",
+    "status": "RECRUITING",
+    "start": "2025-09-24",
+    "phases": [
+     "PHASE1"
+    ],
+    "interventions": [
+     "Metformin",
+     "Empagliflozin",
+     "Midazolam",
+     "Valsartan",
+     "Warfarin",
+     "HDM1002"
+    ],
+    "conditions": [
+     "Overweight Subject",
+     "Healthy Subjects"
+    ]
+   },
+   {
+    "nct_id": "NCT01775813",
+    "title": "The Health Influences of Puberty (HIP) Study",
+    "status": "COMPLETED",
+    "start": "2011-06",
+    "phases": [
+     "PHASE4"
+    ],
+    "interventions": [
+     "Metformin",
+     "Placebo"
+    ],
+    "conditions": [
+     "Obesity",
+     "Insulin Resistance",
+     "Gonadal Dysfunction",
+     "Type 2 Diabetes"
+    ]
+   },
+   {
+    "nct_id": "NCT07172269",
+    "title": "Mangosteen Supplement as Adjuvant Therapy With Sitagliptin/Metformin in Iraqi Patients With Type 2 Diabetes",
+    "status": "COMPLETED",
+    "start": "2024-09-15",
+    "phases": [
+     "NA"
+    ],
+    "interventions": [
+     "Sitagliptin + Metformin",
+     "mangosteen supplement",
+     "Lifestyle Management"
+    ],
+    "conditions": [
+     "Diabete Mellitus",
+     "Type 2 Diabetes",
+     "Obesity Type 2 Diabetes Mellitus",
+     "Dyslipidemia in Patients With Diabetes Mellitus",
+     "Insulin Resistance"
+    ]
+   },
+   {
+    "nct_id": "NCT04377451",
+    "title": "Metformin in Dengue With Obesity",
+    "status": "COMPLETED",
+    "start": "2020-07-27",
+    "phases": [
+     "PHASE1",
+     "PHASE2"
+    ],
+    "interventions": [
+     "Metformin"
+    ],
+    "conditions": [
+     "Dengue",
+     "Viral Infection",
+     "Metformin",
+     "Anti-inflammatory Agents",
+     "Obesity",
+     "Overweight"
+    ]
+   },
+   {
+    "nct_id": "NCT01911468",
+    "title": "Polycystic Ovary Syndrome and Liraglutide as Add-on Therapy on Metformin",
+    "status": "COMPLETED",
+    "start": "2011-11",
+    "phases": [
+     "PHASE4"
+    ],
+    "interventions": [
+     "metformin",
+     "liraglutide",
+     "metformin and liraglutide"
+    ],
+    "conditions": [
+     "PCOS",
+     "Obesity"
+    ]
+   },
+   {
+    "nct_id": "NCT05055219",
+    "title": "Conventional and Metabolomic Predictors of Prediabetes & Insulin Resistance",
+    "status": "COMPLETED",
+    "start": "2015-06",
+    "phases": null,
+    "interventions": [],
+    "conditions": [
+     "PreDiabetes",
+     "Obesity, Childhood"
+    ]
+   },
+   {
+    "nct_id": "NCT07770711",
+    "title": "Inositol and Metformin Administration in Mediterranean Diet and Low-Carbohydrate Diets in Women With PCOS",
+    "status": "RECRUITING",
+    "start": "2026-08-13",
+    "phases": [
+     "NA"
+    ],
+    "interventions": [
+     "Metformin",
+     "\u0130nositol",
+     "Folic Acid",
+     "Mediterranean diet",
+     "Low-Carbohydrate Diet"
+    ],
+    "conditions": [
+     "PCOS (Polycystic Ovary Syndrome)",
+     "Insulin Resistance",
+     "Obesity (BMI>30)"
+    ]
+   },
+   {
+    "nct_id": "NCT03444584",
+    "title": "Study of MEDI0382 in Combination With Dapagliflozin and Metformin in Overweight/Obese Participants With Type 2 Diabetes",
+    "status": "COMPLETED",
+    "start": "2018-05-08",
+    "phases": [
+     "PHASE2"
+    ],
+    "interventions": [
+     "MEDI0382",
+     "Placebo",
+     "Dapaglifozin",
+     "Metformin"
+    ],
+    "conditions": [
+     "Type 2 Diabetes Mellitus"
+    ]
+   }
+  ],
+  "Metformin | Metabolic Syndrome X": [
+   {
+    "nct_id": "NCT02773927",
+    "title": "Combination of Metformin/Inulin vs Inulin on Adiponectin in Metabolic Syndrome",
+    "status": "COMPLETED",
+    "start": "2013-01",
+    "phases": [
+     "PHASE3"
+    ],
+    "interventions": [
+     "Metformin",
+     "Agave inulin",
+     "Placebo of agave inulin",
+     "Metformin placebo"
+    ],
+    "conditions": [
+     "Metabolic Syndrome"
+    ]
+   },
+   {
+    "nct_id": "NCT01384279",
+    "title": "The Therapeutic Effects of Topiramate and Metformin on Second Generation Antipsychotics-induced Obesity",
+    "status": "COMPLETED",
+    "start": "2011-05",
+    "phases": [
+     "NA"
+    ],
+    "interventions": [
+     "metformin, topiramate"
+    ],
+    "conditions": [
+     "Obesity"
+    ]
+   },
+   {
+    "nct_id": "NCT02183935",
+    "title": "Treatment of Morbidly Obese Adolescent With a Duodena-jejunal Liner",
+    "status": "COMPLETED",
+    "start": "2014-07",
+    "phases": [
+     "PHASE3"
+    ],
+    "interventions": [
+     "Duodena-jejunal liner"
+    ],
+    "conditions": [
+     "Obesity",
+     "Diabetes",
+     "Metabolic Syndrome"
+    ]
+   },
+   {
+    "nct_id": "NCT06806345",
+    "title": "Hyperbaric Oxygen Therapy on Insulin Resistance in Postmenopause",
+    "status": "RECRUITING",
+    "start": "2025-01-28",
+    "phases": [
+     "PHASE1",
+     "PHASE2"
+    ],
+    "interventions": [
+     "Hyperbaric oxygen therapy",
+     "Hypoglycemic Drug"
+    ],
+    "conditions": [
+     "Insulin Resistance Syndrome"
+    ]
+   },
+   {
+    "nct_id": "NCT05343767",
+    "title": "Investigate the Efficacy and Safety of Low-Glu in Patients Newly Diagnosed With Type II Diabetes Mellitus",
+    "status": "COMPLETED",
+    "start": "2018-09-12",
+    "phases": [
+     "NA"
+    ],
+    "interventions": [
+     "Natural Wellness Low-Glu low dose",
+     "Natural Wellness Low-Glu high dose",
+     "Metformin"
+    ],
+    "conditions": [
+     "Type2 Diabetes Mellitus"
+    ]
+   },
+   {
+    "nct_id": "NCT07702669",
+    "title": "Modified Huanglian Wendan Decoction for Metabolic Syndrome",
+    "status": "COMPLETED",
+    "start": "2023-10-01",
+    "phases": [
+     "NA"
+    ],
+    "interventions": [
+     "Lifestyle Intervention",
+     "Standard Therapy",
+     "Modified Huanglian Wendan Decoction"
+    ],
+    "conditions": [
+     "Metabolic Syndrome"
+    ]
+   },
+   {
+    "nct_id": "NCT03956290",
+    "title": "Time Restricted EATing (TREAT) Pilot Study",
+    "status": "COMPLETED",
+    "start": "2019-07-01",
+    "phases": [
+     "NA"
+    ],
+    "interventions": [
+     "TREAT pilot intervention"
+    ],
+    "conditions": [
+     "Overweight and Obesity",
+     "Pre Diabetes"
+    ]
+   },
+   {
+    "nct_id": "NCT02778776",
+    "title": "Combination of Metformine/Inulin Versus Metformin on Prostate Benign Hyperplasia in Metabolic Syndrome",
+    "status": "COMPLETED",
+    "start": "2013-01",
+    "phases": [
+     "PHASE3"
+    ],
+    "interventions": [
+     "Metformin",
+     "Agave inulin",
+     "Placebo of agave inulin",
+     "Metformin placebo"
+    ],
+    "conditions": [
+     "Metabolic Syndrome"
+    ]
+   },
+   {
+    "nct_id": "NCT05663749",
+    "title": "Topiramate vs Metformin on Cardio-Metabolic Profile in Schizophrenia on Atypical Antipsychotics",
+    "status": "COMPLETED",
+    "start": "2022-09-20",
+    "phases": [
+     "PHASE4"
+    ],
+    "interventions": [
+     "Metformin",
+     "Topiramate"
+    ],
+    "conditions": [
+     "Metabolic Syndrome",
+     "Schizophrenia"
+    ]
+   },
+   {
+    "nct_id": "NCT07027969",
+    "title": "Metabolic Surgery for Atrial Fibrillation Elimination",
+    "status": "NOT_YET_RECRUITING",
+    "start": "2026-11-01",
+    "phases": [
+     "PHASE4"
+    ],
+    "interventions": [
+     "Roux-en-Y Gastric Bypass or Sleeve Gastrectomy",
+     "Anti-Obesity Medication (AOM) treatment"
+    ],
+    "conditions": [
+     "Atrial Fibrillation",
+     "Obesity and Obesity-related Medical Conditions"
+    ]
+   },
+   {
+    "nct_id": "NCT02644577",
+    "title": "Metformin for Treatment Antipsychotic-induced Metabolic Syndrome in Bipolar Disorder Patients",
+    "status": "COMPLETED",
+    "start": "2012-06",
+    "phases": [
+     "PHASE4"
+    ],
+    "interventions": [
+     "Metformin",
+     "Starch"
+    ],
+    "conditions": [
+     "Bipolar Disorder"
+    ]
+   },
+   {
+    "nct_id": "NCT02252081",
+    "title": "Metformin in Kidney Disease",
+    "status": "COMPLETED",
+    "start": "2014-10-01",
+    "phases": [
+     "PHASE2"
+    ],
+    "interventions": [
+     "metformin",
+     "Placebo"
+    ],
+    "conditions": [
+     "Chronic Kidney Disease",
+     "Cardiovascular Disease",
+     "Metabolic Syndrome"
+    ]
+   },
+   {
+    "nct_id": "NCT07659444",
+    "title": "Metformin Withdrawal In Metabolic Syndrome",
+    "status": "ACTIVE_NOT_RECRUITING",
+    "start": "2026-04-05",
+    "phases": [
+     "NA"
+    ],
+    "interventions": [
+     "Temporary Metformin Withdrawal"
+    ],
+    "conditions": [
+     "Metabolic Syndrome (MetS)",
+     "Glucose Intolerance"
+    ]
+   },
+   {
+    "nct_id": "NCT07759674",
+    "title": "Relationship Between Metformin Treatment, Anemia, and Erythropoietin Levels in Women With Polycystic Ovary Syndrome in Jordan",
+    "status": "COMPLETED",
+    "start": "2023-06-01",
+    "phases": [
+     "PHASE4"
+    ],
+    "interventions": [
+     "Metformin"
+    ],
+    "conditions": [
+     "Polycystic Ovary Syndrome (PCOS) Women",
+     "Insulin Resistance Syndrome"
+    ]
+   },
+   {
+    "nct_id": "NCT07380841",
+    "title": "Metformin vs Inositol vs Diet vs Combination Therapy in PCOS",
+    "status": "COMPLETED",
+    "start": "2025-05-21",
+    "phases": [
+     "NA"
+    ],
+    "interventions": [
+     "Metformin Hydrochloride",
+     "Myo-Inositol",
+     "Dietary Restriction",
+     "Metformin + Myo-inositol + Dietary Restriction"
+    ],
+    "conditions": [
+     "Polycystic Ovary Syndrome",
+     "Insulin Resistance",
+     "Metabolic Syndrome"
+    ]
+   },
+   {
+    "nct_id": "NCT03355469",
+    "title": "Exercise Dose and Metformin for Vascular Health in Metabolic Syndrome",
+    "status": "COMPLETED",
+    "start": "2017-08-07",
+    "phases": [
+     "PHASE2",
+     "PHASE3"
+    ],
+    "interventions": [
+     "Metformin",
+     "Placebo",
+     "Low Intensity Exercise",
+     "High Intensity Exercise"
+    ],
+    "conditions": [
+     "Metabolic Syndrome"
+    ]
+   },
+   {
+    "nct_id": "NCT02069379",
+    "title": "Endogenous Opioid Activity and Affective State in Insulin Resistant Women",
+    "status": "COMPLETED",
+    "start": "2014-07",
+    "phases": [
+     "PHASE4"
+    ],
+    "interventions": [
+     "Metformin",
+     "Placebo"
+    ],
+    "conditions": [
+     "Depression",
+     "Insulin Resistance",
+     "Metabolic Syndrome"
+    ]
+   },
+   {
+    "nct_id": "NCT02633488",
+    "title": "Effect of Metformin on Insulin Sensitivity and Pan-Arterial Vascular Function in Adults With Metabolic Syndrome",
+    "status": "COMPLETED",
+    "start": "2014-06",
+    "phases": [
+     "NA"
+    ],
+    "interventions": [
+     "Placebos",
+     "metformin"
+    ],
+    "conditions": [
+     "Metabolic Syndrome",
+     "Insulin Sensitivity"
+    ]
+   },
+   {
+    "nct_id": "NCT01234649",
+    "title": "Combined Liraglutide and Metformin Therapy in Women With Previous Gestational Diabetes Mellitus (GDM)",
+    "status": "COMPLETED",
+    "start": "2011-08-11",
+    "phases": [
+     "PHASE3"
+    ],
+    "interventions": [
+     "Metformin XR plus placebo",
+     "Metformin XR plus liraglutide"
+    ],
+    "conditions": [
+     "Gestational Diabetes Mellitus",
+     "Type 2 Diabetes Mellitus",
+     "Metabolic Syndrome",
+     "Impaired Glucose Tolerance",
+     "Disorder of Glucose Regulation"
+    ]
+   },
+   {
+    "nct_id": "NCT05275608",
+    "title": "Effects of VLCKD in Metabolic Syndrome",
+    "status": "ACTIVE_NOT_RECRUITING",
+    "start": "2022-11-07",
+    "phases": [
+     "NA"
+    ],
+    "interventions": [
+     "VLCKD diet with replacing meals",
+     "Hypocaloric mediterranean Diet"
+    ],
+    "conditions": [
+     "Diabetes Mellitus, Type 2",
+     "Non-alcoholic Fatty Liver Disease",
+     "Obesity",
+     "Metabolic Syndrome"
+    ]
+   },
+   {
+    "nct_id": "NCT02960711",
+    "title": "Metformin and Dietary Restriction to Prevent Age-related Morbid Events in People With Metabolic Syndrome",
+    "status": "COMPLETED",
+    "start": "2014-02",
+    "phases": [
+     "PHASE3"
+    ],
+    "interventions": [
+     "Metformin Hydrochloride 850 MG Oral Tablet [Glucophage]",
+     "Ludipress, mg stereate, micronized hydrated silica, talcum"
+    ],
+    "conditions": [
+     "Metabolic Syndrome"
+    ]
+   },
+   {
+    "nct_id": "NCT07209527",
+    "title": "Truway Diagnostic Tools in Primary Care",
+    "status": "ENROLLING_BY_INVITATION",
+    "start": "2025-10-01",
+    "phases": [
+     "EARLY_PHASE1"
+    ],
+    "interventions": [
+     "Truway Portable Ultrasound Device",
+     "Truway Blood Glucose Monitor",
+     "Standard Oral Hypoglycemic Agent"
+    ],
+    "conditions": [
+     "Chronic Disease",
+     "Type 2 Diabetes Mellitus (T2DM), Obesity, Overweight",
+     "Hypertension",
+     "Cardiovascular Disease Acute",
+     "Hyperlipidemia",
+     "Chronic Kidney Disease (CKD), Stages 3-4 Exercise Tolerance / Functional Capacity Vascular Health / Arterial Stiffness Fatigue in CKD",
+     "Peripheral Artery Disease",
+     "Metabolic Syndrome",
+     "Prediabetes"
+    ]
+   },
+   {
+    "nct_id": "NCT06889454",
+    "title": "Cardiovascular and Endothelial Markers During OGTT Before and at Six and Twelve Months Post-treatment in Women With PCOS",
+    "status": "RECRUITING",
+    "start": "2024-02-01",
+    "phases": null,
+    "interventions": [
+     "GLP-1 receptor agonist",
+     "Oral contraceptive",
+     "Metformin",
+     "Lifestyle modification"
+    ],
+    "conditions": [
+     "PCOS",
+     "Hyperinsulinism",
+     "Hyperandrogenism",
+     "Metabolic Syndrome"
+    ]
+   },
+   {
+    "nct_id": "NCT02188654",
+    "title": "Metformin in Psoriatic Arthritis",
+    "status": "COMPLETED",
+    "start": "2013-09",
+    "phases": [
+     "NA"
+    ],
+    "interventions": [
+     "Metformin",
+     "Placebo"
+    ],
+    "conditions": [
+     "Psoriatic Arthritis"
+    ]
+   },
+   {
+    "nct_id": "NCT02629627",
+    "title": "Conjugated Linoleic Acid / Leucine Versus Metformin on Visceral Fat in Metabolic Syndrome",
+    "status": "COMPLETED",
+    "start": "2016-03",
+    "phases": [
+     "PHASE2"
+    ],
+    "interventions": [
+     "Conjugated linoleic acid/Leucine",
+     "Metformin",
+     "Placebo of ACL/Leucine",
+     "Placebo of Metformin"
+    ],
+    "conditions": [
+     "Metabolic Syndrome"
+    ]
+   },
+   {
+    "nct_id": "NCT04392284",
+    "title": "Developing an Adaptive Lifestyle Intervention Program in Family Medicine Clinics",
+    "status": "COMPLETED",
+    "start": "2021-04-19",
+    "phases": [
+     "NA"
+    ],
+    "interventions": [
+     "Diet Counseling",
+     "Exercise Counseling"
+    ],
+    "conditions": [
+     "Insulin Resistance",
+     "Obesity",
+     "Diabetes",
+     "Hypertension",
+     "Dyslipidemias",
+     "Metabolic Syndrome"
+    ]
+   },
+   {
+    "nct_id": "NCT02017561",
+    "title": "Metformin in the Diastolic Dysfunction of Metabolic Syndrome",
+    "status": "COMPLETED",
+    "start": "2014-01",
+    "phases": [
+     "PHASE2"
+    ],
+    "interventions": [
+     "Lifestyle Counseling",
+     "Metformin"
+    ],
+    "conditions": [
+     "Metabolic Syndrome X",
+     "Diastolic Dysfunction",
+     "Insulin Resistance"
+    ]
+   },
+   {
+    "nct_id": "NCT02751307",
+    "title": "Adjunctive Low-dose Metformin in Patients With Schizophrenia and Metabolic Abnormalities",
+    "status": "COMPLETED",
+    "start": "2013-05",
+    "phases": [
+     "PHASE4"
+    ],
+    "interventions": [
+     "metformin 500 mg",
+     "clozapine 100 mg"
+    ],
+    "conditions": [
+     "Metabolic Syndrome"
+    ]
+   },
+   {
+    "nct_id": "NCT05571319",
+    "title": "A Pilot Study of Metformin to Reduce Cerebrovascular Dysfunction in Participants With HIV and Metabolic Syndrome.",
+    "status": "COMPLETED",
+    "start": "2022-08-11",
+    "phases": [
+     "PHASE2"
+    ],
+    "interventions": [
+     "Metformin Extended Release Oral Tablet"
+    ],
+    "conditions": [
+     "Metabolic Syndrome",
+     "HIV Seropositivity"
+    ]
+   },
+   {
+    "nct_id": "NCT03451734",
+    "title": "Optimizing and Individualizing the Pharmacological Treatment of First-episode Schizophrenic Patients",
+    "status": "COMPLETED",
+    "start": "2018-01-23",
+    "phases": null,
+    "interventions": [
+     "antipsychotic medications",
+     "adjunctive group",
+     "metformin and lifestyle intervention"
+    ],
+    "conditions": [
+     "Schizophrenia",
+     "Metabolic Syndrome"
+    ]
+   },
+   {
+    "nct_id": "NCT07817069",
+    "title": "Effects of Nitraria Retusa Infusion on Clozapine-induced Metabolic Side Effects",
+    "status": "RECRUITING",
+    "start": "2026-01-03",
+    "phases": [
+     "NA"
+    ],
+    "interventions": [
+     "The Nitraria retusa arm"
+    ],
+    "conditions": [
+     "Treatment Resistant Schizophrenia",
+     "Obesity & Overweight",
+     "Abdominal Obesity"
+    ]
+   },
+   {
+    "nct_id": "NCT06460896",
+    "title": "Analysis of the Influence of Gastric By-Pass on the Pharmacokinetics of Common Drugs",
+    "status": "NOT_YET_RECRUITING",
+    "start": "2024-09",
+    "phases": [
+     "NA"
+    ],
+    "interventions": [
+     "pharmacokinetic study"
+    ],
+    "conditions": [
+     "Bypass Bariatric Surgery"
+    ]
+   }
+  ],
+  "Orlistat | Obesity": [
+   {
+    "nct_id": "NCT05496075",
+    "title": "Orlistat Reduces Uric Acid in Overweight/Obese Patients With Hyperuricemia",
+    "status": "COMPLETED",
+    "start": "2022-08-26",
+    "phases": [
+     "PHASE4"
+    ],
+    "interventions": [
+     "Orlistat",
+     "Orlistat placebo"
+    ],
+    "conditions": [
+     "Uric Acid"
+    ]
+   },
+   {
+    "nct_id": "NCT03675191",
+    "title": "Orlistat/Phentermine Versus Placebo/Phentermine",
+    "status": "COMPLETED",
+    "start": "2018-10-16",
+    "phases": [
+     "NA"
+    ],
+    "interventions": [
+     "Orlistat 120Mg Cap",
+     "Phentermine Pill"
+    ],
+    "conditions": [
+     "Obesity",
+     "Overweight"
+    ]
+   },
+   {
+    "nct_id": "NCT03736551",
+    "title": "Intermittent Low Energy Diet in CKD: MIX UP Feasibility Study",
+    "status": "COMPLETED",
+    "start": "2017-10-25",
+    "phases": [
+     "NA"
+    ],
+    "interventions": [
+     "5:2 diet",
+     "Renal Weight Management Programme"
+    ],
+    "conditions": [
+     "Chronic Kidney Diseases",
+     "Obesity"
+    ]
+   },
+   {
+    "nct_id": "NCT07437001",
+    "title": "Effect of Electroacupuncture on Central Obesity and Fatty Liver in Postmenopausal Women",
+    "status": "COMPLETED",
+    "start": "2026-03-01",
+    "phases": [
+     "NA"
+    ],
+    "interventions": [
+     "Medical treatment",
+     "Hypocaloric diet",
+     "Electroacupuncture"
+    ],
+    "conditions": [
+     "Postmenopausal Women"
+    ]
+   },
+   {
+    "nct_id": "NCT06357273",
+    "title": "The Effect of White Tea Consumption on Obesity",
+    "status": "COMPLETED",
+    "start": "2023-07-01",
+    "phases": null,
+    "interventions": [],
+    "conditions": [
+     "Obesity",
+     "Obesity; Endocrine",
+     "Obesity Adult Onset"
+    ]
+   },
+   {
+    "nct_id": "NCT05503927",
+    "title": "A Study to Evaluate the Safety of Exposure to Wegovy During Pregnancy",
+    "status": "ENROLLING_BY_INVITATION",
+    "start": "2020-02-01",
+    "phases": null,
+    "interventions": [
+     "No Intervention"
+    ],
+    "conditions": [
+     "Pregnancy",
+     "Obesity",
+     "Overweight"
+    ]
+   },
+   {
+    "nct_id": "NCT06993428",
+    "title": "A Trial With EMP16 in Preparation for Late Phase Studies",
+    "status": "NOT_YET_RECRUITING",
+    "start": "2025-05-20",
+    "phases": [
+     "PHASE2"
+    ],
+    "interventions": [
+     "EMP16-02 120 mg orlistat/40 mg acarbose",
+     "Alli\u00ae 60 mg",
+     "Vi-Siblin\u00ae S",
+     "Maltodextrin"
+    ],
+    "conditions": [
+     "Overweight or Obese",
+     "Obesity and Overweight"
+    ]
+   },
+   {
+    "nct_id": "NCT01320228",
+    "title": "Effect of Dietary Components on Gastrointestinal Side Effects Induced by Orlistat, a Lipase Inhibitor",
+    "status": "COMPLETED",
+    "start": "2011-04",
+    "phases": [
+     "NA"
+    ],
+    "interventions": [
+     "Control",
+     "Capolac",
+     "Flax fiber",
+     "Capolac+Flax fiber"
+    ],
+    "conditions": [
+     "Obesity"
+    ]
+   },
+   {
+    "nct_id": "NCT07326839",
+    "title": "Orlistat and Weight Management for Uric Acid Control in Obese Gout: A RCT",
+    "status": "NOT_YET_RECRUITING",
+    "start": "2025-12-10",
+    "phases": [
+     "NA"
+    ],
+    "interventions": [
+     "Orlistat 120 mg",
+     "Allopurinol 100 up to 600mg/day",
+     "Febuxostat 40mg Tab"
+    ],
+    "conditions": [
+     "Gout",
+     "Obesity"
+    ]
+   },
+   {
+    "nct_id": "NCT07301437",
+    "title": "RWS of of Liraglutide Alone and in Combination With Orlistat for Weight Loss in Overweight/Obese Patients.",
+    "status": "NOT_YET_RECRUITING",
+    "start": "2026-05-01",
+    "phases": [
+     "PHASE4"
+    ],
+    "interventions": [
+     "liraglutide monotherapy",
+     "liraglutide combined with orlistat"
+    ],
+    "conditions": [
+     "Overweight and Obese Adults"
+    ]
+   },
+   {
+    "nct_id": "NCT03799198",
+    "title": "Real World Effectiveness of Combining an Employer-based Weight Management Program With Medication for Chronic Weight Management in Employees With Obesity",
+    "status": "COMPLETED",
+    "start": "2019-01-07",
+    "phases": [
+     "PHASE4"
+    ],
+    "interventions": [
+     "Weight Management Program (WMP)",
+     "Medication for chronic weight management (Rx)"
+    ],
+    "conditions": [
+     "Obesity"
+    ]
+   },
+   {
+    "nct_id": "NCT06625736",
+    "title": "Anti-obesity Effects of Dandelion (Taraxacum Officinale L.)",
+    "status": "COMPLETED",
+    "start": "2024-01-05",
+    "phases": [
+     "NA"
+    ],
+    "interventions": [
+     "Xenical",
+     "The dandelion extract"
+    ],
+    "conditions": [
+     "Obese Women",
+     "Perimenopause"
+    ]
+   },
+   {
+    "nct_id": "NCT04521751",
+    "title": "A Proof of Concept Trial in Overweight and Obese Patients, Investigating Effect of EMP16-02 on Body Weight (Primary)",
+    "status": "COMPLETED",
+    "start": "2020-05-07",
+    "phases": [
+     "PHASE1",
+     "PHASE2"
+    ],
+    "interventions": [
+     "EMP16-02 120 mg orlistat/40 mg acarbose",
+     "EMP16-02 150 mg orlistat/50 mg acarbose",
+     "Placebo"
+    ],
+    "conditions": [
+     "Overweight or Obesity"
+    ]
+   },
+   {
+    "nct_id": "NCT01755676",
+    "title": "Evaluation of Orlistat as Adjuvant Treatment of Obesity in Adults",
+    "status": "COMPLETED",
+    "start": "2016-09",
+    "phases": [
+     "PHASE3"
+    ],
+    "interventions": [
+     "Orlistat 60 mg",
+     "Placebo"
+    ],
+    "conditions": [
+     "Obesity"
+    ]
+   },
+   {
+    "nct_id": "NCT01797757",
+    "title": "Comparison of MAG and Fish Oil Efficacy",
+    "status": "COMPLETED",
+    "start": "2012-01",
+    "phases": [
+     "NA"
+    ],
+    "interventions": [
+     "Fish oil enriched with EPA",
+     "MAG-EPA oil",
+     "Orlistat"
+    ],
+    "conditions": [
+     "Obesity"
+    ]
+   },
+   {
+    "nct_id": "NCT02432209",
+    "title": "Improving Reproductive Fitness Through Pretreatment With Lifestyle Modification in Obese Women With Unexplained Infertility",
+    "status": "COMPLETED",
+    "start": "2015-08",
+    "phases": [
+     "PHASE3"
+    ],
+    "interventions": [
+     "Caloric Restriction",
+     "Orlistat",
+     "Moderate physical activity"
+    ],
+    "conditions": [
+     "Infertility, Female"
+    ]
+   },
+   {
+    "nct_id": "NCT05579249",
+    "title": "A Research Study Comparing Wegovy to Other Weight Management Drugs in People Living With Obesity in America",
+    "status": "COMPLETED",
+    "start": "2023-01-19",
+    "phases": [
+     "PHASE4"
+    ],
+    "interventions": [
+     "Semaglutide",
+     "Orlistat",
+     "Phentermine/Topiramate",
+     "Naltrexone/Bupropion",
+     "Liraglutide"
+    ],
+    "conditions": [
+     "Obesity"
+    ]
+   },
+   {
+    "nct_id": "NCT03336086",
+    "title": "Effect of Weight Reduction on Immunity",
+    "status": "COMPLETED",
+    "start": "2012-03-20",
+    "phases": [
+     "PHASE3"
+    ],
+    "interventions": [
+     "weight loss program"
+    ],
+    "conditions": [
+     "Lymphocytes",
+     "Weight Loss",
+     "Viral Diseases",
+     "Immunity",
+     "Anti-obesity Agents"
+    ]
+   }
+  ],
+  "Orlistat | Metabolic Syndrome X": [
+   {
+    "nct_id": "NCT07188545",
+    "title": "Using Secondary Data to Evaluate Sex-based Heterogeneity of GLP-1 Agonists and SGLT2 Inhibitors on Cardiovascular-Kidney-Metabolic Health (CKMH) Outcomes in Real-world Settings (DASH-CKMH)",
+    "status": "ACTIVE_NOT_RECRUITING",
+    "start": "2025-09-15",
+    "phases": null,
+    "interventions": [
+     "Intervention",
+     "Active Comparator"
+    ],
+    "conditions": [
+     "Cardiovascular Kidney Metabolic Syndrome"
+    ]
+   }
+  ],
+  "Topiramate | Obesity": [
+   {
+    "nct_id": "NCT01384279",
+    "title": "The Therapeutic Effects of Topiramate and Metformin on Second Generation Antipsychotics-induced Obesity",
+    "status": "COMPLETED",
+    "start": "2011-05",
+    "phases": [
+     "NA"
+    ],
+    "interventions": [
+     "metformin, topiramate"
+    ],
+    "conditions": [
+     "Obesity"
+    ]
+   },
+   {
+    "nct_id": "NCT07588750",
+    "title": "Retrospective Evaluation of Sibutramine-Topiramate Therapy for Obesity in Real-World Outpatient Practice",
+    "status": "COMPLETED",
+    "start": "2026-06-01",
+    "phases": null,
+    "interventions": [
+     "Sibutramine + Topiramate"
+    ],
+    "conditions": [
+     "Obesity & Overweight"
+    ]
+   },
+   {
+    "nct_id": "NCT02301416",
+    "title": "Qsymia as an Adjunct to Surgical Therapy in the Superobese",
+    "status": "COMPLETED",
+    "start": "2014-12",
+    "phases": [
+     "PHASE2"
+    ],
+    "interventions": [
+     "Phentermine/topiramate",
+     "low calorie diet"
+    ],
+    "conditions": [
+     "Obesity",
+     "Metabolic Surgery",
+     "Weight Loss",
+     "Bariatric Surgery Procedures"
+    ]
+   },
+   {
+    "nct_id": "NCT05378503",
+    "title": "Phase IV Study of Qsymia in Obese Patients",
+    "status": "COMPLETED",
+    "start": "2021-09-17",
+    "phases": [
+     "PHASE4"
+    ],
+    "interventions": [
+     "Qsymia 3.75Mg-23Mg Extended Release Capsule",
+     "Qsymia 7.5Mg-46Mg Extended Release Capsule",
+     "Qsymia 11.25Mg-69Mg Extended Release Capsule",
+     "Qsymia 15Mg-92Mg Extended Release Capsule",
+     "Placebo"
+    ],
+    "conditions": [
+     "Obesity"
+    ]
+   },
+   {
+    "nct_id": "NCT06854614",
+    "title": "Sequential Therapy Anti-obesitY Medication With Muscle Preservation for Weight Loss and MaintEnance: A PragmAtic Randomized CoNtrolled Trial (STAY-LEAN Trial)",
+    "status": "ACTIVE_NOT_RECRUITING",
+    "start": "2025-03-01",
+    "phases": [
+     "PHASE4"
+    ],
+    "interventions": [
+     "Comprehensive weight loss",
+     "Enhanced lifestyle changes",
+     "Tirzepatide",
+     "Naltrexone-Bupropion",
+     "Phentermine-Topiramate",
+     "Semaglutide (Wegovy\u00ae)"
+    ],
+    "conditions": [
+     "Obesity"
+    ]
+   },
+   {
+    "nct_id": "NCT04095104",
+    "title": "Adjunct Phentermine + Topiramate After Bariatric Surgery in 12-24 Year Olds",
+    "status": "COMPLETED",
+    "start": "2020-01-15",
+    "phases": [
+     "PHASE2"
+    ],
+    "interventions": [
+     "Phentermine",
+     "Immediate Release Topiramate",
+     "Placebo for Phentermine",
+     "Placebo for Immediate Release Topiramate"
+    ],
+    "conditions": [
+     "Obesity, Morbid",
+     "Bariatric Surgery",
+     "Adolescent",
+     "Young Adult",
+     "Drug Therapy"
+    ]
+   },
+   {
+    "nct_id": "NCT03374956",
+    "title": "Individualized Obesity Pharmacotherapy",
+    "status": "COMPLETED",
+    "start": "2017-12-11",
+    "phases": [
+     "PHASE3"
+    ],
+    "interventions": [
+     "Phentermine-Topiramate",
+     "Liraglutide",
+     "Naltrexone/bupropion",
+     "Phentermine"
+    ],
+    "conditions": [
+     "Obesity"
+    ]
+   },
+   {
+    "nct_id": "NCT02229214",
+    "title": "Effect of VI-0521 (Qsymia\u00ae) on Glomerular Filtration Rate (GFR) in Overweight or Obese Healthy Subjects",
+    "status": "COMPLETED",
+    "start": "2014-08",
+    "phases": [
+     "PHASE4"
+    ],
+    "interventions": [
+     "Qsymia",
+     "Placebo"
+    ],
+    "conditions": [
+     "Obesity"
+    ]
+   },
+   {
+    "nct_id": "NCT01922934",
+    "title": "A Toolbox Approach to Obesity Treatment in Primary Care",
+    "status": "COMPLETED",
+    "start": "2014-01",
+    "phases": [
+     "PHASE4"
+    ],
+    "interventions": [
+     "Commercial weight loss program",
+     "Colorado Weigh",
+     "Meal replacements",
+     "Obesity pharmacotherapy",
+     "Recreation center passes"
+    ],
+    "conditions": [
+     "Obesity"
+    ]
+   },
+   {
+    "nct_id": "NCT03922945",
+    "title": "A Phase IV Safety and Efficacy Study of VI-0521 in Adolescents With Obesity",
+    "status": "COMPLETED",
+    "start": "2019-05-02",
+    "phases": [
+     "PHASE4"
+    ],
+    "interventions": [
+     "VI-0521 oral capsule",
+     "Placebo oral capsule",
+     "Lifestyle Modification"
+    ],
+    "conditions": [
+     "Adolescent Obesity",
+     "Obesity in Adolescence",
+     "Adolescent Overweight"
+    ]
+   },
+   {
+    "nct_id": "NCT07058155",
+    "title": "Optimizing Portal Hypertension With TIPS and Interval Metabolic Surgery for Advanced Liver Disease",
+    "status": "RECRUITING",
+    "start": "2025-12-17",
+    "phases": [
+     "PHASE4"
+    ],
+    "interventions": [
+     "Transjugular Intrahepatic Portosystemic Shunt (TIPS)",
+     "Sleeve Gastrectomy",
+     "Anti-Obesity Pharmacotherapy (Class Effect)",
+     "Lifestyle Counseling - Diet & Physical-Activity Program"
+    ],
+    "conditions": [
+     "Liver Cirrhoses",
+     "Portal Hypertension Related to Cirrhosis",
+     "Severe Obesity",
+     "TIPS"
+    ]
+   },
+   {
+    "nct_id": "NCT04986631",
+    "title": "Pharmacokinetics and Pharmacodynamics of Topiramate for Weight Loss in Youth: PHARMATOP",
+    "status": "COMPLETED",
+    "start": "2022-04-04",
+    "phases": [
+     "EARLY_PHASE1"
+    ],
+    "interventions": [
+     "Topiramate Tablets"
+    ],
+    "conditions": [
+     "Obesity, Childhood"
+    ]
+   },
+   {
+    "nct_id": "NCT04621929",
+    "title": "Phentermine/Topiramate for Uric Acid Stones",
+    "status": "COMPLETED",
+    "start": "2021-03-31",
+    "phases": [
+     "PHASE2"
+    ],
+    "interventions": [
+     "Phentermine / Topiramate Oral Product",
+     "Citrate Salts, Allopurinol, Diet"
+    ],
+    "conditions": [
+     "Obesity",
+     "Uric Acid Stones",
+     "Type 2 Diabetes Mellitus in Obese",
+     "Pre-Diabetes"
+    ]
+   },
+   {
+    "nct_id": "NCT04721873",
+    "title": "Pharmacologic Weight Loss as Adjunct Therapy for Ulcerative Colitis in Obese Patients",
+    "status": "RECRUITING",
+    "start": "2020-12-18",
+    "phases": [
+     "PHASE2"
+    ],
+    "interventions": [
+     "Phentermine-Topiramate",
+     "Placebo"
+    ],
+    "conditions": [
+     "Colitis, Ulcerative",
+     "Obesity"
+    ]
+   },
+   {
+    "nct_id": "NCT02273804",
+    "title": "Topiramate and Severe Obesity",
+    "status": "COMPLETED",
+    "start": "2016-06-01",
+    "phases": [
+     "PHASE3"
+    ],
+    "interventions": [
+     "Topiramate",
+     "Placebo"
+    ],
+    "conditions": [
+     "Obese Children and Adolescents"
+    ]
+   },
+   {
+    "nct_id": "NCT07027969",
+    "title": "Metabolic Surgery for Atrial Fibrillation Elimination",
+    "status": "NOT_YET_RECRUITING",
+    "start": "2026-11-01",
+    "phases": [
+     "PHASE4"
+    ],
+    "interventions": [
+     "Roux-en-Y Gastric Bypass or Sleeve Gastrectomy",
+     "Anti-Obesity Medication (AOM) treatment"
+    ],
+    "conditions": [
+     "Atrial Fibrillation",
+     "Obesity and Obesity-related Medical Conditions"
+    ]
+   },
+   {
+    "nct_id": "NCT04298203",
+    "title": "Role of Pharmacotherapy in Counteracting Weight Regain in Adolescents With Severe Obesity",
+    "status": "COMPLETED",
+    "start": "2021-08-04",
+    "phases": [
+     "PHASE2"
+    ],
+    "interventions": [
+     "Phentermine-Topiramate",
+     "Meal Replacement Therapy",
+     "Placebo"
+    ],
+    "conditions": [
+     "Obesity"
+    ]
+   },
+   {
+    "nct_id": "NCT02635386",
+    "title": "EQW, DAPA, EQW/DAPA, DAPA/MET ER and PHEN/TPM ER in Obese Women With PolycysticOvary Syndrome (PCOS)",
+    "status": "COMPLETED",
+    "start": "2016-03-22",
+    "phases": [
+     "PHASE3"
+    ],
+    "interventions": [
+     "Exenatide once weekly (EQW )",
+     "Dapagliflozin (DAPA)",
+     "EQW plus DAPA",
+     "Dapagliflozin plus Glucophage (MET ER)",
+     "Phentermine /Topiramate (PHEN/ TPM) ER"
+    ],
+    "conditions": [
+     "Polycystic Ovary Syndrome",
+     "Obesity"
+    ]
+   },
+   {
+    "nct_id": "NCT04881799",
+    "title": "Phentermine/Topiramate in Adolescents With Type 2 Diabetes and Obesity",
+    "status": "ACTIVE_NOT_RECRUITING",
+    "start": "2022-07-07",
+    "phases": [
+     "EARLY_PHASE1"
+    ],
+    "interventions": [
+     "Phentermine/Topiramate (Qsymia)",
+     "Placebo"
+    ],
+    "conditions": [
+     "Pediatric Obesity"
+    ]
+   },
+   {
+    "nct_id": "NCT06299891",
+    "title": "Efficacy and Safety of Phentermine/Topiramate in Youth With Hypothalamic Obesity",
+    "status": "ACTIVE_NOT_RECRUITING",
+    "start": "2025-03-01",
+    "phases": [
+     "PHASE2"
+    ],
+    "interventions": [
+     "Phentermine / Topiramate Extended Release Oral Capsule [Qsymia]",
+     "Placebo"
+    ],
+    "conditions": [
+     "Hypothalamic Obesity",
+     "Hypothalamic Tumor",
+     "Craniopharyngioma"
+    ]
+   },
+   {
+    "nct_id": "NCT02714062",
+    "title": "A Pharmacokinetic Study Comparing VI-0521 With Placebo in Obese Adolescents",
+    "status": "COMPLETED",
+    "start": "2016-03",
+    "phases": [
+     "PHASE4"
+    ],
+    "interventions": [
+     "Placebo",
+     "VI-0521 Mid Dose",
+     "VI-0521 Top Dose"
+    ],
+    "conditions": [
+     "Pediatric Obesity",
+     "Childhood Obesity"
+    ]
+   },
+   {
+    "nct_id": "NCT01859013",
+    "title": "Topiramate in Adolescents With Severe Obesity",
+    "status": "COMPLETED",
+    "start": "2013-06",
+    "phases": [
+     "PHASE2"
+    ],
+    "interventions": [
+     "Topiramate",
+     "Placebo"
+    ],
+    "conditions": [
+     "Obesity, Morbid",
+     "Obesity",
+     "Weight Loss"
+    ]
+   },
+   {
+    "nct_id": "NCT05975580",
+    "title": "Pharmacotherapy in Conjunction With Lifestyle Counseling for Management of Weight Regain After Bariatric Surgery",
+    "status": "RECRUITING",
+    "start": "2023-08-29",
+    "phases": [
+     "PHASE4"
+    ],
+    "interventions": [
+     "Topiramate",
+     "Phentermine",
+     "Placebo"
+    ],
+    "conditions": [
+     "Obesity"
+    ]
+   },
+   {
+    "nct_id": "NCT07832084",
+    "title": "Comparing Different Medication Regimens to Maintaining Weight Loss Among Adults With Obesity Using GLP-1s",
+    "status": "NOT_YET_RECRUITING",
+    "start": "2026-12",
+    "phases": [
+     "PHASE4"
+    ],
+    "interventions": [
+     "GLP-1 dose reduction",
+     "non-GLP weight loss medication",
+     "Maintenance of GLP-1 dose",
+     "Resistance exercise regimen",
+     "Lifestyle/nutrition counseling"
+    ],
+    "conditions": [
+     "Obesity & Overweight",
+     "Cardiometabolic Health Indicators"
+    ]
+   },
+   {
+    "nct_id": "NCT05215418",
+    "title": "A Study of VI-0521 on Ambulatory Blood Pressure (ABPM) in Overweight or Obese Subjects",
+    "status": "COMPLETED",
+    "start": "2022-01-25",
+    "phases": [
+     "PHASE4"
+    ],
+    "interventions": [
+     "VI-0521",
+     "Phentermine",
+     "Placebo"
+    ],
+    "conditions": [
+     "Blood Pressure"
+    ]
+   },
+   {
+    "nct_id": "NCT04043702",
+    "title": "Combination of Topiramate and Empagliflozin is Considered a Good Option for the Treatment of Obesity",
+    "status": "COMPLETED",
+    "start": "2019-01-04",
+    "phases": null,
+    "interventions": [
+     "The intervention being studied"
+    ],
+    "conditions": [
+     "Obesity"
+    ]
+   },
+   {
+    "nct_id": "NCT01834404",
+    "title": "Peripheral Pharmacodynamics of Phentermine-Topiramate in Obese Patients",
+    "status": "COMPLETED",
+    "start": "2013-04",
+    "phases": [
+     "PHASE4"
+    ],
+    "interventions": [
+     "Phentermine-Topiramate ER",
+     "Placebo"
+    ],
+    "conditions": [
+     "Obesity"
+    ]
+   },
+   {
+    "nct_id": "NCT03799198",
+    "title": "Real World Effectiveness of Combining an Employer-based Weight Management Program With Medication for Chronic Weight Management in Employees With Obesity",
+    "status": "COMPLETED",
+    "start": "2019-01-07",
+    "phases": [
+     "PHASE4"
+    ],
+    "interventions": [
+     "Weight Management Program (WMP)",
+     "Medication for chronic weight management (Rx)"
+    ],
+    "conditions": [
+     "Obesity"
+    ]
+   },
+   {
+    "nct_id": "NCT05756764",
+    "title": "Anti-obesity Pharmacotherapy and Inflammation",
+    "status": "ACTIVE_NOT_RECRUITING",
+    "start": "2023-06-01",
+    "phases": null,
+    "interventions": [
+     "Semaglutide",
+     "Phentermine-Topiramate combination",
+     "Phentermine",
+     "Tirzepatide",
+     "Topiramate",
+     "Diethylpropion",
+     "Naltrexone/Bupropion",
+     "Liraglutide"
+    ],
+    "conditions": [
+     "Obesity"
+    ]
+   },
+   {
+    "nct_id": "NCT02993861",
+    "title": "Pharmacokinetics of Anti-epileptic Drugs in Obese Children",
+    "status": "COMPLETED",
+    "start": "2016-12-09",
+    "phases": null,
+    "interventions": [
+     "Anti-epileptics"
+    ],
+    "conditions": [
+     "Epilepsy",
+     "Obese"
+    ]
+   },
+   {
+    "nct_id": "NCT07728812",
+    "title": "Pragmatic Trial to Study the Cost-Effectiveness of MyPhenome-RX Test to Guide Anti-Obesity Pharmacotherapy",
+    "status": "NOT_YET_RECRUITING",
+    "start": "2026-09-01",
+    "phases": [
+     "NA"
+    ],
+    "interventions": [
+     "Genetic Test",
+     "Anti-Obesity Medication (AOM) treatment"
+    ],
+    "conditions": [
+     "Obesity & Overweight"
+    ]
+   }
+  ],
+  "Topiramate | Metabolic Syndrome X": [
+   {
+    "nct_id": "NCT01384279",
+    "title": "The Therapeutic Effects of Topiramate and Metformin on Second Generation Antipsychotics-induced Obesity",
+    "status": "COMPLETED",
+    "start": "2011-05",
+    "phases": [
+     "NA"
+    ],
+    "interventions": [
+     "metformin, topiramate"
+    ],
+    "conditions": [
+     "Obesity"
+    ]
+   },
+   {
+    "nct_id": "NCT05663749",
+    "title": "Topiramate vs Metformin on Cardio-Metabolic Profile in Schizophrenia on Atypical Antipsychotics",
+    "status": "COMPLETED",
+    "start": "2022-09-20",
+    "phases": [
+     "PHASE4"
+    ],
+    "interventions": [
+     "Metformin",
+     "Topiramate"
+    ],
+    "conditions": [
+     "Metabolic Syndrome",
+     "Schizophrenia"
+    ]
+   },
+   {
+    "nct_id": "NCT07027969",
+    "title": "Metabolic Surgery for Atrial Fibrillation Elimination",
+    "status": "NOT_YET_RECRUITING",
+    "start": "2026-11-01",
+    "phases": [
+     "PHASE4"
+    ],
+    "interventions": [
+     "Roux-en-Y Gastric Bypass or Sleeve Gastrectomy",
+     "Anti-Obesity Medication (AOM) treatment"
+    ],
+    "conditions": [
+     "Atrial Fibrillation",
+     "Obesity and Obesity-related Medical Conditions"
+    ]
+   },
+   {
+    "nct_id": "NCT07188545",
+    "title": "Using Secondary Data to Evaluate Sex-based Heterogeneity of GLP-1 Agonists and SGLT2 Inhibitors on Cardiovascular-Kidney-Metabolic Health (CKMH) Outcomes in Real-world Settings (DASH-CKMH)",
+    "status": "ACTIVE_NOT_RECRUITING",
+    "start": "2025-09-15",
+    "phases": null,
+    "interventions": [
+     "Intervention",
+     "Active Comparator"
+    ],
+    "conditions": [
+     "Cardiovascular Kidney Metabolic Syndrome"
+    ]
+   },
+   {
+    "nct_id": "NCT05756764",
+    "title": "Anti-obesity Pharmacotherapy and Inflammation",
+    "status": "ACTIVE_NOT_RECRUITING",
+    "start": "2023-06-01",
+    "phases": null,
+    "interventions": [
+     "Semaglutide",
+     "Phentermine-Topiramate combination",
+     "Phentermine",
+     "Tirzepatide",
+     "Topiramate",
+     "Diethylpropion",
+     "Naltrexone/Bupropion",
+     "Liraglutide"
+    ],
+    "conditions": [
+     "Obesity"
+    ]
+   },
+   {
+    "nct_id": "NCT02878798",
+    "title": "Topiramate for Cryptogenic Sensory Peripheral Neuropathy in Metabolic Syndrome (CSPN)",
+    "status": "COMPLETED",
+    "start": "2018-02-12",
+    "phases": [
+     "PHASE2"
+    ],
+    "interventions": [
+     "topiramate",
+     "Placebo"
+    ],
+    "conditions": [
+     "Cryptogenic Sensory Peripheral Neuropathy in Metabolic Syndrome"
+    ]
+   }
+  ]
+ }
+}

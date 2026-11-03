@@ -1,0 +1,111 @@
+{
+ "nct_id": "NCT02528318",
+ "schema_version": "1.3",
+ "agent": "A",
+ "model": "claude-sonnet-5-5",
+ "j1": {
+  "category": "BUSINESS_FUNDING",
+  "subtype": "UNSPECIFIED_SPONSOR_DECISION",
+  "evidence": {
+   "path": "protocolSection.statusModule.whyStopped",
+   "quote": "Sponsor decision to terminate after 3 dosing groups"
+  }
+ },
+ "outcomes": [
+  {
+   "outcome_index": 0,
+   "j2": {
+    "experimental_group_ids": [
+     "OG000",
+     "OG001",
+     "OG002",
+     "OG003"
+    ],
+    "control_group_id": "OG004",
+    "pooled_control_group_ids": [],
+    "evidence": [
+     {
+      "path": "resultsSection.outcomeMeasuresModule.outcomeMeasures[0].groups[0].description",
+      "quote": "50 mg TPL/kg with [INTERVENTION_2]"
+     },
+     {
+      "path": "resultsSection.outcomeMeasuresModule.outcomeMeasures[0].groups[4].description",
+      "quote": "[INTERVENTION_2] therapy alone"
+     }
+    ]
+   },
+   "j3": {
+    "comparison_type": "SUPERIORITY",
+    "evidence": null
+   },
+   "j4": {
+    "better": "LOWER",
+    "favorable_category_index": null,
+    "evidence": {
+     "path": "resultsSection.outcomeMeasuresModule.outcomeMeasures[0].title",
+     "quote": "Number of Participants With Peri-Dosing Adverse Events"
+    }
+   },
+   "j5": {
+    "class_index": null,
+    "evidence": null
+   },
+   "j6": [],
+   "j7": {
+    "outcome_type": "SAFETY",
+    "evidence": {
+     "path": "resultsSection.outcomeMeasuresModule.outcomeMeasures[0].title",
+     "quote": "Number of Participants With Peri-Dosing Adverse Events"
+    }
+   }
+  },
+  {
+   "outcome_index": 1,
+   "j2": {
+    "experimental_group_ids": [
+     "OG000",
+     "OG001",
+     "OG002",
+     "OG003"
+    ],
+    "control_group_id": "OG004",
+    "pooled_control_group_ids": [],
+    "evidence": [
+     {
+      "path": "resultsSection.outcomeMeasuresModule.outcomeMeasures[1].groups[0].description",
+      "quote": "50 mg TPL/kg with [INTERVENTION_2]"
+     },
+     {
+      "path": "resultsSection.outcomeMeasuresModule.outcomeMeasures[1].groups[4].description",
+      "quote": "[INTERVENTION_2] therapy alone"
+     }
+    ]
+   },
+   "j3": {
+    "comparison_type": "SUPERIORITY",
+    "evidence": null
+   },
+   "j4": {
+    "better": "LOWER",
+    "favorable_category_index": null,
+    "evidence": {
+     "path": "resultsSection.outcomeMeasuresModule.outcomeMeasures[1].title",
+     "quote": "Number of Participants With Air Leak"
+    }
+   },
+   "j5": {
+    "class_index": null,
+    "evidence": null
+   },
+   "j6": [],
+   "j7": {
+    "outcome_type": "SAFETY",
+    "evidence": {
+     "path": "resultsSection.outcomeMeasuresModule.outcomeMeasures[1].title",
+     "quote": "Number of Participants With Air Leak"
+    }
+   }
+  }
+ ],
+ "notes": "Air leak (outcome 1) could be read as efficacy complication of RDS; judged SAFETY given the trial's safety focus."
+}

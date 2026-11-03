@@ -1,0 +1,23 @@
+{
+  "nct_id": "NCT03887533",
+  "schema_version": "1.3",
+  "agent": "B",
+  "model": "claude-opus-5-5",
+  "j1": {"category": "ENROLLMENT", "subtype": null, "evidence": {"path": "protocolSection.statusModule.whyStopped", "quote": "Enrollment was poor due to COVID-19 pandemic"}},
+  "outcomes": [
+    {
+      "outcome_index": 3,
+      "j2": {"experimental_group_ids": ["OG000", "OG001"], "control_group_id": null, "pooled_control_group_ids": [],
+             "evidence": [
+               {"path": "resultsSection.outcomeMeasuresModule.outcomeMeasures[3].groups[0].title", "quote": "[INTERVENTION_1] at 500 mg/kg"},
+               {"path": "resultsSection.outcomeMeasuresModule.outcomeMeasures[3].groups[1].title", "quote": "[INTERVENTION_1] at 1000 mg/kg"}
+             ]},
+      "j3": {"comparison_type": "NO_CONTROL", "evidence": {"path": "resultsSection.outcomeMeasuresModule.outcomeMeasures[3].groups[1].title", "quote": "[INTERVENTION_1] at 1000 mg/kg"}},
+      "j4": {"better": "HIGHER", "favorable_category_index": null, "evidence": {"path": "resultsSection.outcomeMeasuresModule.outcomeMeasures[3].title", "quote": "Participants With Reduction in C-Triol"}},
+      "j5": {"class_index": null, "evidence": null},
+      "j6": [],
+      "j7": {"outcome_type": "EFFICACY", "evidence": {"path": "resultsSection.outcomeMeasuresModule.outcomeMeasures[3].description", "quote": "Efficacy of IV [INTERVENTION_1] in treating chronic liver disease"}}
+    }
+  ],
+  "notes": "J1: poor enrollment caused by COVID-19; chose ENROLLMENT over OTHER. J7: C-triol is called a pharmacodynamic biomarker but is an NPC1 disease marker used for efficacy, so EFFICACY."
+}

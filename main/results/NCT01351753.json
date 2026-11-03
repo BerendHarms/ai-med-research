@@ -1,0 +1,102 @@
+{
+ "nct_id": "NCT01351753",
+ "per_outcome": [
+  {
+   "outcome_index": 0,
+   "category": "POSITIVE",
+   "reason": null,
+   "m": 5,
+   "threshold": 0.01,
+   "class_index": 0,
+   "comparisons": [
+    {
+     "level": "B",
+     "groups": [
+      "OG000"
+     ],
+     "controls": [
+      "OG005"
+     ],
+     "significant": false,
+     "p": 0.12825467465630824,
+     "direction": 1,
+     "test": "welch_t",
+     "t": -1.5510005015829438,
+     "df": 42.86253341704759
+    },
+    {
+     "level": "B",
+     "groups": [
+      "OG001"
+     ],
+     "controls": [
+      "OG005"
+     ],
+     "significant": false,
+     "p": 0.1654175074421611,
+     "direction": 1,
+     "test": "welch_t",
+     "t": -1.4122762437866203,
+     "df": 40.982545445099234
+    },
+    {
+     "level": "B",
+     "groups": [
+      "OG002"
+     ],
+     "controls": [
+      "OG005"
+     ],
+     "significant": true,
+     "p": 0.008435470816040206,
+     "direction": 1,
+     "test": "welch_t",
+     "t": -2.765379543466815,
+     "df": 41.6711942393987
+    },
+    {
+     "level": "B",
+     "groups": [
+      "OG003"
+     ],
+     "controls": [
+      "OG005"
+     ],
+     "significant": false,
+     "p": 0.04593810785128364,
+     "direction": 1,
+     "test": "welch_t",
+     "t": -2.0571620046739496,
+     "df": 41.84812676985622
+    },
+    {
+     "level": "B",
+     "groups": [
+      "OG004"
+     ],
+     "controls": [
+      "OG005"
+     ],
+     "significant": true,
+     "p": 0.0006799962269246845,
+     "direction": 1,
+     "test": "welch_t",
+     "t": -3.6693248186213974,
+     "df": 41.98554544929082
+    }
+   ]
+  }
+ ],
+ "strict_first": {
+  "category": "POSITIVE",
+  "reason": null
+ },
+ "category": "POSITIVE",
+ "reason": null,
+ "outcome_index": 0,
+ "efficacy_only": {
+  "category": "POSITIVE",
+  "reason": null,
+  "outcome_index": 0
+ }
+}

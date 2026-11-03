@@ -281,6 +281,35 @@
     "B": "UNSPECIFIED_SPONSOR_DECISION"
    }
   ],
+  "NCT00678145.r2": [
+   {
+    "field": "J4@4",
+    "A": [
+     "HIGHER",
+     null
+    ],
+    "B": [
+     null,
+     null
+    ]
+   },
+   {
+    "field": "J4@5",
+    "A": [
+     "HIGHER",
+     null
+    ],
+    "B": [
+     null,
+     null
+    ]
+   },
+   {
+    "field": "J7@5",
+    "A": "EFFICACY",
+    "B": "PHARMACOKINETIC"
+   }
+  ],
   "NCT00682929": [
    {
     "field": "J2@0",
@@ -1682,6 +1711,23 @@
     "B": 1
    }
   ],
+  "NCT02931565.r2": [
+   {
+    "field": "J5@3",
+    "A": null,
+    "B": 1
+   },
+   {
+    "field": "J5@4",
+    "A": null,
+    "B": 1
+   },
+   {
+    "field": "J5@5",
+    "A": null,
+    "B": 1
+   }
+  ],
   "NCT03110107": [
    {
     "field": "J2@0",
@@ -1895,6 +1941,120 @@
     "field": "J3@2",
     "A": "NO_CONTROL",
     "B": "SUPERIORITY"
+   }
+  ],
+  "NCT03110107.r2": [
+   {
+    "field": "J2@3",
+    "A": [
+     "OG017",
+     [
+      "OG000",
+      "OG001",
+      "OG002",
+      "OG003",
+      "OG004",
+      "OG005",
+      "OG006",
+      "OG007",
+      "OG008",
+      "OG009",
+      "OG010",
+      "OG011",
+      "OG012",
+      "OG013",
+      "OG014",
+      "OG015",
+      "OG016",
+      "OG018",
+      "OG019",
+      "OG020",
+      "OG021",
+      "OG022",
+      "OG023",
+      "OG024",
+      "OG025"
+     ],
+     []
+    ],
+    "B": [
+     "OG017",
+     [
+      "OG018",
+      "OG019",
+      "OG020"
+     ],
+     []
+    ]
+   },
+   {
+    "field": "J2@4",
+    "A": [
+     "OG017",
+     [
+      "OG000",
+      "OG001",
+      "OG002",
+      "OG003",
+      "OG004",
+      "OG005",
+      "OG006",
+      "OG007",
+      "OG008",
+      "OG009",
+      "OG010",
+      "OG011",
+      "OG012",
+      "OG013",
+      "OG014",
+      "OG015",
+      "OG016",
+      "OG018",
+      "OG019",
+      "OG020",
+      "OG021",
+      "OG022",
+      "OG023",
+      "OG024",
+      "OG025"
+     ],
+     []
+    ],
+    "B": [
+     "OG017",
+     [
+      "OG018",
+      "OG019",
+      "OG020"
+     ],
+     []
+    ]
+   },
+   {
+    "field": "J2@5",
+    "A": [
+     "OG000",
+     [
+      "OG001",
+      "OG002",
+      "OG003",
+      "OG004",
+      "OG005",
+      "OG006",
+      "OG007",
+      "OG008"
+     ],
+     []
+    ],
+    "B": [
+     "OG000",
+     [
+      "OG001",
+      "OG002",
+      "OG003"
+     ],
+     []
+    ]
    }
   ],
   "NCT03206788": [
@@ -2111,6 +2271,172 @@
      "LOWER",
      1
     ]
+   }
+  ],
+  "NCT03519256.r2": [
+   {
+    "field": "J2@3",
+    "A": [
+     "OG000",
+     [
+      "OG001",
+      "OG002",
+      "OG003"
+     ],
+     []
+    ],
+    "B": [
+     null,
+     [
+      "OG000",
+      "OG001",
+      "OG002",
+      "OG003"
+     ],
+     []
+    ]
+   },
+   {
+    "field": "J2@4",
+    "A": [
+     "OG000",
+     [
+      "OG001",
+      "OG002",
+      "OG003"
+     ],
+     []
+    ],
+    "B": [
+     null,
+     [
+      "OG000",
+      "OG001",
+      "OG002",
+      "OG003"
+     ],
+     []
+    ]
+   },
+   {
+    "field": "J2@5",
+    "A": [
+     "OG000",
+     [
+      "OG001",
+      "OG002",
+      "OG003"
+     ],
+     []
+    ],
+    "B": [
+     null,
+     [
+      "OG000",
+      "OG001",
+      "OG002",
+      "OG003"
+     ],
+     []
+    ]
+   },
+   {
+    "field": "J3@3",
+    "A": "SUPERIORITY",
+    "B": "NO_CONTROL"
+   },
+   {
+    "field": "J3@4",
+    "A": "SUPERIORITY",
+    "B": "NO_CONTROL"
+   },
+   {
+    "field": "J3@5",
+    "A": "SUPERIORITY",
+    "B": "NO_CONTROL"
+   }
+  ],
+  "NCT03519256.r3": [
+   {
+    "field": "J2@6",
+    "A": [
+     "OG000",
+     [
+      "OG001",
+      "OG002",
+      "OG003"
+     ],
+     []
+    ],
+    "B": [
+     null,
+     [
+      "OG000",
+      "OG001",
+      "OG002",
+      "OG003"
+     ],
+     []
+    ]
+   },
+   {
+    "field": "J2@7",
+    "A": [
+     "OG000",
+     [
+      "OG001",
+      "OG002",
+      "OG003"
+     ],
+     []
+    ],
+    "B": [
+     null,
+     [
+      "OG000",
+      "OG001",
+      "OG002",
+      "OG003"
+     ],
+     []
+    ]
+   },
+   {
+    "field": "J2@8",
+    "A": [
+     "OG000",
+     [
+      "OG001",
+      "OG002",
+      "OG003"
+     ],
+     []
+    ],
+    "B": [
+     null,
+     [
+      "OG000",
+      "OG001",
+      "OG002",
+      "OG003"
+     ],
+     []
+    ]
+   },
+   {
+    "field": "J3@6",
+    "A": "SUPERIORITY",
+    "B": "NO_CONTROL"
+   },
+   {
+    "field": "J3@7",
+    "A": "SUPERIORITY",
+    "B": "NO_CONTROL"
+   },
+   {
+    "field": "J3@8",
+    "A": "SUPERIORITY",
+    "B": "NO_CONTROL"
    }
   ],
   "NCT03555149": [
@@ -2380,6 +2706,41 @@
     ]
    }
   ],
+  "NCT03866577.r2": [
+   {
+    "field": "J2@3",
+    "A": [
+     "OG000",
+     [
+      "OG001",
+      "OG002",
+      "OG003",
+      "OG004",
+      "OG005",
+      "OG006",
+      "OG007",
+      "OG008",
+      "OG009",
+      "OG010",
+      "OG011",
+      "OG012"
+     ],
+     []
+    ],
+    "B": [
+     "OG000",
+     [
+      "OG001",
+      "OG002",
+      "OG003",
+      "OG004",
+      "OG005",
+      "OG006"
+     ],
+     []
+    ]
+   }
+  ],
   "NCT03885154": [
    {
     "field": "J2@0",
@@ -2398,6 +2759,19 @@
       "OG003"
      ],
      []
+    ]
+   }
+  ],
+  "NCT04004325.r2": [
+   {
+    "field": "J4@3",
+    "A": [
+     null,
+     null
+    ],
+    "B": [
+     "LOWER",
+     null
     ]
    }
   ],
@@ -2638,6 +3012,23 @@
     "field": "J1.category",
     "A": "MIXED",
     "B": "ENROLLMENT"
+   }
+  ],
+  "NCT04251819.r2": [
+   {
+    "field": "J7@3",
+    "A": "EFFICACY",
+    "B": "PHARMACOKINETIC"
+   },
+   {
+    "field": "J7@4",
+    "A": "EFFICACY",
+    "B": "PHARMACOKINETIC"
+   },
+   {
+    "field": "J7@5",
+    "A": "EFFICACY",
+    "B": "PHARMACOKINETIC"
    }
   ],
   "NCT04324021": [
@@ -2904,6 +3295,27 @@
     ]
    }
   ],
+  "NCT04668339.r3": [
+   {
+    "field": "J2@7",
+    "A": [
+     "OG003",
+     [
+      "OG000",
+      "OG001",
+      "OG002"
+     ],
+     []
+    ],
+    "B": [
+     "OG003",
+     [
+      "OG000"
+     ],
+     []
+    ]
+   }
+  ],
   "NCT04727528": [],
   "NCT04764448": [
    {
@@ -2915,6 +3327,31 @@
     "field": "J7@3",
     "A": "EFFICACY",
     "B": "SAFETY"
+   }
+  ],
+  "NCT04764448.r2": [
+   {
+    "field": "J7@4",
+    "A": "EFFICACY",
+    "B": "SAFETY"
+   },
+   {
+    "field": "J7@5",
+    "A": "EFFICACY",
+    "B": "SAFETY"
+   }
+  ],
+  "NCT04764448.r3": [
+   {
+    "field": "J4@8",
+    "A": [
+     null,
+     null
+    ],
+    "B": [
+     "LOWER",
+     null
+    ]
    }
   ],
   "NCT04774250": [
@@ -3149,6 +3586,83 @@
     "B": "NO_CONTROL"
    }
   ],
+  "NCT05065567.r2": [
+   {
+    "field": "J2@4",
+    "A": [
+     "OG000",
+     [
+      "OG001",
+      "OG002"
+     ],
+     []
+    ],
+    "B": [
+     null,
+     [
+      "OG000",
+      "OG001",
+      "OG002"
+     ],
+     []
+    ]
+   },
+   {
+    "field": "J2@5",
+    "A": [
+     "OG000",
+     [
+      "OG001",
+      "OG002"
+     ],
+     []
+    ],
+    "B": [
+     null,
+     [
+      "OG000",
+      "OG001",
+      "OG002"
+     ],
+     []
+    ]
+   },
+   {
+    "field": "J2@6",
+    "A": [
+     "OG000",
+     [
+      "OG001",
+      "OG002"
+     ],
+     []
+    ],
+    "B": [
+     null,
+     [
+      "OG000",
+      "OG001",
+      "OG002"
+     ],
+     []
+    ]
+   },
+   {
+    "field": "J3@4",
+    "A": "SUPERIORITY",
+    "B": "NO_CONTROL"
+   },
+   {
+    "field": "J3@5",
+    "A": "SUPERIORITY",
+    "B": "NO_CONTROL"
+   },
+   {
+    "field": "J3@6",
+    "A": "SUPERIORITY",
+    "B": "NO_CONTROL"
+   }
+  ],
   "NCT05116787": [
    {
     "field": "J5@0",
@@ -3245,6 +3759,36 @@
     "B": 36
    }
   ],
+  "NCT05415410.r2": [
+   {
+    "field": "J5@3",
+    "A": null,
+    "B": 18
+   },
+   {
+    "field": "J5@4",
+    "A": null,
+    "B": 65
+   },
+   {
+    "field": "J5@5",
+    "A": null,
+    "B": 58
+   }
+  ],
+  "NCT05415410.r3": [
+   {
+    "field": "J4@8",
+    "A": [
+     null,
+     null
+    ],
+    "B": [
+     "LOWER",
+     null
+    ]
+   }
+  ],
   "NCT05711862": [
    {
     "field": "J4@2",
@@ -3268,6 +3812,40 @@
     "field": "J7@0",
     "A": "EFFICACY",
     "B": "PHARMACOKINETIC"
+   }
+  ],
+  "NCT05946551.r2": [
+   {
+    "field": "J7@3",
+    "A": "FEASIBILITY",
+    "B": "OTHER"
+   },
+   {
+    "field": "J7@4",
+    "A": "FEASIBILITY",
+    "B": "OTHER"
+   },
+   {
+    "field": "J7@5",
+    "A": "FEASIBILITY",
+    "B": "OTHER"
+   }
+  ],
+  "NCT05946551.r3": [
+   {
+    "field": "J7@6",
+    "A": "FEASIBILITY",
+    "B": "OTHER"
+   },
+   {
+    "field": "J7@7",
+    "A": "FEASIBILITY",
+    "B": "OTHER"
+   },
+   {
+    "field": "J7@8",
+    "A": "FEASIBILITY",
+    "B": "OTHER"
    }
   ],
   "NCT05954143": [
@@ -3719,6 +4297,42 @@
      "field": "J1.subtype",
      "A": null,
      "B": "UNSPECIFIED_SPONSOR_DECISION"
+    }
+   ],
+   "verification_errors_A": [],
+   "verification_errors_B": []
+  },
+  "NCT00678145.r2": {
+   "extract": "main/extracts/NCT00678145.r2.txt",
+   "A": "main/judgments/A/NCT00678145.r2.json",
+   "B": "main/judgments/B/NCT00678145.r2.json",
+   "disagree": [
+    {
+     "field": "J4@4",
+     "A": [
+      "HIGHER",
+      null
+     ],
+     "B": [
+      null,
+      null
+     ]
+    },
+    {
+     "field": "J4@5",
+     "A": [
+      "HIGHER",
+      null
+     ],
+     "B": [
+      null,
+      null
+     ]
+    },
+    {
+     "field": "J7@5",
+     "A": "EFFICACY",
+     "B": "PHARMACOKINETIC"
     }
    ],
    "verification_errors_A": [],
@@ -5608,6 +6222,30 @@
    "verification_errors_A": [],
    "verification_errors_B": []
   },
+  "NCT02931565.r2": {
+   "extract": "main/extracts/NCT02931565.r2.txt",
+   "A": "main/judgments/A/NCT02931565.r2.json",
+   "B": "main/judgments/B/NCT02931565.r2.json",
+   "disagree": [
+    {
+     "field": "J5@3",
+     "A": null,
+     "B": 1
+    },
+    {
+     "field": "J5@4",
+     "A": null,
+     "B": 1
+    },
+    {
+     "field": "J5@5",
+     "A": null,
+     "B": 1
+    }
+   ],
+   "verification_errors_A": [],
+   "verification_errors_B": []
+  },
   "NCT03110107": {
    "extract": "main/extracts/NCT03110107.txt",
    "A": "main/judgments/A/NCT03110107.json",
@@ -5825,6 +6463,127 @@
      "field": "J3@2",
      "A": "NO_CONTROL",
      "B": "SUPERIORITY"
+    }
+   ],
+   "verification_errors_A": [],
+   "verification_errors_B": []
+  },
+  "NCT03110107.r2": {
+   "extract": "main/extracts/NCT03110107.r2.txt",
+   "A": "main/judgments/A/NCT03110107.r2.json",
+   "B": "main/judgments/B/NCT03110107.r2.json",
+   "disagree": [
+    {
+     "field": "J2@3",
+     "A": [
+      "OG017",
+      [
+       "OG000",
+       "OG001",
+       "OG002",
+       "OG003",
+       "OG004",
+       "OG005",
+       "OG006",
+       "OG007",
+       "OG008",
+       "OG009",
+       "OG010",
+       "OG011",
+       "OG012",
+       "OG013",
+       "OG014",
+       "OG015",
+       "OG016",
+       "OG018",
+       "OG019",
+       "OG020",
+       "OG021",
+       "OG022",
+       "OG023",
+       "OG024",
+       "OG025"
+      ],
+      []
+     ],
+     "B": [
+      "OG017",
+      [
+       "OG018",
+       "OG019",
+       "OG020"
+      ],
+      []
+     ]
+    },
+    {
+     "field": "J2@4",
+     "A": [
+      "OG017",
+      [
+       "OG000",
+       "OG001",
+       "OG002",
+       "OG003",
+       "OG004",
+       "OG005",
+       "OG006",
+       "OG007",
+       "OG008",
+       "OG009",
+       "OG010",
+       "OG011",
+       "OG012",
+       "OG013",
+       "OG014",
+       "OG015",
+       "OG016",
+       "OG018",
+       "OG019",
+       "OG020",
+       "OG021",
+       "OG022",
+       "OG023",
+       "OG024",
+       "OG025"
+      ],
+      []
+     ],
+     "B": [
+      "OG017",
+      [
+       "OG018",
+       "OG019",
+       "OG020"
+      ],
+      []
+     ]
+    },
+    {
+     "field": "J2@5",
+     "A": [
+      "OG000",
+      [
+       "OG001",
+       "OG002",
+       "OG003",
+       "OG004",
+       "OG005",
+       "OG006",
+       "OG007",
+       "OG008"
+      ],
+      []
+     ],
+     "B": [
+      "OG000",
+      [
+       "OG001",
+       "OG002",
+       "OG003"
+      ],
+      []
+     ]
     }
    ],
    "verification_errors_A": [],
@@ -6125,6 +6884,186 @@
       "LOWER",
       1
      ]
+    }
+   ],
+   "verification_errors_A": [],
+   "verification_errors_B": []
+  },
+  "NCT03519256.r2": {
+   "extract": "main/extracts/NCT03519256.r2.txt",
+   "A": "main/judgments/A/NCT03519256.r2.json",
+   "B": "main/judgments/B/NCT03519256.r2.json",
+   "disagree": [
+    {
+     "field": "J2@3",
+     "A": [
+      "OG000",
+      [
+       "OG001",
+       "OG002",
+       "OG003"
+      ],
+      []
+     ],
+     "B": [
+      null,
+      [
+       "OG000",
+       "OG001",
+       "OG002",
+       "OG003"
+      ],
+      []
+     ]
+    },
+    {
+     "field": "J2@4",
+     "A": [
+      "OG000",
+      [
+       "OG001",
+       "OG002",
+       "OG003"
+      ],
+      []
+     ],
+     "B": [
+      null,
+      [
+       "OG000",
+       "OG001",
+       "OG002",
+       "OG003"
+      ],
+      []
+     ]
+    },
+    {
+     "field": "J2@5",
+     "A": [
+      "OG000",
+      [
+       "OG001",
+       "OG002",
+       "OG003"
+      ],
+      []
+     ],
+     "B": [
+      null,
+      [
+       "OG000",
+       "OG001",
+       "OG002",
+       "OG003"
+      ],
+      []
+     ]
+    },
+    {
+     "field": "J3@3",
+     "A": "SUPERIORITY",
+     "B": "NO_CONTROL"
+    },
+    {
+     "field": "J3@4",
+     "A": "SUPERIORITY",
+     "B": "NO_CONTROL"
+    },
+    {
+     "field": "J3@5",
+     "A": "SUPERIORITY",
+     "B": "NO_CONTROL"
+    }
+   ],
+   "verification_errors_A": [],
+   "verification_errors_B": []
+  },
+  "NCT03519256.r3": {
+   "extract": "main/extracts/NCT03519256.r3.txt",
+   "A": "main/judgments/A/NCT03519256.r3.json",
+   "B": "main/judgments/B/NCT03519256.r3.json",
+   "disagree": [
+    {
+     "field": "J2@6",
+     "A": [
+      "OG000",
+      [
+       "OG001",
+       "OG002",
+       "OG003"
+      ],
+      []
+     ],
+     "B": [
+      null,
+      [
+       "OG000",
+       "OG001",
+       "OG002",
+       "OG003"
+      ],
+      []
+     ]
+    },
+    {
+     "field": "J2@7",
+     "A": [
+      "OG000",
+      [
+       "OG001",
+       "OG002",
+       "OG003"
+      ],
+      []
+     ],
+     "B": [
+      null,
+      [
+       "OG000",
+       "OG001",
+       "OG002",
+       "OG003"
+      ],
+      []
+     ]
+    },
+    {
+     "field": "J2@8",
+     "A": [
+      "OG000",
+      [
+       "OG001",
+       "OG002",
+       "OG003"
+      ],
+      []
+     ],
+     "B": [
+      null,
+      [
+       "OG000",
+       "OG001",
+       "OG002",
+       "OG003"
+      ],
+      []
+     ]
+    },
+    {
+     "field": "J3@6",
+     "A": "SUPERIORITY",
+     "B": "NO_CONTROL"
+    },
+    {
+     "field": "J3@7",
+     "A": "SUPERIORITY",
+     "B": "NO_CONTROL"
+    },
+    {
+     "field": "J3@8",
+     "A": "SUPERIORITY",
+     "B": "NO_CONTROL"
     }
    ],
    "verification_errors_A": [],
@@ -6446,6 +7385,48 @@
    "verification_errors_A": [],
    "verification_errors_B": []
   },
+  "NCT03866577.r2": {
+   "extract": "main/extracts/NCT03866577.r2.txt",
+   "A": "main/judgments/A/NCT03866577.r2.json",
+   "B": "main/judgments/B/NCT03866577.r2.json",
+   "disagree": [
+    {
+     "field": "J2@3",
+     "A": [
+      "OG000",
+      [
+       "OG001",
+       "OG002",
+       "OG003",
+       "OG004",
+       "OG005",
+       "OG006",
+       "OG007",
+       "OG008",
+       "OG009",
+       "OG010",
+       "OG011",
+       "OG012"
+      ],
+      []
+     ],
+     "B": [
+      "OG000",
+      [
+       "OG001",
+       "OG002",
+       "OG003",
+       "OG004",
+       "OG005",
+       "OG006"
+      ],
+      []
+     ]
+    }
+   ],
+   "verification_errors_A": [],
+   "verification_errors_B": []
+  },
   "NCT03885154": {
    "extract": "main/extracts/NCT03885154.txt",
    "A": "main/judgments/A/NCT03885154.json",
@@ -6468,6 +7449,26 @@
        "OG003"
       ],
       []
+     ]
+    }
+   ],
+   "verification_errors_A": [],
+   "verification_errors_B": []
+  },
+  "NCT04004325.r2": {
+   "extract": "main/extracts/NCT04004325.r2.txt",
+   "A": "main/judgments/A/NCT04004325.r2.json",
+   "B": "main/judgments/B/NCT04004325.r2.json",
+   "disagree": [
+    {
+     "field": "J4@3",
+     "A": [
+      null,
+      null
+     ],
+     "B": [
+      "LOWER",
+      null
      ]
     }
    ],
@@ -6780,6 +7781,30 @@
      "field": "J1.category",
      "A": "MIXED",
      "B": "ENROLLMENT"
+    }
+   ],
+   "verification_errors_A": [],
+   "verification_errors_B": []
+  },
+  "NCT04251819.r2": {
+   "extract": "main/extracts/NCT04251819.r2.txt",
+   "A": "main/judgments/A/NCT04251819.r2.json",
+   "B": "main/judgments/B/NCT04251819.r2.json",
+   "disagree": [
+    {
+     "field": "J7@3",
+     "A": "EFFICACY",
+     "B": "PHARMACOKINETIC"
+    },
+    {
+     "field": "J7@4",
+     "A": "EFFICACY",
+     "B": "PHARMACOKINETIC"
+    },
+    {
+     "field": "J7@5",
+     "A": "EFFICACY",
+     "B": "PHARMACOKINETIC"
     }
    ],
    "verification_errors_A": [],
@@ -7145,6 +8170,34 @@
    "verification_errors_A": [],
    "verification_errors_B": []
   },
+  "NCT04668339.r3": {
+   "extract": "main/extracts/NCT04668339.r3.txt",
+   "A": "main/judgments/A/NCT04668339.r3.json",
+   "B": "main/judgments/B/NCT04668339.r3.json",
+   "disagree": [
+    {
+     "field": "J2@7",
+     "A": [
+      "OG003",
+      [
+       "OG000",
+       "OG001",
+       "OG002"
+      ],
+      []
+     ],
+     "B": [
+      "OG003",
+      [
+       "OG000"
+      ],
+      []
+     ]
+    }
+   ],
+   "verification_errors_A": [],
+   "verification_errors_B": []
+  },
   "NCT04727528": {
    "extract": "main/extracts/NCT04727528.txt",
    "A": "main/judgments/A/NCT04727528.json",
@@ -7171,6 +8224,45 @@
      "field": "J7@3",
      "A": "EFFICACY",
      "B": "SAFETY"
+    }
+   ],
+   "verification_errors_A": [],
+   "verification_errors_B": []
+  },
+  "NCT04764448.r2": {
+   "extract": "main/extracts/NCT04764448.r2.txt",
+   "A": "main/judgments/A/NCT04764448.r2.json",
+   "B": "main/judgments/B/NCT04764448.r2.json",
+   "disagree": [
+    {
+     "field": "J7@4",
+     "A": "EFFICACY",
+     "B": "SAFETY"
+    },
+    {
+     "field": "J7@5",
+     "A": "EFFICACY",
+     "B": "SAFETY"
+    }
+   ],
+   "verification_errors_A": [],
+   "verification_errors_B": []
+  },
+  "NCT04764448.r3": {
+   "extract": "main/extracts/NCT04764448.r3.txt",
+   "A": "main/judgments/A/NCT04764448.r3.json",
+   "B": "main/judgments/B/NCT04764448.r3.json",
+   "disagree": [
+    {
+     "field": "J4@8",
+     "A": [
+      null,
+      null
+     ],
+     "B": [
+      "LOWER",
+      null
+     ]
     }
    ],
    "verification_errors_A": [],
@@ -7443,6 +8535,90 @@
    "verification_errors_A": [],
    "verification_errors_B": []
   },
+  "NCT05065567.r2": {
+   "extract": "main/extracts/NCT05065567.r2.txt",
+   "A": "main/judgments/A/NCT05065567.r2.json",
+   "B": "main/judgments/B/NCT05065567.r2.json",
+   "disagree": [
+    {
+     "field": "J2@4",
+     "A": [
+      "OG000",
+      [
+       "OG001",
+       "OG002"
+      ],
+      []
+     ],
+     "B": [
+      null,
+      [
+       "OG000",
+       "OG001",
+       "OG002"
+      ],
+      []
+     ]
+    },
+    {
+     "field": "J2@5",
+     "A": [
+      "OG000",
+      [
+       "OG001",
+       "OG002"
+      ],
+      []
+     ],
+     "B": [
+      null,
+      [
+       "OG000",
+       "OG001",
+       "OG002"
+      ],
+      []
+     ]
+    },
+    {
+     "field": "J2@6",
+     "A": [
+      "OG000",
+      [
+       "OG001",
+       "OG002"
+      ],
+      []
+     ],
+     "B": [
+      null,
+      [
+       "OG000",
+       "OG001",
+       "OG002"
+      ],
+      []
+     ]
+    },
+    {
+     "field": "J3@4",
+     "A": "SUPERIORITY",
+     "B": "NO_CONTROL"
+    },
+    {
+     "field": "J3@5",
+     "A": "SUPERIORITY",
+     "B": "NO_CONTROL"
+    },
+    {
+     "field": "J3@6",
+     "A": "SUPERIORITY",
+     "B": "NO_CONTROL"
+    }
+   ],
+   "verification_errors_A": [],
+   "verification_errors_B": []
+  },
   "NCT05116787": {
    "extract": "main/extracts/NCT05116787.txt",
    "A": "main/judgments/A/NCT05116787.json",
@@ -7595,6 +8771,50 @@
    "verification_errors_A": [],
    "verification_errors_B": []
   },
+  "NCT05415410.r2": {
+   "extract": "main/extracts/NCT05415410.r2.txt",
+   "A": "main/judgments/A/NCT05415410.r2.json",
+   "B": "main/judgments/B/NCT05415410.r2.json",
+   "disagree": [
+    {
+     "field": "J5@3",
+     "A": null,
+     "B": 18
+    },
+    {
+     "field": "J5@4",
+     "A": null,
+     "B": 65
+    },
+    {
+     "field": "J5@5",
+     "A": null,
+     "B": 58
+    }
+   ],
+   "verification_errors_A": [],
+   "verification_errors_B": []
+  },
+  "NCT05415410.r3": {
+   "extract": "main/extracts/NCT05415410.r3.txt",
+   "A": "main/judgments/A/NCT05415410.r3.json",
+   "B": "main/judgments/B/NCT05415410.r3.json",
+   "disagree": [
+    {
+     "field": "J4@8",
+     "A": [
+      null,
+      null
+     ],
+     "B": [
+      "LOWER",
+      null
+     ]
+    }
+   ],
+   "verification_errors_A": [],
+   "verification_errors_B": []
+  },
   "NCT05711862": {
    "extract": "main/extracts/NCT05711862.txt",
    "A": "main/judgments/A/NCT05711862.json",
@@ -7629,6 +8849,54 @@
      "field": "J7@0",
      "A": "EFFICACY",
      "B": "PHARMACOKINETIC"
+    }
+   ],
+   "verification_errors_A": [],
+   "verification_errors_B": []
+  },
+  "NCT05946551.r2": {
+   "extract": "main/extracts/NCT05946551.r2.txt",
+   "A": "main/judgments/A/NCT05946551.r2.json",
+   "B": "main/judgments/B/NCT05946551.r2.json",
+   "disagree": [
+    {
+     "field": "J7@3",
+     "A": "FEASIBILITY",
+     "B": "OTHER"
+    },
+    {
+     "field": "J7@4",
+     "A": "FEASIBILITY",
+     "B": "OTHER"
+    },
+    {
+     "field": "J7@5",
+     "A": "FEASIBILITY",
+     "B": "OTHER"
+    }
+   ],
+   "verification_errors_A": [],
+   "verification_errors_B": []
+  },
+  "NCT05946551.r3": {
+   "extract": "main/extracts/NCT05946551.r3.txt",
+   "A": "main/judgments/A/NCT05946551.r3.json",
+   "B": "main/judgments/B/NCT05946551.r3.json",
+   "disagree": [
+    {
+     "field": "J7@6",
+     "A": "FEASIBILITY",
+     "B": "OTHER"
+    },
+    {
+     "field": "J7@7",
+     "A": "FEASIBILITY",
+     "B": "OTHER"
+    },
+    {
+     "field": "J7@8",
+     "A": "FEASIBILITY",
+     "B": "OTHER"
     }
    ],
    "verification_errors_A": [],

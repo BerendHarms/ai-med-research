@@ -1,0 +1,145 @@
+{
+ "nct_id": "NCT04115839",
+ "title": "Study to Evaluate the Efficacy and Safety of Filgotinib in Participants With Active Psoriatic Arthritis Who Have an Inadequate Response or Are Intolerant to Biologic DMARD Therapy",
+ "official_title": "A Phase 3, Randomized, Double-blind, Placebo-controlled Study to Evaluate the Efficacy and Safety of Filgotinib in Subjects With Active Psoriatic Arthritis Who Have an Inadequate Response or Are Intolerant to Biologic DMARD Therapy",
+ "conditions": [
+  "Psoriatic Arthritis"
+ ],
+ "phases": [
+  "PHASE3"
+ ],
+ "sponsor": {
+  "name": "Gilead Sciences",
+  "class": "INDUSTRY"
+ },
+ "start": "2019-11-13",
+ "completion": "2021-03-18",
+ "why_stopped": "Development program terminated",
+ "enrollment": {
+  "count": 106,
+  "type": "ACTUAL"
+ },
+ "arm_groups": [
+  {
+   "label": "Filgotinib 200 mg (Main Study)",
+   "type": "EXPERIMENTAL",
+   "description": "Participants will receive filgotinib 200 mg + placebo to match (PTM) filgotinib 100 mg for up to 16 weeks.",
+   "interventionNames": [
+    "Drug: Filgotinib",
+    "Drug: Placebo to match filgotinib"
+   ]
+  },
+  {
+   "label": "Filgotinib 100 mg (Main Study)",
+   "type": "EXPERIMENTAL",
+   "description": "Participants will receive PTM filgotinib 200 mg + filgotinib 100 mg for up to 16 weeks.",
+   "interventionNames": [
+    "Drug: Filgotinib",
+    "Drug: Placebo to match filgotinib"
+   ]
+  },
+  {
+   "label": "Placebo (Main Study)",
+   "type": "PLACEBO_COMPARATOR",
+   "description": "Participants will receive PTM filgotinib 200 mg + PTM filgotinib 100 mg for up to 16 weeks.",
+   "interventionNames": [
+    "Drug: Placebo to match filgotinib"
+   ]
+  },
+  {
+   "label": "Filgotinib 200 mg (LTE)",
+   "type": "EXPERIMENTAL",
+   "description": "Participants will receive filgotinib 200 mg + PTM filgotinib 100 mg for up to 44 weeks.",
+   "interventionNames": [
+    "Drug: Filgotinib",
+    "Drug: Placebo to match filgotinib"
+   ]
+  },
+  {
+   "label": "Filgotinib 100 mg (LTE)",
+   "type": "EXPERIMENTAL",
+   "description": "Participants will receive PTM filgotinib 200 mg + filgotinib 100 mg for up to 44 weeks.",
+   "interventionNames": [
+    "Drug: Filgotinib",
+    "Drug: Placebo to match filgotinib"
+   ]
+  }
+ ],
+ "interventions": [
+  {
+   "type": "DRUG",
+   "name": "Filgotinib",
+   "other_names": [
+    "GS-6034",
+    "GLPG0634"
+   ]
+  }
+ ],
+ "signal": {
+  "outcome_index": 0,
+  "title": "Percentage of Participants Who Achieved an American College of Rheumatology (ACR) 20% Improvement Response at Week 12",
+  "time_frame": "Week 12",
+  "param_type": "NUMBER",
+  "unit": "percentage of participants",
+  "groups": {
+   "OG000": "Filgotinib 200 mg (Main Study)",
+   "OG001": "Filgotinib 100 mg (Main Study)",
+   "OG002": "Placebo (Main Study)"
+  },
+  "comparisons": [
+   {
+    "level": "A",
+    "groups": [
+     "OG000"
+    ],
+    "controls": [
+     "OG002"
+    ],
+    "significant": true,
+    "direction": 1,
+    "p": null,
+    "p_raw": "0.022",
+    "test": "posted_p",
+    "ci": null
+   },
+   {
+    "level": "A",
+    "groups": [
+     "OG001"
+    ],
+    "controls": [
+     "OG002"
+    ],
+    "significant": false,
+    "direction": 1,
+    "p": null,
+    "p_raw": "0.89",
+    "test": "posted_p",
+    "ci": null
+   }
+  ],
+  "threshold": 0.025
+ },
+ "j1_subtype": "EXPLICIT_BUSINESS",
+ "openfda": {
+  "Filgotinib": {
+   "drugsfda": {
+    "_http_error": 404
+   },
+   "labels": {
+    "_http_error": 404
+   }
+  },
+  "GLPG0634": {
+   "drugsfda": {
+    "_http_error": 404
+   },
+   "labels": {
+    "_http_error": 404
+   }
+  }
+ },
+ "later_studies": {
+  "Filgotinib | Psoriatic Arthritis": []
+ }
+}

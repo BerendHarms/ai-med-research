@@ -1,0 +1,42 @@
+{
+ "nct_id": "NCT05116787",
+ "per_outcome": [
+  {
+   "outcome_index": 0,
+   "category": "POSITIVE",
+   "reason": null,
+   "m": 1,
+   "threshold": 0.05,
+   "class_index": 1,
+   "comparisons": [
+    {
+     "level": "B",
+     "groups": [
+      "OG000"
+     ],
+     "controls": [
+      "OG001"
+     ],
+     "significant": true,
+     "p": 0.0007013987192888534,
+     "direction": 1,
+     "test": "welch_t",
+     "t": 4.821478590935369,
+     "df": 9.996350770473109
+    }
+   ]
+  }
+ ],
+ "strict_first": {
+  "category": "POSITIVE",
+  "reason": null
+ },
+ "category": "POSITIVE",
+ "reason": null,
+ "outcome_index": 0,
+ "efficacy_only": {
+  "category": "POSITIVE",
+  "reason": null,
+  "outcome_index": 0
+ }
+}

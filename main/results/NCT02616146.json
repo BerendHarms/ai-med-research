@@ -1,0 +1,55 @@
+{
+ "nct_id": "NCT02616146",
+ "per_outcome": [
+  {
+   "outcome_index": 0,
+   "category": "NOT_ASSESSABLE",
+   "reason": "UNSUPPORTED_PARAM"
+  },
+  {
+   "outcome_index": 1,
+   "category": "HARMFUL",
+   "reason": null,
+   "m": 1,
+   "threshold": 0.05,
+   "class_index": 0,
+   "comparisons": [
+    {
+     "level": "B",
+     "groups": [
+      "OG000"
+     ],
+     "controls": [
+      "OG001"
+     ],
+     "significant": true,
+     "p": 0.005939702384260924,
+     "direction": -1,
+     "test": "fisher",
+     "table": [
+      [
+       530,
+       974
+      ],
+      [
+       140,
+       352
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "strict_first": {
+  "category": "NOT_ASSESSABLE",
+  "reason": "UNSUPPORTED_PARAM"
+ },
+ "category": "HARMFUL",
+ "reason": null,
+ "outcome_index": 1,
+ "efficacy_only": {
+  "category": "NOT_ASSESSABLE",
+  "reason": "NO_EFFICACY_OUTCOME",
+  "outcome_index": null
+ }
+}

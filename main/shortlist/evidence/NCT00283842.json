@@ -1,0 +1,189 @@
+{
+ "nct_id": "NCT00283842",
+ "title": "Study Evaluating Desvenlafaxine Succinate Sustained-release (DVS SR) in Adult Outpatients With Pain Associated With Diabetic Peripheral Neuropathy",
+ "official_title": "A Multicenter, Randomized, Double-blind, Placebo-Controlled, Parallel-Group, 13-Week, Adaptive-Design Study of 4 Fixed Oral Doses of DVS SR in Adult Outpatients With Pain Associated With Diabetic Peripheral Neuropathy",
+ "conditions": [
+  "Diabetic Neuropathies",
+  "Pain"
+ ],
+ "phases": [
+  "PHASE3"
+ ],
+ "sponsor": {
+  "name": "Wyeth is now a wholly owned subsidiary of Pfizer",
+  "class": "INDUSTRY"
+ },
+ "start": "2006-03",
+ "completion": "2008-06",
+ "why_stopped": "business reasons",
+ "enrollment": {
+  "count": 408,
+  "type": "ACTUAL"
+ },
+ "arm_groups": [
+  {
+   "label": "desvenlafaxine succinate sustained-release (DVS SR) 50mg",
+   "type": "EXPERIMENTAL",
+   "interventionNames": [
+    "Drug: DVS SR"
+   ]
+  },
+  {
+   "label": "desvenlafaxine succinate sustained-release (DVS SR) 100mg",
+   "type": "EXPERIMENTAL",
+   "interventionNames": [
+    "Drug: DVS SR"
+   ]
+  },
+  {
+   "label": "desvenlafaxine succinate sustained-release (DVS SR) 200mg",
+   "type": "EXPERIMENTAL",
+   "interventionNames": [
+    "Drug: DVS SR"
+   ]
+  },
+  {
+   "label": "desvenlafaxine succinate sustained-release (DVS SR) 400mg",
+   "type": "EXPERIMENTAL",
+   "interventionNames": [
+    "Drug: DVS SR"
+   ]
+  },
+  {
+   "label": "Placebo",
+   "type": "PLACEBO_COMPARATOR",
+   "interventionNames": [
+    "Drug: Placebo"
+   ]
+  }
+ ],
+ "interventions": [
+  {
+   "type": "DRUG",
+   "name": "DVS SR",
+   "other_names": []
+  }
+ ],
+ "signal": {
+  "outcome_index": 0,
+  "title": "Change in Mean Pain Severity Score From Baseline to 13 Weeks",
+  "time_frame": "Baseline and 13 weeks",
+  "param_type": "MEAN",
+  "unit": "units on scale",
+  "groups": {
+   "OG000": "Desvenlafaxine Succinate Sustained-release (DVS SR) 50mg",
+   "OG001": "Desvenlafaxine Succinate Sustained-release (DVS SR) 100mg",
+   "OG002": "Desvenlafaxine Succinate Sustained-release (DVS SR) 200mg",
+   "OG003": "Desvenlafaxine Succinate Sustained-release (DVS SR) 400mg",
+   "OG004": "Placebo"
+  },
+  "comparisons": [
+   {
+    "level": "B",
+    "groups": [
+     "OG000"
+    ],
+    "controls": [
+     "OG004"
+    ],
+    "significant": false,
+    "direction": 1,
+    "p": 0.09153903802633656,
+    "p_raw": null,
+    "test": "welch_t",
+    "ci": null
+   },
+   {
+    "level": "B",
+    "groups": [
+     "OG001"
+    ],
+    "controls": [
+     "OG004"
+    ],
+    "significant": false,
+    "direction": 1,
+    "p": 0.06598021191036128,
+    "p_raw": null,
+    "test": "welch_t",
+    "ci": null
+   },
+   {
+    "level": "B",
+    "groups": [
+     "OG002"
+    ],
+    "controls": [
+     "OG004"
+    ],
+    "significant": true,
+    "direction": 1,
+    "p": 0.0005521895304170859,
+    "p_raw": null,
+    "test": "welch_t",
+    "ci": null
+   },
+   {
+    "level": "B",
+    "groups": [
+     "OG003"
+    ],
+    "controls": [
+     "OG004"
+    ],
+    "significant": true,
+    "direction": 1,
+    "p": 0.01057954989887174,
+    "p_raw": null,
+    "test": "welch_t",
+    "ci": null
+   }
+  ],
+  "threshold": 0.0125
+ },
+ "j1_subtype": "EXPLICIT_BUSINESS",
+ "openfda": {},
+ "later_studies": {
+  "DVS SR | Diabetic Neuropathies": [
+   {
+    "nct_id": "NCT00369343",
+    "title": "Study Evaluating Desvenlafaxine Succinate Sustained Release (DVS SR) Versus Placebo in Peri- and Postmenopausal Women",
+    "status": "COMPLETED",
+    "start": "2006-09",
+    "phases": [
+     "PHASE3"
+    ],
+    "interventions": [
+     "Desvenlafaxine administered as a succinate salt in a sustained-release form (DVS SR)",
+     "Placebo"
+    ],
+    "conditions": [
+     "Depression",
+     "Depressive Disorder",
+     "Depressive Disorder, Major"
+    ]
+   },
+   {
+    "nct_id": "NCT00456898",
+    "title": "Study Evaluating the Potential of DVS SR to Inhibit the CYP2D6 Pathway",
+    "status": "COMPLETED",
+    "start": "2007-01",
+    "phases": [
+     "PHASE1"
+    ],
+    "interventions": [
+     "desvenlafaxine sustained release (DVS SR)",
+     "Paroxetine",
+     "Codeine"
+    ],
+    "conditions": [
+     "Depressive Disorder, Major",
+     "Diabetic Neuropathies",
+     "Fibromyalgia",
+     "Vasomotor Symptoms"
+    ]
+   }
+  ],
+  "DVS SR | Pain": []
+ }
+}

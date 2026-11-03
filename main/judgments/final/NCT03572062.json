@@ -149,7 +149,59 @@
      "quote": "Percentage of Participants With Adverse Events (AEs)"
     }
    }
+  },
+  {
+   "outcome_index": 3,
+   "j2": {
+    "experimental_group_ids": [
+     "OG000",
+     "OG001",
+     "OG002",
+     "OG003",
+     "OG004",
+     "OG005",
+     "OG006"
+    ],
+    "control_group_id": "OG007",
+    "pooled_control_group_ids": [],
+    "evidence": [
+     {
+      "path": "resultsSection.outcomeMeasuresModule.outcomeMeasures[3].groups[7].title",
+      "quote": "Primary Cohort: Placebo + SIIV"
+     }
+    ]
+   },
+   "j3": {
+    "comparison_type": "SUPERIORITY",
+    "evidence": null
+   },
+   "j4": {
+    "better": "LOWER",
+    "favorable_category_index": null,
+    "evidence": {
+     "path": "resultsSection.outcomeMeasuresModule.outcomeMeasures[3].title",
+     "quote": "Medically Attended Adverse Events (MAEs) and Serious Adverse Events (SAEs)"
+    }
+   },
+   "j5": {
+    "class_index": null,
+    "evidence": null
+   },
+   "j6": [],
+   "j7": {
+    "outcome_type": "SAFETY",
+    "evidence": {
+     "path": "resultsSection.outcomeMeasuresModule.outcomeMeasures[3].title",
+     "quote": "Medically Attended Adverse Events (MAEs) and Serious Adverse Events (SAEs)"
+    }
+   }
   }
  ],
- "notes": "J1: sponsor halt with no reason given; chose UNSPECIFIED_SPONSOR_DECISION (alt UNCLEAR)."
+ "notes": "J1: sponsor halt with no reason given; chose UNSPECIFIED_SPONSOR_DECISION (alt UNCLEAR).",
+ "rounds": [
+  {
+   "round": "r2",
+   "agent": "A"
+  }
+ ]
 }

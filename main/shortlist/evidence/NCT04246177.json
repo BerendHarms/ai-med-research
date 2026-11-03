@@ -1,0 +1,1856 @@
+{
+ "nct_id": "NCT04246177",
+ "title": "Safety and Efficacy of Lenvatinib (E7080/MK-7902) With Pembrolizumab (MK-3475) in Combination With Transarterial Chemoembolization (TACE) in Participants With Incurable/Non-metastatic Hepatocellular Carcinoma (MK-7902-012/E7080-G000-318/LEAP-012)",
+ "official_title": "A Phase 3 Multicenter, Randomized, Double-blinded, Active-controlled, Clinical Study to Evaluate the Safety and Efficacy of Lenvatinib (E7080/MK-7902) With Pembrolizumab (MK-3475) in Combination With Transarterial Chemoembolization (TACE) Versus TACE in Participants With Incurable/Non-metastatic Hepatocellular Carcinoma (LEAP-012)",
+ "conditions": [
+  "Carcinoma, Hepatocellular"
+ ],
+ "phases": [
+  "PHASE3"
+ ],
+ "sponsor": {
+  "name": "Merck Sharp & Dohme LLC",
+  "class": "INDUSTRY"
+ },
+ "start": "2020-05-22",
+ "completion": "2026-03-26",
+ "why_stopped": "Business Reasons",
+ "enrollment": {
+  "count": 480,
+  "type": "ACTUAL"
+ },
+ "arm_groups": [
+  {
+   "label": "Lenvatinib plus Pembrolizumab plus TACE",
+   "type": "EXPERIMENTAL",
+   "description": "Participants will receive a combination of lenvatinib, pembrolizumab, and TACE. Lenvatinib will be administered at a dose of 12 mg (for participants with screening body weight \u226560 kg) or 8 mg (for participants with screening body weight \\<60 kg) orally once a day during each 21-day cycle until progressive disease or unacceptable toxicity (up to 2 years \\[\\~35 cycles\\] or longer with Sponsor approval). Pembrolizumab will be administered via IV infusion at a dose of 400 mg once every 6 weeks (Q6W) for up to 2 years (\\~17 doses). Participants will undergo TACE as a background procedure of chemotherapeutic and embolic agent(s).",
+   "interventionNames": [
+    "Drug: Lenvatinib",
+    "Biological: Pembrolizumab",
+    "Procedure: TACE"
+   ]
+  },
+  {
+   "label": "Oral Placebo plus IV Placebo plus TACE",
+   "type": "ACTIVE_COMPARATOR",
+   "description": "Participants will receive a combination of lenvatinib-matching oral placebo, pembrolizumab-matching IV placebo, and TACE. Lenvatinib-matching oral placebo will be administered once a day during each 21-day cycle for up to 2 years (\\~35 cycles) or longer with Sponsor approval and pembrolizumab-matching IV placebo will be administered once every 6 weeks (Q6W) for up to 2 years (\\~17 doses). Participants will undergo TACE as a background procedure of chemotherapeutic and embolic agent(s).",
+   "interventionNames": [
+    "Drug: Oral Placebo",
+    "Drug: IV Placebo",
+    "Procedure: TACE"
+   ]
+  }
+ ],
+ "interventions": [
+  {
+   "type": "DRUG",
+   "name": "Lenvatinib",
+   "other_names": [
+    "MK-7902",
+    "E7080",
+    "LENVIMA\u00ae"
+   ]
+  },
+  {
+   "type": "BIOLOGICAL",
+   "name": "Pembrolizumab",
+   "other_names": [
+    "MK-3475",
+    "KEYTRUDA\u00ae"
+   ]
+  },
+  {
+   "type": "PROCEDURE",
+   "name": "TACE",
+   "other_names": []
+  }
+ ],
+ "signal": {
+  "outcome_index": 0,
+  "title": "Progression Free Survival (PFS) Per Response Evaluation Criteria in Solid Tumors Version 1.1 (RECIST 1.1) as Assessed by Blinded Independent Central Review (BICR)",
+  "time_frame": "Up to approximately 43.5 Months",
+  "param_type": "MEDIAN",
+  "unit": "Months",
+  "groups": {
+   "OG000": "Lenvatinib + Pembrolizumab + TACE",
+   "OG001": "Placebo + TACE"
+  },
+  "comparisons": [
+   {
+    "level": "A",
+    "groups": [
+     "OG000"
+    ],
+    "controls": [
+     "OG001"
+    ],
+    "significant": true,
+    "direction": 1,
+    "p": null,
+    "p_raw": "0.0002",
+    "test": "posted_p",
+    "ci": null
+   }
+  ],
+  "threshold": 0.05
+ },
+ "j1_subtype": "EXPLICIT_BUSINESS",
+ "openfda": {
+  "Lenvatinib": {
+   "drugsfda": {
+    "_http_error": 404
+   },
+   "labels": {
+    "_http_error": 404
+   }
+  },
+  "Pembrolizumab": {
+   "drugsfda": {
+    "_http_error": 404
+   },
+   "labels": {
+    "_http_error": 404
+   }
+  },
+  "KEYTRUDA\u00ae": {
+   "drugsfda": {
+    "_http_error": 400
+   },
+   "labels": {
+    "_http_error": 400
+   }
+  },
+  "TACE": {
+   "drugsfda": {
+    "_http_error": 404
+   },
+   "labels": {
+    "_http_error": 404
+   }
+  }
+ },
+ "later_studies": {
+  "Lenvatinib | Carcinoma, Hepatocellular": [
+   {
+    "nct_id": "NCT05185739",
+    "title": "Perioperative Pembrolizumab and Lenvatinib in Resectable Hepatocellular Carcinoma (HCC)",
+    "status": "RECRUITING",
+    "start": "2022-08-25",
+    "phases": [
+     "PHASE2"
+    ],
+    "interventions": [
+     "Pembrolizumab",
+     "Lenvatinib",
+     "Pembrolizumab and Lenvatinib"
+    ],
+    "conditions": [
+     "Hepatocellular Carcinoma"
+    ]
+   },
+   {
+    "nct_id": "NCT07870772",
+    "title": "Lenvatinib Plus Bevacizumab and PD-1 Inhibition Versus Bevacizumab Plus PD-1 Inhibition After Progression on Bevacizumab Plus Sintilimab in Unresectable Hepatocellular Carcinoma: A Prospective, Randomized, Two-Cohort, Phase II Study",
+    "status": "NOT_YET_RECRUITING",
+    "start": "2026-10-31",
+    "phases": [
+     "PHASE2"
+    ],
+    "interventions": [
+     "Intensified Treatment",
+     "Continued Treatment"
+    ],
+    "conditions": [
+     "Hepatocellulcar Carcinoma"
+    ]
+   },
+   {
+    "nct_id": "NCT06884982",
+    "title": "An Exploratory Clinical Study on Neoadjuvant Treatment of Hepatocellular Carcinoma with QL1706 Combined with Lenvatinib",
+    "status": "NOT_YET_RECRUITING",
+    "start": "2025-03-13",
+    "phases": [
+     "PHASE2"
+    ],
+    "interventions": [
+     "QL1706 Plus Lenvatinib"
+    ],
+    "conditions": [
+     "HCC - Hepatocellular Carcinoma"
+    ]
+   },
+   {
+    "nct_id": "NCT05797805",
+    "title": "A Study of Tegavivint (BC2059) in Patients With Advanced Hepatocellular Carcinoma",
+    "status": "RECRUITING",
+    "start": "2023-09-13",
+    "phases": [
+     "PHASE1",
+     "PHASE2"
+    ],
+    "interventions": [
+     "Tegavivint",
+     "Lenvatinib",
+     "Cabozantinib"
+    ],
+    "conditions": [
+     "Advanced Hepatocellular Carcinoma"
+    ]
+   },
+   {
+    "nct_id": "NCT05901194",
+    "title": "Lenvatinib Treatment in Waiting List of Liver Transplantation After TACE Failure in Patients With Hepatocellular Carcinoma",
+    "status": "ACTIVE_NOT_RECRUITING",
+    "start": "2024-07-10",
+    "phases": [
+     "PHASE1",
+     "PHASE2"
+    ],
+    "interventions": [
+     "Lenvatinib"
+    ],
+    "conditions": [
+     "Hepatocellular Carcinoma Non-resectable"
+    ]
+   },
+   {
+    "nct_id": "NCT06253598",
+    "title": "Efficacy and Safety of Intratumoral Injection of Recombinant Human Adenovirus Type 5 Combined With Tislelizumab and Lenvatinib in the Treatment of Advanced Hepatocellular Carcinoma",
+    "status": "NOT_YET_RECRUITING",
+    "start": "2024-03-30",
+    "phases": [
+     "PHASE2"
+    ],
+    "interventions": [
+     "Recombinant Human Adenovirus Type 5",
+     "Lenvatinib",
+     "Tislelizumab"
+    ],
+    "conditions": [
+     "Hepatocellular Carcinoma"
+    ]
+   },
+   {
+    "nct_id": "NCT06561399",
+    "title": "Triple Therapy Sequential Radiotherapy in Unresectable HCC (TALENP003)",
+    "status": "RECRUITING",
+    "start": "2024-08-15",
+    "phases": null,
+    "interventions": [
+     "TACE, Lenvatinib combination with Sintilimab sequential radiotherapy"
+    ],
+    "conditions": [
+     "Hepatocellular Carcinoma Non-resectable"
+    ]
+   },
+   {
+    "nct_id": "NCT05985798",
+    "title": "Sintilimab+Bevacizumab+TACE vs. Lenvatinib+TACE for Advanced HCC",
+    "status": "RECRUITING",
+    "start": "2023-08-01",
+    "phases": [
+     "PHASE3"
+    ],
+    "interventions": [
+     "Sin-Bev-TACE",
+     "Len-TACE"
+    ],
+    "conditions": [
+     "Hepatocellular Carcinoma Non-resectable"
+    ]
+   },
+   {
+    "nct_id": "NCT07131501",
+    "title": "A Single-Arm, Multicenter, Exploratory Clinical Study of TACE Combined With Iparomlimab and Tuvonralimab Injection (QL1706) and Lenvatinib for Perioperative Treatment of Resectable Hepatocellular Carcinoma",
+    "status": "NOT_YET_RECRUITING",
+    "start": "2025-08-11",
+    "phases": [
+     "PHASE2"
+    ],
+    "interventions": [
+     "Radical surgery",
+     "TACE treatment",
+     "Iparomlimab and Tuvonralimab Injection (QL1706)",
+     "Lenvatinib"
+    ],
+    "conditions": [
+     "Hepatocellular Carcinoma",
+     "Immunotherapy",
+     "Preoperative",
+     "PD-1",
+     "CTLA-4"
+    ]
+   },
+   {
+    "nct_id": "NCT06406634",
+    "title": "Cadonilimab in Combination With Lenvatinib and Hepatic Arterial Infusion Chemotherapy (HAIC) for the Treatment of Unresectable Hepatocellular Carcinoma",
+    "status": "RECRUITING",
+    "start": "2024-05-15",
+    "phases": [
+     "PHASE2"
+    ],
+    "interventions": [
+     "Cadonilimab",
+     "Lenvatinib"
+    ],
+    "conditions": [
+     "Hepatocellular Carcinoma"
+    ]
+   },
+   {
+    "nct_id": "NCT07776080",
+    "title": "Iparomlimab and Tuvonralimab With Lenvatinib, Radiotherapy, and HAIC for Hepatocellular Carcinoma With Portal Vein Tumor Thrombus",
+    "status": "RECRUITING",
+    "start": "2026-10-01",
+    "phases": [
+     "PHASE2"
+    ],
+    "interventions": [
+     "Iparomlimab and Tuvonralimab (QL1706)",
+     "Lenvatinib",
+     "Radiotherapy",
+     "hepatic arterial infusion chemotherapy (HAIC)"
+    ],
+    "conditions": [
+     "HCC - Hepatocellular Carcinoma"
+    ]
+   },
+   {
+    "nct_id": "NCT07156617",
+    "title": "A Study on the Heterogeneity of Efficacy of Interventional Therapy Combined With Systemic Therapy for Liver Cancer Based on Multi-center Real-world Data",
+    "status": "NOT_YET_RECRUITING",
+    "start": "2025-10-01",
+    "phases": null,
+    "interventions": [
+     "Interventional therapy",
+     "Systemic therapy"
+    ],
+    "conditions": [
+     "Hepatocellular Carcinoma (HCC)"
+    ]
+   },
+   {
+    "nct_id": "NCT06233981",
+    "title": "Phase II Study of Moderate-dose Hypofractionated RT Combined With Tislelizumab for HCC With Diffuse Tumor Thrombosis",
+    "status": "COMPLETED",
+    "start": "2024-01-25",
+    "phases": [
+     "PHASE2"
+    ],
+    "interventions": [
+     "Moderate-dose Hypofractionated Intensity-modulated Radiotherapy",
+     "Tislelizumab"
+    ],
+    "conditions": [
+     "Hepatocellular Carcinoma",
+     "Radiotherapy",
+     "Tislelizumab",
+     "Tumor Thrombosis"
+    ]
+   },
+   {
+    "nct_id": "NCT04523493",
+    "title": "Phase III Study of Toripalimab\uff08JS001\uff09 Combined With Lenvatinib for Advanced HCC",
+    "status": "ACTIVE_NOT_RECRUITING",
+    "start": "2020-06-29",
+    "phases": [
+     "PHASE3"
+    ],
+    "interventions": [
+     "Toripalimab combined with Lenvatinib",
+     "Placebo combined with Lenvatinib"
+    ],
+    "conditions": [
+     "Advanced Hepatocellular Carcinoma (HCC)"
+    ]
+   },
+   {
+    "nct_id": "NCT07518706",
+    "title": "Neoadjuvant Tislelizumab-Lenvatinib vs Surgery Alone in Stage Ia HCC With Narrow Margin",
+    "status": "NOT_YET_RECRUITING",
+    "start": "2026-04-30",
+    "phases": [
+     "PHASE2"
+    ],
+    "interventions": [
+     "Tislelizumab",
+     "Lenvatinib"
+    ],
+    "conditions": [
+     "HCC - Hepatocellular Carcinoma"
+    ]
+   },
+   {
+    "nct_id": "NCT04401800",
+    "title": "Preliminary Antitumor Activity, Safety and Tolerability of Tislelizumab in Combination With Lenvatinib for Hepatocellular Carcinoma",
+    "status": "COMPLETED",
+    "start": "2020-09-04",
+    "phases": [
+     "PHASE2"
+    ],
+    "interventions": [
+     "Lenvatinib",
+     "Tislelizumab"
+    ],
+    "conditions": [
+     "Hepatocellular Carcinoma",
+     "Unresectable Hepatocellular Carcinoma",
+     "Metastatic Hepatocellular Carcinoma"
+    ]
+   },
+   {
+    "nct_id": "NCT06564103",
+    "title": "Stratification for F-L Therapy After LT",
+    "status": "COMPLETED",
+    "start": "2024-01-01",
+    "phases": null,
+    "interventions": [
+     null
+    ],
+    "conditions": [
+     "Liver Transplantation",
+     "Adjuvant FOLFOX Plus Lenvatinib",
+     "Machine Learning"
+    ]
+   },
+   {
+    "nct_id": "NCT06708650",
+    "title": "Combination of SFRT, PD-L1 Inhibitor, and Anti-VEGF in Advanced Hepatocellular Carcinoma",
+    "status": "NOT_YET_RECRUITING",
+    "start": "2025-01-01",
+    "phases": [
+     "NA"
+    ],
+    "interventions": [
+     "Combination of SFRT, PD-L1 inhibitor, and Anti-VEGF"
+    ],
+    "conditions": [
+     "Hepatocellular Carcinoma",
+     "Radiotherapy",
+     "PD-1 Inhibitors"
+    ]
+   },
+   {
+    "nct_id": "NCT05332821",
+    "title": "TACE in Combination With PD-1/PD-L1 Inhibitors and Molecular Target Therapies for Advanced HCC",
+    "status": "COMPLETED",
+    "start": "2022-12-28",
+    "phases": null,
+    "interventions": [
+     "PD-1/PD-L1 inhibitors+VEGF-TKI/bevacizumab",
+     "TACE"
+    ],
+    "conditions": [
+     "Hepatocellular Carcinoma"
+    ]
+   },
+   {
+    "nct_id": "NCT06904014",
+    "title": "Efficacy and Safety of Sintilimab Combined With Lenvatinib and HAIC for Neoadjuvant Therapy of Borderline Resectable HCC",
+    "status": "RECRUITING",
+    "start": "2023-10-25",
+    "phases": [
+     "PHASE2"
+    ],
+    "interventions": [
+     "HAIC",
+     "Sintilimab",
+     "Lenvatinib",
+     "surgery"
+    ],
+    "conditions": [
+     "HCC"
+    ]
+   },
+   {
+    "nct_id": "NCT07099274",
+    "title": "Lparomlimab and Tuvonralimab Injection in Combination With TACE and Lenvatinib in the Treatment of Second-Line Therapy for Unresectable Intermediate-to-Advanced Hepatocellular Carcinoma",
+    "status": "RECRUITING",
+    "start": "2025-08-22",
+    "phases": [
+     "PHASE2"
+    ],
+    "interventions": [
+     "lparomlimab and Tuvonralimab Injection in Combination with TACE and Lenvatinib"
+    ],
+    "conditions": [
+     "HCC"
+    ]
+   },
+   {
+    "nct_id": "NCT07219459",
+    "title": "Visugromab, Nivolumab and Lenvatinib Compared to Double Placebo and Lenvatinib in Unresectable or Metastatic Hepatocellular Carcinoma Post Anti-PD-(L)1 Failure",
+    "status": "RECRUITING",
+    "start": "2026-03-19",
+    "phases": [
+     "PHASE2"
+    ],
+    "interventions": [
+     "Visugromab RDE (recommended dose for expansion)",
+     "Nivolumab",
+     "Lenvatinib",
+     "Placebo Saline Infusion"
+    ],
+    "conditions": [
+     "Unresectable or Metastatic Hepatocellular Carcinoma",
+     "Child-Pugh A Hepatocellular Carcinoma",
+     "Failure of First-Line Treatment That Included an Approved Anti PD-(L)1 Compound"
+    ]
+   },
+   {
+    "nct_id": "NCT05301842",
+    "title": "Evaluate Durvalumab and Tremelimumab +/- Lenvatinib in Combination With TACE in Patients With Locoregional HCC",
+    "status": "ACTIVE_NOT_RECRUITING",
+    "start": "2022-03-28",
+    "phases": [
+     "PHASE3"
+    ],
+    "interventions": [
+     "Tremelimumab",
+     "Durvalumab",
+     "Transarterial Chemoembolization (TACE)",
+     "Lenvatinib"
+    ],
+    "conditions": [
+     "Hepatocellular Carcinoma"
+    ]
+   },
+   {
+    "nct_id": "NCT06138769",
+    "title": "Lenvatinib After Progression on Atezolizumab-bevacizumab in Hepatocellular Carcinoma",
+    "status": "ACTIVE_NOT_RECRUITING",
+    "start": "2023-07-20",
+    "phases": [
+     "PHASE2"
+    ],
+    "interventions": [
+     "Lenvatinib"
+    ],
+    "conditions": [
+     "Hepatocellular Carcinoma"
+    ]
+   },
+   {
+    "nct_id": "NCT05166239",
+    "title": "HAIC Combine With Lenvatinib and PD-1 Inhibitors for Advanced HCC With PVTT",
+    "status": "COMPLETED",
+    "start": "2022-01-10",
+    "phases": [
+     "PHASE2"
+    ],
+    "interventions": [
+     "HAIC",
+     "Lenvatinib 1",
+     "PD-1 Inhibitors",
+     "Lenvatinib 2",
+     "PD-1 inhibitors 2"
+    ],
+    "conditions": [
+     "Hepatocellular Carcinoma",
+     "Portal Vein Thrombosis"
+    ]
+   },
+   {
+    "nct_id": "NCT07412054",
+    "title": "Lenvatinib and Pembrolizumab With or Without BCAA in Unresectable HCC",
+    "status": "NOT_YET_RECRUITING",
+    "start": "2026-03-01",
+    "phases": [
+     "PHASE2"
+    ],
+    "interventions": [
+     "Lenvatinib",
+     "Pembrolizumab",
+     "Branched-Chain Amino Acids"
+    ],
+    "conditions": [
+     "HCC - Hepatocellular Carcinoma"
+    ]
+   },
+   {
+    "nct_id": "NCT05444478",
+    "title": "Microwave Ablation Simultaneously Combined With Lenavatinib for Recurrent Hepatocellular Carcinoma",
+    "status": "RECRUITING",
+    "start": "2022-07-01",
+    "phases": [
+     "NA"
+    ],
+    "interventions": [
+     "Microwave ablation",
+     "Lenvatinib"
+    ],
+    "conditions": [
+     "Hepatocellular Carcinoma",
+     "Microwave Ablation",
+     "Liver Cancer",
+     "Lenvatinib",
+     "Recurrent Tumor"
+    ]
+   },
+   {
+    "nct_id": "NCT05897138",
+    "title": "A Study to Evaluate Lenvatinib Plus Tislelizumab for Locally Advanced Unresectable or Metastatic Hepatocellular Carcinoma With Hepatitis B Virus Infection and Biomarker Analyses",
+    "status": "NOT_YET_RECRUITING",
+    "start": "2023-08-01",
+    "phases": [
+     "PHASE2"
+    ],
+    "interventions": [
+     "Lenvatinib at a dose of 8 mg or 12 mg based on body weight + tislelizumab for one 21-day cycle"
+    ],
+    "conditions": [
+     "Hepatocellular Carcinoma"
+    ]
+   },
+   {
+    "nct_id": "NCT07801287",
+    "title": "Iparomlimab/Tuvonralimab Plus SBRT and Lenvatinib for Perioperative Treatment of Potentially Resectable Intermediate-Stage HCC",
+    "status": "RECRUITING",
+    "start": "2026-09-01",
+    "phases": [
+     "PHASE2"
+    ],
+    "interventions": [
+     "Iparomlimab/Tuvonralimab plus SBRT and Lenvatinib"
+    ],
+    "conditions": [
+     "HCC - Hepatocellular Carcinoma"
+    ]
+   },
+   {
+    "nct_id": "NCT04615143",
+    "title": "Tislelizumab or Tislelizumab Combined With Lenvatinib Neo-adjuvant Treatment for Resectable RHCC",
+    "status": "RECRUITING",
+    "start": "2020-12-01",
+    "phases": [
+     "PHASE2"
+    ],
+    "interventions": [
+     "Tislelizumab",
+     "Tislelizumab combined with Levatinib"
+    ],
+    "conditions": [
+     "Recurrent Hepatocellular Carcinoma"
+    ]
+   },
+   {
+    "nct_id": "NCT05319431",
+    "title": "A Phase II Study of AK104 Plus Lenvatinib and TACE in HCC",
+    "status": "ACTIVE_NOT_RECRUITING",
+    "start": "2022-06-28",
+    "phases": [
+     "PHASE2"
+    ],
+    "interventions": [
+     "AK104",
+     "Lenvatinib",
+     "TACE"
+    ],
+    "conditions": [
+     "Unresectable, Non-metastatic Hepatocellular Carcinoma"
+    ]
+   },
+   {
+    "nct_id": "NCT05091346",
+    "title": "A Study of E7386 in Combination With Pembrolizumab in Previously Treated Participants With Selected Solid Tumors",
+    "status": "COMPLETED",
+    "start": "2021-10-27",
+    "phases": [
+     "PHASE1",
+     "PHASE2"
+    ],
+    "interventions": [
+     "E7386",
+     "Pembrolizumab",
+     "Lenvatinib"
+    ],
+    "conditions": [
+     "Melanoma",
+     "Carcinoma, Hepatocellular",
+     "Colorectal Neoplasms"
+    ]
+   },
+   {
+    "nct_id": "NCT07849660",
+    "title": "Real-World Lenvatinib Sequencing in Unresectable Hepatocellular Carcinoma (uHCC)",
+    "status": "ACTIVE_NOT_RECRUITING",
+    "start": "2025-11-17",
+    "phases": null,
+    "interventions": [
+     "Lenvatinib"
+    ],
+    "conditions": [
+     "Carcinoma, Hepatocellular"
+    ]
+   },
+   {
+    "nct_id": "NCT05738616",
+    "title": "Lenvatinib Combined With TACE and Camrelizumab in Conversion Resection for Advanced Hepatocellular Carcinoma (LEN-TAC Study)",
+    "status": "RECRUITING",
+    "start": "2024-05-10",
+    "phases": [
+     "PHASE3"
+    ],
+    "interventions": [
+     "Lenvatinib combined with TACE and Camrelizumab"
+    ],
+    "conditions": [
+     "Advanced Hepatocellular Carcinoma"
+    ]
+   },
+   {
+    "nct_id": "NCT06327269",
+    "title": "Innovative Diagnosis and Therapy in LDLT Patients With High-risk Hepatocellular Carcinoma",
+    "status": "RECRUITING",
+    "start": "2021-04-01",
+    "phases": [
+     "EARLY_PHASE1"
+    ],
+    "interventions": [
+     "Lenvatinib 10 mg"
+    ],
+    "conditions": [
+     "High Risk of Recurrence"
+    ]
+   },
+   {
+    "nct_id": "NCT06740370",
+    "title": "TACE Combined With Lenvatinib and PD-1 Inhibitor for Ruptured Hepatocellular Carcinoma",
+    "status": "RECRUITING",
+    "start": "2024-12-13",
+    "phases": [
+     "NA"
+    ],
+    "interventions": [
+     "TACE",
+     "Lenvatinib",
+     "PD-1 Inhibitors"
+    ],
+    "conditions": [
+     "Hepatocellular Carcinoma",
+     "Transcatheter Arterial Chemoembolization",
+     "Anti-PD1 Antibody",
+     "Lenvatinib"
+    ]
+   },
+   {
+    "nct_id": "NCT07014150",
+    "title": "Neoadjuvant Therapy of Iparomlimab and Tuvonralimab Combined With Lenvatinib for Hepatocellular Carcinoma",
+    "status": "RECRUITING",
+    "start": "2025-06-10",
+    "phases": [
+     "PHASE2"
+    ],
+    "interventions": [
+     "Lenvatinib",
+     "Iparomlimab and Tuvonralimab"
+    ],
+    "conditions": [
+     "Hepatocellular Carcinoma Resectable"
+    ]
+   },
+   {
+    "nct_id": "NCT07495579",
+    "title": "Lenvatinib or Regorafenib for Advanced Hepatocellular Carcinoma After Immunotherapy (REVIVE)",
+    "status": "NOT_YET_RECRUITING",
+    "start": "2026-04",
+    "phases": [
+     "PHASE2"
+    ],
+    "interventions": [
+     "Lenvatinib",
+     "regorafenib"
+    ],
+    "conditions": [
+     "Hepatocellular Carcinoma (HCC)"
+    ]
+   },
+   {
+    "nct_id": "NCT05920863",
+    "title": "Lenvatinib Combined with Tislelizumab and TACE Applied As Neoadjuvant Regimen for the Patients of CNLC Stage IB and IIA Hepatocellular Carcinoma with High-risk Recurrence Factors",
+    "status": "RECRUITING",
+    "start": "2023-07-01",
+    "phases": [
+     "PHASE2"
+    ],
+    "interventions": [
+     "TACE",
+     "Tislelizumab, Lenvatinib"
+    ],
+    "conditions": [
+     "Hepatocellular Carcinoma",
+     "Lenvatinib",
+     "Tislelizumab",
+     "TACE",
+     "Pharmorubicin",
+     "Oxaliplatin"
+    ]
+   },
+   {
+    "nct_id": "NCT05057845",
+    "title": "Cryoablation Combined with Tislelizumab Plus Lenvatinib As Second-line or Later Therapy in Advanced Hepatocellular Carcinoma",
+    "status": "RECRUITING",
+    "start": "2021-09-26",
+    "phases": [
+     "PHASE2"
+    ],
+    "interventions": [
+     "Tislelizumab",
+     "lenvatinib",
+     "US/CT-guided Percutaneous Cryoablation"
+    ],
+    "conditions": [
+     "Advanced Hepatocellular Carcinoma"
+    ]
+   }
+  ],
+  "Pembrolizumab | Carcinoma, Hepatocellular": [
+   {
+    "nct_id": "NCT05185739",
+    "title": "Perioperative Pembrolizumab and Lenvatinib in Resectable Hepatocellular Carcinoma (HCC)",
+    "status": "RECRUITING",
+    "start": "2022-08-25",
+    "phases": [
+     "PHASE2"
+    ],
+    "interventions": [
+     "Pembrolizumab",
+     "Lenvatinib",
+     "Pembrolizumab and Lenvatinib"
+    ],
+    "conditions": [
+     "Hepatocellular Carcinoma"
+    ]
+   },
+   {
+    "nct_id": "NCT07870772",
+    "title": "Lenvatinib Plus Bevacizumab and PD-1 Inhibition Versus Bevacizumab Plus PD-1 Inhibition After Progression on Bevacizumab Plus Sintilimab in Unresectable Hepatocellular Carcinoma: A Prospective, Randomized, Two-Cohort, Phase II Study",
+    "status": "NOT_YET_RECRUITING",
+    "start": "2026-10-31",
+    "phases": [
+     "PHASE2"
+    ],
+    "interventions": [
+     "Intensified Treatment",
+     "Continued Treatment"
+    ],
+    "conditions": [
+     "Hepatocellulcar Carcinoma"
+    ]
+   },
+   {
+    "nct_id": "NCT06422403",
+    "title": "A Value-Driven Study on Reducing Immune Checkpoint Inhibitor Dosing Frequency in Advanced Cancers",
+    "status": "RECRUITING",
+    "start": "2024-11-25",
+    "phases": [
+     "PHASE2"
+    ],
+    "interventions": [
+     "Extended Dosing Interval - A",
+     "Extended Dosing Interval - B",
+     "Extended Dosing Interval - C",
+     "Standard of Care - A",
+     "Standard of Care - B",
+     "Standard of Care - C"
+    ],
+    "conditions": [
+     "Carcinoma, Hepatocellular",
+     "Gastric Adenocarcinoma",
+     "GastroEsophageal Cancer",
+     "Oesophageal Cancer",
+     "Non-small Cell Lung Cancer",
+     "Head and Neck Squamous Cell Carcinoma"
+    ]
+   },
+   {
+    "nct_id": "NCT06400160",
+    "title": "Clinical Trial of TB511 in Advanced Solid Tumors",
+    "status": "NOT_YET_RECRUITING",
+    "start": "2026-03",
+    "phases": [
+     "PHASE1",
+     "PHASE2"
+    ],
+    "interventions": [
+     "TB511",
+     "Keytruda"
+    ],
+    "conditions": [
+     "NSCLC",
+     "Prostate Cancer",
+     "Colorectal Cancer",
+     "Hepatocellular Carcinoma"
+    ]
+   },
+   {
+    "nct_id": "NCT04696055",
+    "title": "Regorafenib Plus Pembrolizumab in Patients With Advanced or Spreading Liver Cancer Who Have Been Previously Treated With PD-1/PD-L1 Immune Checkpoint Inhibitors",
+    "status": "COMPLETED",
+    "start": "2021-02-03",
+    "phases": [
+     "PHASE2"
+    ],
+    "interventions": [
+     "Pembrolizumab",
+     "Regorafenib (Stivarga, BAY73-4506)"
+    ],
+    "conditions": [
+     "Hepatocellular Carcinoma"
+    ]
+   },
+   {
+    "nct_id": "NCT05824975",
+    "title": "A Study to Evaluate the Safety and Therapeutic Activity of GI-102 As a Single Agent and in Combination with Conventional Anti-cancer Drugs, Pembrolizumab or Trastuzumab Deruxtecan(T-DXd) in Patients with Advanced Solid Tumors (KEYNOTE-G08)",
+    "status": "RECRUITING",
+    "start": "2023-05-30",
+    "phases": [
+     "PHASE1",
+     "PHASE2"
+    ],
+    "interventions": [
+     "GI-102 subcutaneous (SC)",
+     "GI-102",
+     "doxorubicin",
+     "paclitaxel",
+     "bevacizumab",
+     "eribulin",
+     "trastuzumab deruxtecan (T-DXd)",
+     "pembrolizumab",
+     "GI-102"
+    ],
+    "conditions": [
+     "Advanced Solid Tumor",
+     "Metastatic Solid Tumor",
+     "Soft Tissue Sarcoma (STS)",
+     "Platinum-resistant Ovarian Cancer (PROC)",
+     "Hepatocellular Carcinoma (HCC)",
+     "Colorectal Cancer (CRC)",
+     "HER2 Negative Breast Cancer",
+     "Cutaneous Melanoma",
+     "Renal Cell Carcinoma (RCC)"
+    ]
+   },
+   {
+    "nct_id": "NCT05104567",
+    "title": "A Study of SAR444245 Combined With Other Anticancer Therapies for the Treatment of Participants With Gastrointestinal Cancer (Master Protocol) (Pegathor Gastrointestinal 203)",
+    "status": "COMPLETED",
+    "start": "2021-12-09",
+    "phases": [
+     "PHASE2"
+    ],
+    "interventions": [
+     "THOR-707",
+     "Pembrolizumab",
+     "Cetuximab"
+    ],
+    "conditions": [
+     "Oesophageal Squamous Cell Carcinoma",
+     "Gastric Cancer",
+     "Hepatocellular Carcinoma",
+     "Colorectal Cancer",
+     "Oesophageal Adenocarcinoma"
+    ]
+   },
+   {
+    "nct_id": "NCT07223424",
+    "title": "Patient Preference for Subcutaneous vs. Intravenous Immune Therapy",
+    "status": "RECRUITING",
+    "start": "2025-11-04",
+    "phases": [
+     "PHASE2"
+    ],
+    "interventions": [
+     "nivolumab",
+     "pembrolizumab"
+    ],
+    "conditions": [
+     "Renal Cell Carcinoma",
+     "Non Small Cell Lung Cancer",
+     "Melanoma",
+     "Colo-rectal Cancer (dMMR/MSI-H CRC)",
+     "Hepatocellular Carcinoma",
+     "Ulcerative Colitis",
+     "Esophageal Cancer",
+     "Squamous Cell Carcinoma",
+     "Gastric/GEJ",
+     "Cervical Cancer",
+     "Gastro-Esophageal Adenocarcinoma",
+     "Esophageal Adenocarcinoma"
+    ]
+   },
+   {
+    "nct_id": "NCT05475613",
+    "title": "Downstaging Protocol Containing Immunotherapy for HCC Beyond the Milan Criteria Before Liver Transplantation",
+    "status": "RECRUITING",
+    "start": "2023-06-21",
+    "phases": [
+     "PHASE2"
+    ],
+    "interventions": [
+     "Downstaging procedures containing immunotherapy",
+     "Liver transplantation"
+    ],
+    "conditions": [
+     "Liver Transplantation",
+     "Hepatocellular Carcinoma"
+    ]
+   },
+   {
+    "nct_id": "NCT05332821",
+    "title": "TACE in Combination With PD-1/PD-L1 Inhibitors and Molecular Target Therapies for Advanced HCC",
+    "status": "COMPLETED",
+    "start": "2022-12-28",
+    "phases": null,
+    "interventions": [
+     "PD-1/PD-L1 inhibitors+VEGF-TKI/bevacizumab",
+     "TACE"
+    ],
+    "conditions": [
+     "Hepatocellular Carcinoma"
+    ]
+   },
+   {
+    "nct_id": "NCT07100405",
+    "title": "TACE Combined With Anti-PD-1 Antibody in Patients With Advanced Hepatocellular Carcinoma: Study on Efficacy and Immune Microenvironment",
+    "status": "RECRUITING",
+    "start": "2025-08-15",
+    "phases": null,
+    "interventions": [
+     "PD-1 inhibitor",
+     "TACE"
+    ],
+    "conditions": [
+     "Hepatocellular Carcinoma"
+    ]
+   },
+   {
+    "nct_id": "NCT05092373",
+    "title": "Phase I Study of Tumor Treating Fields (TTF) in Combination With Cabozantinib or With Pembrolizumab and Nab-Paclitaxel in Patients With Advanced Solid Tumors Involving the Abdomen or Thorax",
+    "status": "RECRUITING",
+    "start": "2022-04-29",
+    "phases": [
+     "PHASE1"
+    ],
+    "interventions": [
+     "Atezolizumab",
+     "Cabozantinib S-malate",
+     "Nab-paclitaxel",
+     "Tumor Treating Fields Therapy"
+    ],
+    "conditions": [
+     "Advanced Breast Carcinoma",
+     "Advanced Endometrial Carcinoma",
+     "Advanced Fallopian Tube Carcinoma",
+     "Advanced Hepatocellular Carcinoma",
+     "Advanced Malignant Abdominal Neoplasm",
+     "Advanced Malignant Female Reproductive System Neoplasm",
+     "Advanced Malignant Thoracic Neoplasm",
+     "Advanced Ovarian Carcinoma",
+     "Advanced Primary Peritoneal Carcinoma",
+     "Advanced Renal Cell Carcinoma",
+     "Anatomic Stage III Breast Cancer AJCC v8",
+     "Anatomic Stage IIIA Breast Cancer AJCC v8",
+     "Anatomic Stage IIIB Breast Cancer AJCC v8",
+     "Anatomic Stage IIIC Breast Cancer AJCC v8",
+     "Anatomic Stage IV Breast Cancer AJCC v8",
+     "Malignant Abdominal Neoplasm",
+     "Malignant Solid Neoplasm",
+     "Metastatic Breast Carcinoma",
+     "Metastatic Endometrial Carcinoma",
+     "Metastatic Fallopian Tube Carcinoma",
+     "Metastatic Hepatocellular Carcinoma",
+     "Metastatic Malignant Abdominal Neoplasm",
+     "Metastatic Malignant Female Reproductive System Neoplasm",
+     "Metastatic Malignant Thoracic Neoplasm",
+     "Metastatic Ovarian Carcinoma",
+     "Metastatic Primary Peritoneal Carcinoma",
+     "Metastatic Renal Cell Carcinoma",
+     "Prognostic Stage III Breast Cancer AJCC v8",
+     "Prognostic Stage IIIA Breast Cancer AJCC v8",
+     "Prognostic Stage IIIB Breast Cancer AJCC v8",
+     "Prognostic Stage IIIC Breast Cancer AJCC v8",
+     "Prognostic Stage IV Breast Cancer AJCC v8",
+     "Stage III Fallopian Tube Cancer AJCC v8",
+     "Stage III Hepatocellular Carcinoma AJCC v8",
+     "Stage III Ovarian Cancer AJCC v8",
+     "Stage III Primary Peritoneal Cancer AJCC v8",
+     "Stage III Renal Cell Cancer AJCC v8",
+     "Stage III Uterine Corpus Cancer AJCC v8",
+     "Stage IIIA Fallopian Tube Cancer AJCC v8",
+     "Stage IIIA Hepatocellular Carcinoma AJCC v8",
+     "Stage IIIA Ovarian Cancer AJCC v8",
+     "Stage IIIA Primary Peritoneal Cancer AJCC v8",
+     "Stage IIIA Uterine Corpus Cancer AJCC v8",
+     "Stage IIIA1 Fallopian Tube Cancer AJCC v8",
+     "Stage IIIA1 Ovarian Cancer AJCC v8",
+     "Stage IIIA2 Fallopian Tube Cancer AJCC v8",
+     "Stage IIIA2 Ovarian Cancer AJCC v8",
+     "Stage IIIB Fallopian Tube Cancer AJCC v8",
+     "Stage IIIB Hepatocellular Carcinoma AJCC v8",
+     "Stage IIIB Ovarian Cancer AJCC v8",
+     "Stage IIIB Primary Peritoneal Cancer AJCC v8",
+     "Stage IIIB Uterine Corpus Cancer AJCC v8",
+     "Stage IIIC Fallopian Tube Cancer AJCC v8",
+     "Stage IIIC Ovarian Cancer AJCC v8",
+     "Stage IIIC Primary Peritoneal Cancer AJCC v8",
+     "Stage IIIC Uterine Corpus Cancer AJCC v8",
+     "Stage IIIC1 Uterine Corpus Cancer AJCC v8",
+     "Stage IIIC2 Uterine Corpus Cancer AJCC v8",
+     "Stage IV Fallopian Tube Cancer AJCC v8",
+     "Stage IV Hepatocellular Carcinoma AJCC v8",
+     "Stage IV Ovarian Cancer AJCC v8",
+     "Stage IV Primary Peritoneal Cancer AJCC v8",
+     "Stage IV Renal Cell Cancer AJCC v8",
+     "Stage IV Uterine Corpus Cancer AJCC v8",
+     "Stage IVA Fallopian Tube Cancer AJCC v8",
+     "Stage IVA Hepatocellular Carcinoma AJCC v8",
+     "Stage IVA Ovarian Cancer AJCC v8",
+     "Stage IVA Primary Peritoneal Cancer AJCC v8",
+     "Stage IVA Uterine Corpus Cancer AJCC v8",
+     "Stage IVB Fallopian Tube Cancer AJCC v8",
+     "Stage IVB Hepatocellular Carcinoma AJCC v8",
+     "Stage IVB Ovarian Cancer AJCC v8",
+     "Stage IVB Primary Peritoneal Cancer AJCC v8",
+     "Stage IVB Uterine Corpus Cancer AJCC v8"
+    ]
+   },
+   {
+    "nct_id": "NCT07412054",
+    "title": "Lenvatinib and Pembrolizumab With or Without BCAA in Unresectable HCC",
+    "status": "NOT_YET_RECRUITING",
+    "start": "2026-03-01",
+    "phases": [
+     "PHASE2"
+    ],
+    "interventions": [
+     "Lenvatinib",
+     "Pembrolizumab",
+     "Branched-Chain Amino Acids"
+    ],
+    "conditions": [
+     "HCC - Hepatocellular Carcinoma"
+    ]
+   },
+   {
+    "nct_id": "NCT06600321",
+    "title": "A Study to Evaluate ALN-BCAT in Patients With Hepatocellular Carcinoma",
+    "status": "RECRUITING",
+    "start": "2024-12-30",
+    "phases": [
+     "PHASE1"
+    ],
+    "interventions": [
+     "ALN-BCAT",
+     "Pembrolizumab"
+    ],
+    "conditions": [
+     "Advanced Hepatocellular Carcinoma",
+     "Metastatic Hepatocellular Carcinoma"
+    ]
+   },
+   {
+    "nct_id": "NCT05440708",
+    "title": "A Study of TTI-101 as Monotherapy and in Combination in Participants With Locally Advanced or Metastatic, and Unresectable Hepatocellular Carcinoma",
+    "status": "RECRUITING",
+    "start": "2023-03-23",
+    "phases": [
+     "PHASE1",
+     "PHASE2"
+    ],
+    "interventions": [
+     "TTI-101",
+     "Pembrolizumab",
+     "Atezolizumab",
+     "Bevacizumab"
+    ],
+    "conditions": [
+     "Hepatocellular Carcinoma"
+    ]
+   },
+   {
+    "nct_id": "NCT07691645",
+    "title": "Shuganhuazhuo Formula for Advanced Hepatocellular Carcinoma With Damp-Heat Syndrome",
+    "status": "NOT_YET_RECRUITING",
+    "start": "2027-09-01",
+    "phases": [
+     "PHASE2"
+    ],
+    "interventions": [
+     "Shuganhuazhuo Formula",
+     "Targeted therapy",
+     "Immunotherapy",
+     "Chemotherapy",
+     "TACE",
+     "HAIC"
+    ],
+    "conditions": [
+     "HCC - Hepatocellular Carcinoma",
+     "Chinese Herbal Medicine",
+     "ICG (Indocyanine Green)",
+     "Overall Survival (All-cause Mortality)",
+     "Quality of Life"
+    ]
+   },
+   {
+    "nct_id": "NCT05091346",
+    "title": "A Study of E7386 in Combination With Pembrolizumab in Previously Treated Participants With Selected Solid Tumors",
+    "status": "COMPLETED",
+    "start": "2021-10-27",
+    "phases": [
+     "PHASE1",
+     "PHASE2"
+    ],
+    "interventions": [
+     "E7386",
+     "Pembrolizumab",
+     "Lenvatinib"
+    ],
+    "conditions": [
+     "Melanoma",
+     "Carcinoma, Hepatocellular",
+     "Colorectal Neoplasms"
+    ]
+   },
+   {
+    "nct_id": "NCT06581497",
+    "title": "ICIs With and Without MWA in Advanced Hepatocellular Carcinoma",
+    "status": "COMPLETED",
+    "start": "2022-01-01",
+    "phases": null,
+    "interventions": [
+     "ICIs",
+     "ICIs+MWA"
+    ],
+    "conditions": [
+     "HCC",
+     "Therapy Adverse Effect"
+    ]
+   },
+   {
+    "nct_id": "NCT05269381",
+    "title": "Personalized Neoantigen Peptide-Based Vaccine in Combination With Pembrolizumab for Treatment of Advanced Solid Tumors",
+    "status": "RECRUITING",
+    "start": "2022-03-31",
+    "phases": [
+     "PHASE1",
+     "PHASE2"
+    ],
+    "interventions": [
+     "Cyclophosphamide",
+     "Neoantigen Peptide Vaccine",
+     "Pembrolizumab",
+     "Sargramostim",
+     "Biospecimen Collection",
+     "Biopsy",
+     "Computed Tomography",
+     "Magnetic Resonance Imaging"
+    ],
+    "conditions": [
+     "Anatomic Stage III Breast Cancer AJCC v8",
+     "Anatomic Stage IIIA Breast Cancer AJCC v8",
+     "Anatomic Stage IIIB Breast Cancer AJCC v8",
+     "Anatomic Stage IIIC Breast Cancer AJCC v8",
+     "Anatomic Stage IV Breast Cancer AJCC v8",
+     "Clinical Stage III Cutaneous Melanoma AJCC v8",
+     "Clinical Stage III Gastric Cancer AJCC v8",
+     "Clinical Stage III Gastroesophageal Junction Adenocarcinoma AJCC v8",
+     "Clinical Stage III Merkel Cell Carcinoma AJCC v8",
+     "Clinical Stage IV Cutaneous Melanoma AJCC v8",
+     "Clinical Stage IV Gastric Cancer AJCC v8",
+     "Clinical Stage IV Gastroesophageal Junction Adenocarcinoma AJCC v8",
+     "Clinical Stage IV Merkel Cell Carcinoma AJCC v8",
+     "Clinical Stage IVA Gastric Cancer AJCC v8",
+     "Clinical Stage IVA Gastroesophageal Junction Adenocarcinoma AJCC v8",
+     "Clinical Stage IVB Gastric Cancer AJCC v8",
+     "Clinical Stage IVB Gastroesophageal Junction Adenocarcinoma AJCC v8",
+     "Locally Advanced Cervical Carcinoma",
+     "Locally Advanced Endometrial Carcinoma",
+     "Locally Advanced Gastric Adenocarcinoma",
+     "Locally Advanced Gastroesophageal Junction Adenocarcinoma",
+     "Locally Advanced Head and Neck Squamous Cell Carcinoma",
+     "Locally Advanced Hepatocellular Carcinoma",
+     "Locally Advanced Lung Non-Small Cell Carcinoma",
+     "Locally Advanced Malignant Solid Neoplasm",
+     "Locally Advanced Melanoma",
+     "Locally Advanced Merkel Cell Carcinoma",
+     "Locally Advanced Renal Cell Carcinoma",
+     "Locally Advanced Skin Squamous Cell Carcinoma",
+     "Locally Advanced Triple-Negative Breast Carcinoma",
+     "Locally Advanced Unresectable Breast Carcinoma",
+     "Locally Advanced Unresectable Cervical Carcinoma",
+     "Locally Advanced Unresectable Gastric Adenocarcinoma",
+     "Locally Advanced Unresectable Gastroesophageal Junction Adenocarcinoma",
+     "Locally Advanced Unresectable Renal Cell Carcinoma",
+     "Locally Advanced Urothelial Carcinoma",
+     "Metastatic Cervical Carcinoma",
+     "Metastatic Endometrial Carcinoma",
+     "Metastatic Gastric Adenocarcinoma",
+     "Metastatic Gastroesophageal Junction Adenocarcinoma",
+     "Metastatic Head and Neck Squamous Cell Carcinoma",
+     "Metastatic Hepatocellular Carcinoma",
+     "Metastatic Lung Non-Small Cell Carcinoma",
+     "Metastatic Malignant Solid Neoplasm",
+     "Metastatic Melanoma",
+     "Metastatic Merkel Cell Carcinoma",
+     "Metastatic Renal Cell Carcinoma",
+     "Metastatic Skin Squamous Cell Carcinoma",
+     "Metastatic Triple-Negative Breast Carcinoma",
+     "Metastatic Urothelial Carcinoma",
+     "Skin Squamous Cell Carcinoma",
+     "Stage III Cervical Cancer AJCC v8",
+     "Stage III Hepatocellular Carcinoma AJCC v8",
+     "Stage III Lung Cancer AJCC v8",
+     "Stage III Renal Cell Cancer AJCC v8",
+     "Stage IIIA Cervical Cancer AJCC v8",
+     "Stage IIIA Hepatocellular Carcinoma AJCC v8",
+     "Stage IIIA Lung Cancer AJCC v8",
+     "Stage IIIA Uterine Corpus Cancer AJCC v8",
+     "Stage IIIB Cervical Cancer AJCC v8",
+     "Stage IIIB Hepatocellular Carcinoma AJCC v8",
+     "Stage IIIB Lung Cancer AJCC v8",
+     "Stage IIIB Uterine Corpus Cancer AJCC v8",
+     "Stage IIIC Lung Cancer AJCC v8",
+     "Stage IIIC Uterine Corpus Cancer AJCC v8",
+     "Stage IIIC1 Uterine Corpus Cancer AJCC v8",
+     "Stage IIIC2 Uterine Corpus Cancer AJCC v8",
+     "Stage IV Cervical Cancer AJCC v8",
+     "Stage IV Cutaneous Squamous Cell Carcinoma of the Head and Neck AJCC v8",
+     "Stage IV Hepatocellular Carcinoma AJCC v8",
+     "Stage IV Lung Cancer AJCC v8",
+     "Stage IV Renal Cell Cancer AJCC v8",
+     "Stage IVA Cervical Cancer AJCC v8",
+     "Stage IVA Hepatocellular Carcinoma AJCC v8",
+     "Stage IVA Lung Cancer AJCC v8",
+     "Stage IVA Uterine Corpus Cancer AJCC v8",
+     "Stage IVB Cervical Cancer AJCC v8",
+     "Stage IVB Hepatocellular Carcinoma AJCC v8",
+     "Stage IVB Lung Cancer AJCC v8",
+     "Stage IVB Uterine Corpus Cancer AJCC v8",
+     "Triple-Negative Breast Carcinoma",
+     "Unresectable Cervical Carcinoma",
+     "Unresectable Endometrial Carcinoma",
+     "Unresectable Gastric Adenocarcinoma",
+     "Unresectable Gastroesophageal Junction Adenocarcinoma",
+     "Unresectable Head and Neck Squamous Cell Carcinoma",
+     "Unresectable Hepatocellular Carcinoma",
+     "Unresectable Lung Non-Small Cell Carcinoma",
+     "Unresectable Malignant Solid Neoplasm",
+     "Unresectable Melanoma",
+     "Unresectable Merkel Cell Carcinoma",
+     "Unresectable Renal Cell Carcinoma",
+     "Unresectable Skin Squamous Cell Carcinoma",
+     "Unresectable Triple-Negative Breast Carcinoma",
+     "Unresectable Urothelial Carcinoma",
+     "Breast Adenocarcinoma",
+     "Stage III Uterine Corpus Carcinoma or Carcinosarcoma AJCC v8",
+     "Stage IV Uterine Corpus Carcinoma or Carcinosarcoma AJCC v8",
+     "Stage III Head and Neck Cutaneous Squamous Cell Carcinoma AJCC v8",
+     "Stage IV Head and Neck Cutaneous Squamous Cell Carcinoma AJCC v8",
+     "Invasive Breast Lobular Carcinoma"
+    ]
+   },
+   {
+    "nct_id": "NCT04798781",
+    "title": "Safety and Efficacy of Telatinib in Combination With Keytruda in Subjects With Advanced Stomach and Gastroesophageal Junction Cancers or Hepatocellular Carcinoma",
+    "status": "COMPLETED",
+    "start": "2021-07-28",
+    "phases": [
+     "PHASE2"
+    ],
+    "interventions": [
+     "Telatinib",
+     "Keytruda"
+    ],
+    "conditions": [
+     "Gastric Cancer",
+     "Hepatocellular Carcinoma"
+    ]
+   },
+   {
+    "nct_id": "NCT06242470",
+    "title": "A Study of MGC026 in Participants With Advanced Solid Tumors",
+    "status": "RECRUITING",
+    "start": "2024-03-06",
+    "phases": [
+     "PHASE1"
+    ],
+    "interventions": [
+     "MGC026 Dose Escalation",
+     "MGC026 Dose for Expansion",
+     "Pembrollizumab",
+     "vobramitamab tavatecan"
+    ],
+    "conditions": [
+     "Advanced Solid Tumor",
+     "Advanced Cancer",
+     "Metastatic Cancer",
+     "Squamous Cell Carcinoma of Head and Neck",
+     "Non Small Cell Lung Cancer",
+     "Small-cell Lung Cancer",
+     "Bladder Cancer",
+     "Sarcoma",
+     "Endometrial Cancer",
+     "Melanoma",
+     "Castration Resistant Prostatic Cancer",
+     "Cervical Cancer",
+     "Colorectal Cancer",
+     "Gastric Cancer",
+     "Gastro-esophageal Cancer",
+     "Pancreas Cancer",
+     "Clear Cell Renal Cell Carcinoma",
+     "Hepatocellular Carcinoma",
+     "Platinum-resistant Ovarian Cancer",
+     "Breast Cancer",
+     "Ovarian Cancer",
+     "Esophageal Squamous Cell Cancer (SCC)"
+    ]
+   },
+   {
+    "nct_id": "NCT06492408",
+    "title": "Neoadjuvant Intra-tumor Double Immunotherapy for Hepatocellular Carcinoma.",
+    "status": "RECRUITING",
+    "start": "2024-07-01",
+    "phases": [
+     "PHASE2"
+    ],
+    "interventions": [
+     "ipilimumab, pembrolizumab, durvalumab, idarubicin, bevacizumab"
+    ],
+    "conditions": [
+     "Hepatic Cancer",
+     "Surgery"
+    ]
+   },
+   {
+    "nct_id": "NCT05007106",
+    "title": "MK-7684A With or Without Other Anticancer Therapies in Participants With Selected Solid Tumors (MK-7684A-005) (KEYVIBE-005)",
+    "status": "COMPLETED",
+    "start": "2021-09-16",
+    "phases": [
+     "PHASE2"
+    ],
+    "interventions": [
+     "Pembrolizumab/Vibostolimab Co-Formulation",
+     "Pembrolizumab",
+     "Lenvatinib",
+     "5-Fluorouracil",
+     "Cisplatin",
+     "Paclitaxel",
+     "Gemcitabine",
+     "Carboplatin",
+     "Docetaxel",
+     "Bevacizumab",
+     "Capecitabine",
+     "Oxaliplatin"
+    ],
+    "conditions": [
+     "Uterine Cervical Neoplasms",
+     "Endometrial Neoplasms",
+     "Squamous Cell Carcinoma of Head and Neck",
+     "Gallbladder Neoplasms",
+     "Cholangiocarcinoma",
+     "Esophageal Neoplasms",
+     "Triple Negative Breast Neoplasms",
+     "Hepatocellular Carcinoma",
+     "Urinary Bladder Neoplasms",
+     "Ovarian Neoplasms",
+     "Stomach Neoplasms"
+    ]
+   },
+   {
+    "nct_id": "NCT07501351",
+    "title": "Efficacy and Safety Comparison Between Intensified Therapy and Conversion Therapy For Advanced HCC After Failure of First-line",
+    "status": "RECRUITING",
+    "start": "2026-01-05",
+    "phases": [
+     "PHASE2"
+    ],
+    "interventions": [
+     "Intensified Therapy",
+     "Conversion Therapy"
+    ],
+    "conditions": [
+     "Hepatocellulcar Carcinoma"
+    ]
+   },
+   {
+    "nct_id": "NCT07282509",
+    "title": "Safety and Efficacy of Paclitaxel Liposome Arterial Infusion Combined With Systemic Therapy for Second-Line Treatment of Advanced Liver Cancer",
+    "status": "NOT_YET_RECRUITING",
+    "start": "2025-12-23",
+    "phases": [
+     "PHASE1",
+     "PHASE2"
+    ],
+    "interventions": [
+     "HA131",
+     "Enlonstobart Injection",
+     "Pembrolizumab Injection",
+     "Lenvatinib Mesilate Capsules"
+    ],
+    "conditions": [
+     "Advanced Hepatocellular Carcinoma (HCC)"
+    ]
+   },
+   {
+    "nct_id": "NCT07381634",
+    "title": "The Safety and Efficacy of Ondansetron in Reducing Immune Checkpoint Inhibitor-Related Toxicities",
+    "status": "RECRUITING",
+    "start": "2026-04-30",
+    "phases": [
+     "PHASE2"
+    ],
+    "interventions": [
+     "ondansetron"
+    ],
+    "conditions": [
+     "Hepatocellular Carcinoma (HCC)",
+     "IrAE"
+    ]
+   }
+  ],
+  "TACE | Carcinoma, Hepatocellular": [
+   {
+    "nct_id": "NCT07378709",
+    "title": "Exploratory Blood-Based Biomarkers in TACE-Treated Hepatocellular Carcinoma",
+    "status": "RECRUITING",
+    "start": "2024-08-21",
+    "phases": null,
+    "interventions": [],
+    "conditions": [
+     "Hepatocellular Carcinoma (HCC)",
+     "Liver Neoplasms"
+    ]
+   },
+   {
+    "nct_id": "NCT05901194",
+    "title": "Lenvatinib Treatment in Waiting List of Liver Transplantation After TACE Failure in Patients With Hepatocellular Carcinoma",
+    "status": "ACTIVE_NOT_RECRUITING",
+    "start": "2024-07-10",
+    "phases": [
+     "PHASE1",
+     "PHASE2"
+    ],
+    "interventions": [
+     "Lenvatinib"
+    ],
+    "conditions": [
+     "Hepatocellular Carcinoma Non-resectable"
+    ]
+   },
+   {
+    "nct_id": "NCT04592029",
+    "title": "TACE Combined With Sintilimab and Bevacizumab for Unresectable HCC",
+    "status": "COMPLETED",
+    "start": "2020-10-21",
+    "phases": [
+     "PHASE1"
+    ],
+    "interventions": [
+     "TACE combined with sintilimab and bevacizumab"
+    ],
+    "conditions": [
+     "Hepatocellular Carcinoma Non-resectable"
+    ]
+   },
+   {
+    "nct_id": "NCT06561399",
+    "title": "Triple Therapy Sequential Radiotherapy in Unresectable HCC (TALENP003)",
+    "status": "RECRUITING",
+    "start": "2024-08-15",
+    "phases": null,
+    "interventions": [
+     "TACE, Lenvatinib combination with Sintilimab sequential radiotherapy"
+    ],
+    "conditions": [
+     "Hepatocellular Carcinoma Non-resectable"
+    ]
+   },
+   {
+    "nct_id": "NCT05985798",
+    "title": "Sintilimab+Bevacizumab+TACE vs. Lenvatinib+TACE for Advanced HCC",
+    "status": "RECRUITING",
+    "start": "2023-08-01",
+    "phases": [
+     "PHASE3"
+    ],
+    "interventions": [
+     "Sin-Bev-TACE",
+     "Len-TACE"
+    ],
+    "conditions": [
+     "Hepatocellular Carcinoma Non-resectable"
+    ]
+   },
+   {
+    "nct_id": "NCT07594340",
+    "title": "HAIC vs. TACE Combined With Sintilimab and Bevacizumab for Intermediate HCC (Beyond Up-To-Seven)",
+    "status": "RECRUITING",
+    "start": "2026-05-15",
+    "phases": [
+     "PHASE3"
+    ],
+    "interventions": [
+     "Procedure (FOLFOX-HAIC): Max 4 cycles within first 16 weeks.",
+     "TACE (transarterial chemoembolization) combined with targeted/immunotherapy"
+    ],
+    "conditions": [
+     "Hepatocellular Carcinoma"
+    ]
+   },
+   {
+    "nct_id": "NCT04599777",
+    "title": "TACE Combined With Sorafenib and Tislelizumab for Advanced HCC",
+    "status": "COMPLETED",
+    "start": "2020-10-01",
+    "phases": [
+     "PHASE2"
+    ],
+    "interventions": [
+     "TACE combined with sorafenib and tislelizumab"
+    ],
+    "conditions": [
+     "Hepatocellular Carcinoma Non-resectable"
+    ]
+   },
+   {
+    "nct_id": "NCT04712643",
+    "title": "A Study of TACE Combined With Atezolizumab Plus Bevacizumab or TACE Alone in Patients With Untreated Heaptocellular Carcionma",
+    "status": "ACTIVE_NOT_RECRUITING",
+    "start": "2021-03-12",
+    "phases": [
+     "PHASE3"
+    ],
+    "interventions": [
+     "Atezolizumab",
+     "Becavizumab",
+     "Transarterial chemoembolization (TACE)"
+    ],
+    "conditions": [
+     "Hepatocellular Carcinoma"
+    ]
+   },
+   {
+    "nct_id": "NCT07314372",
+    "title": "FAD Subtype-Guided Combination Therapy for Unresectable Hepatocellular Carcinoma",
+    "status": "NOT_YET_RECRUITING",
+    "start": "2026-02-01",
+    "phases": [
+     "PHASE2"
+    ],
+    "interventions": [
+     "Camrelizumab Plus Apatinib",
+     "TACE Plus Camrelizumab and Apatinib"
+    ],
+    "conditions": [
+     "Unresectable Hepatocellular Carcinoma (HCC)",
+     "Hepatocellular Carcinoma (HCC)",
+     "Liver Cancer Adult"
+    ]
+   },
+   {
+    "nct_id": "NCT07131501",
+    "title": "A Single-Arm, Multicenter, Exploratory Clinical Study of TACE Combined With Iparomlimab and Tuvonralimab Injection (QL1706) and Lenvatinib for Perioperative Treatment of Resectable Hepatocellular Carcinoma",
+    "status": "NOT_YET_RECRUITING",
+    "start": "2025-08-11",
+    "phases": [
+     "PHASE2"
+    ],
+    "interventions": [
+     "Radical surgery",
+     "TACE treatment",
+     "Iparomlimab and Tuvonralimab Injection (QL1706)",
+     "Lenvatinib"
+    ],
+    "conditions": [
+     "Hepatocellular Carcinoma",
+     "Immunotherapy",
+     "Preoperative",
+     "PD-1",
+     "CTLA-4"
+    ]
+   },
+   {
+    "nct_id": "NCT07128251",
+    "title": "A Single-Arm, Multicenter, Exploratory Clinical Study of Transarterial Chemoembolization (TACE) Combined With Iparomlimab and Tuvonralimab Injection and Bevacizumab Injection for the Treatment of Unresectable, Non-Metastatic Hepatocellular Carcinoma (HCC)",
+    "status": "NOT_YET_RECRUITING",
+    "start": "2025-08-20",
+    "phases": [
+     "PHASE2"
+    ],
+    "interventions": [
+     "TACE treatment",
+     "Iparomlimab and Tuvonralimab Injection (QL1706)",
+     "Bevacizumab"
+    ],
+    "conditions": [
+     "Hepatocellular Carcinoma (HCC)",
+     "Immunotherapy",
+     "PD-1",
+     "CTLA-4",
+     "TACE"
+    ]
+   },
+   {
+    "nct_id": "NCT07268131",
+    "title": "TITAN-HCC: Neoadjuvant and Adjuvant QL1706 With TACE in Resectable Hepatocellular Carcinoma Beyond Milan Criteria",
+    "status": "RECRUITING",
+    "start": "2025-12-09",
+    "phases": [
+     "NA"
+    ],
+    "interventions": [
+     "TACE+QL1706"
+    ],
+    "conditions": [
+     "Hepatocellular Carcinoma (HCC)"
+    ]
+   },
+   {
+    "nct_id": "NCT07156617",
+    "title": "A Study on the Heterogeneity of Efficacy of Interventional Therapy Combined With Systemic Therapy for Liver Cancer Based on Multi-center Real-world Data",
+    "status": "NOT_YET_RECRUITING",
+    "start": "2025-10-01",
+    "phases": null,
+    "interventions": [
+     "Interventional therapy",
+     "Systemic therapy"
+    ],
+    "conditions": [
+     "Hepatocellular Carcinoma (HCC)"
+    ]
+   },
+   {
+    "nct_id": "NCT06245798",
+    "title": "Liver Resection for Patients With Hepatocellular Carcinoma and Clinically Significant Portal Hypertension",
+    "status": "COMPLETED",
+    "start": "2023-01-01",
+    "phases": null,
+    "interventions": [
+     "transarterial chemoembolisation"
+    ],
+    "conditions": [
+     "Hepatic Carcinoma"
+    ]
+   },
+   {
+    "nct_id": "NCT04842565",
+    "title": "cTACE Plus Sintilimab for Unresectable Intermediate-stage HCC With Beyond Up-to-seven Criteria",
+    "status": "COMPLETED",
+    "start": "2021-05-01",
+    "phases": [
+     "PHASE2"
+    ],
+    "interventions": [
+     "Sintilimab",
+     "TACE"
+    ],
+    "conditions": [
+     "Hepatocellular Carcinoma"
+    ]
+   },
+   {
+    "nct_id": "NCT07281664",
+    "title": "Transarterial Chemoembolization With Low-Dose Bevacizumab Plus Atezolizumab as First-Line Treatment for Unresectable Hepatocellular Carcinoma",
+    "status": "NOT_YET_RECRUITING",
+    "start": "2026-01-01",
+    "phases": [
+     "NA"
+    ],
+    "interventions": [
+     "Transarterial chemoembolization (TACE)",
+     "bevacizumab and atezolizumab"
+    ],
+    "conditions": [
+     "Hepatocellular Carcinoma",
+     "Transarterial Chemoembolization"
+    ]
+   },
+   {
+    "nct_id": "NCT07749859",
+    "title": "SHR-1701 Plus Apatinib for Second-Line Treatment in Targeted-Immune Pretreated Advanced Hepatocellular Carcinoma",
+    "status": "NOT_YET_RECRUITING",
+    "start": "2026-08",
+    "phases": [
+     "PHASE2"
+    ],
+    "interventions": [
+     "Retlirafusp alfa Injection, apatinib"
+    ],
+    "conditions": [
+     "Advanced Unresectable Hepatocellular Carcinoma"
+    ]
+   },
+   {
+    "nct_id": "NCT06995105",
+    "title": "Personalized Tumor Neoantigen mRNA Therapy for Advanced Hepatocellular Carcinoma",
+    "status": "RECRUITING",
+    "start": "2025-04-09",
+    "phases": [
+     "PHASE1",
+     "PHASE2"
+    ],
+    "interventions": [
+     "TACE",
+     "Sintilimab combined with Bevacizumab",
+     "individualized anti-tumor new antigen iNeo-Vac-R01 injection"
+    ],
+    "conditions": [
+     "Advanced Hepatocellular Carcinoma (HCC)"
+    ]
+   },
+   {
+    "nct_id": "NCT05332821",
+    "title": "TACE in Combination With PD-1/PD-L1 Inhibitors and Molecular Target Therapies for Advanced HCC",
+    "status": "COMPLETED",
+    "start": "2022-12-28",
+    "phases": null,
+    "interventions": [
+     "PD-1/PD-L1 inhibitors+VEGF-TKI/bevacizumab",
+     "TACE"
+    ],
+    "conditions": [
+     "Hepatocellular Carcinoma"
+    ]
+   },
+   {
+    "nct_id": "NCT04823715",
+    "title": "Transarterial Chemoembolization Plus Hypofractionnated Radiotherapy vs. Surgery in Locally Advanced Hepatocellular Carcinoma: an IPTW Comparison",
+    "status": "COMPLETED",
+    "start": "2020-10-15",
+    "phases": null,
+    "interventions": [
+     "TACE + hypofractionated EBRT",
+     "Surgical resection"
+    ],
+    "conditions": [
+     "Non-metastatic Hepatocellular Carcinoma"
+    ]
+   },
+   {
+    "nct_id": "NCT07636148",
+    "title": "Registry of Minimally Invasive Cancer Treatment Using Spectral Angio-CT Image Guidance",
+    "status": "RECRUITING",
+    "start": "2026-07-01",
+    "phases": null,
+    "interventions": [],
+    "conditions": [
+     "Liver Cancer (Primary and Metastatic)",
+     "Lung Cancer (Diagnosis)",
+     "Bone Cancer Metastatic",
+     "Bone Cancer Tumor",
+     "Kidney Tumors",
+     "Renal Cancer",
+     "Hepatocellular Carcinoma (HCC)",
+     "Renal Cell Carcinoma (Kidney Cancer)",
+     "Renal Cell Carcinoma (RCC)",
+     "Musculoskeletal Cancers",
+     "Musculoskeletal Tumors",
+     "Bone Tumors",
+     "Lung Tumors"
+    ]
+   }
+  ]
+ }
+}

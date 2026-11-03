@@ -1,0 +1,233 @@
+{
+ "nct_id": "NCT00893789",
+ "title": "Study to Evaluate the Efficacy and Safety of Armodafinil as Treatment for Patients With Excessive Sleepiness Associated With Mild or Moderate Closed Traumatic Brain Injury",
+ "official_title": "A 12-Week, Randomized, Double-Blind, Placebo-Controlled, Parallel-Group, Fixed-Dosage Study to Evaluate the Efficacy and Safety of Armodafinil (50, 150, and 250 mg/Day) as Treatment for Patients With Excessive Sleepiness Associated With Mild or Moderate Closed Traumatic Brain Injury",
+ "conditions": [
+  "Traumatic Brain Injury"
+ ],
+ "phases": [
+  "PHASE3"
+ ],
+ "sponsor": {
+  "name": "Cephalon, Inc.",
+  "class": "INDUSTRY"
+ },
+ "start": "2009-04-30",
+ "completion": "2011-01-31",
+ "why_stopped": "Study has been stopped by sponsor decision.",
+ "enrollment": {
+  "count": 117,
+  "type": "ACTUAL"
+ },
+ "arm_groups": [
+  {
+   "label": "1",
+   "type": "EXPERIMENTAL",
+   "description": "Armodafinil 50 mg/day",
+   "interventionNames": [
+    "Drug: Armodafinil"
+   ]
+  },
+  {
+   "label": "2",
+   "type": "EXPERIMENTAL",
+   "description": "Armodafinil 150 mg/day",
+   "interventionNames": [
+    "Drug: Armodafinil"
+   ]
+  },
+  {
+   "label": "3",
+   "type": "EXPERIMENTAL",
+   "description": "Armodafinil 250 mg/day",
+   "interventionNames": [
+    "Drug: Armodafinil"
+   ]
+  },
+  {
+   "label": "4",
+   "type": "PLACEBO_COMPARATOR",
+   "description": "Placebo",
+   "interventionNames": [
+    "Other: Placebo"
+   ]
+  }
+ ],
+ "interventions": [
+  {
+   "type": "DRUG",
+   "name": "Armodafinil",
+   "other_names": []
+  },
+  {
+   "type": "DRUG",
+   "name": "Armodafinil",
+   "other_names": []
+  },
+  {
+   "type": "DRUG",
+   "name": "Armodafinil",
+   "other_names": []
+  }
+ ],
+ "signal": {
+  "outcome_index": 0,
+  "title": "Change From Baseline in Multiple Sleep Latency Test (MSLT) at Endpoint (Last Postbaseline Observation Up to Week 12)",
+  "time_frame": "Baseline, last postbaseline observation up to Week 12",
+  "param_type": "MEAN",
+  "unit": "minutes",
+  "groups": {
+   "OG000": "Placebo",
+   "OG001": "Armodafinil 50 mg/Day",
+   "OG002": "Armodafinil 150 mg/Day",
+   "OG003": "Armodafinil 250 mg/Day"
+  },
+  "comparisons": [
+   {
+    "level": "A",
+    "groups": [
+     "OG001"
+    ],
+    "controls": [
+     "OG000"
+    ],
+    "significant": false,
+    "direction": 1,
+    "p": null,
+    "p_raw": "0.8336",
+    "test": "posted_p",
+    "ci": null
+   },
+   {
+    "level": "A",
+    "groups": [
+     "OG002"
+    ],
+    "controls": [
+     "OG000"
+    ],
+    "significant": false,
+    "direction": 1,
+    "p": null,
+    "p_raw": "0.0514",
+    "test": "posted_p",
+    "ci": null
+   },
+   {
+    "level": "A",
+    "groups": [
+     "OG003"
+    ],
+    "controls": [
+     "OG000"
+    ],
+    "significant": true,
+    "direction": 1,
+    "p": null,
+    "p_raw": "0.0010",
+    "test": "posted_p",
+    "ci": null
+   }
+  ],
+  "threshold": 0.016666666666666666
+ },
+ "j1_subtype": "UNSPECIFIED_SPONSOR_DECISION",
+ "openfda": {
+  "Armodafinil": {
+   "drugsfda": [
+    {
+     "application": "ANDA200043",
+     "sponsor": "MYLAN PHARMS INC",
+     "brand": [
+      "ARMODAFINIL"
+     ],
+     "products": [
+      "ARMODAFINIL",
+      "ARMODAFINIL",
+      "ARMODAFINIL",
+      "ARMODAFINIL",
+      "ARMODAFINIL"
+     ],
+     "first_approval": "20120601"
+    },
+    {
+     "application": "ANDA206069",
+     "sponsor": "AUROBINDO PHARMA LTD",
+     "brand": [
+      "ARMODAFINIL"
+     ],
+     "products": [
+      "ARMODAFINIL",
+      "ARMODAFINIL",
+      "ARMODAFINIL",
+      "ARMODAFINIL"
+     ],
+     "first_approval": "20180306"
+    },
+    {
+     "application": "NDA021875",
+     "sponsor": "NUVO PHARMS",
+     "brand": [
+      "NUVIGIL",
+      "ARMODAFINIL"
+     ],
+     "products": [
+      "NUVIGIL",
+      "NUVIGIL",
+      "NUVIGIL",
+      "NUVIGIL",
+      "NUVIGIL"
+     ],
+     "first_approval": "20070615"
+    },
+    {
+     "application": "ANDA202768",
+     "sponsor": "NATCO PHARMA LTD",
+     "brand": [
+      "ARMODAFINIL"
+     ],
+     "products": [
+      "ARMODAFINIL",
+      "ARMODAFINIL",
+      "ARMODAFINIL",
+      "ARMODAFINIL",
+      "ARMODAFINIL"
+     ],
+     "first_approval": "20161128"
+    }
+   ],
+   "labels": [
+    {
+     "generic": [
+      "ARMODAFINIL"
+     ],
+     "brand": [
+      "Armodafinil"
+     ],
+     "indications": "1 INDICATIONS AND USAGE Armodafinil tablets are indicated to improve wakefulness in adult patients with excessive sleepiness associated with obstructive sleep apnea (OSA), narcolepsy, or shift work disorder (SWD). Limitations of Use In OSA, armodafinil tablets are indicated to treat excessive sleepiness and not as treatment for the underlying obstruction. If continuous positive airway pressure (CPAP) is the treatment of choice for a patient, a maximal effort to treat with CPAP for an adequate period of time should be made prior to initiating armodafinil tablets for excessive sleepiness. Armodafinil tablets are indicated to improve wakefulness in adult patients with excessive sleepiness associated with obstructive sleep apnea (OSA), narcolepsy, or shift work disorder (SWD). ( 1 ) Limitations of Use In OSA, armodafinil tablets are indicated to treat excessive sleepiness and not as treatment for the underlying obstruction."
+    },
+    {
+     "generic": [
+      "ARMODAFINIL"
+     ],
+     "brand": [
+      "Armodafinil"
+     ],
+     "indications": "1 INDICATIONS AND USAGE Armodafinil tablets are indicated to improve wakefulness in adult patients with excessive sleepiness associated with obstructive sleep apnea (OSA), narcolepsy, or shift work disorder (SWD). Limitations of Use In OSA, armodafinil tablets are indicated to treat excessive sleepiness and not as treatment for the underlying obstruction. If continuous positive airway pressure (CPAP) is the treatment of choice for a patient, a maximal effort to treat with CPAP for an adequate period of time should be made prior to initiating armodafinil tablets for excessive sleepiness. Armodafinil tablets are indicated to improve wakefulness in adult patients with excessive sleepiness associated with obstructive sleep apnea (OSA), narcolepsy, or shift work disorder (SWD). () Limitations of Use In OSA, armodafinil tablets are indicated to treat excessive sleepiness and not as treatment for the underlying obstruction."
+    },
+    {
+     "generic": [
+      "ARMODAFINIL"
+     ],
+     "brand": [
+      "Armodafinil"
+     ],
+     "indications": "1 INDICATIONS AND USAGE Armodafinil tablets are indicated to improve wakefulness in adult patients with excessive sleepiness associated with obstructive sleep apnea (OSA), narcolepsy, or shift work disorder (SWD). Limitations of Use In OSA, armodafinil tablets are indicated to treat excessive sleepiness and not as treatment for the underlying obstruction. If continuous positive airway pressure (CPAP) is the treatment of choice for a patient, a maximal effort to treat with CPAP for an adequate period of time should be made prior to initiating armodafinil tablets for excessive sleepiness. Armodafinil tablets are indicated to improve wakefulness in adult patients with excessive sleepiness associated with obstructive sleep apnea (OSA), narcolepsy, or shift work disorder (SWD). ( 1 ) Limitations of Use In OSA, armodafinil tablets are indicated to treat excessive sleepiness and not as treatment for the underlying obstruction."
+    }
+   ]
+  }
+ },
+ "later_studies": {
+  "Armodafinil | Traumatic Brain Injury": []
+ }
+}

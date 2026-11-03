@@ -1,0 +1,684 @@
+{
+ "nct_id": "NCT01496430",
+ "title": "Efficacy and Safety of Azilsartan Medoxomil Used in Combination With Metformin in Participants With Hypertension and Diabetes",
+ "official_title": "A Randomized, Double-Blind, Phase 3b Proof-of-Concept Study to Evaluate the Efficacy and Safety of TAK-491 Compared to Placebo When Used in Combination With Metformin in Subjects With Hypertension and Type 2 Diabetes",
+ "conditions": [
+  "Hypertension",
+  "Diabetes"
+ ],
+ "phases": [
+  "PHASE3"
+ ],
+ "sponsor": {
+  "name": "Takeda",
+  "class": "INDUSTRY"
+ },
+ "start": "2012-01",
+ "completion": "2013-05",
+ "why_stopped": "Business Decision; No Safety Or Efficacy Concerns. (See below)",
+ "enrollment": {
+  "count": 105,
+  "type": "ACTUAL"
+ },
+ "arm_groups": [
+  {
+   "label": "Placebo QD",
+   "type": "PLACEBO_COMPARATOR",
+   "description": "Azilsartan medoxomil placebo-matching tablets, orally, once daily for up to 24 weeks.",
+   "interventionNames": [
+    "Drug: Placebo"
+   ]
+  },
+  {
+   "label": "Azilsartan Medoxomil 40 mg QD",
+   "type": "EXPERIMENTAL",
+   "description": "Azilsartan medoxomil 40 mg, tablets, orally, once daily for up to 24 weeks.",
+   "interventionNames": [
+    "Drug: Azilsartan medoxomil"
+   ]
+  },
+  {
+   "label": "Azilsartan Medoxomil 80 mg QD",
+   "type": "EXPERIMENTAL",
+   "description": "Azilsartan medoxomil 80 mg, tablets, orally, once daily for up to 24 weeks.",
+   "interventionNames": [
+    "Drug: Azilsartan medoxomil"
+   ]
+  }
+ ],
+ "interventions": [
+  {
+   "type": "DRUG",
+   "name": "Azilsartan medoxomil",
+   "other_names": [
+    "TAK-491"
+   ]
+  },
+  {
+   "type": "DRUG",
+   "name": "Azilsartan medoxomil",
+   "other_names": [
+    "TAK-491"
+   ]
+  }
+ ],
+ "signal": {
+  "outcome_index": 0,
+  "title": "Change From Baseline in Trough Sitting Clinic Systolic Blood Pressure",
+  "time_frame": "Baseline and Week 8",
+  "param_type": "LEAST_SQUARES_MEAN",
+  "unit": "mm Hg",
+  "groups": {
+   "OG000": "Placebo QD",
+   "OG001": "Azilsartan Medoxomil 40 mg QD",
+   "OG002": "Azilsartan Medoxomil 80 mg QD"
+  },
+  "comparisons": [
+   {
+    "level": "A",
+    "groups": [
+     "OG001"
+    ],
+    "controls": [
+     "OG000"
+    ],
+    "significant": false,
+    "direction": 1,
+    "p": null,
+    "p_raw": "0.067",
+    "test": "posted_p",
+    "ci": null
+   },
+   {
+    "level": "A",
+    "groups": [
+     "OG002"
+    ],
+    "controls": [
+     "OG000"
+    ],
+    "significant": true,
+    "direction": 1,
+    "p": null,
+    "p_raw": "0.007",
+    "test": "posted_p",
+    "ci": null
+   }
+  ],
+  "threshold": 0.025
+ },
+ "j1_subtype": "EXPLICIT_BUSINESS",
+ "openfda": {
+  "Azilsartan medoxomil": {
+   "drugsfda": [
+    {
+     "application": "NDA200796",
+     "sponsor": "AZURITY",
+     "brand": [
+      "AZILSARTAN MEDOXOMIL",
+      "EDARBI"
+     ],
+     "products": [
+      "EDARBI",
+      "EDARBI"
+     ],
+     "first_approval": "20110225"
+    },
+    {
+     "application": "ANDA214489",
+     "sponsor": "LUPIN",
+     "brand": [
+      "AZILSARTAN MEDOXOMIL"
+     ],
+     "products": [
+      "AZILSARTAN MEDOXOMIL",
+      "AZILSARTAN MEDOXOMIL"
+     ],
+     "first_approval": "20220720"
+    }
+   ],
+   "labels": [
+    {
+     "generic": [
+      "AZILSARTAN MEDOXOMIL"
+     ],
+     "brand": [
+      "Azilsartan medoxomil"
+     ],
+     "indications": "1 INDICATIONS AND USAGE Azilsartan medoxomil tablets are indicated for the treatment of hypertension in adults, to lower blood pressure. Lowering blood pressure reduces the risk of fatal and nonfatal cardiovascular events, primarily strokes and myocardial infarctions. These benefits have been seen in controlled trials of antihypertensive drugs from a wide variety of pharmacologic classes, including the class to which this drug principally belongs. There are no controlled trials demonstrating risk reduction with azilsartan medoxomil tablets. Control of high blood pressure should be part of comprehensive cardiovascular risk management, including, as appropriate, lipid control, diabetes management, antithrombotic therapy, smoking cessation, exercise and limited sodium intake. Many patients will require more than one drug to achieve blood pressure goals. For specific advice on goals and management, see published guidelines, such as those of the National High Blood Pressure Education Program's Joint National Committee on Prevention, Detection, Evaluation and Treatment of High Blood Pressure (JNC). Numerous antihypertensive drugs, from a variety of pharmacologic classes and with different mechanisms of action, have been shown in randomized controlled trials to reduce cardiovascular morbidity and mortality and it can be concluded that it is blood pressure reduction and not some other pharmacologic property of the drugs, that is largely responsible for those benefits. The largest and"
+    },
+    {
+     "generic": [
+      "AZILSARTAN KAMEDOXOMIL"
+     ],
+     "brand": [
+      "Azilsartan Medoxomil"
+     ],
+     "indications": "1 INDICATIONS AND USAGE Azilsartan medoxomil is indicated for the treatment of hypertension in adults, to lower blood pressure. Lowering blood pressure reduces the risk of fatal and nonfatal cardiovascular events, primarily strokes and myocardial infarctions. These benefits have been seen in controlled trials of antihypertensive drugs from a wide variety of pharmacologic classes, including the class to which this drug principally belongs. There are no controlled trials demonstrating risk reduction with azilsartan medoxomil. Control of high blood pressure should be part of comprehensive cardiovascular risk management, including, as appropriate, lipid control, diabetes management, antithrombotic therapy, smoking cessation, exercise, and limited sodium intake. Many patients will require more than one drug to achieve blood pressure goals. For specific advice on goals and management, see published guidelines, such as those of the National High Blood Pressure Education Program's Joint National Committee on Prevention, Detection, Evaluation, and Treatment of High Blood Pressure (JNC). Numerous antihypertensive drugs, from a variety of pharmacologic classes and with different mechanisms of action, have been shown in randomized controlled trials to reduce cardiovascular morbidity and mortality, and it can be concluded that it is blood pressure reduction, and not some other pharmacologic property of the drugs, that is largely responsible for those benefits. The largest and most consist"
+    }
+   ]
+  }
+ },
+ "later_studies": {
+  "Azilsartan medoxomil | Hypertension": [
+   {
+    "nct_id": "NCT04668157",
+    "title": "A Study of TAK-536 in Children From 2 to Less Than 6 Years Old With High Blood Pressure",
+    "status": "COMPLETED",
+    "start": "2021-05-17",
+    "phases": [
+     "PHASE3"
+    ],
+    "interventions": [
+     "TAK-536"
+    ],
+    "conditions": [
+     "Hypertension"
+    ]
+   },
+   {
+    "nct_id": "NCT04467931",
+    "title": "ACEI or ARB and COVID-19 Severity and Mortality in US Veterans",
+    "status": "COMPLETED",
+    "start": "2020-01-19",
+    "phases": null,
+    "interventions": [
+     "ACEI/ARB",
+     "Non-ACEI/ARB",
+     "ACEI",
+     "ARB"
+    ],
+    "conditions": [
+     "Hypertension",
+     "COVID"
+    ]
+   },
+   {
+    "nct_id": "NCT02072330",
+    "title": "Study to Evaluate the Efficacy and Safety of Combined Administration of TAK-536CCB and Hydrochlorothiazide in Patients With Grade I or II Essential Hypertension.",
+    "status": "COMPLETED",
+    "start": "2013-03",
+    "phases": [
+     "PHASE2",
+     "PHASE3"
+    ],
+    "interventions": [
+     "TAK-536CCB",
+     "TAK-536CCB + Hydrochlorothiazide",
+     "Hydrochlorothiazide",
+     "Hydrochlorothiazide",
+     "TAK-536CCB + Hydrochlorothiazide"
+    ],
+    "conditions": [
+     "Grade I or II Essential Hypertension"
+    ]
+   },
+   {
+    "nct_id": "NCT01762501",
+    "title": "Azilsartan Circadian and Sleep Pressure",
+    "status": "COMPLETED",
+    "start": "2012-12",
+    "phases": [
+     "NA"
+    ],
+    "interventions": [
+     "Azilsartan",
+     "Amlodipine"
+    ],
+    "conditions": [
+     "Hypertension"
+    ]
+   },
+   {
+    "nct_id": "NCT06990204",
+    "title": "Bioequivalence Study of Azilsartan Medoxomil 80 mg Tablets (Gedeon Richter Plc., Hungary) and Edarbi\u00ae 80 mg Tablets (JSC Nizhpharm, Russia)",
+    "status": "NOT_YET_RECRUITING",
+    "start": "2025-06-06",
+    "phases": [
+     "PHASE1"
+    ],
+    "interventions": [
+     "Azilsartan medoxomil 80 mg tablet",
+     "Edarbi\u00ae 80 mg tablets"
+    ],
+    "conditions": [
+     "Hypertension"
+    ]
+   },
+   {
+    "nct_id": "NCT02791438",
+    "title": "A Phase 3 Long-term Study of TAK-536 in Pediatric Patients 6 to Less Than 16 Years With Hypertension",
+    "status": "COMPLETED",
+    "start": "2016-08-18",
+    "phases": [
+     "PHASE3"
+    ],
+    "interventions": [
+     "Azilsartan",
+     "Placebo"
+    ],
+    "conditions": [
+     "Pediatric Hypertension"
+    ]
+   },
+   {
+    "nct_id": "NCT05107960",
+    "title": "A Study of Azilsartan in Children From 6 to Less Than 16 Years Old With High Blood Pressure",
+    "status": "COMPLETED",
+    "start": "2021-12-16",
+    "phases": null,
+    "interventions": [
+     "Azilsartan (TAK-536)"
+    ],
+    "conditions": [
+     "Hypertension"
+    ]
+   },
+   {
+    "nct_id": "NCT02609490",
+    "title": "Azilsartan in Chinese Patients With Mild and Moderate Hypertension",
+    "status": "COMPLETED",
+    "start": "2015-09",
+    "phases": [
+     "PHASE3"
+    ],
+    "interventions": [
+     "Azilsartan tablets",
+     "Azilsartan placebo tablets",
+     "Olmesartan medoxomil tablets",
+     "olmesartan medoxomil placebo tablets"
+    ],
+    "conditions": [
+     "Hypertension"
+    ]
+   },
+   {
+    "nct_id": "NCT02451150",
+    "title": "A Phase 3 Pharmacokinetic Study of TAK-536 (Azilsartan) in Pediatric Patients 6 to Less Than 16 Years With Hypertension",
+    "status": "COMPLETED",
+    "start": "2015-08",
+    "phases": [
+     "PHASE3"
+    ],
+    "interventions": [
+     "Azilsartan"
+    ],
+    "conditions": [
+     "Pediatric Hypertension"
+    ]
+   },
+   {
+    "nct_id": "NCT03539627",
+    "title": "Azilsartan Medoxomil in Hypertensive pAtients With Stable Ischemic Heart Disease and DiabEtes MEllitus.",
+    "status": "COMPLETED",
+    "start": "2018-11-07",
+    "phases": null,
+    "interventions": [
+     "Azilsartan Medoxomil 40 MG Oral Tablet [Edarbi]"
+    ],
+    "conditions": [
+     "Arterial Hypertension",
+     "Diabetes Mellitus",
+     "Stable Chronic Angina"
+    ]
+   },
+   {
+    "nct_id": "NCT02203916",
+    "title": "Azilsartan Medoxomil (TAK-491) Compared to Placebo in Korean Adults With Hypertension",
+    "status": "COMPLETED",
+    "start": "2014-07",
+    "phases": [
+     "PHASE3"
+    ],
+    "interventions": [
+     "Azilsartan medoxomil",
+     "Azilsartan medoxomil placebo"
+    ],
+    "conditions": [
+     "Hypertension"
+    ]
+   },
+   {
+    "nct_id": "NCT02480764",
+    "title": "Azilsartan Medoxomil (TAK-491) Compared to Valsartan in Chinese Participants With Hypertension",
+    "status": "COMPLETED",
+    "start": "2015-08-27",
+    "phases": [
+     "PHASE3"
+    ],
+    "interventions": [
+     "Azilsartan medoxomil",
+     "Valsartan",
+     "Azilsartan medoxomil Placebo",
+     "Valsartan Placebo"
+    ],
+    "conditions": [
+     "Essential Hypertension"
+    ]
+   },
+   {
+    "nct_id": "NCT02181816",
+    "title": "Azilsartan/Amlodipine Combination Tablets LD & HD Specified Drug-use Survey \"Long-term Use Survey\"",
+    "status": "COMPLETED",
+    "start": "2014-06-26",
+    "phases": null,
+    "interventions": [
+     "Azilsartan/Amlodipine"
+    ],
+    "conditions": [
+     "Hypertension"
+    ]
+   },
+   {
+    "nct_id": "NCT02079805",
+    "title": "A Study to Explore the Effects of Azilsartan Compared to Telmisartan on Insulin Resistance of Patients With Essential Hypertension on Type 2 Diabetes Mellitus by HOMA-R",
+    "status": "COMPLETED",
+    "start": "2014-06",
+    "phases": [
+     "PHASE4"
+    ],
+    "interventions": [
+     "Azilsartan",
+     "Telmisartan"
+    ],
+    "conditions": [
+     "Essential Hypertension Complicated by Type 2 Diabetes Mellitus"
+    ]
+   },
+   {
+    "nct_id": "NCT01609959",
+    "title": "New Angiotensin II Receptor Blocker Azilsartan Study for Stronger Blood Pressure Lowering",
+    "status": "COMPLETED",
+    "start": "2012-06",
+    "phases": [
+     "PHASE4"
+    ],
+    "interventions": [
+     "Azilsartan",
+     "Valsartan"
+    ],
+    "conditions": [
+     "Hypertension"
+    ]
+   },
+   {
+    "nct_id": "NCT07683585",
+    "title": "Comparative Effectiveness of Dual Antihypertensive Regimens in Patients After Percutaneous Coronary Intervention",
+    "status": "RECRUITING",
+    "start": "2026-04-01",
+    "phases": [
+     "NA"
+    ],
+    "interventions": [
+     "Losartan + Hydrochlorothiazide",
+     "Amlodipine + Azilsartan"
+    ],
+    "conditions": [
+     "Hypertension",
+     "Coronary Arterial Disease",
+     "Percutaneous Coronary Intervention"
+    ]
+   },
+   {
+    "nct_id": "NCT05498675",
+    "title": "Effect of Sacubitril/Valsartan on Cardiac Function in Hypertensive Patients Stratified by BMI: A Real World Study",
+    "status": "RECRUITING",
+    "start": "2021-09-01",
+    "phases": null,
+    "interventions": [
+     "Sacubitril / Valsartan Oral Tablet [Entresto]",
+     "ACEI/ARB"
+    ],
+    "conditions": [
+     "Sacubitril/Valsartan",
+     "Hypertension",
+     "Obesity"
+    ]
+   },
+   {
+    "nct_id": "NCT02517866",
+    "title": "Azilsartan Medoxomil in the Treatment of Essential Hypertension and Type 2 Diabetes in Asia",
+    "status": "COMPLETED",
+    "start": "2015-07-13",
+    "phases": [
+     "PHASE4"
+    ],
+    "interventions": [
+     "Azilsartan Medoxomil"
+    ],
+    "conditions": [
+     "Essential Hypertension",
+     "Type 2 Diabetes Mellitus"
+    ]
+   },
+   {
+    "nct_id": "NCT02756819",
+    "title": "International Multicenter, Observational, Non-Interventional Prospective Study of Azilsartan Medoxomil in Participants With Arterial Hypertension Who Are Overweight or Obese in the Russian Federation and The Republic of Kazakhstan",
+    "status": "COMPLETED",
+    "start": "2016-07-18",
+    "phases": null,
+    "interventions": [
+     "Azilsartan Medoxomil"
+    ],
+    "conditions": [
+     "Hypertension"
+    ]
+   },
+   {
+    "nct_id": "NCT02235909",
+    "title": "An Efficacy and Safety Study in Children 6 to Less Than 18 Years of Age With Hypertension",
+    "status": "COMPLETED",
+    "start": "2015-03-30",
+    "phases": [
+     "PHASE3"
+    ],
+    "interventions": [
+     "Azilsartan Medoxomil Low-dose",
+     "Losartan",
+     "Placebo for Azilsartan Medoxomil",
+     "Placebo for Losartan",
+     "Azilsartan Medoxomil Medium-dose (20 mg)",
+     "Azilsartan Medoxomil High-dose (40 mg)"
+    ],
+    "conditions": [
+     "Hypertension"
+    ]
+   },
+   {
+    "nct_id": "NCT01774591",
+    "title": "Effect of Azilsartan on Aldosterone in Postmenopausal Females",
+    "status": "COMPLETED",
+    "start": "2013-01",
+    "phases": [
+     "NA"
+    ],
+    "interventions": [
+     "Azilsartan medoximil",
+     "Placebo"
+    ],
+    "conditions": [
+     "Hypertension"
+    ]
+   },
+   {
+    "nct_id": "NCT02092025",
+    "title": "Azilsartan Tablets Special Drug Use Surveillance: Long-term Use",
+    "status": "COMPLETED",
+    "start": "2012-06-20",
+    "phases": null,
+    "interventions": [
+     "Azilsartan"
+    ],
+    "conditions": [
+     "Hypertension"
+    ]
+   },
+   {
+    "nct_id": "NCT02100319",
+    "title": "Azilsaltan Tablets (Azilva Tablets) Special Drug Use Surveillance \"Hypertension Complicated by Diabetes \"",
+    "status": "COMPLETED",
+    "start": "2014-03-03",
+    "phases": null,
+    "interventions": [
+     "Azilsartan"
+    ],
+    "conditions": [
+     "Hypertension"
+    ]
+   },
+   {
+    "nct_id": "NCT02786082",
+    "title": "Pharmacokinetics Study of Azilsartan Tablets in Chinese Healthy Volunteers",
+    "status": "COMPLETED",
+    "start": "2016-11-01",
+    "phases": [
+     "PHASE1"
+    ],
+    "interventions": [
+     "20mg Azilsartan Tablets",
+     "40mg Azilsartan Tablets"
+    ],
+    "conditions": [
+     "Hypertension"
+    ]
+   },
+   {
+    "nct_id": "NCT04470830",
+    "title": "A Study for PMS of AZL-M/CLD FDC in the Treatment of Participants With Essential HTN in South Korea",
+    "status": "COMPLETED",
+    "start": "2019-09-11",
+    "phases": null,
+    "interventions": [],
+    "conditions": [
+     "Essential Hypertension"
+    ]
+   },
+   {
+    "nct_id": "NCT03006796",
+    "title": "Observational Study of Azilsartan/Chlorthalidone and Irbesartan/Hydrochlorothiazide in Hypertension and Obesity.",
+    "status": "COMPLETED",
+    "start": "2017-01-16",
+    "phases": null,
+    "interventions": [],
+    "conditions": [
+     "Arterial Hypertension"
+    ]
+   },
+   {
+    "nct_id": "NCT04470817",
+    "title": "A Study for PMS of AZL-M in the Treatment of Adult Participants With Essential Hypertension in South Korea",
+    "status": "COMPLETED",
+    "start": "2018-08-07",
+    "phases": null,
+    "interventions": [
+     "Azilsartan Medoxomil"
+    ],
+    "conditions": [
+     "Essential Hypertension"
+    ]
+   }
+  ],
+  "Azilsartan medoxomil | Diabetes": [
+   {
+    "nct_id": "NCT07547878",
+    "title": "Rapid and Simultaneous Initiation of Four Guideline-Directed CKD Therapies (RAPID-CKD)",
+    "status": "ENROLLING_BY_INVITATION",
+    "start": "2026-04-08",
+    "phases": [
+     "PHASE4"
+    ],
+    "interventions": [
+     "Finerenone",
+     "Semaglutide",
+     "Lotensin",
+     "Capoten",
+     "Enalapril",
+     "Monopril",
+     "Lisinopril",
+     "Univasc",
+     "Aceon",
+     "Accupril",
+     "Altace",
+     "Mavik",
+     "Edarbi",
+     "Atacand",
+     "Avapro",
+     "Cozaar",
+     "Benicar",
+     "Micardis",
+     "Diovan",
+     "Invokana",
+     "Farxiga",
+     "Jardiance",
+     "Ertugliflozin",
+     "Brenzavvy",
+     "Sotagliflozin"
+    ],
+    "conditions": [
+     "Chronic Kidney Disease",
+     "Type 2 Diabetes"
+    ]
+   },
+   {
+    "nct_id": "NCT03539627",
+    "title": "Azilsartan Medoxomil in Hypertensive pAtients With Stable Ischemic Heart Disease and DiabEtes MEllitus.",
+    "status": "COMPLETED",
+    "start": "2018-11-07",
+    "phases": null,
+    "interventions": [
+     "Azilsartan Medoxomil 40 MG Oral Tablet [Edarbi]"
+    ],
+    "conditions": [
+     "Arterial Hypertension",
+     "Diabetes Mellitus",
+     "Stable Chronic Angina"
+    ]
+   },
+   {
+    "nct_id": "NCT02079805",
+    "title": "A Study to Explore the Effects of Azilsartan Compared to Telmisartan on Insulin Resistance of Patients With Essential Hypertension on Type 2 Diabetes Mellitus by HOMA-R",
+    "status": "COMPLETED",
+    "start": "2014-06",
+    "phases": [
+     "PHASE4"
+    ],
+    "interventions": [
+     "Azilsartan",
+     "Telmisartan"
+    ],
+    "conditions": [
+     "Essential Hypertension Complicated by Type 2 Diabetes Mellitus"
+    ]
+   },
+   {
+    "nct_id": "NCT02517866",
+    "title": "Azilsartan Medoxomil in the Treatment of Essential Hypertension and Type 2 Diabetes in Asia",
+    "status": "COMPLETED",
+    "start": "2015-07-13",
+    "phases": [
+     "PHASE4"
+    ],
+    "interventions": [
+     "Azilsartan Medoxomil"
+    ],
+    "conditions": [
+     "Essential Hypertension",
+     "Type 2 Diabetes Mellitus"
+    ]
+   },
+   {
+    "nct_id": "NCT02100319",
+    "title": "Azilsaltan Tablets (Azilva Tablets) Special Drug Use Surveillance \"Hypertension Complicated by Diabetes \"",
+    "status": "COMPLETED",
+    "start": "2014-03-03",
+    "phases": null,
+    "interventions": [
+     "Azilsartan"
+    ],
+    "conditions": [
+     "Hypertension"
+    ]
+   }
+  ]
+ }
+}

@@ -1,0 +1,287 @@
+{
+ "nct_id": "NCT05292950",
+ "per_outcome": [
+  {
+   "outcome_index": 0,
+   "category": "NEGATIVE",
+   "reason": null,
+   "m": 10,
+   "threshold": 0.005,
+   "class_index": 0,
+   "comparisons": [
+    {
+     "level": "B",
+     "groups": [
+      "OG001"
+     ],
+     "controls": [
+      "OG000",
+      "OG005",
+      "OG009",
+      "OG012"
+     ],
+     "significant": false,
+     "p": 0.5906354515050167,
+     "direction": 1,
+     "test": "fisher",
+     "table": [
+      [
+       2,
+       2
+      ],
+      [
+       15,
+       7
+      ]
+     ]
+    },
+    {
+     "level": "B",
+     "groups": [
+      "OG002"
+     ],
+     "controls": [
+      "OG000",
+      "OG005",
+      "OG009",
+      "OG012"
+     ],
+     "significant": false,
+     "p": 0.022073578595317726,
+     "direction": 1,
+     "test": "fisher",
+     "table": [
+      [
+       0,
+       4
+      ],
+      [
+       15,
+       7
+      ]
+     ]
+    },
+    {
+     "level": "B",
+     "groups": [
+      "OG003"
+     ],
+     "controls": [
+      "OG000",
+      "OG005",
+      "OG009",
+      "OG012"
+     ],
+     "significant": false,
+     "p": 0.5462876254180602,
+     "direction": -1,
+     "test": "fisher",
+     "table": [
+      [
+       4,
+       0
+      ],
+      [
+       15,
+       7
+      ]
+     ]
+    },
+    {
+     "level": "B",
+     "groups": [
+      "OG004"
+     ],
+     "controls": [
+      "OG000",
+      "OG005",
+      "OG009",
+      "OG012"
+     ],
+     "significant": false,
+     "p": 0.5462876254180602,
+     "direction": -1,
+     "test": "fisher",
+     "table": [
+      [
+       4,
+       0
+      ],
+      [
+       15,
+       7
+      ]
+     ]
+    },
+    {
+     "level": "B",
+     "groups": [
+      "OG006"
+     ],
+     "controls": [
+      "OG000",
+      "OG005",
+      "OG009",
+      "OG012"
+     ],
+     "significant": false,
+     "p": 0.634495938843765,
+     "direction": 1,
+     "test": "fisher",
+     "table": [
+      [
+       3,
+       3
+      ],
+      [
+       15,
+       7
+      ]
+     ]
+    },
+    {
+     "level": "B",
+     "groups": [
+      "OG007"
+     ],
+     "controls": [
+      "OG000",
+      "OG005",
+      "OG009",
+      "OG012"
+     ],
+     "significant": false,
+     "p": 0.2882943143812709,
+     "direction": -1,
+     "test": "fisher",
+     "table": [
+      [
+       6,
+       0
+      ],
+      [
+       15,
+       7
+      ]
+     ]
+    },
+    {
+     "level": "B",
+     "groups": [
+      "OG008"
+     ],
+     "controls": [
+      "OG000",
+      "OG005",
+      "OG009",
+      "OG012"
+     ],
+     "significant": false,
+     "p": 0.41723497225746103,
+     "direction": 1,
+     "test": "fisher",
+     "table": [
+      [
+       4,
+       4
+      ],
+      [
+       15,
+       7
+      ]
+     ]
+    },
+    {
+     "level": "B",
+     "groups": [
+      "OG010"
+     ],
+     "controls": [
+      "OG000",
+      "OG005",
+      "OG009",
+      "OG012"
+     ],
+     "significant": false,
+     "p": 0.09204372172887915,
+     "direction": 1,
+     "test": "fisher",
+     "table": [
+      [
+       2,
+       5
+      ],
+      [
+       15,
+       7
+      ]
+     ]
+    },
+    {
+     "level": "B",
+     "groups": [
+      "OG011"
+     ],
+     "controls": [
+      "OG000",
+      "OG005",
+      "OG009",
+      "OG012"
+     ],
+     "significant": false,
+     "p": 0.1740510697032436,
+     "direction": 1,
+     "test": "fisher",
+     "table": [
+      [
+       2,
+       4
+      ],
+      [
+       15,
+       7
+      ]
+     ]
+    },
+    {
+     "level": "B",
+     "groups": [
+      "OG013"
+     ],
+     "controls": [
+      "OG000",
+      "OG005",
+      "OG009",
+      "OG012"
+     ],
+     "significant": false,
+     "p": 1.0,
+     "direction": 1,
+     "test": "fisher",
+     "table": [
+      [
+       4,
+       2
+      ],
+      [
+       15,
+       7
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "strict_first": {
+  "category": "NEGATIVE",
+  "reason": null
+ },
+ "category": "NEGATIVE",
+ "reason": null,
+ "outcome_index": 0,
+ "efficacy_only": {
+  "category": "NOT_ASSESSABLE",
+  "reason": "NO_EFFICACY_OUTCOME",
+  "outcome_index": null
+ }
+}

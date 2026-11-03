@@ -1,0 +1,161 @@
+{
+ "nct_id": "NCT01516957",
+ "title": "AMG 827 in Subjects With Psoriatic Arthritis",
+ "official_title": "A Randomized, Double-blinded, Placebo-controlled, Multiple-dose Study With an Open Label Extension to Evaluate the Safety and Efficacy of AMG 827 in Subjects With Psoriatic Arthritis.",
+ "conditions": [
+  "Psoriatic Arthritis"
+ ],
+ "phases": [
+  "PHASE2"
+ ],
+ "sponsor": {
+  "name": "Bausch Health Americas, Inc.",
+  "class": "INDUSTRY"
+ },
+ "start": "2011-10",
+ "completion": "2015-09",
+ "why_stopped": "Sponsor decision",
+ "enrollment": {
+  "count": 168,
+  "type": "ACTUAL"
+ },
+ "arm_groups": [
+  {
+   "label": "AMG 827 140",
+   "type": "EXPERIMENTAL",
+   "description": "140 mg AMG 827",
+   "interventionNames": [
+    "Drug: AMG 827 140"
+   ]
+  },
+  {
+   "label": "Placebo SC",
+   "type": "PLACEBO_COMPARATOR",
+   "description": "Placebo",
+   "interventionNames": [
+    "Drug: Placebo"
+   ]
+  },
+  {
+   "label": "AMG 827 280",
+   "type": "EXPERIMENTAL",
+   "description": "280 mg AMG 827",
+   "interventionNames": [
+    "Drug: AMG 827 280"
+   ]
+  },
+  {
+   "label": "AMG 827 210",
+   "type": "EXPERIMENTAL",
+   "description": "AMG 827 SC 210 mg",
+   "interventionNames": [
+    "Drug: AMG 827 210"
+   ]
+  }
+ ],
+ "interventions": [
+  {
+   "type": "DRUG",
+   "name": "AMG 827 140",
+   "other_names": []
+  },
+  {
+   "type": "DRUG",
+   "name": "AMG 827 280",
+   "other_names": []
+  },
+  {
+   "type": "DRUG",
+   "name": "AMG 827 210",
+   "other_names": []
+  }
+ ],
+ "signal": {
+  "outcome_index": 0,
+  "title": "To Evaluate the Efficacy of AMG 827 in Psoriatic Arthritis as Measured by the Proportion of Subjects Achieving an American College of Rheumatology (ACR) 20%",
+  "time_frame": "Baseline to week 12",
+  "param_type": "NUMBER",
+  "unit": "percentage of participants",
+  "groups": {
+   "OG000": "Placebo SC",
+   "OG001": "AMG 827 140",
+   "OG002": "AMG 827 280"
+  },
+  "comparisons": [
+   {
+    "level": "B",
+    "groups": [
+     "OG001"
+    ],
+    "controls": [
+     "OG000"
+    ],
+    "significant": false,
+    "direction": 1,
+    "p": 0.03184454402988855,
+    "p_raw": null,
+    "test": "fisher",
+    "ci": null
+   },
+   {
+    "level": "B",
+    "groups": [
+     "OG002"
+    ],
+    "controls": [
+     "OG000"
+    ],
+    "significant": true,
+    "direction": 1,
+    "p": 0.010105079824120436,
+    "p_raw": null,
+    "test": "fisher",
+    "ci": null
+   }
+  ],
+  "threshold": 0.025
+ },
+ "j1_subtype": "UNSPECIFIED_SPONSOR_DECISION",
+ "openfda": {},
+ "later_studies": {
+  "AMG 827 140 | Psoriatic Arthritis": [
+   {
+    "nct_id": "NCT02024646",
+    "title": "Study of Efficacy and Safety of Brodalumab in Subjects With Psoriatic Arthritis",
+    "status": "COMPLETED",
+    "start": "2014-03",
+    "phases": [
+     "PHASE3"
+    ],
+    "interventions": [
+     "210 mg brodalumab",
+     "140 mg brodalumab",
+     "Placebo"
+    ],
+    "conditions": [
+     "Psoriatic Arthritis"
+    ]
+   }
+  ],
+  "AMG 827 280 | Psoriatic Arthritis": [],
+  "AMG 827 210 | Psoriatic Arthritis": [
+   {
+    "nct_id": "NCT02024646",
+    "title": "Study of Efficacy and Safety of Brodalumab in Subjects With Psoriatic Arthritis",
+    "status": "COMPLETED",
+    "start": "2014-03",
+    "phases": [
+     "PHASE3"
+    ],
+    "interventions": [
+     "210 mg brodalumab",
+     "140 mg brodalumab",
+     "Placebo"
+    ],
+    "conditions": [
+     "Psoriatic Arthritis"
+    ]
+   }
+  ]
+ }
+}

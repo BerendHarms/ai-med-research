@@ -1,0 +1,97 @@
+{
+ "NCT03303911": {
+  "lines": 73,
+  "chars": 9193,
+  "mask_terms": 2,
+  "judge_outcomes": [
+   10,
+   11,
+   12
+  ],
+  "possible_leaks": []
+ },
+ "NCT03519256": {
+  "lines": 49,
+  "chars": 6361,
+  "mask_terms": 8,
+  "judge_outcomes": [
+   9
+  ],
+  "possible_leaks": []
+ },
+ "NCT04004325": {
+  "lines": 66,
+  "chars": 7351,
+  "mask_terms": 4,
+  "judge_outcomes": [
+   9,
+   10,
+   11
+  ],
+  "possible_leaks": []
+ },
+ "NCT04225897": {
+  "lines": 81,
+  "chars": 11869,
+  "mask_terms": 2,
+  "judge_outcomes": [
+   38,
+   39,
+   40
+  ],
+  "possible_leaks": []
+ },
+ "NCT04251819": {
+  "lines": 45,
+  "chars": 4835,
+  "mask_terms": 4,
+  "judge_outcomes": [
+   9
+  ],
+  "possible_leaks": []
+ },
+ "NCT04764448": {
+  "lines": 95,
+  "chars": 11098,
+  "mask_terms": 1,
+  "judge_outcomes": [
+   10,
+   11,
+   12
+  ],
+  "possible_leaks": []
+ },
+ "NCT05330455": {
+  "lines": 156,
+  "chars": 24410,
+  "mask_terms": 3,
+  "judge_outcomes": [
+   11,
+   12,
+   13
+  ],
+  "possible_leaks": []
+ },
+ "NCT05906732": {
+  "lines": 91,
+  "chars": 11772,
+  "mask_terms": 3,
+  "judge_outcomes": [
+   9,
+   10,
+   11
+  ],
+  "possible_leaks": []
+ },
+ "NCT05946551": {
+  "lines": 67,
+  "chars": 9981,
+  "mask_terms": 3,
+  "judge_outcomes": [
+   9,
+   10,
+   11
+  ],
+  "possible_leaks": []
+ }
+}

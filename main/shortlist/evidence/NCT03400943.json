@@ -1,0 +1,144 @@
+{
+ "nct_id": "NCT03400943",
+ "title": "Assess Safety and Efficacy of Vilaprisan in Subjects With Uterine Fibroids (ASTEROID 3)",
+ "official_title": "A Randomized, Parallel-group, Double-blind and Open-label Placebo-controlled, Multicenter Study to Assess the Efficacy and Safety of Vilaprisan in Subjects With Uterine Fibroids",
+ "conditions": [
+  "Uterine Fibroids"
+ ],
+ "phases": [
+  "PHASE3"
+ ],
+ "sponsor": {
+  "name": "Bayer",
+  "class": "INDUSTRY"
+ },
+ "start": "2018-01-17",
+ "completion": "2022-04-06",
+ "why_stopped": "Due to a change in the development program, the study was closed prematurely.",
+ "enrollment": {
+  "count": 93,
+  "type": "ACTUAL"
+ },
+ "arm_groups": [
+  {
+   "label": "Vilaprisan (A1)",
+   "type": "EXPERIMENTAL",
+   "description": "Vilaprisan (2 mg) in treatment period 1 for 12 weeks and in treatment period 2 for 12 weeks, separated by 1 bleeding episode.",
+   "interventionNames": [
+    "Drug: Vilaprisan (BAY1002670)",
+    "Drug: Placebo"
+   ]
+  },
+  {
+   "label": "Vilaprisan (A2)",
+   "type": "EXPERIMENTAL",
+   "description": "Vilaprisan (2 mg) in treatment period 1 for 12 weeks and in treatment period 2 for 12 weeks without a break.",
+   "interventionNames": [
+    "Drug: Vilaprisan (BAY1002670)"
+   ]
+  },
+  {
+   "label": "Placebo+Vilaprisan (B1)",
+   "type": "EXPERIMENTAL",
+   "description": "Placebo in treatment period 1 for 12 weeks, and vilaprisan (2 mg) in treatment period 2 for 12 weeks, separated by 1 bleeding episode.",
+   "interventionNames": [
+    "Drug: Vilaprisan (BAY1002670)",
+    "Drug: Placebo"
+   ]
+  },
+  {
+   "label": "Vilaprisan+Placebo (B2)",
+   "type": "EXPERIMENTAL",
+   "description": "Vilaprisan (2 mg) in treatment period 1 for 12 weeks and placebo in treatment period 2 for 12 weeks, separated by 1 bleeding episode.",
+   "interventionNames": [
+    "Drug: Vilaprisan (BAY1002670)",
+    "Drug: Placebo"
+   ]
+  }
+ ],
+ "interventions": [
+  {
+   "type": "DRUG",
+   "name": "Vilaprisan (BAY1002670)",
+   "other_names": []
+  }
+ ],
+ "signal": {
+  "outcome_index": 0,
+  "title": "Number of Participants With Amenorrhea",
+  "time_frame": "The last 28 days of treatment period 1",
+  "param_type": "COUNT_OF_PARTICIPANTS",
+  "unit": "Participants",
+  "groups": {
+   "OG000": "Vilaprisan (A1)",
+   "OG001": "Vilaprisan (A2)",
+   "OG002": "Placebo+Vilaprisan (B1)",
+   "OG003": "Vilaprisan+Placebo (B2)"
+  },
+  "comparisons": [
+   {
+    "level": "A",
+    "groups": [
+     "OG000",
+     "OG003"
+    ],
+    "controls": [
+     "OG002"
+    ],
+    "significant": true,
+    "direction": 1,
+    "p": null,
+    "p_raw": "<.0001",
+    "test": "posted_p",
+    "ci": null
+   },
+   {
+    "level": "B",
+    "groups": [
+     "OG001"
+    ],
+    "controls": [
+     "OG002"
+    ],
+    "significant": true,
+    "direction": 1,
+    "p": 1.1936875799603467e-05,
+    "p_raw": null,
+    "test": "fisher",
+    "ci": null
+   }
+  ],
+  "threshold": 0.025
+ },
+ "j1_subtype": "EXPLICIT_BUSINESS",
+ "openfda": {
+  "Vilaprisan (BAY1002670)": {
+   "drugsfda": {
+    "_http_error": 404
+   },
+   "labels": {
+    "_http_error": 404
+   }
+  }
+ },
+ "later_studies": {
+  "Vilaprisan (BAY1002670) | Uterine Fibroids": [
+   {
+    "nct_id": "NCT03411980",
+    "title": "Pharmacokinetics and Safety of Vilaprisan in Renal Impairment",
+    "status": "COMPLETED",
+    "start": "2018-02-02",
+    "phases": [
+     "PHASE1"
+    ],
+    "interventions": [
+     "Vilaprisan (BAY1002670)"
+    ],
+    "conditions": [
+     "Uterine Fibroids",
+     "Endometriosis"
+    ]
+   }
+  ]
+ }
+}

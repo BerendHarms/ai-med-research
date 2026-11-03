@@ -1,0 +1,75 @@
+{
+ "nct_id": "NCT04904549",
+ "per_outcome": [
+  {
+   "outcome_index": 0,
+   "category": "CONFLICTING",
+   "reason": null,
+   "m": 2,
+   "threshold": 0.025,
+   "class_index": 0,
+   "comparisons": [
+    {
+     "level": "B",
+     "groups": [
+      "OG000"
+     ],
+     "controls": [
+      "OG001",
+      "OG003"
+     ],
+     "significant": true,
+     "p": 3.713444319257523e-13,
+     "direction": -1,
+     "test": "fisher",
+     "table": [
+      [
+       120,
+       971
+      ],
+      [
+       330,
+       6354
+      ]
+     ]
+    },
+    {
+     "level": "B",
+     "groups": [
+      "OG002"
+     ],
+     "controls": [
+      "OG001",
+      "OG003"
+     ],
+     "significant": true,
+     "p": 1.3589240372091447e-11,
+     "direction": 1,
+     "test": "fisher",
+     "table": [
+      [
+       151,
+       5615
+      ],
+      [
+       330,
+       6354
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "strict_first": {
+  "category": "CONFLICTING",
+  "reason": null
+ },
+ "category": "CONFLICTING",
+ "reason": null,
+ "outcome_index": 0,
+ "efficacy_only": {
+  "category": "CONFLICTING",
+  "reason": null,
+  "outcome_index": 0
+ }
+}

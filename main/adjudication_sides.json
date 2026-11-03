@@ -1,22 +1,22 @@
 {
  "total": {
-  "A": 40,
-  "B": 212,
+  "A": 46,
+  "B": 252,
   "neither": 12
  },
  "by_judgment": {
   "J2": {
    "A": 10,
-   "B": 73,
+   "B": 87,
    "neither": 5
   },
   "J3": {
    "A": 4,
-   "B": 30
+   "B": 39
   },
   "J7": {
    "A": 8,
-   "B": 17
+   "B": 29
   },
   "J1.category": {
    "B": 16,
@@ -24,8 +24,8 @@
    "neither": 1
   },
   "J5": {
-   "B": 23,
-   "A": 3
+   "B": 26,
+   "A": 6
   },
   "J1.subtype": {
    "A": 2,
@@ -33,8 +33,8 @@
   },
   "J4": {
    "neither": 6,
-   "B": 26,
-   "A": 8
+   "B": 28,
+   "A": 11
   },
   "J6": {
    "B": 11
@@ -433,6 +433,48 @@
    "A": null,
    "B": "UNSPECIFIED_SPONSOR_DECISION",
    "ADJ": "UNSPECIFIED_SPONSOR_DECISION",
+   "side": "B"
+  },
+  {
+   "file": "NCT00678145.r2",
+   "field": "J4@4",
+   "A": [
+    "HIGHER",
+    null
+   ],
+   "B": [
+    null,
+    null
+   ],
+   "ADJ": [
+    null,
+    null
+   ],
+   "side": "B"
+  },
+  {
+   "file": "NCT00678145.r2",
+   "field": "J4@5",
+   "A": [
+    "HIGHER",
+    null
+   ],
+   "B": [
+    null,
+    null
+   ],
+   "ADJ": [
+    null,
+    null
+   ],
+   "side": "B"
+  },
+  {
+   "file": "NCT00678145.r2",
+   "field": "J7@5",
+   "A": "EFFICACY",
+   "B": "PHARMACOKINETIC",
+   "ADJ": "PHARMACOKINETIC",
    "side": "B"
   },
   {
@@ -2423,6 +2465,30 @@
    "side": "B"
   },
   {
+   "file": "NCT02931565.r2",
+   "field": "J5@3",
+   "A": null,
+   "B": 1,
+   "ADJ": 1,
+   "side": "B"
+  },
+  {
+   "file": "NCT02931565.r2",
+   "field": "J5@4",
+   "A": null,
+   "B": 1,
+   "ADJ": 1,
+   "side": "B"
+  },
+  {
+   "file": "NCT02931565.r2",
+   "field": "J5@5",
+   "A": null,
+   "B": 1,
+   "ADJ": 1,
+   "side": "B"
+  },
+  {
    "file": "NCT03110107",
    "field": "J2@0",
    "A": [
@@ -2675,6 +2741,151 @@
    "A": "NO_CONTROL",
    "B": "SUPERIORITY",
    "ADJ": "SUPERIORITY",
+   "side": "B"
+  },
+  {
+   "file": "NCT03110107.r2",
+   "field": "J2@3",
+   "A": [
+    "OG017",
+    [
+     "OG000",
+     "OG001",
+     "OG002",
+     "OG003",
+     "OG004",
+     "OG005",
+     "OG006",
+     "OG007",
+     "OG008",
+     "OG009",
+     "OG010",
+     "OG011",
+     "OG012",
+     "OG013",
+     "OG014",
+     "OG015",
+     "OG016",
+     "OG018",
+     "OG019",
+     "OG020",
+     "OG021",
+     "OG022",
+     "OG023",
+     "OG024",
+     "OG025"
+    ],
+    []
+   ],
+   "B": [
+    "OG017",
+    [
+     "OG018",
+     "OG019",
+     "OG020"
+    ],
+    []
+   ],
+   "ADJ": [
+    "OG017",
+    [
+     "OG018",
+     "OG019",
+     "OG020"
+    ],
+    []
+   ],
+   "side": "B"
+  },
+  {
+   "file": "NCT03110107.r2",
+   "field": "J2@4",
+   "A": [
+    "OG017",
+    [
+     "OG000",
+     "OG001",
+     "OG002",
+     "OG003",
+     "OG004",
+     "OG005",
+     "OG006",
+     "OG007",
+     "OG008",
+     "OG009",
+     "OG010",
+     "OG011",
+     "OG012",
+     "OG013",
+     "OG014",
+     "OG015",
+     "OG016",
+     "OG018",
+     "OG019",
+     "OG020",
+     "OG021",
+     "OG022",
+     "OG023",
+     "OG024",
+     "OG025"
+    ],
+    []
+   ],
+   "B": [
+    "OG017",
+    [
+     "OG018",
+     "OG019",
+     "OG020"
+    ],
+    []
+   ],
+   "ADJ": [
+    "OG017",
+    [
+     "OG018",
+     "OG019",
+     "OG020"
+    ],
+    []
+   ],
+   "side": "B"
+  },
+  {
+   "file": "NCT03110107.r2",
+   "field": "J2@5",
+   "A": [
+    "OG000",
+    [
+     "OG001",
+     "OG002",
+     "OG003",
+     "OG004",
+     "OG005",
+     "OG006",
+     "OG007",
+     "OG008"
+    ],
+    []
+   ],
+   "B": [
+    "OG000",
+    [
+     "OG001",
+     "OG002",
+     "OG003"
+    ],
+    []
+   ],
+   "ADJ": [
+    "OG000",
+    [
+     "OG001",
+     "OG002",
+     "OG003"
+    ],
+    []
+   ],
    "side": "B"
   },
   {
@@ -2968,6 +3179,258 @@
     1
    ],
    "side": "A"
+  },
+  {
+   "file": "NCT03519256.r2",
+   "field": "J2@3",
+   "A": [
+    "OG000",
+    [
+     "OG001",
+     "OG002",
+     "OG003"
+    ],
+    []
+   ],
+   "B": [
+    null,
+    [
+     "OG000",
+     "OG001",
+     "OG002",
+     "OG003"
+    ],
+    []
+   ],
+   "ADJ": [
+    null,
+    [
+     "OG000",
+     "OG001",
+     "OG002",
+     "OG003"
+    ],
+    []
+   ],
+   "side": "B"
+  },
+  {
+   "file": "NCT03519256.r2",
+   "field": "J2@4",
+   "A": [
+    "OG000",
+    [
+     "OG001",
+     "OG002",
+     "OG003"
+    ],
+    []
+   ],
+   "B": [
+    null,
+    [
+     "OG000",
+     "OG001",
+     "OG002",
+     "OG003"
+    ],
+    []
+   ],
+   "ADJ": [
+    null,
+    [
+     "OG000",
+     "OG001",
+     "OG002",
+     "OG003"
+    ],
+    []
+   ],
+   "side": "B"
+  },
+  {
+   "file": "NCT03519256.r2",
+   "field": "J2@5",
+   "A": [
+    "OG000",
+    [
+     "OG001",
+     "OG002",
+     "OG003"
+    ],
+    []
+   ],
+   "B": [
+    null,
+    [
+     "OG000",
+     "OG001",
+     "OG002",
+     "OG003"
+    ],
+    []
+   ],
+   "ADJ": [
+    null,
+    [
+     "OG000",
+     "OG001",
+     "OG002",
+     "OG003"
+    ],
+    []
+   ],
+   "side": "B"
+  },
+  {
+   "file": "NCT03519256.r2",
+   "field": "J3@3",
+   "A": "SUPERIORITY",
+   "B": "NO_CONTROL",
+   "ADJ": "NO_CONTROL",
+   "side": "B"
+  },
+  {
+   "file": "NCT03519256.r2",
+   "field": "J3@4",
+   "A": "SUPERIORITY",
+   "B": "NO_CONTROL",
+   "ADJ": "NO_CONTROL",
+   "side": "B"
+  },
+  {
+   "file": "NCT03519256.r2",
+   "field": "J3@5",
+   "A": "SUPERIORITY",
+   "B": "NO_CONTROL",
+   "ADJ": "NO_CONTROL",
+   "side": "B"
+  },
+  {
+   "file": "NCT03519256.r3",
+   "field": "J2@6",
+   "A": [
+    "OG000",
+    [
+     "OG001",
+     "OG002",
+     "OG003"
+    ],
+    []
+   ],
+   "B": [
+    null,
+    [
+     "OG000",
+     "OG001",
+     "OG002",
+     "OG003"
+    ],
+    []
+   ],
+   "ADJ": [
+    null,
+    [
+     "OG000",
+     "OG001",
+     "OG002",
+     "OG003"
+    ],
+    []
+   ],
+   "side": "B"
+  },
+  {
+   "file": "NCT03519256.r3",
+   "field": "J2@7",
+   "A": [
+    "OG000",
+    [
+     "OG001",
+     "OG002",
+     "OG003"
+    ],
+    []
+   ],
+   "B": [
+    null,
+    [
+     "OG000",
+     "OG001",
+     "OG002",
+     "OG003"
+    ],
+    []
+   ],
+   "ADJ": [
+    null,
+    [
+     "OG000",
+     "OG001",
+     "OG002",
+     "OG003"
+    ],
+    []
+   ],
+   "side": "B"
+  },
+  {
+   "file": "NCT03519256.r3",
+   "field": "J2@8",
+   "A": [
+    "OG000",
+    [
+     "OG001",
+     "OG002",
+     "OG003"
+    ],
+    []
+   ],
+   "B": [
+    null,
+    [
+     "OG000",
+     "OG001",
+     "OG002",
+     "OG003"
+    ],
+    []
+   ],
+   "ADJ": [
+    null,
+    [
+     "OG000",
+     "OG001",
+     "OG002",
+     "OG003"
+    ],
+    []
+   ],
+   "side": "B"
+  },
+  {
+   "file": "NCT03519256.r3",
+   "field": "J3@6",
+   "A": "SUPERIORITY",
+   "B": "NO_CONTROL",
+   "ADJ": "NO_CONTROL",
+   "side": "B"
+  },
+  {
+   "file": "NCT03519256.r3",
+   "field": "J3@7",
+   "A": "SUPERIORITY",
+   "B": "NO_CONTROL",
+   "ADJ": "NO_CONTROL",
+   "side": "B"
+  },
+  {
+   "file": "NCT03519256.r3",
+   "field": "J3@8",
+   "A": "SUPERIORITY",
+   "B": "NO_CONTROL",
+   "ADJ": "NO_CONTROL",
+   "side": "B"
   },
   {
    "file": "NCT03555149",
@@ -3346,6 +3809,53 @@
    "side": "B"
   },
   {
+   "file": "NCT03866577.r2",
+   "field": "J2@3",
+   "A": [
+    "OG000",
+    [
+     "OG001",
+     "OG002",
+     "OG003",
+     "OG004",
+     "OG005",
+     "OG006",
+     "OG007",
+     "OG008",
+     "OG009",
+     "OG010",
+     "OG011",
+     "OG012"
+    ],
+    []
+   ],
+   "B": [
+    "OG000",
+    [
+     "OG001",
+     "OG002",
+     "OG003",
+     "OG004",
+     "OG005",
+     "OG006"
+    ],
+    []
+   ],
+   "ADJ": [
+    "OG000",
+    [
+     "OG001",
+     "OG002",
+     "OG003",
+     "OG004",
+     "OG005",
+     "OG006"
+    ],
+    []
+   ],
+   "side": "B"
+  },
+  {
    "file": "NCT03885154",
    "field": "J2@0",
    "A": [
@@ -3374,6 +3884,23 @@
     []
    ],
    "side": "B"
+  },
+  {
+   "file": "NCT04004325.r2",
+   "field": "J4@3",
+   "A": [
+    null,
+    null
+   ],
+   "B": [
+    "LOWER",
+    null
+   ],
+   "ADJ": [
+    null,
+    null
+   ],
+   "side": "A"
   },
   {
    "file": "NCT04011592",
@@ -3713,6 +4240,30 @@
    "A": "MIXED",
    "B": "ENROLLMENT",
    "ADJ": "ENROLLMENT",
+   "side": "B"
+  },
+  {
+   "file": "NCT04251819.r2",
+   "field": "J7@3",
+   "A": "EFFICACY",
+   "B": "PHARMACOKINETIC",
+   "ADJ": "PHARMACOKINETIC",
+   "side": "B"
+  },
+  {
+   "file": "NCT04251819.r2",
+   "field": "J7@4",
+   "A": "EFFICACY",
+   "B": "PHARMACOKINETIC",
+   "ADJ": "PHARMACOKINETIC",
+   "side": "B"
+  },
+  {
+   "file": "NCT04251819.r2",
+   "field": "J7@5",
+   "A": "EFFICACY",
+   "B": "PHARMACOKINETIC",
+   "ADJ": "PHARMACOKINETIC",
    "side": "B"
   },
   {
@@ -4085,6 +4636,34 @@
    "side": "B"
   },
   {
+   "file": "NCT04668339.r3",
+   "field": "J2@7",
+   "A": [
+    "OG003",
+    [
+     "OG000",
+     "OG001",
+     "OG002"
+    ],
+    []
+   ],
+   "B": [
+    "OG003",
+    [
+     "OG000"
+    ],
+    []
+   ],
+   "ADJ": [
+    "OG003",
+    [
+     "OG000"
+    ],
+    []
+   ],
+   "side": "B"
+  },
+  {
    "file": "NCT04764448",
    "field": "J7@2",
    "A": "EFFICACY",
@@ -4099,6 +4678,39 @@
    "B": "SAFETY",
    "ADJ": "SAFETY",
    "side": "B"
+  },
+  {
+   "file": "NCT04764448.r2",
+   "field": "J7@4",
+   "A": "EFFICACY",
+   "B": "SAFETY",
+   "ADJ": "SAFETY",
+   "side": "B"
+  },
+  {
+   "file": "NCT04764448.r2",
+   "field": "J7@5",
+   "A": "EFFICACY",
+   "B": "SAFETY",
+   "ADJ": "SAFETY",
+   "side": "B"
+  },
+  {
+   "file": "NCT04764448.r3",
+   "field": "J4@8",
+   "A": [
+    null,
+    null
+   ],
+   "B": [
+    "LOWER",
+    null
+   ],
+   "ADJ": [
+    null,
+    null
+   ],
+   "side": "A"
   },
   {
    "file": "NCT04774250",
@@ -4447,6 +5059,123 @@
    "side": "B"
   },
   {
+   "file": "NCT05065567.r2",
+   "field": "J2@4",
+   "A": [
+    "OG000",
+    [
+     "OG001",
+     "OG002"
+    ],
+    []
+   ],
+   "B": [
+    null,
+    [
+     "OG000",
+     "OG001",
+     "OG002"
+    ],
+    []
+   ],
+   "ADJ": [
+    null,
+    [
+     "OG000",
+     "OG001",
+     "OG002"
+    ],
+    []
+   ],
+   "side": "B"
+  },
+  {
+   "file": "NCT05065567.r2",
+   "field": "J2@5",
+   "A": [
+    "OG000",
+    [
+     "OG001",
+     "OG002"
+    ],
+    []
+   ],
+   "B": [
+    null,
+    [
+     "OG000",
+     "OG001",
+     "OG002"
+    ],
+    []
+   ],
+   "ADJ": [
+    null,
+    [
+     "OG000",
+     "OG001",
+     "OG002"
+    ],
+    []
+   ],
+   "side": "B"
+  },
+  {
+   "file": "NCT05065567.r2",
+   "field": "J2@6",
+   "A": [
+    "OG000",
+    [
+     "OG001",
+     "OG002"
+    ],
+    []
+   ],
+   "B": [
+    null,
+    [
+     "OG000",
+     "OG001",
+     "OG002"
+    ],
+    []
+   ],
+   "ADJ": [
+    null,
+    [
+     "OG000",
+     "OG001",
+     "OG002"
+    ],
+    []
+   ],
+   "side": "B"
+  },
+  {
+   "file": "NCT05065567.r2",
+   "field": "J3@4",
+   "A": "SUPERIORITY",
+   "B": "NO_CONTROL",
+   "ADJ": "NO_CONTROL",
+   "side": "B"
+  },
+  {
+   "file": "NCT05065567.r2",
+   "field": "J3@5",
+   "A": "SUPERIORITY",
+   "B": "NO_CONTROL",
+   "ADJ": "NO_CONTROL",
+   "side": "B"
+  },
+  {
+   "file": "NCT05065567.r2",
+   "field": "J3@6",
+   "A": "SUPERIORITY",
+   "B": "NO_CONTROL",
+   "ADJ": "NO_CONTROL",
+   "side": "B"
+  },
+  {
    "file": "NCT05116787",
    "field": "J5@0",
    "A": null,
@@ -4573,6 +5302,47 @@
    "side": "A"
   },
   {
+   "file": "NCT05415410.r2",
+   "field": "J5@3",
+   "A": null,
+   "B": 18,
+   "ADJ": null,
+   "side": "A"
+  },
+  {
+   "file": "NCT05415410.r2",
+   "field": "J5@4",
+   "A": null,
+   "B": 65,
+   "ADJ": null,
+   "side": "A"
+  },
+  {
+   "file": "NCT05415410.r2",
+   "field": "J5@5",
+   "A": null,
+   "B": 58,
+   "ADJ": null,
+   "side": "A"
+  },
+  {
+   "file": "NCT05415410.r3",
+   "field": "J4@8",
+   "A": [
+    null,
+    null
+   ],
+   "B": [
+    "LOWER",
+    null
+   ],
+   "ADJ": [
+    null,
+    null
+   ],
+   "side": "A"
+  },
+  {
    "file": "NCT05711862",
    "field": "J4@2",
    "A": [
@@ -4604,6 +5374,54 @@
    "B": "PHARMACOKINETIC",
    "ADJ": "EFFICACY",
    "side": "A"
+  },
+  {
+   "file": "NCT05946551.r2",
+   "field": "J7@3",
+   "A": "FEASIBILITY",
+   "B": "OTHER",
+   "ADJ": "OTHER",
+   "side": "B"
+  },
+  {
+   "file": "NCT05946551.r2",
+   "field": "J7@4",
+   "A": "FEASIBILITY",
+   "B": "OTHER",
+   "ADJ": "OTHER",
+   "side": "B"
+  },
+  {
+   "file": "NCT05946551.r2",
+   "field": "J7@5",
+   "A": "FEASIBILITY",
+   "B": "OTHER",
+   "ADJ": "OTHER",
+   "side": "B"
+  },
+  {
+   "file": "NCT05946551.r3",
+   "field": "J7@6",
+   "A": "FEASIBILITY",
+   "B": "OTHER",
+   "ADJ": "OTHER",
+   "side": "B"
+  },
+  {
+   "file": "NCT05946551.r3",
+   "field": "J7@7",
+   "A": "FEASIBILITY",
+   "B": "OTHER",
+   "ADJ": "OTHER",
+   "side": "B"
+  },
+  {
+   "file": "NCT05946551.r3",
+   "field": "J7@8",
+   "A": "FEASIBILITY",
+   "B": "OTHER",
+   "ADJ": "OTHER",
+   "side": "B"
   },
   {
    "file": "NCT05954143",

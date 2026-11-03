@@ -155,7 +155,101 @@
      "quote": "Absolute Change From Baseline in CD20+/CD27- (Naive) B Cells"
     }
    }
+  },
+  {
+   "outcome_index": 12,
+   "j2": {
+    "experimental_group_ids": [
+     "OG000",
+     "OG001"
+    ],
+    "control_group_id": null,
+    "pooled_control_group_ids": [],
+    "evidence": [
+     {
+      "path": "resultsSection.outcomeMeasuresModule.outcomeMeasures[12].groups[1].title",
+      "quote": "SC 3X/WK"
+     }
+    ]
+   },
+   "j3": {
+    "comparison_type": "NO_CONTROL",
+    "evidence": {
+     "path": "resultsSection.outcomeMeasuresModule.outcomeMeasures[12].groups[0].title",
+     "quote": "SC Q2WKS"
+    }
+   },
+   "j4": {
+    "better": null,
+    "favorable_category_index": null,
+    "evidence": {
+     "path": "resultsSection.outcomeMeasuresModule.outcomeMeasures[12].title",
+     "quote": "CD20+/CD69+ (Activated) B Cells"
+    }
+   },
+   "j5": {
+    "class_index": null,
+    "evidence": null
+   },
+   "j6": [],
+   "j7": {
+    "outcome_type": "PHARMACOKINETIC",
+    "evidence": {
+     "path": "resultsSection.outcomeMeasuresModule.outcomeMeasures[12].title",
+     "quote": "CD20+/CD69+ (Activated) B Cells"
+    }
+   }
+  },
+  {
+   "outcome_index": 14,
+   "j2": {
+    "experimental_group_ids": [
+     "OG000",
+     "OG001"
+    ],
+    "control_group_id": null,
+    "pooled_control_group_ids": [],
+    "evidence": [
+     {
+      "path": "resultsSection.outcomeMeasuresModule.outcomeMeasures[14].groups[1].title",
+      "quote": "SC 3X/WK"
+     }
+    ]
+   },
+   "j3": {
+    "comparison_type": "NO_CONTROL",
+    "evidence": {
+     "path": "resultsSection.outcomeMeasuresModule.outcomeMeasures[14].groups[0].title",
+     "quote": "SC Q2WKS"
+    }
+   },
+   "j4": {
+    "better": null,
+    "favorable_category_index": null,
+    "evidence": {
+     "path": "resultsSection.outcomeMeasuresModule.outcomeMeasures[14].title",
+     "quote": "CD20+/CD27+ (Memory) B Cells"
+    }
+   },
+   "j5": {
+    "class_index": null,
+    "evidence": null
+   },
+   "j6": [],
+   "j7": {
+    "outcome_type": "PHARMACOKINETIC",
+    "evidence": {
+     "path": "resultsSection.outcomeMeasuresModule.outcomeMeasures[14].title",
+     "quote": "CD20+/CD27+ (Memory) B Cells"
+    }
+   }
   }
  ],
- "notes": "J3: A's NO_CONTROL lacked evidence; added group title showing both groups are [INTERVENTION_1] doses."
+ "notes": "J3: A's NO_CONTROL lacked evidence; added group title showing both groups are [INTERVENTION_1] doses.",
+ "rounds": [
+  {
+   "round": "r2",
+   "agent": "A"
+  }
+ ]
 }

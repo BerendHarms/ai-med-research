@@ -1,0 +1,855 @@
+{
+ "nct_id": "NCT02227784",
+ "title": "A Study of Evacetrapib (LY2484595) in Participants With High Cholesterol",
+ "official_title": "The Addition of Evacetrapib to Atorvastatin Compared to Placebo, High Intensity Atorvastatin, and Atorvastatin With Ezetimibe to Evaluate LDL-C Lowering in Patients With Primary Hyperlipidemia - The ACCENTUATE Study",
+ "conditions": [
+  "Hyperlipidemia"
+ ],
+ "phases": [
+  "PHASE3"
+ ],
+ "sponsor": {
+  "name": "Eli Lilly and Company",
+  "class": "INDUSTRY"
+ },
+ "start": "2014-10",
+ "completion": "2015-12",
+ "why_stopped": "Study termination due to program termination.",
+ "enrollment": {
+  "count": 366,
+  "type": "ACTUAL"
+ },
+ "arm_groups": [
+  {
+   "label": "Atorvastatin + Evacetrapib",
+   "type": "EXPERIMENTAL",
+   "description": "Atorvastatin 40 milligrams (mg) orally once daily for 28 days during lead in period. Atorvastatin 40 mg plus evacetrapib 130 mg with placebo for blinding orally once daily for 90 days. Open label extension (atorvastatin 40 mg plus evacetrapib 130 mg) is available for compliant participants.",
+   "interventionNames": [
+    "Drug: Evacetrapib",
+    "Drug: Atorvastatin",
+    "Drug: Placebo"
+   ]
+  },
+  {
+   "label": "Atorvastatin 80 mg",
+   "type": "ACTIVE_COMPARATOR",
+   "description": "Atorvastatin 40 mg orally once daily for 28 days during lead in period. Atorvastatin 80 mg orally with placebo for blinding once daily for 90 days. Open label extension (atorvastatin 40 mg plus evacetrapib 130 mg) is available for compliant participants.",
+   "interventionNames": [
+    "Drug: Atorvastatin",
+    "Drug: Placebo"
+   ]
+  },
+  {
+   "label": "Atorvastatin + Ezetimibe",
+   "type": "ACTIVE_COMPARATOR",
+   "description": "Atorvastatin 40 mg orally once daily for 28 days during lead in period. Atorvastatin 40 mg plus ezetimibe 10 mg with placebo for blinding orally once daily for 90 days. Open label extension (atorvastatin 40 mg plus evacetrapib 130 mg) is available for compliant participants.",
+   "interventionNames": [
+    "Drug: Atorvastatin",
+    "Drug: Ezetimibe",
+    "Drug: Placebo"
+   ]
+  },
+  {
+   "label": "Atorvastatin 40 mg",
+   "type": "ACTIVE_COMPARATOR",
+   "description": "Atorvastatin 40 mg orally once daily for 28 days during lead in period. Atorvastatin 40 mg with placebo for blinding orally once daily for 90 days. Open label extension (atorvastatin 40 mg plus evacetrapib 130 mg) is available for compliant participants.",
+   "interventionNames": [
+    "Drug: Atorvastatin",
+    "Drug: Placebo"
+   ]
+  }
+ ],
+ "interventions": [
+  {
+   "type": "DRUG",
+   "name": "Evacetrapib",
+   "other_names": [
+    "LY2484595"
+   ]
+  },
+  {
+   "type": "DRUG",
+   "name": "Atorvastatin",
+   "other_names": []
+  },
+  {
+   "type": "DRUG",
+   "name": "Ezetimibe",
+   "other_names": []
+  }
+ ],
+ "signal": {
+  "outcome_index": 0,
+  "title": "Percent Change From Baseline to 3 Months in Low-Density Lipoprotein Cholesterol (LDL-C)",
+  "time_frame": "Baseline, 3 Months",
+  "param_type": "MEDIAN",
+  "unit": "percent",
+  "groups": {
+   "OG000": "Atorvastatin + Evacetrapib",
+   "OG001": "Atorvastatin 40 mg",
+   "OG002": "Atorvastatin 80 mg",
+   "OG003": "Atorvastatin + Ezetimibe"
+  },
+  "comparisons": [
+   {
+    "level": "A",
+    "groups": [
+     "OG000"
+    ],
+    "controls": [
+     "OG001"
+    ],
+    "significant": true,
+    "direction": 1,
+    "p": null,
+    "p_raw": "<0.001",
+    "test": "posted_p",
+    "ci": null
+   }
+  ],
+  "threshold": 0.05
+ },
+ "j1_subtype": "EXPLICIT_BUSINESS",
+ "openfda": {
+  "Evacetrapib": {
+   "drugsfda": {
+    "_http_error": 404
+   },
+   "labels": {
+    "_http_error": 404
+   }
+  },
+  "Atorvastatin": {
+   "drugsfda": [
+    {
+     "application": "ANDA205519",
+     "sponsor": "SCIEGEN PHARMS",
+     "brand": [
+      "ATORVASTATIN CALCIUM"
+     ],
+     "products": [
+      "ATORVASTATIN CALCIUM",
+      "ATORVASTATIN CALCIUM",
+      "ATORVASTATIN CALCIUM",
+      "ATORVASTATIN CALCIUM"
+     ],
+     "first_approval": "20160519"
+    },
+    {
+     "application": "ANDA211933",
+     "sponsor": "MSN",
+     "brand": [
+      "ATORVASTATIN CALCIUM"
+     ],
+     "products": [
+      "ATORVASTATIN CALCIUM",
+      "ATORVASTATIN CALCIUM",
+      "ATORVASTATIN CALCIUM",
+      "ATORVASTATIN CALCIUM"
+     ],
+     "first_approval": "20190208"
+    },
+    {
+     "application": "ANDA217118",
+     "sponsor": "AUROBINDO PHARMA LTD",
+     "brand": [
+      "ATORVASTATIN CALCIUM"
+     ],
+     "products": [
+      "ATORVASTATIN CALCIUM",
+      "ATORVASTATIN CALCIUM",
+      "ATORVASTATIN CALCIUM",
+      "ATORVASTATIN CALCIUM"
+     ],
+     "first_approval": "20240213"
+    },
+    {
+     "application": "NDA021540",
+     "sponsor": "PHARMACIA",
+     "brand": [
+      "AMLODIPINE AND ATORVASTATIN",
+      "CADUET"
+     ],
+     "products": [
+      "CADUET",
+      "CADUET",
+      "CADUET",
+      "CADUET",
+      "CADUET"
+     ],
+     "first_approval": "20040130"
+    },
+    {
+     "application": "ANDA209288",
+     "sponsor": "ALKEM LABS LTD",
+     "brand": [
+      "ATORVASTATIN CALCIUM"
+     ],
+     "products": [
+      "ATORVASTATIN CALCIUM",
+      "ATORVASTATIN CALCIUM",
+      "ATORVASTATIN CALCIUM",
+      "ATORVASTATIN CALCIUM"
+     ],
+     "first_approval": "20181221"
+    }
+   ],
+   "labels": [
+    {
+     "generic": [
+      "ATORVASTATIN CALCIUM"
+     ],
+     "brand": [
+      "Atorvastatin calcium"
+     ],
+     "indications": "1 INDICATIONS AND USAGE Atorvastatin calcium tablets are indicated: To reduce the risk of: Myocardial infarction (MI), stroke, revascularization procedures, and angina in adults with multiple risk factors for coronary heart disease (CHD) but without clinically evident CHD MI and stroke in adults with type 2 diabetes mellitus with multiple risk factors for CHD but without clinically evident CHD Non-fatal MI, fatal and non-fatal stroke, revascularization procedures, hospitalization for congestive heart failure, and angina in adults with clinically evident CHD As an adjunct to diet to reduce low-density lipoprotein cholesterol (LDL-C) in: Adults with primary hyperlipidemia. Adults and pediatric patients aged 10 years and older with heterozygous familial hypercholesterolemia (HeFH). As an adjunct to other LDL-C-lowering therapies, or alone if such treatments are unavailable, to reduce LDL-C in adults and pediatric patients aged 10 years and older with homozygous familial hypercholesterolemia (HoFH). As an adjunct to diet for the treatment of adults with: Primary dysbetalipoproteinemia Hypertriglyceridemia Atorvastatin calcium tablets are an HMG-CoA reductase inhibitor (statin) indicated ( 1 ): To reduce the risk of: Myocardial infarction (MI), stroke, revascularization procedures, and angina in adults with multiple risk factors for coronary heart disease (CHD) but without clinically evident CHD. MI and stroke in adults with type 2 diabetes mellitus with multiple risk factors for "
+    },
+    {
+     "generic": [
+      "ATORVASTATIN CALCIUM"
+     ],
+     "brand": [
+      "Atorvastatin calcium"
+     ],
+     "indications": "1 INDICATIONS AND USAGE Therapy with lipid-altering agents should be only one component of multiple risk factor intervention in individuals at significantly increased risk for atherosclerotic vascular disease due to hypercholesterolemia. Drug therapy is recommended as an adjunct to diet when the response to a diet restricted in saturated fat and cholesterol and other nonpharmacologic measures alone has been inadequate. In patients with CHD or multiple risk factors for CHD, atorvastatin calcium tablets can be started simultaneously with diet. Atorvastatin calcium tablets are an HMG-CoA reductase inhibitor indicated as an adjunct therapy to diet to: Reduce the risk of MI, stroke, revascularization procedures, and angina in adult patients without CHD, but with multiple risk factors ( 1.1 ). Reduce the risk of MI and stroke in adult patients with type 2 diabetes without CHD, but with multiple risk factors ( 1.1 ). Reduce the risk of non-fatal MI, fatal and non-fatal stroke, revascularization procedures, hospitalization for CHF, and angina in adult patients with CHD ( 1.1 ). Reduce elevated total-C, LDL-C, apo B, and TG levels and increase HDL\u00ad-C in adult patients with primary hyperlipidemia (heterozygous familial and nonfamilial) and mixed dyslipidemia ( 1.2 ). Reduce elevated TG in adult patients with hypertriglyceridemia and primary dysbetalipoproteinemia ( 1.2 ). Reduce total-C and LDL-C in patients with homozygous familial hypercholesterolemia (HoFH) ( 1.2 ). Reduce elevated "
+    },
+    {
+     "generic": [
+      "AMLODIPINE AND ATORVASTATIN"
+     ],
+     "brand": [
+      "Amlodipine and Atorvastatin"
+     ],
+     "indications": "1 INDICATIONS AND USAGE Amlodipine and atorvastatin tablets are indicated in patients for whom treatment with both amlodipine and atorvastatin is appropriate. Amlodipine Hypertension Amlodipine is indicated for the treatment of hypertension, to lower blood pressure. Lowering blood pressure reduces the risk of fatal and non-fatal cardiovascular events, primarily strokes and myocardial infarctions. These benefits have been seen in controlled trials of antihypertensive drugs from a wide variety of pharmacologic classes including amlodipine. Control of high blood pressure should be part of comprehensive cardiovascular risk management, including, as appropriate, lipid control, diabetes management, antithrombotic therapy, smoking cessation, exercise, and limited sodium intake. Many patients will require more than one drug to achieve blood pressure goals. For specific advice on goals and management, see published guidelines, such as those of the National High Blood Pressure Education Program\u2019s Joint National Committee on Prevention, Detection, Evaluation, and Treatment of High Blood Pressure (JNC). Numerous antihypertensive drugs, from a variety of pharmacologic classes and with different mechanisms of action, have been shown in randomized controlled trials to reduce cardiovascular morbidity and mortality, and it can be concluded that it is blood pressure reduction, and not some other pharmacologic property of the drugs, that is largely responsible for those benefits. The largest an"
+    }
+   ]
+  },
+  "Ezetimibe": {
+   "drugsfda": [
+    {
+     "application": "NDA211617",
+     "sponsor": "ESPERION THERAPS INC",
+     "brand": [
+      "NEXLIZET"
+     ],
+     "products": [
+      "NEXLIZET"
+     ],
+     "first_approval": "20200226"
+    },
+    {
+     "application": "ANDA204331",
+     "sponsor": "ZYDUS PHARMS",
+     "brand": [
+      "EZETIMIBE"
+     ],
+     "products": [
+      "EZETIMIBE"
+     ],
+     "first_approval": "20170612"
+    },
+    {
+     "application": "ANDA078560",
+     "sponsor": "GLENMARK PHARMS LTD",
+     "brand": [
+      "EZETIMIBE"
+     ],
+     "products": [
+      "EZETIMIBE"
+     ],
+     "first_approval": "20150626"
+    },
+    {
+     "application": "ANDA210673",
+     "sponsor": "SCIEGEN PHARMS",
+     "brand": [
+      "EZETIMIBE"
+     ],
+     "products": [
+      "EZETIMIBE"
+     ],
+     "first_approval": "20201023"
+    },
+    {
+     "application": "ANDA200909",
+     "sponsor": "DR REDDYS LABS SA",
+     "brand": [
+      "EZETIMIBE AND SIMVASTATIN"
+     ],
+     "products": [
+      "EZETIMIBE AND SIMVASTATIN",
+      "EZETIMIBE AND SIMVASTATIN",
+      "EZETIMIBE AND SIMVASTATIN",
+      "EZETIMIBE AND SIMVASTATIN"
+     ],
+     "first_approval": "20170426"
+    }
+   ],
+   "labels": [
+    {
+     "generic": [
+      "EZETIMIBE AND SIMVASTATIN"
+     ],
+     "brand": [
+      "Ezetimibe and Simvastatin"
+     ],
+     "indications": "1 INDICATIONS AND USAGE Therapy with lipid-altering agents should be only one component of multiple risk factor intervention in individuals at significantly increased risk for atherosclerotic vascular disease due to hypercholesterolemia. Drug therapy is indicated as an adjunct to diet when the response to a diet restricted in saturated fat and cholesterol and other nonpharmacologic measures alone has been inadequate. Ezetimibe and simvastatin tablets, which contain a cholesterol absorption inhibitor and an HMG-CoA reductase inhibitor (statin), are indicated as adjunctive therapy to diet to: \u2022 reduce elevated total-C, LDL-C, Apo B, TG, and non-HDL-C, and to increase HDL-C in patients with primary (heterozygous familial and non-familial) hyperlipidemia or mixed hyperlipidemia. ( 1.1 ) \u2022 reduce elevated total-C and LDL-C in patients with homozygous familial hypercholesterolemia (HoFH), as an adjunct to other lipid-lowering treatments. ( 1.2 ) Limitations of Use ( 1.3 ) \u2022 No incremental benefit of ezetimibe and simvastatin tablets on cardiovascular morbidity and mortality over and above that demonstrated for simvastatin has been established. \u2022 Ezetimibe and simvastatin tablets have not been studied in Fredrickson Type I, III, IV, and V dyslipidemias. 1.1 Primary Hyperlipidemia Ezetimibe and simvastatin tablets are indicated for the reduction of elevated total cholesterol (total-C), low-density lipoprotein cholesterol (LDL-C), apolipoprotein B (Apo B), triglycerides (TG), and non-"
+    },
+    {
+     "generic": [
+      "EZETIMIBE"
+     ],
+     "brand": [
+      "EZETIMIBE"
+     ],
+     "indications": "1 INDICATIONS AND USAGE Ezetimibe tablets are indicated: \u2022 In combination with a statin, or alone when additional low-density lipoprotein cholesterol (LDL-C) lowering therapy is not possible, as an adjunct to diet to reduce elevated LDL-C in adults with primary hyperlipidemia, including heterozygous familial hypercholesterolemia (HeFH). \u2022 In combination with a statin as an adjunct to diet to reduce elevated LDL-C in pediatric patients 10 years of age and older with HeFH. \u2022 In combination with fenofibrate as an adjunct to diet to reduce elevated LDL-C in adults with mixed hyperlipidemia. \u2022 In combination with a statin, and other LDL-C lowering therapies, to reduce elevated LDL-C levels in adults and in pediatric patients 10 years of age and older with homozygous familial hypercholesterolemia (HoFH). \u2022 As an adjunct to diet for the reduction of elevated sitosterol and campesterol levels in adults and in pediatric patients 9 years of age and older with homozygous familial sitosterolemia. When ezetimibe tablets are used in combination with a statin, fenofibrate, or other LDL-C lowering therapies, refer to the Prescribing Information of these products for information on the safe and effective use. Ezetimibe tablets are indicated (1): \u2022 In combination with a statin, or alone when additional low density lipoprotein cholesterol (LDL-C) lowering therapy is not possible, as an adjunct to diet to reduce elevated LDL-C in adults with primary hyperlipidemia, including heterozygous familia"
+    },
+    {
+     "generic": [
+      "EZETIMIBE"
+     ],
+     "brand": [
+      "Ezetimibe"
+     ],
+     "indications": "1 INDICATIONS AND USAGE Ezetimibe is indicated: \u2022 In combination with a statin, or alone when additional low-density lipoprotein cholesterol (LDL-C) lowering therapy is not possible, as an adjunct to diet to reduce elevated LDL-C in adults with primary hyperlipidemia, including heterozygous familial hypercholesterolemia (HeFH). \u2022 In combination with a statin as an adjunct to diet to reduce elevated LDL-C in pediatric patients 10 years of age and older with HeFH. \u2022 In combination with fenofibrate as an adjunct to diet to reduce elevated LDL-C in adults with mixed hyperlipidemia. \u2022 In combination with a statin, and other LDL-C lowering therapies, to reduce elevated LDL-C levels in adults and in pediatric patients 10 years of age and older with homozygous familial hypercholesterolemia (HoFH). \u2022 As an adjunct to diet for the reduction of elevated sitosterol and campesterol levels in adults and in pediatric patients 9 years of age and older with homozygous familial sitosterolemia. When ezetimibe is used in combination with a statin, fenofibrate, or other LDL-C lowering therapies, refer to the Prescribing Information of these products for information on the safe and effective use. Ezetimibe is indicated ( 1 ): \u2022 In combination with a statin, or alone when additional low density lipoprotein cholesterol (LDL-C) lowering therapy is not possible, as an adjunct to diet to reduce elevated LDL-C in adults with primary hyperlipidemia, including heterozygous familial hypercholesterolemia (H"
+    }
+   ]
+  }
+ },
+ "later_studies": {
+  "Evacetrapib | Hyperlipidemia": [],
+  "Atorvastatin | Hyperlipidemia": [
+   {
+    "nct_id": "NCT07508254",
+    "title": "Triple vs Dual Lipid-Lowering Therapy for LDL-C Reduction in Acute Coronary Syndrome",
+    "status": "NOT_YET_RECRUITING",
+    "start": "2026-05-01",
+    "phases": [
+     "PHASE4"
+    ],
+    "interventions": [
+     "Atorvastatin 40 Mg Oral Tablet",
+     "Ezetimibe 10 mg",
+     "Bempedoic Acid 180 MG Oral Tablet"
+    ],
+    "conditions": [
+     "Acute Coronary Syndromes (ACS)",
+     "Hypercholesterolemia"
+    ]
+   },
+   {
+    "nct_id": "NCT07307989",
+    "title": "Early Statin-Ezetimibe Combination vs. Statin Monotherapy in Stroke With Atherosclerosis",
+    "status": "RECRUITING",
+    "start": "2025-08-01",
+    "phases": [
+     "PHASE2"
+    ],
+    "interventions": [
+     "statin + ezetimibe",
+     "Statin monotherapy (rosuvastatin or atorvastatin)"
+    ],
+    "conditions": [
+     "Ischemic Stroke",
+     "Hypercholesteremia"
+    ]
+   },
+   {
+    "nct_id": "NCT02278471",
+    "title": "The SCCS Polypill Pilot Trial",
+    "status": "COMPLETED",
+    "start": "2015-12",
+    "phases": [
+     "PHASE2"
+    ],
+    "interventions": [
+     "Polypill (atorvastatin, amlodipine, losartan, and hydrochlorothiazide)"
+    ],
+    "conditions": [
+     "Hypertension",
+     "Hyperlipidemia"
+    ]
+   },
+   {
+    "nct_id": "NCT05970679",
+    "title": "Clinical Trial to Evaluate the Efficacy and Safety of DW1125 and DW1125A",
+    "status": "COMPLETED",
+    "start": "2022-08-17",
+    "phases": [
+     "PHASE3"
+    ],
+    "interventions": [
+     "Ezetimibe/Atorvastatin 10/5 mg",
+     "Atorvastatin 5mg",
+     "Ezetimibe 10mg",
+     "Atorvastatin 10mg",
+     "DW1125 placebo",
+     "DW1125A placebo",
+     "DW1125E placebo",
+     "DW1125A-1 placebo"
+    ],
+    "conditions": [
+     "Hypercholesterolemia, Dyslipidemia"
+    ]
+   },
+   {
+    "nct_id": "NCT03768427",
+    "title": "Ezetimibe (EZ)/Atorvastatin (Ator) (MK-0653C) vs. Ator in Chinese Hypercholesterolemic Participants (MK-0653C-439)",
+    "status": "COMPLETED",
+    "start": "2019-05-27",
+    "phases": [
+     "PHASE3"
+    ],
+    "interventions": [
+     "EZ 10 mg/Ator 10 mg",
+     "EZ 10 mg/Ator 20 mg",
+     "Atorvastatin",
+     "Placebo for FDC EZ/Ator",
+     "Placebo for atorvastatin"
+    ],
+    "conditions": [
+     "Hypercholesterolemia"
+    ]
+   },
+   {
+    "nct_id": "NCT03360916",
+    "title": "Impact of Statin Therapy on Adaptations to Aerobic Exercise",
+    "status": "COMPLETED",
+    "start": "2018-02-01",
+    "phases": [
+     "PHASE4"
+    ],
+    "interventions": [
+     "Lipitor 20Mg Tablet",
+     "Lipitor 80Mg Tablet",
+     "Placebo",
+     "Exercise Program"
+    ],
+    "conditions": [
+     "Cardiovascular Diseases"
+    ]
+   },
+   {
+    "nct_id": "NCT02392416",
+    "title": "Atorvastatin Study in Cardiovascular Disease Risk",
+    "status": "COMPLETED",
+    "start": "2015-04",
+    "phases": null,
+    "interventions": [],
+    "conditions": [
+     "Hypercholesterolemia",
+     "Dyslipidemia"
+    ]
+   },
+   {
+    "nct_id": "NCT02668016",
+    "title": "Self-Assessment Method for Statin Side-effects Or Nocebo",
+    "status": "COMPLETED",
+    "start": "2016-03",
+    "phases": [
+     "PHASE4"
+    ],
+    "interventions": [
+     "Atorvastatin",
+     "Placebo"
+    ],
+    "conditions": [
+     "Adverse Effects",
+     "Cardiovascular Diseases",
+     "Hyperlipidemias"
+    ]
+   },
+   {
+    "nct_id": "NCT02659397",
+    "title": "A Study Of Pharmacokinetics, Pharmacodynamics And Safety Of Adding ETC-1002 To Atorvastatin 80 mg",
+    "status": "COMPLETED",
+    "start": "2015-12",
+    "phases": [
+     "PHASE2"
+    ],
+    "interventions": [
+     "ETC-1002",
+     "Atorvastatin",
+     "Placebo"
+    ],
+    "conditions": [
+     "Hyperlipidemia"
+    ]
+   },
+   {
+    "nct_id": "NCT02550288",
+    "title": "A Clinical Trial to Assess the Efficacy and Safety of MK-0653C in Japanese Participants With Hypercholesterolemia (MK-0653C-383)",
+    "status": "COMPLETED",
+    "start": "2015-09-29",
+    "phases": [
+     "PHASE3"
+    ],
+    "interventions": [
+     "Ezetimibe 10 mg",
+     "Atorvastatin 10 mg",
+     "Placebo for Ezetimibe 10 mg tablet",
+     "Placebo for Atorvastatin 10 mg capsule",
+     "Diet control/Daily Exercise"
+    ],
+    "conditions": [
+     "Hypercholesterolemia"
+    ]
+   },
+   {
+    "nct_id": "NCT03051100",
+    "title": "Evaluation of the Efficacy and Safety of Bempedoic Acid (ETC-1002) 180mg, Ezetimibe 10mg, and Atorvastatin 20 mg Triplet Therapy in Patients With Elevated LDL-C",
+    "status": "COMPLETED",
+    "start": "2017-01-19",
+    "phases": [
+     "PHASE2"
+    ],
+    "interventions": [
+     "Bempedoic acid 180mg",
+     "Ezetimibe 10mg",
+     "Atorvastatin 20mg",
+     "Placebo"
+    ],
+    "conditions": [
+     "Hypercholesterolemia"
+    ]
+   },
+   {
+    "nct_id": "NCT03611010",
+    "title": "Dose-ranging Efficacy and Pharmacokinetics Study of Intravenous Atorvastatin in Hypercholesterolemic Patients",
+    "status": "COMPLETED",
+    "start": "2018-08-07",
+    "phases": [
+     "PHASE2"
+    ],
+    "interventions": [
+     "Atorvastatin injection"
+    ],
+    "conditions": [
+     "Hypercholesterolemia",
+     "Dyslipidemias"
+    ]
+   }
+  ],
+  "Ezetimibe | Hyperlipidemia": [
+   {
+    "nct_id": "NCT07508254",
+    "title": "Triple vs Dual Lipid-Lowering Therapy for LDL-C Reduction in Acute Coronary Syndrome",
+    "status": "NOT_YET_RECRUITING",
+    "start": "2026-05-01",
+    "phases": [
+     "PHASE4"
+    ],
+    "interventions": [
+     "Atorvastatin 40 Mg Oral Tablet",
+     "Ezetimibe 10 mg",
+     "Bempedoic Acid 180 MG Oral Tablet"
+    ],
+    "conditions": [
+     "Acute Coronary Syndromes (ACS)",
+     "Hypercholesterolemia"
+    ]
+   },
+   {
+    "nct_id": "NCT04358432",
+    "title": "A Study of PCSK9 Inhibitor AK102 in Patients With Hypercholesterolemia",
+    "status": "COMPLETED",
+    "start": "2020-05-13",
+    "phases": [
+     "PHASE2"
+    ],
+    "interventions": [
+     "AK102",
+     "Placebos",
+     "Statins and/or Ezetimibe"
+    ],
+    "conditions": [
+     "Hypercholesterolemia"
+    ]
+   },
+   {
+    "nct_id": "NCT03872232",
+    "title": "Evaluating the Efficacy and Safety of Co-administrated Rosuvastatin/Ezetimibe and Telmisartan",
+    "status": "COMPLETED",
+    "start": "2019-02-26",
+    "phases": [
+     "PHASE3"
+    ],
+    "interventions": [
+     "Ezetimibe/Rosuvastatin",
+     "Telmisartan"
+    ],
+    "conditions": [
+     "Hypercholesterolemia",
+     "Hypertension"
+    ]
+   },
+   {
+    "nct_id": "NCT02741245",
+    "title": "A Study of the Efficacy and Safety of MK-0653H in Japanese Participants With Hypercholesterolemia (MK-0653H-832)",
+    "status": "COMPLETED",
+    "start": "2016-06-09",
+    "phases": [
+     "PHASE3"
+    ],
+    "interventions": [
+     "Ezetimibe 10 mg",
+     "Rosuvastatin 2.5 mg",
+     "Placebo for Ezetimibe",
+     "Placebo for Rosuvastatin"
+    ],
+    "conditions": [
+     "Hypercholesterolemia"
+    ]
+   },
+   {
+    "nct_id": "NCT05088759",
+    "title": "Randomized Controlled Trial of Alert-Based Computerized Decision Support for Optimizing Low-Density Lipoprotein Management",
+    "status": "ACTIVE_NOT_RECRUITING",
+    "start": "2021-10-08",
+    "phases": [
+     "NA"
+    ],
+    "interventions": [
+     "Alert"
+    ],
+    "conditions": [
+     "Hyperlipemia, Mixed",
+     "ASCVD"
+    ]
+   },
+   {
+    "nct_id": "NCT07307989",
+    "title": "Early Statin-Ezetimibe Combination vs. Statin Monotherapy in Stroke With Atherosclerosis",
+    "status": "RECRUITING",
+    "start": "2025-08-01",
+    "phases": [
+     "PHASE2"
+    ],
+    "interventions": [
+     "statin + ezetimibe",
+     "Statin monotherapy (rosuvastatin or atorvastatin)"
+    ],
+    "conditions": [
+     "Ischemic Stroke",
+     "Hypercholesteremia"
+    ]
+   },
+   {
+    "nct_id": "NCT07674524",
+    "title": "Management Strategy of 1L Lorlatinib With Hyperlipidemia in Stage IIIB-IV ALK Positive NSCLC",
+    "status": "NOT_YET_RECRUITING",
+    "start": "2026-08-01",
+    "phases": null,
+    "interventions": [
+     "For Part A - Observational Cohort:",
+     "Part B: Intensive Lipid-Lowering Group",
+     "For Part B - Intensive Group"
+    ],
+    "conditions": [
+     "Non-Small Cell Lung Cancer (NSCLC)",
+     "Hyperlipidemia",
+     "ALK Gene Mutation",
+     "ALK-positive"
+    ]
+   },
+   {
+    "nct_id": "NCT05661552",
+    "title": "Effect of Early Initiation of Evolocumab on Lipid Profiles Changes in Patients With ACS Undergoing PCI",
+    "status": "COMPLETED",
+    "start": "2022-12-01",
+    "phases": [
+     "PHASE4"
+    ],
+    "interventions": [
+     "Evolocumab 140 MG/ML",
+     "Rosuvastatin 5mg",
+     "Ezetimibe 10mg"
+    ],
+    "conditions": [
+     "Low-Density-Lipoprotein-Type [LDL] Hyperlipoproteinemia"
+    ]
+   },
+   {
+    "nct_id": "NCT02634580",
+    "title": "Goal Achievement After Utilizing an Anti-PCSK9 Antibody in Statin Intolerant Subjects-4",
+    "status": "COMPLETED",
+    "start": "2016-02-27",
+    "phases": [
+     "PHASE3"
+    ],
+    "interventions": [
+     "Evolocumab",
+     "Ezetimibe",
+     "Placebo to Evolocumab",
+     "Placebo Ezetimibe"
+    ],
+    "conditions": [
+     "Hypercholesterolemia"
+    ]
+   },
+   {
+    "nct_id": "NCT04579367",
+    "title": "Treatment With Bempedoic Acid and/or Its Fixed-dose Combination With Ezetimibe in Primary Hypercholesterolemia or Mixed Dyslipidemia",
+    "status": "ACTIVE_NOT_RECRUITING",
+    "start": "2021-01-15",
+    "phases": null,
+    "interventions": [
+     "Bempedoic acid and/or its fixed-dose combination with ezetimibe"
+    ],
+    "conditions": [
+     "Hypercholesterolemia",
+     "Mixed Dyslipidemia"
+    ]
+   },
+   {
+    "nct_id": "NCT07255820",
+    "title": "Dual vs Triple Lipid-Lowering Therapy in Type 2 Diabetes Mellitus Patients With Elevated LDL Cholesterol",
+    "status": "COMPLETED",
+    "start": "2026-01-01",
+    "phases": [
+     "PHASE4"
+    ],
+    "interventions": [
+     "Rosuvastatin + Ezetimibe",
+     "Bempedoic Acid + Ezetimibe",
+     "Rosuvastatin + Ezetimibe + Bempedoic Acid"
+    ],
+    "conditions": [
+     "Type 2 Diabetes Mellitus",
+     "Hypercholesterolemia / Elevated LDL Cholesterol"
+    ]
+   },
+   {
+    "nct_id": "NCT05970679",
+    "title": "Clinical Trial to Evaluate the Efficacy and Safety of DW1125 and DW1125A",
+    "status": "COMPLETED",
+    "start": "2022-08-17",
+    "phases": [
+     "PHASE3"
+    ],
+    "interventions": [
+     "Ezetimibe/Atorvastatin 10/5 mg",
+     "Atorvastatin 5mg",
+     "Ezetimibe 10mg",
+     "Atorvastatin 10mg",
+     "DW1125 placebo",
+     "DW1125A placebo",
+     "DW1125E placebo",
+     "DW1125A-1 placebo"
+    ],
+    "conditions": [
+     "Hypercholesterolemia, Dyslipidemia"
+    ]
+   },
+   {
+    "nct_id": "NCT03768427",
+    "title": "Ezetimibe (EZ)/Atorvastatin (Ator) (MK-0653C) vs. Ator in Chinese Hypercholesterolemic Participants (MK-0653C-439)",
+    "status": "COMPLETED",
+    "start": "2019-05-27",
+    "phases": [
+     "PHASE3"
+    ],
+    "interventions": [
+     "EZ 10 mg/Ator 10 mg",
+     "EZ 10 mg/Ator 20 mg",
+     "Atorvastatin",
+     "Placebo for FDC EZ/Ator",
+     "Placebo for atorvastatin"
+    ],
+    "conditions": [
+     "Hypercholesterolemia"
+    ]
+   },
+   {
+    "nct_id": "NCT02890992",
+    "title": "An 8-Week Dose-Finding Study to Evaluate the Efficacy and Safety of Alirocumab in Children and Adolescents With Heterozygous Familial Hypercholesterolemia",
+    "status": "COMPLETED",
+    "start": "2016-09-15",
+    "phases": [
+     "PHASE2"
+    ],
+    "interventions": [
+     "alirocumab SAR236553 (REGN727)",
+     "statins",
+     "ezetimibe",
+     "cholestyramine",
+     "fenofibrate",
+     "omega-3 fatty acids",
+     "nicotinic acid"
+    ],
+    "conditions": [
+     "Hypercholesterolaemia"
+    ]
+   },
+   {
+    "nct_id": "NCT06225635",
+    "title": "A Phase 1 Study to Evaluate the Safety and Pharmacokinetics of Ezerosu Tab",
+    "status": "COMPLETED",
+    "start": "2022-01-01",
+    "phases": [
+     "PHASE1"
+    ],
+    "interventions": [
+     "Ezerosu(monolayer tablet)",
+     "Ezerosu(double layer tablet)"
+    ],
+    "conditions": [
+     "Hyperlipidemias"
+    ]
+   },
+   {
+    "nct_id": "NCT05255458",
+    "title": "A Study to Evaluate the Long-term Efficacy and Safety of AK102 in Patients With Hyperlipidemia",
+    "status": "COMPLETED",
+    "start": "2021-11-04",
+    "phases": [
+     "PHASE3"
+    ],
+    "interventions": [
+     "AK102",
+     "Placebo"
+    ],
+    "conditions": [
+     "Hyperlipidemia"
+    ]
+   },
+   {
+    "nct_id": "NCT02550288",
+    "title": "A Clinical Trial to Assess the Efficacy and Safety of MK-0653C in Japanese Participants With Hypercholesterolemia (MK-0653C-383)",
+    "status": "COMPLETED",
+    "start": "2015-09-29",
+    "phases": [
+     "PHASE3"
+    ],
+    "interventions": [
+     "Ezetimibe 10 mg",
+     "Atorvastatin 10 mg",
+     "Placebo for Ezetimibe 10 mg tablet",
+     "Placebo for Atorvastatin 10 mg capsule",
+     "Diet control/Daily Exercise"
+    ],
+    "conditions": [
+     "Hypercholesterolemia"
+    ]
+   },
+   {
+    "nct_id": "NCT03051100",
+    "title": "Evaluation of the Efficacy and Safety of Bempedoic Acid (ETC-1002) 180mg, Ezetimibe 10mg, and Atorvastatin 20 mg Triplet Therapy in Patients With Elevated LDL-C",
+    "status": "COMPLETED",
+    "start": "2017-01-19",
+    "phases": [
+     "PHASE2"
+    ],
+    "interventions": [
+     "Bempedoic acid 180mg",
+     "Ezetimibe 10mg",
+     "Atorvastatin 20mg",
+     "Placebo"
+    ],
+    "conditions": [
+     "Hypercholesterolemia"
+    ]
+   }
+  ]
+ }
+}

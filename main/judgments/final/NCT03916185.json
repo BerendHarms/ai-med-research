@@ -206,7 +206,89 @@
      "quote": "Percentage With Serious AEs"
     }
    }
+  },
+  {
+   "outcome_index": 3,
+   "j2": {
+    "experimental_group_ids": [
+     "OG000",
+     "OG001",
+     "OG002"
+    ],
+    "control_group_id": "OG003",
+    "pooled_control_group_ids": [],
+    "evidence": [
+     {
+      "path": "resultsSection.outcomeMeasuresModule.outcomeMeasures[3].groups[3].title",
+      "quote": "Placebo"
+     }
+    ]
+   },
+   "j3": {
+    "comparison_type": "SUPERIORITY",
+    "evidence": {
+     "path": "resultsSection.outcomeMeasuresModule.outcomeMeasures[3].analyses[0].nonInferiorityType",
+     "quote": "SUPERIORITY"
+    }
+   },
+   "j4": {
+    "better": "HIGHER",
+    "favorable_category_index": null,
+    "evidence": {
+     "path": "resultsSection.outcomeMeasuresModule.outcomeMeasures[3].title",
+     "quote": "4-fold Rise in Serum RSV-neutralizing Antibody Titer"
+    }
+   },
+   "j5": {
+    "class_index": null,
+    "evidence": null
+   },
+   "j6": [
+    {
+     "analysis_index": 0,
+     "one_sided": false,
+     "evidence": null
+    },
+    {
+     "analysis_index": 1,
+     "one_sided": false,
+     "evidence": null
+    },
+    {
+     "analysis_index": 2,
+     "one_sided": false,
+     "evidence": null
+    },
+    {
+     "analysis_index": 3,
+     "one_sided": false,
+     "evidence": null
+    },
+    {
+     "analysis_index": 4,
+     "one_sided": false,
+     "evidence": null
+    },
+    {
+     "analysis_index": 5,
+     "one_sided": false,
+     "evidence": null
+    }
+   ],
+   "j7": {
+    "outcome_type": "EFFICACY",
+    "evidence": {
+     "path": "resultsSection.outcomeMeasuresModule.outcomeMeasures[3].title",
+     "quote": "4-fold Rise in Serum RSV-neutralizing Antibody Titer"
+    }
+   }
   }
  ],
- "notes": "Outcome 1 (grade 2+ LRI) judged SAFETY because described as graded adverse events in a safety study; could be efficacy for an RSV vaccine."
+ "notes": "Outcome 1 (grade 2+ LRI) judged SAFETY because described as graded adverse events in a safety study; could be efficacy for an RSV vaccine.",
+ "rounds": [
+  {
+   "round": "r2",
+   "agent": "A"
+  }
+ ]
 }

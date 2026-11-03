@@ -1,0 +1,131 @@
+{
+ "nct_id": "NCT04607668",
+ "title": "Trilaciclib, a CDK 4/6 Inhibitor, in Patients Receiving FOLFOXIRI/Bevacizumab for Metastatic Colorectal Cancer (mCRC):",
+ "official_title": "PRESERVE 1: A Phase 3 Randomized, Double-blind Trial of Trilaciclib Versus Placebo in Patients Receiving FOLFOXIRI/Bevacizumab for Metastatic Colorectal Cancer",
+ "conditions": [
+  "Colorectal Cancer Metastatic",
+  "Myelosuppression-Adult",
+  "Chemotherapeutic Toxicity"
+ ],
+ "phases": [
+  "PHASE3"
+ ],
+ "sponsor": {
+  "name": "G1 Therapeutics, Inc.",
+  "class": "INDUSTRY"
+ },
+ "start": "2021-01-06",
+ "completion": "2023-03-31",
+ "why_stopped": "The Sponsor made the decision to terminate the study and complete the final analysis for available data.",
+ "enrollment": {
+  "count": 326,
+  "type": "ACTUAL"
+ },
+ "arm_groups": [
+  {
+   "label": "trilaciclib + FOLFOXIRI/bevacizumab",
+   "type": "EXPERIMENTAL",
+   "description": "During Induction the following study drugs are administered on Day 1:\n\nIrinotecan - IV, Oxaliplatin - IV, Leucovorin- IV, Fluorouracil - continuous infusion (CI) over 46 to 48 hours beginning on Day 1, Bevacizumab - IV\n\nFollowing completion of Induction, patients will continue in Maintenance, where they will continue to receive trilaciclib per randomization allocation at study entry. Trilaciclib will be administered prior to infusional- 5FU/leucovorin/bevacizumab at the same dose and schedule used during Induction.",
+   "interventionNames": [
+    "Drug: Trilaciclib"
+   ]
+  },
+  {
+   "label": "placebo + FOLFOXIRI/bevacizumab",
+   "type": "PLACEBO_COMPARATOR",
+   "description": "The subjects in the placebo arm will follow the same schedule as the trilaciclib arm, but will receive placebo instead of trilaciclib.",
+   "interventionNames": [
+    "Drug: Placebo"
+   ]
+  }
+ ],
+ "interventions": [
+  {
+   "type": "DRUG",
+   "name": "Trilaciclib",
+   "other_names": [
+    "G1T28",
+    "CDK 4/6 inhibitor"
+   ]
+  }
+ ],
+ "signal": {
+  "outcome_index": 0,
+  "title": "Duration of Severe Neutropenia (DSN)",
+  "time_frame": "Cycles 1 to 4 (14-day cycles up to 56 days)",
+  "param_type": "MEAN",
+  "unit": "days",
+  "groups": {
+   "OG000": "Trilaciclib + FOLFOXIRI/Bevacizumab",
+   "OG001": "Placebo + FOLFOXIRI/Bevacizumab"
+  },
+  "comparisons": [
+   {
+    "level": "A",
+    "groups": [
+     "OG000"
+    ],
+    "controls": [
+     "OG001"
+    ],
+    "significant": true,
+    "direction": 1,
+    "p": null,
+    "p_raw": "<0.001",
+    "test": "posted_p",
+    "ci": null
+   }
+  ],
+  "threshold": 0.05
+ },
+ "j1_subtype": "UNSPECIFIED_SPONSOR_DECISION",
+ "openfda": {
+  "Trilaciclib": {
+   "drugsfda": [
+    {
+     "application": "NDA214200",
+     "sponsor": "PHARMACOSMOS",
+     "brand": [
+      "COSELA"
+     ],
+     "products": [
+      "COSELA"
+     ],
+     "first_approval": "20210212"
+    }
+   ],
+   "labels": [
+    {
+     "generic": [
+      "TRILACICLIB"
+     ],
+     "brand": [
+      "COSELA"
+     ],
+     "indications": "1 INDICATIONS AND USAGE COSELA is indicated to decrease the incidence of chemotherapy-induced myelosuppression in adult patients when administered prior to a platinum/etoposide-containing regimen or topotecan-containing regimen for extensive-stage small cell lung cancer (ES-SCLC). COSELA is a kinase inhibitor indicated to decrease the incidence of chemotherapy-induced myelosuppression in adult patients when administered prior to a platinum/etoposide-containing regimen or topotecan-containing regimen for extensive-stage small cell lung cancer. ( 1 )"
+    },
+    {
+     "generic": [
+      "TRILACICLIB"
+     ],
+     "brand": [
+      "COSELA"
+     ],
+     "indications": "1 INDICATIONS AND USAGE COSELA is indicated to decrease the incidence of chemotherapy-induced myelosuppression in adult patients when administered prior to a platinum/etoposide-containing regimen or topotecan-containing regimen for extensive-stage small cell lung cancer (ES-SCLC). COSELA is a kinase inhibitor indicated to decrease the incidence of chemotherapy-induced myelosuppression in adult patients when administered prior to a platinum/etoposide-containing regimen or topotecan-containing regimen for extensive-stage small cell lung cancer. ( 1 )"
+    }
+   ]
+  },
+  "CDK 4/6 inhibitor": {
+   "drugsfda": {
+    "_http_error": 404
+   },
+   "labels": {
+    "_http_error": 404
+   }
+  }
+ },
+ "later_studies": {
+  "Trilaciclib | Colorectal Cancer Metastatic": [],
+  "Trilaciclib | Myelosuppression-Adult": []
+ }
+}

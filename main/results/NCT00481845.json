@@ -1,0 +1,35 @@
+{
+ "nct_id": "NCT00481845",
+ "per_outcome": [
+  {
+   "outcome_index": 0,
+   "category": "NOT_ASSESSABLE",
+   "reason": "NO_DENOMINATOR",
+   "m": 1,
+   "threshold": 0.05,
+   "class_index": 0,
+   "comparisons": [
+    {
+     "level": "B",
+     "groups": [
+      "OG000"
+     ],
+     "significant": null,
+     "reason": "NO_DENOMINATOR"
+    }
+   ]
+  }
+ ],
+ "strict_first": {
+  "category": "NOT_ASSESSABLE",
+  "reason": "NO_DENOMINATOR"
+ },
+ "category": "NOT_ASSESSABLE",
+ "reason": "NO_DENOMINATOR",
+ "outcome_index": null,
+ "efficacy_only": {
+  "category": "NOT_ASSESSABLE",
+  "reason": "NO_ASSESSABLE_EFFICACY_OUTCOME",
+  "outcome_index": null
+ }
+}

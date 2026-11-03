@@ -1,0 +1,144 @@
+{
+ "nct_id": "NCT03440372",
+ "title": "Induction Study #1 of Oral Ozanimod as Induction Therapy for Moderately to Severely Active Crohn's Disease",
+ "official_title": "Induction Study #1 - A Phase 3, Multicenter, Randomized, Double-Blind, Placebo-Controlled Study of Oral Ozanimod as Induction Therapy for Moderately to Severely Active Crohn's Disease",
+ "conditions": [
+  "Crohn Disease"
+ ],
+ "phases": [
+  "PHASE3"
+ ],
+ "sponsor": {
+  "name": "Celgene",
+  "class": "INDUSTRY"
+ },
+ "start": "2018-02-27",
+ "completion": "2024-10-01",
+ "why_stopped": "Business objectives have changed.",
+ "enrollment": {
+  "count": 625,
+  "type": "ACTUAL"
+ },
+ "arm_groups": [
+  {
+   "label": "Administration of oral Ozanimod",
+   "type": "EXPERIMENTAL",
+   "interventionNames": [
+    "Drug: Ozanimod"
+   ]
+  },
+  {
+   "label": "Administration of Placebo",
+   "type": "PLACEBO_COMPARATOR",
+   "interventionNames": [
+    "Other: Placebo"
+   ]
+  }
+ ],
+ "interventions": [
+  {
+   "type": "DRUG",
+   "name": "Ozanimod",
+   "other_names": []
+  }
+ ],
+ "signal": {
+  "outcome_index": 0,
+  "title": "Percent of Participants With a Crohn's Disease Activity Index (CDAI) Score < 150 at Week 12",
+  "time_frame": "At Week 12",
+  "param_type": "NUMBER",
+  "unit": "Percentage of Participants",
+  "groups": {
+   "OG000": "Treatment 1",
+   "OG001": "Treatment 2"
+  },
+  "comparisons": [
+   {
+    "level": "A",
+    "groups": [
+     "OG000"
+    ],
+    "controls": [
+     "OG001"
+    ],
+    "significant": true,
+    "direction": 1,
+    "p": null,
+    "p_raw": "0.0049",
+    "test": "posted_p",
+    "ci": null
+   }
+  ],
+  "threshold": 0.05
+ },
+ "j1_subtype": "EXPLICIT_BUSINESS",
+ "openfda": {
+  "Ozanimod": {
+   "drugsfda": [
+    {
+     "application": "NDA209899",
+     "sponsor": "BRISTOL",
+     "brand": [
+      "ZEPOSIA 7-DAY STARTER PACK",
+      "ZEPOSIA",
+      "ZEPOSIA STARTER KIT"
+     ],
+     "products": [
+      "ZEPOSIA",
+      "ZEPOSIA",
+      "ZEPOSIA"
+     ],
+     "first_approval": "20200325"
+    }
+   ],
+   "labels": [
+    {
+     "generic": [
+      "OZANIMOD HYDROCHLORIDE"
+     ],
+     "brand": [
+      "ZEPOSIA 7-Day Starter Pack",
+      "ZEPOSIA",
+      "ZEPOSIA Starter Kit"
+     ],
+     "indications": "1 INDICATIONS AND USAGE ZEPOSIA is indicated for the treatment of: relapsing forms of multiple sclerosis (MS), to include clinically isolated syndrome, relapsing-remitting disease, and active secondary progressive disease, in adults. moderately to severely active ulcerative colitis (UC) in adults. ZEPOSIA is a sphingosine 1-phosphate receptor modulator indicated for the treatment of: Relapsing forms of multiple sclerosis (MS), to include clinically isolated syndrome, relapsing-remitting disease, and active secondary progressive disease, in adults. ( 1 ) Moderately to severely active ulcerative colitis (UC) in adults. ( 1 )"
+    }
+   ]
+  }
+ },
+ "later_studies": {
+  "Ozanimod | Crohn Disease": [
+   {
+    "nct_id": "NCT06089590",
+    "title": "Ibd CAncer and seRious Infections in France (I-CARE 2)",
+    "status": "RECRUITING",
+    "start": "2024-01-25",
+    "phases": null,
+    "interventions": [
+     "Non-interventional"
+    ],
+    "conditions": [
+     "IBD",
+     "Ulcerative Colitis",
+     "Crohn Disease"
+    ]
+   },
+   {
+    "nct_id": "NCT03440385",
+    "title": "Induction Study #2 of Oral Ozanimod as Induction Therapy for Moderately to Severely Active Crohn's Disease",
+    "status": "COMPLETED",
+    "start": "2018-03-07",
+    "phases": [
+     "PHASE3"
+    ],
+    "interventions": [
+     "Ozanimod",
+     "Placebo"
+    ],
+    "conditions": [
+     "Crohn Disease"
+    ]
+   }
+  ]
+ }
+}

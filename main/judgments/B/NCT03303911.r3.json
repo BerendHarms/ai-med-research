@@ -1,0 +1,49 @@
+{
+  "nct_id": "NCT03303911",
+  "schema_version": "1.3",
+  "agent": "B",
+  "model": "claude-opus-5-5",
+  "j1": {"category": "ENROLLMENT", "subtype": null, "evidence": {"path": "protocolSection.statusModule.whyStopped", "quote": "It has been difficult to recruit participants meeting study entry criteria"}},
+  "outcomes": [
+    {
+      "outcome_index": 7,
+      "j2": {"experimental_group_ids": ["OG000", "OG001"], "control_group_id": null, "pooled_control_group_ids": [],
+             "evidence": [
+               {"path": "resultsSection.outcomeMeasuresModule.outcomeMeasures[7].groups[0].title", "quote": "[INTERVENTION_1] 1.5 mg"},
+               {"path": "resultsSection.outcomeMeasuresModule.outcomeMeasures[7].groups[1].title", "quote": "[INTERVENTION_1] 3.0 mg"}
+             ]},
+      "j3": {"comparison_type": "NO_CONTROL", "evidence": {"path": "protocolSection.armsInterventionsModule.armGroups[1].description", "quote": "Multiple doses of 3.0 mg [INTERVENTION_1] administered per 25-day schedule"}},
+      "j4": {"better": null, "favorable_category_index": null, "evidence": {"path": "resultsSection.outcomeMeasuresModule.outcomeMeasures[7].title", "quote": "Apparent Terminal Elimination Half-Life (t1/2)"}},
+      "j5": {"class_index": null, "evidence": null},
+      "j6": [],
+      "j7": {"outcome_type": "PHARMACOKINETIC", "evidence": {"path": "resultsSection.outcomeMeasuresModule.outcomeMeasures[7].title", "quote": "Apparent Terminal Elimination Half-Life (t1/2)"}}
+    },
+    {
+      "outcome_index": 8,
+      "j2": {"experimental_group_ids": ["OG000", "OG001"], "control_group_id": null, "pooled_control_group_ids": [],
+             "evidence": [
+               {"path": "resultsSection.outcomeMeasuresModule.outcomeMeasures[8].groups[0].title", "quote": "[INTERVENTION_1] 1.5 mg"},
+               {"path": "resultsSection.outcomeMeasuresModule.outcomeMeasures[8].groups[1].title", "quote": "[INTERVENTION_1] 3.0 mg"}
+             ]},
+      "j3": {"comparison_type": "NO_CONTROL", "evidence": {"path": "protocolSection.armsInterventionsModule.armGroups[1].description", "quote": "Multiple doses of 3.0 mg [INTERVENTION_1] administered per 25-day schedule"}},
+      "j4": {"better": "LOWER", "favorable_category_index": null, "evidence": {"path": "resultsSection.outcomeMeasuresModule.outcomeMeasures[8].title", "quote": "Number of Cigarettes Smoked Daily During Treatment"}},
+      "j5": {"class_index": 26, "evidence": {"path": "resultsSection.outcomeMeasuresModule.outcomeMeasures[8].classes[26].title", "quote": "Day 26"}},
+      "j6": [],
+      "j7": {"outcome_type": "EFFICACY", "evidence": {"path": "resultsSection.outcomeMeasuresModule.outcomeMeasures[8].title", "quote": "Number of Cigarettes Smoked Daily During Treatment"}}
+    },
+    {
+      "outcome_index": 9,
+      "j2": {"experimental_group_ids": ["OG000", "OG001"], "control_group_id": null, "pooled_control_group_ids": [],
+             "evidence": [
+               {"path": "resultsSection.outcomeMeasuresModule.outcomeMeasures[9].groups[0].title", "quote": "[INTERVENTION_1] 1.5 mg"},
+               {"path": "resultsSection.outcomeMeasuresModule.outcomeMeasures[9].groups[1].title", "quote": "[INTERVENTION_1] 3.0 mg"}
+             ]},
+      "j3": {"comparison_type": "NO_CONTROL", "evidence": {"path": "protocolSection.armsInterventionsModule.armGroups[1].description", "quote": "Multiple doses of 3.0 mg [INTERVENTION_1] administered per 25-day schedule"}},
+      "j4": {"better": "LOWER", "favorable_category_index": null, "evidence": {"path": "resultsSection.outcomeMeasuresModule.outcomeMeasures[9].title", "quote": "Change From Baseline in Number of Cigarettes Smoked Daily"}},
+      "j5": {"class_index": 25, "evidence": {"path": "resultsSection.outcomeMeasuresModule.outcomeMeasures[9].classes[25].title", "quote": "Day 26"}},
+      "j6": [],
+      "j7": {"outcome_type": "EFFICACY", "evidence": {"path": "resultsSection.outcomeMeasuresModule.outcomeMeasures[9].title", "quote": "Change From Baseline in Number of Cigarettes Smoked Daily"}}
+    }
+  ],
+  "notes": "J7 outcomes 8-9: cigarette count in smokers (condition Smoking Cessation) taken as EFFICACY, though the brief title calls the study pharmacodynamic."
+}

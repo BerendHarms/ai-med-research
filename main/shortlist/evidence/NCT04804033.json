@@ -1,0 +1,129 @@
+{
+ "nct_id": "NCT04804033",
+ "title": "A Study to Evaluate the Efficacy and Safety of Oral Zavegepant in Migraine Prevention",
+ "official_title": "A Phase 2/3 Randomized, Double-Blind, Placebo- Controlled Study to Evaluate the Efficacy and Safety of Oral Zavegepant in Migraine Prevention",
+ "conditions": [
+  "Migraine"
+ ],
+ "phases": [
+  "PHASE2",
+  "PHASE3"
+ ],
+ "sponsor": {
+  "name": "Pfizer",
+  "class": "INDUSTRY"
+ },
+ "start": "2021-03-26",
+ "completion": "2024-03-21",
+ "why_stopped": "Strategic decision to discontinue the study based on adjusted clinical development plan. This decision is not based on any safety concerns.",
+ "enrollment": {
+  "count": 1753,
+  "type": "ACTUAL"
+ },
+ "arm_groups": [
+  {
+   "label": "BHV-3500 200mg",
+   "type": "ACTIVE_COMPARATOR",
+   "description": "Zavegepant 200mg oral soft gel capsule.",
+   "interventionNames": [
+    "Drug: BHV-3500 (zavegepant)"
+   ]
+  },
+  {
+   "label": "Placebo 200mg",
+   "type": "PLACEBO_COMPARATOR",
+   "description": "Matching placebo 200mg oral soft gel capsule.",
+   "interventionNames": [
+    "Drug: Placebo"
+   ]
+  },
+  {
+   "label": "BHV-3500 100mg",
+   "type": "ACTIVE_COMPARATOR",
+   "description": "Zavegepant 100mg oral soft gel capsule.",
+   "interventionNames": [
+    "Drug: BHV-3500 (zavegepant)"
+   ]
+  },
+  {
+   "label": "Placebo 100mg",
+   "type": "PLACEBO_COMPARATOR",
+   "description": "Matching placebo 100mg oral soft gel capsule.",
+   "interventionNames": [
+    "Drug: Placebo"
+   ]
+  }
+ ],
+ "interventions": [
+  {
+   "type": "DRUG",
+   "name": "BHV-3500 (zavegepant)",
+   "other_names": []
+  }
+ ],
+ "signal": {
+  "outcome_index": 0,
+  "title": "Mean Change From Observation Phase (OP) in the Number of Migraine Days Per Month Over Entire DBT Phase (Weeks 1 to 12)",
+  "time_frame": "Observation Phase: 28 days prior to randomization and baseline; Entire DBT Phase: 12 weeks (Week 1 through 12)",
+  "param_type": "LEAST_SQUARES_MEAN",
+  "unit": "Migraine Days per Month",
+  "groups": {
+   "OG000": "Zavegepant 100 mg (DBT)",
+   "OG001": "Zavegepant 200 mg (DBT)",
+   "OG002": "Placebo Pooled (DBT)"
+  },
+  "comparisons": [
+   {
+    "level": "A",
+    "groups": [
+     "OG000"
+    ],
+    "controls": [
+     "OG002"
+    ],
+    "significant": true,
+    "direction": 1,
+    "p": null,
+    "p_raw": null,
+    "test": "posted_ci",
+    "ci": [
+     -2.72,
+     -0.12
+    ]
+   },
+   {
+    "level": "A",
+    "groups": [
+     "OG001"
+    ],
+    "controls": [
+     "OG002"
+    ],
+    "significant": false,
+    "direction": 1,
+    "p": null,
+    "p_raw": null,
+    "test": "posted_ci",
+    "ci": [
+     -2.07,
+     0.69
+    ]
+   }
+  ],
+  "threshold": 0.025
+ },
+ "j1_subtype": "EXPLICIT_BUSINESS",
+ "openfda": {
+  "BHV-3500 (zavegepant)": {
+   "drugsfda": {
+    "_http_error": 404
+   },
+   "labels": {
+    "_http_error": 404
+   }
+  }
+ },
+ "later_studies": {
+  "BHV-3500 (zavegepant) | Migraine": []
+ }
+}

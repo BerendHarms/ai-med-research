@@ -1,0 +1,282 @@
+{
+ "nct_id": "NCT03386344",
+ "title": "Efficacy and Bone Safety of Sotagliflozin 400 and 200 mg Versus Placebo in Participants With Type 2 Diabetes Mellitus Who Have Inadequate Glycemic Control",
+ "official_title": "A 26-week Randomized, Double-blind, Placebo-controlled, Parallel-group, Multicenter, Phase 3 Study With a 78-week Extension Period to Evaluate the Efficacy and Bone Safety of Sotagliflozin in Patients 55 Years or Older With Type 2 Diabetes Mellitus and Inadequate Glycemic Control",
+ "conditions": [
+  "Type 2 Diabetes Mellitus"
+ ],
+ "phases": [
+  "PHASE3"
+ ],
+ "sponsor": {
+  "name": "Lexicon Pharmaceuticals",
+  "class": "INDUSTRY"
+ },
+ "start": "2018-02-19",
+ "completion": "2020-05-30",
+ "why_stopped": "Study terminated prematurely for financial reasons and Covid-19 pandemic.",
+ "enrollment": {
+  "count": 376,
+  "type": "ACTUAL"
+ },
+ "arm_groups": [
+  {
+   "label": "Placebo",
+   "type": "PLACEBO_COMPARATOR",
+   "description": "Following a 2 week run-in period, participants were randomized to matching placebo to sotagliflozin administered as 2 tablets, once daily, before the first meal of the day, for up to 26 weeks in the Core Treatment Period. Participants were eligible to continue treatment in the Extension Period. The total treatment duration was planned for up to 106 weeks.",
+   "interventionNames": [
+    "Drug: Placebo"
+   ]
+  },
+  {
+   "label": "Sotagliflozin 200 mg",
+   "type": "EXPERIMENTAL",
+   "description": "Following a 2 week run-in period, participants were randomized to Sotagliflozin 200 mg administered as 1 sotagliflozin tablet and 1 matching placebo tablet, once daily, before the first meal of the day, for up to 26 weeks in the Core Treatment Period. Participants were eligible to continue treatment in the Extension Period. The total treatment duration was planned for up to 104 weeks.",
+   "interventionNames": [
+    "Drug: Sotagliflozin",
+    "Drug: Placebo"
+   ]
+  },
+  {
+   "label": "Sotagliflozin 400 mg",
+   "type": "EXPERIMENTAL",
+   "description": "Following a 2 week run-in period, participants were randomized to Sotagliflozin 400 mg administered as two 200 mg sotagliflozin tablets, once daily, before the first meal of the day, for up to 26 weeks in the Core Treatment Period. Participants were eligible to continue treatment in the Extension Period. The total treatment duration was planned for up to 104 weeks.",
+   "interventionNames": [
+    "Drug: Sotagliflozin"
+   ]
+  }
+ ],
+ "interventions": [
+  {
+   "type": "DRUG",
+   "name": "Sotagliflozin",
+   "other_names": [
+    "SAR439954"
+   ]
+  }
+ ],
+ "signal": {
+  "outcome_index": 0,
+  "title": "Change From Baseline in Hemoglobin A1c (HbA1c) at Week 26",
+  "time_frame": "Baseline to Week 26",
+  "param_type": "LEAST_SQUARES_MEAN",
+  "unit": "percentage of HbA1c",
+  "groups": {
+   "OG000": "Placebo",
+   "OG001": "Sotagliflozin 200 mg",
+   "OG002": "Sotagliflozin 400 mg"
+  },
+  "comparisons": [
+   {
+    "level": "A",
+    "groups": [
+     "OG001"
+    ],
+    "controls": [
+     "OG000"
+    ],
+    "significant": true,
+    "direction": 1,
+    "p": null,
+    "p_raw": "<0.0001",
+    "test": "posted_p",
+    "ci": null
+   },
+   {
+    "level": "A",
+    "groups": [
+     "OG002"
+    ],
+    "controls": [
+     "OG000"
+    ],
+    "significant": true,
+    "direction": 1,
+    "p": null,
+    "p_raw": "<0.0001",
+    "test": "posted_p",
+    "ci": null
+   }
+  ],
+  "threshold": 0.025
+ },
+ "j1_subtype": "FUNDING",
+ "openfda": {
+  "Sotagliflozin": {
+   "drugsfda": [
+    {
+     "application": "NDA216203",
+     "sponsor": "LEXICON PHARMS INC",
+     "brand": [
+      "INPEFA"
+     ],
+     "products": [
+      "INPEFA",
+      "INPEFA"
+     ],
+     "first_approval": "20230526"
+    }
+   ],
+   "labels": [
+    {
+     "generic": [
+      "SOTAGLIFLOZIN"
+     ],
+     "brand": [
+      "INPEFA"
+     ],
+     "indications": "1 INDICATIONS AND USAGE INPEFA is indicated to reduce the risk of cardiovascular death, hospitalization for heart failure, and urgent heart failure visit in adults with: heart failure or type 2 diabetes mellitus, chronic kidney disease, and other cardiovascular risk factors INPEFA is a sodium-glucose cotransporter 2 (SGLT2) inhibitor indicated to reduce the risk of cardiovascular death, hospitalization for heart failure, and urgent heart failure visit in adults with: heart failure ( 1 ) or type 2 diabetes mellitus, chronic kidney disease, and other cardiovascular risk factors ( 1 )"
+    }
+   ]
+  }
+ },
+ "later_studies": {
+  "Sotagliflozin | Type 2 Diabetes Mellitus": [
+   {
+    "nct_id": "NCT07325201",
+    "title": "Mitigating DKA in Type 1 Diabetes for Safe Use of SGLT Inhibitors Using Dual Continuous Ketone and Glucose Monitoring.",
+    "status": "NOT_YET_RECRUITING",
+    "start": "2027-01",
+    "phases": [
+     "PHASE2"
+    ],
+    "interventions": [
+     "Sotagliflozin initiation"
+    ],
+    "conditions": [
+     "Type 1 Diabetes Mellitus",
+     "Chronic Kidney Disease (CKD) With Diabetes Mellitus (DM)",
+     "Chronic Kidney Disease",
+     "Diabetic Ketoacidosis",
+     "Ketones"
+    ]
+   },
+   {
+    "nct_id": "NCT07547878",
+    "title": "Rapid and Simultaneous Initiation of Four Guideline-Directed CKD Therapies (RAPID-CKD)",
+    "status": "ENROLLING_BY_INVITATION",
+    "start": "2026-04-08",
+    "phases": [
+     "PHASE4"
+    ],
+    "interventions": [
+     "Finerenone",
+     "Semaglutide",
+     "Lotensin",
+     "Capoten",
+     "Enalapril",
+     "Monopril",
+     "Lisinopril",
+     "Univasc",
+     "Aceon",
+     "Accupril",
+     "Altace",
+     "Mavik",
+     "Edarbi",
+     "Atacand",
+     "Avapro",
+     "Cozaar",
+     "Benicar",
+     "Micardis",
+     "Diovan",
+     "Invokana",
+     "Farxiga",
+     "Jardiance",
+     "Ertugliflozin",
+     "Brenzavvy",
+     "Sotagliflozin"
+    ],
+    "conditions": [
+     "Chronic Kidney Disease",
+     "Type 2 Diabetes"
+    ]
+   },
+   {
+    "nct_id": "NCT03802487",
+    "title": "Study To Determine Bioavailability of Sotagliflozin in Healthy Male and Female Subjects",
+    "status": "COMPLETED",
+    "start": "2019-01-14",
+    "phases": [
+     "PHASE1"
+    ],
+    "interventions": [
+     "Sotagliflozin (SAR439954)",
+     "14C-microtracer",
+     "Charcoal"
+    ],
+    "conditions": [
+     "Type 2 Diabetes Mellitus",
+     "Healthy Subjects"
+    ]
+   },
+   {
+    "nct_id": "NCT07421518",
+    "title": "Ketone Monitoring Approaches for Diabetic Ketoacidosis Risk Mitigation in People With T1D on Adjunctive SGLT-2 Inhibitors",
+    "status": "NOT_YET_RECRUITING",
+    "start": "2026-06",
+    "phases": [
+     "PHASE2"
+    ],
+    "interventions": [
+     "SGLT-2 inhibitor (Sotagliflozin)",
+     "Insulin withdrawal test (IWT)"
+    ],
+    "conditions": [
+     "Type 1 Diabetes",
+     "Type 2 Diabetes"
+    ]
+   },
+   {
+    "nct_id": "NCT03462069",
+    "title": "Comparison of Pharmacodynamic Effects of Sotagliflozin and Empagliflozin in T2DM Patients With Mild to Moderate Hypertension",
+    "status": "COMPLETED",
+    "start": "2018-03-12",
+    "phases": [
+     "PHASE2"
+    ],
+    "interventions": [
+     "Sotagliflozin (SAR439954)",
+     "Placebo",
+     "Empagliflozin",
+     "Placebo"
+    ],
+    "conditions": [
+     "Diabetes Mellitus"
+    ]
+   },
+   {
+    "nct_id": "NCT06435156",
+    "title": "Sotagliflozin in Patients With Heart Failure Symptoms and Type 1 Diabetes",
+    "status": "RECRUITING",
+    "start": "2025-01-28",
+    "phases": [
+     "PHASE2"
+    ],
+    "interventions": [
+     "Sotagliflozin",
+     "Placebo"
+    ],
+    "conditions": [
+     "Type 1 Diabetes",
+     "Heart Failure"
+    ]
+   },
+   {
+    "nct_id": "NCT03776227",
+    "title": "A Bioequivalence Study Testing Two Formulations of Sotagliflozin in Healthy Male and Female Subjects Under Fasted Conditions",
+    "status": "COMPLETED",
+    "start": "2019-01-25",
+    "phases": [
+     "PHASE1"
+    ],
+    "interventions": [
+     "sotagliflozin (SAR439954)"
+    ],
+    "conditions": [
+     "Type 2 Diabetes Mellitus",
+     "Healthy Subjects"
+    ]
+   }
+  ]
+ }
+}

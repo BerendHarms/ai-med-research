@@ -158,7 +158,311 @@
      "quote": "Change From Baseline in PFT: Forced Expiratory Volume"
     }
    }
+  },
+  {
+   "outcome_index": 4,
+   "j2": {
+    "experimental_group_ids": [
+     "OG001",
+     "OG002"
+    ],
+    "control_group_id": "OG000",
+    "pooled_control_group_ids": [],
+    "evidence": [
+     {
+      "path": "resultsSection.outcomeMeasuresModule.outcomeMeasures[4].groups[0].title",
+      "quote": "Pooled Placebo"
+     },
+     {
+      "path": "resultsSection.outcomeMeasuresModule.outcomeMeasures[4].groups[1].title",
+      "quote": "Cohort 1: [INTERVENTION_1]"
+     },
+     {
+      "path": "resultsSection.outcomeMeasuresModule.outcomeMeasures[4].groups[2].title",
+      "quote": "Cohort 2: [INTERVENTION_1]"
+     }
+    ]
+   },
+   "j3": {
+    "comparison_type": "SUPERIORITY",
+    "evidence": null
+   },
+   "j4": {
+    "better": "HIGHER",
+    "favorable_category_index": null,
+    "evidence": {
+     "path": "resultsSection.outcomeMeasuresModule.outcomeMeasures[4].title",
+     "quote": "Change From Baseline in PFT: FEV1/FVC Ratio"
+    }
+   },
+   "j5": {
+    "class_index": null,
+    "evidence": null
+   },
+   "j6": [],
+   "j7": {
+    "outcome_type": "SAFETY",
+    "evidence": {
+     "path": "resultsSection.outcomeMeasuresModule.outcomeMeasures[4].title",
+     "quote": "Change From Baseline in PFT: FEV1/FVC Ratio"
+    }
+   }
+  },
+  {
+   "outcome_index": 5,
+   "j2": {
+    "experimental_group_ids": [
+     "OG001",
+     "OG002"
+    ],
+    "control_group_id": "OG000",
+    "pooled_control_group_ids": [],
+    "evidence": [
+     {
+      "path": "resultsSection.outcomeMeasuresModule.outcomeMeasures[5].groups[0].title",
+      "quote": "Pooled Placebo"
+     },
+     {
+      "path": "resultsSection.outcomeMeasuresModule.outcomeMeasures[5].groups[1].title",
+      "quote": "Cohort 1: [INTERVENTION_1]"
+     },
+     {
+      "path": "resultsSection.outcomeMeasuresModule.outcomeMeasures[5].groups[2].title",
+      "quote": "Cohort 2: [INTERVENTION_1]"
+     }
+    ]
+   },
+   "j3": {
+    "comparison_type": "SUPERIORITY",
+    "evidence": null
+   },
+   "j4": {
+    "better": "HIGHER",
+    "favorable_category_index": null,
+    "evidence": {
+     "path": "resultsSection.outcomeMeasuresModule.outcomeMeasures[5].title",
+     "quote": "Diffusing Capacity of the Lungs for Carbon Monoxide (DLCO)"
+    }
+   },
+   "j5": {
+    "class_index": null,
+    "evidence": null
+   },
+   "j6": [],
+   "j7": {
+    "outcome_type": "SAFETY",
+    "evidence": {
+     "path": "resultsSection.outcomeMeasuresModule.outcomeMeasures[5].title",
+     "quote": "Change From Baseline in PFT: Diffusing Capacity of the Lungs"
+    }
+   }
+  },
+  {
+   "outcome_index": 6,
+   "j2": {
+    "experimental_group_ids": [
+     "OG001",
+     "OG002"
+    ],
+    "control_group_id": "OG000",
+    "pooled_control_group_ids": [],
+    "evidence": [
+     {
+      "path": "resultsSection.outcomeMeasuresModule.outcomeMeasures[6].groups[0].title",
+      "quote": "Pooled Placebo"
+     },
+     {
+      "path": "resultsSection.outcomeMeasuresModule.outcomeMeasures[6].groups[1].title",
+      "quote": "Cohort 1: [INTERVENTION_1]"
+     },
+     {
+      "path": "resultsSection.outcomeMeasuresModule.outcomeMeasures[6].groups[2].title",
+      "quote": "Cohort 2: [INTERVENTION_1]"
+     }
+    ]
+   },
+   "j3": {
+    "comparison_type": "SUPERIORITY",
+    "evidence": null
+   },
+   "j4": {
+    "better": null,
+    "favorable_category_index": null,
+    "evidence": {
+     "path": "resultsSection.outcomeMeasuresModule.outcomeMeasures[6].description",
+     "quote": "Change from baseline (Day 1) to week 96 in mean heart rate"
+    }
+   },
+   "j5": {
+    "class_index": null,
+    "evidence": null
+   },
+   "j6": [],
+   "j7": {
+    "outcome_type": "SAFETY",
+    "evidence": {
+     "path": "resultsSection.outcomeMeasuresModule.outcomeMeasures[6].title",
+     "quote": "12 -Lead Electrochardiograms (ECGs): Mean Heart Rate"
+    }
+   }
+  },
+  {
+   "outcome_index": 7,
+   "j2": {
+    "experimental_group_ids": [
+     "OG001",
+     "OG002"
+    ],
+    "control_group_id": "OG000",
+    "pooled_control_group_ids": [],
+    "evidence": [
+     {
+      "path": "resultsSection.outcomeMeasuresModule.outcomeMeasures[7].groups[0].title",
+      "quote": "Pooled Placebo"
+     },
+     {
+      "path": "resultsSection.outcomeMeasuresModule.outcomeMeasures[7].groups[1].title",
+      "quote": "Cohort 1: [INTERVENTION_1]"
+     },
+     {
+      "path": "resultsSection.outcomeMeasuresModule.outcomeMeasures[7].groups[2].title",
+      "quote": "Cohort 2: [INTERVENTION_1]"
+     }
+    ]
+   },
+   "j3": {
+    "comparison_type": "SUPERIORITY",
+    "evidence": null
+   },
+   "j4": {
+    "better": null,
+    "favorable_category_index": null,
+    "evidence": {
+     "path": "resultsSection.outcomeMeasuresModule.outcomeMeasures[7].title",
+     "quote": "12 -Lead ECGs: Mean Ventricular Rate"
+    }
+   },
+   "j5": {
+    "class_index": null,
+    "evidence": null
+   },
+   "j6": [],
+   "j7": {
+    "outcome_type": "SAFETY",
+    "evidence": {
+     "path": "resultsSection.outcomeMeasuresModule.outcomeMeasures[7].title",
+     "quote": "Change From Baseline in 12 -Lead ECGs: Mean Ventricular Rate"
+    }
+   }
+  },
+  {
+   "outcome_index": 8,
+   "j2": {
+    "experimental_group_ids": [
+     "OG001",
+     "OG002"
+    ],
+    "control_group_id": "OG000",
+    "pooled_control_group_ids": [],
+    "evidence": [
+     {
+      "path": "resultsSection.outcomeMeasuresModule.outcomeMeasures[8].groups[0].title",
+      "quote": "Pooled Placebo"
+     },
+     {
+      "path": "resultsSection.outcomeMeasuresModule.outcomeMeasures[8].groups[1].title",
+      "quote": "Cohort 1: [INTERVENTION_1]"
+     },
+     {
+      "path": "resultsSection.outcomeMeasuresModule.outcomeMeasures[8].groups[2].title",
+      "quote": "Cohort 2: [INTERVENTION_1]"
+     }
+    ]
+   },
+   "j3": {
+    "comparison_type": "SUPERIORITY",
+    "evidence": null
+   },
+   "j4": {
+    "better": null,
+    "favorable_category_index": null,
+    "evidence": {
+     "path": "resultsSection.outcomeMeasuresModule.outcomeMeasures[8].title",
+     "quote": "PR Interval, QRS Interval, QT Interval"
+    }
+   },
+   "j5": {
+    "class_index": null,
+    "evidence": null
+   },
+   "j6": [],
+   "j7": {
+    "outcome_type": "SAFETY",
+    "evidence": {
+     "path": "resultsSection.outcomeMeasuresModule.outcomeMeasures[8].title",
+     "quote": "Change From Baseline in 12 -Lead ECGs: PR Interval"
+    }
+   }
+  },
+  {
+   "outcome_index": 9,
+   "j2": {
+    "experimental_group_ids": [
+     "OG001",
+     "OG002"
+    ],
+    "control_group_id": "OG000",
+    "pooled_control_group_ids": [],
+    "evidence": [
+     {
+      "path": "resultsSection.outcomeMeasuresModule.outcomeMeasures[9].groups[0].title",
+      "quote": "Pooled Placebo"
+     },
+     {
+      "path": "resultsSection.outcomeMeasuresModule.outcomeMeasures[9].groups[1].title",
+      "quote": "Cohort 1: [INTERVENTION_1]"
+     },
+     {
+      "path": "resultsSection.outcomeMeasuresModule.outcomeMeasures[9].groups[2].title",
+      "quote": "Cohort 2: [INTERVENTION_1]"
+     }
+    ]
+   },
+   "j3": {
+    "comparison_type": "SUPERIORITY",
+    "evidence": null
+   },
+   "j4": {
+    "better": "HIGHER",
+    "favorable_category_index": 0,
+    "evidence": {
+     "path": "resultsSection.outcomeMeasuresModule.outcomeMeasures[9].description",
+     "quote": "categories:a) Normal, b) Abnormal, not clinically significant"
+    }
+   },
+   "j5": {
+    "class_index": null,
+    "evidence": null
+   },
+   "j6": [],
+   "j7": {
+    "outcome_type": "SAFETY",
+    "evidence": {
+     "path": "resultsSection.outcomeMeasuresModule.outcomeMeasures[9].title",
+     "quote": "Number of Participants With Physical Examination Findings"
+    }
+   }
   }
  ],
- "notes": "J7 idx 2,3: the title names AATLD (the liver disease) as the target; lung function marks a different disease that the drug may change, and it is measured in the safety population, so SAFETY under amendment m."
+ "notes": "J7 idx 2,3: the title names AATLD (the liver disease) as the target; lung function marks a different disease that the drug may change, and it is measured in the safety population, so SAFETY under amendment m.",
+ "rounds": [
+  {
+   "round": "r2",
+   "agent": "ADJUDICATOR"
+  },
+  {
+   "round": "r3",
+   "agent": "ADJUDICATOR"
+  }
+ ]
 }
