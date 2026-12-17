@@ -86,7 +86,7 @@ An **exploratory** check (not pre-registered) splits the assessable trials into 
 | Enrollment third | Primary | Comparator |
 |---|---|---|
 | Smallest | 3/108 (2.8%) | 8/173 (4.6%) |
-| Middle | 16/151 (10.6%) | 7/126 (5.6%) |
+| Middle | 16/152 (10.5%) | 7/126 (5.6%) |
 | Largest | 57/215 (26.5%) | 14/63 (22.2%) |
 
 The raw gap comes mostly from business-stopped trials being larger: they ran longer before the stop,
@@ -109,33 +109,35 @@ Method:
 - **Not done:** the pre-registered agent check and the one-page briefs (budget). Name matching misses
   code names and synonyms, so treat these as leads to check, not findings.
 
-Leads where a business reason is stated explicitly. Context in *italics* is recalled by the model and
-**not verified** in this run:
+Leads where a business reason is stated explicitly:
 
-| Trial | Drug | Condition | Signal (efficacy outcome) | Context to check |
-|---|---|---|---|---|
-| NCT05623345, NCT05905783 | izokibep | Psoriatic arthritis; hidradenitis suppurativa | ACR50 p < 0.0001; HiSCR p = 0.018 | *Sponsor ended the program for business reasons* |
-| NCT04115839 | filgotinib | Psoriatic arthritis | ACR20 response, p = 0.022 | *Approved in the EU and Japan for RA and UC; not for PsA* |
-| NCT04888585 | ABBV-154 | Rheumatoid arthritis | ACR50 p < 0.001 | — |
-| NCT03770728 | efpeglenatide | Type 2 diabetes | HbA1c change, p = 0.00005 | *Partner returned the rights* |
-| NCT04984876 | ligelizumab | Peanut allergy | Tolerated food challenge, p = 0.002 | — |
-| NCT04815967 | rimabotulinumtoxinB | Spasticity | Ashworth scale, p = 0.0013 | *Approved for cervical dystonia and sialorrhea, not spasticity* |
-| NCT04984278 | nabiximols | MS spasticity | Muscle tone, posted analysis | *Approved outside the US* |
-| NCT04804033 | zavegepant (oral) | Migraine prevention | Monthly migraine days | *Nasal form approved for acute migraine* |
-| NCT03702920 | plasma exchange with 5% albumin | Acute-on-chronic liver failure | Transplant-free survival, p = 0.021 | Procedure, not a drug |
-| NCT04607668 | trilaciclib | Myelosuppression, colorectal cancer | Duration of severe neutropenia, p < 0.001 | *Approved for another cancer (SCLC)* |
-| NCT05116787 | BCX9930 | PNH | Hemoglobin change, p = 0.0007 | — |
-| NCT05156125 | VTX002 | Ulcerative colitis | Clinical remission, p = 0.018 | — |
-| NCT03675776 | rapastinel | Major depression | MADRS change, p = 0.0066 | *Other phase 3 trials of the program were negative* |
-| NCT03530345 | neridronic acid | CRPS | Pain intensity, p = 0.011 | — |
-| NCT02201524 | abrocitinib (PF-04965842) | Plaque psoriasis | PASI change, p = 0.010 | *Approved for atopic dermatitis* |
+| Trial | Drug | Condition | Signal (efficacy outcome) |
+|---|---|---|---|
+| NCT05623345, NCT05905783 | izokibep | Psoriatic arthritis; hidradenitis suppurativa | ACR50 p < 0.0001; HiSCR p = 0.018 |
+| NCT04115839 | filgotinib | Psoriatic arthritis | ACR20 response, p = 0.022 |
+| NCT04888585 | ABBV-154 | Rheumatoid arthritis | ACR50 p < 0.001 |
+| NCT03770728 | efpeglenatide | Type 2 diabetes | HbA1c change, p = 0.00005 |
+| NCT04984876 | ligelizumab | Peanut allergy | Tolerated food challenge, p = 0.002 |
+| NCT04815967 | rimabotulinumtoxinB | Spasticity | Ashworth scale, p = 0.0013 |
+| NCT04984278 | nabiximols | MS spasticity | Muscle tone, posted analysis |
+| NCT04804033 | zavegepant (oral) | Migraine prevention | Monthly migraine days |
+| NCT03702920 | plasma exchange with 5% albumin (a procedure, not a drug) | Acute-on-chronic liver failure | Transplant-free survival, p = 0.021 |
+| NCT04607668 | trilaciclib | Myelosuppression, colorectal cancer | Duration of severe neutropenia, p < 0.001 |
+| NCT05116787 | BCX9930 | PNH | Hemoglobin change, p = 0.0007 |
+| NCT05156125 | VTX002 | Ulcerative colitis | Clinical remission, p = 0.018 |
+| NCT03675776 | rapastinel | Major depression | MADRS change, p = 0.0066 |
+| NCT03530345 | neridronic acid | CRPS | Pain intensity, p = 0.011 |
+| NCT02201524 | abrocitinib (PF-04965842) | Plaque psoriasis | PASI change, p = 0.010 |
 
-**Caution, from the same list.** Some "sponsor decision" stops probably hid a data reason:
-- tasquinimod (NCT02057666): *its phase 3 program showed no survival benefit*;
-- VX-814 (NCT04167345): *reported to have stopped for safety findings*;
-- lorcaserin in epilepsy (NCT04572243): *the drug was withdrawn from the US market*.
+**Caution, from the same list.** A vague stop reason can have a data or safety background. Three examples:
 
-Recalled, not verified. They show why the subtype analysis (S2) and a human check matter.
+- **Tasquinimod** (NCT02057666): in a separate phase 3 trial, it delayed progression but did not improve survival, and the companies stopped its development in prostate cancer ([report](https://www.onclive.com/view/tasquinimod-development-in-mcrpc-halted-after-phase-iii-study-falls-short)).
+- **VX-814** (NCT04167345): the sponsor stopped development because of safety and drug-level data, with raised liver enzymes in several patients ([press release](https://investors.vrtx.com/news-releases/news-release-details/vertex-provides-update-its-clinical-programs-targeting-alpha-1)).
+- **Lorcaserin** in epilepsy (NCT04572243): the FDA asked for its withdrawal as a weight-loss drug in February 2020 because of a cancer risk ([FDA](https://www.fda.gov/drugs/drug-safety-communications/fda-requests-withdrawal-weight-loss-drug-belviq-belviq-xr-lorcaserin-market)). Whether that led to this stop was not checked.
+
+These examples show why the subtype analysis (S2) and a human check matter.
+
+*Edited 2026-12-17: the first version had a column of context that the model recalled and nobody had checked. That column is removed, and these three examples now have sources. A recount of the exploratory size table corrected one cell (middle third, primary: 16/151 became 16/152, so the thirds add up to 475). No pre-registered result changed.*
 
 Every lead is a **research hypothesis only, not medical advice**. Each comes from a single, often
 small, terminated trial. Among 475 assessable business-stopped trials, some significant results are

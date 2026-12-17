@@ -1,5 +1,8 @@
 # AI medical research side project — plan
 
+> **This is the original plan, kept as a record.** The pilot and the main run finished on 2026-11-03.
+> See [README.md](README.md) for the results. Status lines below are from October 2026.
+
 Started 2026-10-17. Budget: $250 Claude Code cloud credits, expiring early November 2026
 (third-party reports say 4 Nov; not confirmed on an Anthropic page).
 
@@ -98,7 +101,7 @@ data/raw/                full trial records (not committed)
 |---|---|
 | **Lost Cures**: LLM extraction of treatment outcomes from rare-disease case reports, with a time-sliced test (freeze the literature at 2014; check if later-approved drugs rank high) | The bigger swing, but riskier: the model already knows which drugs later worked (leakage), and the ground-truth list takes a lot of manual work. Data size unknown. Still a good follow-up. |
 | **Orphan meta-analyses**: clinical questions with several trials but no up-to-date review | Not new: otto-SR (preprint) already updated 12 Cochrane reviews in 2 days, and meta-pipe is open source. Risk-of-bias judgments need a clinician. |
-| **Blood-test / biomarker ideas** (NHANES etc.) | Too close to Rosa; high false-discovery risk. |
+| **Blood-test / biomarker ideas** (NHANES etc.) | Too close to the author's other work; high false-discovery risk. |
 
 ## Sources
 
